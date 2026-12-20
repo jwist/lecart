@@ -1,0 +1,5 @@
+{{- /* Ordinal endings in superscript, as the association writes them: 4ème, 1er, 1ère, Ière become
+       4<sup>ème</sup>, 1<sup>er</sup>, 1<sup>ère</sup>, I<sup>ère</sup>. Takes plain text, returns safe
+       HTML. Use only for text shown on the page, never in an attribute, <title> or meta tag. */ -}}
+{{- $s := replaceRE `(^|[^\p{L}])([0-9]+|[IVX]+)(ème|ère|er)\b` "${1}${2}<sup>${3}</sup>" (. | htmlEscape) -}}
+{{- return safeHTML $s -}}

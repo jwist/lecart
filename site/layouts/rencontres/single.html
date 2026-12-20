@@ -8,7 +8,7 @@
       <div class="rencontre">
         {{ with $r.image }}<div class="rencontre-image"><img src="{{ . | partial "lien" }}" alt="" loading="lazy"></div>{{ end }}
         <div class="rencontre-texte">
-          <p class="rencontre-date">{{ partial "rencontre-dates" $r }}{{ with $r.heure }}, {{ . }}{{ end }}</p>
+          <p class="rencontre-date">{{ partial "exposant" (partial "rencontre-dates" $r) }}{{ with $r.heure }}, {{ . }}{{ end }}</p>
           <dl class="rencontre-infos">
             {{ with $r.lieu }}<dt>Lieu :</dt><dd>{{ . | $.RenderString }}</dd>{{ end }}
             {{ with $r.theme }}<dt>Thème :</dt><dd>{{ . | $.RenderString }}</dd>{{ end }}

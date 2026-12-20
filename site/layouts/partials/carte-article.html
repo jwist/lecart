@@ -2,7 +2,7 @@
   <a href="{{ .RelPermalink }}">
     {{ with .Params.image }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ else }}<div class="sans-image" aria-hidden="true"></div>{{ end }}
     <div class="carte-article-texte">
-      <h3>{{ .Title }}</h3>
+      <h3>{{ partial "exposant" .Title }}</h3>
       {{ with .Description }}<p>{{ . }}</p>{{ end }}
       <span class="lire">Lire la suite</span>
     </div>

@@ -12,10 +12,10 @@
 {{- $page := site.GetPage (printf "/rencontres/%s" .adresse) }}
 {{- $finie := lt .dernier $aujourdhui }}
 <a class="carte carte-rencontre" href="{{ $page.RelPermalink }}" data-fin="{{ .dernier }}"{{ if ne $finie $passees }} hidden{{ end }}>
-<p class="carte-rencontre-date">{{ partial "rencontre-dates" . }}</p>
+<p class="carte-rencontre-date">{{ partial "exposant" (partial "rencontre-dates" .) }}</p>
 {{- with .image }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
 <div class="carte-texte">
-<h4>{{ .titre }}</h4>
+<h4>{{ partial "exposant" .titre }}</h4>
 <span class="carte-rencontre-plus">Pour en savoir plus</span>
 </div>
 </a>

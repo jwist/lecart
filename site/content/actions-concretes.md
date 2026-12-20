@@ -77,8 +77,8 @@ Animatrice du Groupe de Proches
 
 {{% /accordeon %}}
 
-- [*Programme des rencontres du Groupe de Proches – 1er semestre 2027*](/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf)
-- [*Programme des rencontres du Groupe de Proches – 2e semestre 2026*](/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf)
+- [*Programme des rencontres du Groupe de Proches – 1<sup>er</sup> semestre 2027*](/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf)
+- [*Programme des rencontres du Groupe de Proches – 2<sup>ème</sup> semestre 2026*](/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf)
 - [*Bulletins mensuels du Groupe de Proches – 2026*](/actions-concretes/#bulletins-acc)
 - [*Un éloge aux Proches – Pierre Dominique Scheder – 2022*](/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf)
 
@@ -193,7 +193,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 - *[Commentaire et résumé](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf) de L’ÉCART concernant l’arrêt du TF du 7.10.2025*
 - *[Derrière les murs du pénitencier](/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf), de Catherine Favre, mars 2026*
 - [*Brochure Les mesures du Code pénal suisse, mars 2026*](/uploads/2026/03/Brochure-Les-mesures-du-CPS-mars2026.pdf)
-- [*Festival 2025 – Résumé du 4e débat : La prison, un lieu approprié pour exécuter une mesure ?*](/resume-4eme-debat/)
+- [*Festival 2025 – Résumé du 4<sup>ème</sup> débat : La prison, un lieu approprié pour exécuter une mesure ?*](/resume-4eme-debat/)
 - [***Logique carcérale – logique thérapeutique- juillet 2026***](/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf)
 - [*Entre thérapie et sécurité, une tension – Claudia Andrade*](/uploads/2026/10/Entre-logique-therapeutique-et-logique-securitaire-Claudia-Andrade-V6oct-2026.pdf)
 - [*Visibiliser l’invisible –  Elix Kordo, janvier 2025*](/uploads/2026/10/Visibiliser-linvisible.pdf)
@@ -222,7 +222,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 - « **Les prisons suisses à l’étroit face à la surpopulation carcérale** » : [ATS](https://www.swissinfo.ch/fre/les-prisons-suisses-%C3%A0-l%27%C3%A9troit-face-%C3%A0-la-surpopulation-carc%C3%A9rale/90946273) fait le point sur la surpopulation carcérale, un problème récurrent lourd de conséquences pour les conditions de vie des prisonniers et le respect des droits humains.
 - « **Les prisons de la plaine de l’Orbe dans un tourbillon de transformations** » [*24 Heures*](https://www.24heures.ch/orbe-le-guide-des-chantiers-carceraux-vaudois-jusquen-2032-819678731844) Philippe Maspoli, Fabien Lapierre, 19 mars 2026
 - Article Le Temps du 28 mars 2025, Fati Mansour – [*La prison renforce l’image du fou dangereux.pdf*](/uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf)
-- Article Le Courrier du 1er avril 2025, Sophie Dupont – [*En Prison jusqu’à quand ? .pdf*](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)
+- Article Le Courrier du 1<sup>er</sup> avril 2025, Sophie Dupont – [*En Prison jusqu’à quand ? .pdf*](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)
 - Article de 24 Heures du 3 avril 2025, Romaric Haddou – [*« Pour les détenus, il faut des cliniques psychiatriques de jour ».pdf*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf)
 - **#prison-info 2/ 2024, pp.4-29** [*La revue de l’exécution des peines et mesures*](https://www.bj.admin.ch/dam/fr/sd-web/86gsMrwYsYHn/2024-02.pdf)
 
@@ -260,7 +260,7 @@ Agir pour un ERS à Cery, c’est défendre une prise en charge juste, humaine e
 
 {{% colonnes %}}
 
-### Le 1er avril 2025
+### Le 1<sup>er</sup> avril 2025
 
 Tambour battant – au sens littéral du terme – la pétition « Le trouble mental n’est pas un crime » a été remise au président du Grand Conseil vaudois. Plus de 3000 signatures ont été récoltées pour demander des lieux de soins spécialisés et sécurisés hors de la prison. Au vu du tabou qui entoure l’objet de cette pétition, la folie et la prison,
 
@@ -386,7 +386,7 @@ VAUD  Un festival inédit, intitulé Santé mentale et prison, aura lieu en avri
 
 ![](/uploads/2026/09/le-courrier.png)
 
-***Article du Courrier du 1er avril 2025, Sophie Dupont***
+***Article du Courrier du 1<sup>er</sup> avril 2025, Sophie Dupont***
 
 [« La prison, jusqu’à quand ? » |](https://lecourrier.ch/2025/03/31/en-prison-jusqua-quand/?cmid=10f5f5e8-4841-40b0-aebe-dc2f4860d017) [Article en pdf](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)
 
@@ -416,7 +416,7 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 
 {{< bouton lien="/resume-4eme-debat/" >}}L’article{{< /bouton >}}
 
-1er résumé, les 7 autres vont suivre.
+1<sup>er</sup> résumé, les 7 autres vont suivre.
 
 {{% /accordeon %}}
 

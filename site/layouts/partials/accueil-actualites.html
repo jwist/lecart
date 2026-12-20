@@ -12,7 +12,7 @@
         <h3>Derniers articles</h3>
         <ul class="liste-simple">
         {{ range first 5 (where site.RegularPages "Section" "articles").ByDate.Reverse }}
-          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time></li>
+          <li><a href="{{ .RelPermalink }}">{{ partial "exposant" .Title }}</a> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time></li>
         {{ end }}
         </ul>
       </div>

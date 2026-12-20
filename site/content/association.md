@@ -117,7 +117,7 @@ A l’âge de 31 ans, je suis entrée à l’exécutif de la Commune d’Apples 
 
 En mars 1996, je suis arrivée au Graap comme bénévole pour relancer l’atelier « Poterie-artisanat ». En 1997, j’ai été engagée pour remplacer la gérante du restaurant le Grain de Sel de Lausanne. Dès son retour en 2001 et jusqu’à mon départ à la retraite, j’ai été responsable de l’administration, de la logistique et des infrastructures du Graap.
 
-En 2016, j’ai repris du bénévolat lorsque Madeleine Pont m’a relancée pour l’organisation de la 6ème Patrouille des Sentiers, et en 2017, pour l’organisation du 2ème Bal de l’Entraide (30 ans du Graap). En 2018, j’ai enchaîné avec la gestion des finances et de l’administration du Graap-Association et d’AMPP.
+En 2016, j’ai repris du bénévolat lorsque Madeleine Pont m’a relancée pour l’organisation de la 6<sup>ème</sup> Patrouille des Sentiers, et en 2017, pour l’organisation du 2<sup>ème</sup> Bal de l’Entraide (30 ans du Graap). En 2018, j’ai enchaîné avec la gestion des finances et de l’administration du Graap-Association et d’AMPP.
 
 {{% /accordeon %}}
 
@@ -323,7 +323,7 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 - [*Rapport d’activité AMPP 2024*](/uploads/2026/05/Rapport-activite-AMPP-2024.pdf)
 
-**13e Café Prison – juin 2024 : « Soigner ou punir, il faut choisir ! »** **L’interview du prof. Bruno Gravier**, fondateur et médecin-chef du Service de médecine et de psychiatrie pénitentiaires du canton de Vaud (SMPP) de 1991 à 2019 :
+**13<sup>ème</sup> Café Prison – juin 2024 : « Soigner ou punir, il faut choisir ! »** **L’interview du prof. Bruno Gravier**, fondateur et médecin-chef du Service de médecine et de psychiatrie pénitentiaires du canton de Vaud (SMPP) de 1991 à 2019 :
 
 - [*Les dérives sécuritaires de l’article 59 (1/3)*](/uploads/2026/11/z30-Entretien-de-CF-avec-Prof.-B.Gravier-13.pdf)
 - [*« J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique » (2/3)*](/uploads/2026/11/z31-Entretien-de-CF-avec-Prof.-B.Gravier-23.pdf)
@@ -471,7 +471,7 @@ Délégation auprès d’Agile lors de leur Conférence sur les Droits de l’Ho
 
 **16 janvier**
 
-30 ans ça se fête ! L’Association offre 8000.- Fr à la Fondation afin de créer un poste de pair-praticien. Carole Mock quittera le poste de secrétaire-comptable et va occuper le premier poste salarié du Graap-F en tant que paire-praticienne au 1er février 2018
+30 ans ça se fête ! L’Association offre 8000.- Fr à la Fondation afin de créer un poste de pair-praticien. Carole Mock quittera le poste de secrétaire-comptable et va occuper le premier poste salarié du Graap-F en tant que paire-praticienne au 1<sup>er</sup> février 2018
 
 **3 avril**
 
@@ -479,7 +479,7 @@ Délégation auprès d’Agile lors de leur Conférence sur les Droits de l’Ho
 
 **Juin**
 
-La 30ème assemblée générale a été une réussite. Les membres ont eu la possibilité de retracer l’historique du Graap avec un grand quiz et une exposition d’affiches.
+La 30<sup>ème</sup> assemblée générale a été une réussite. Les membres ont eu la possibilité de retracer l’historique du Graap avec un grand quiz et une exposition d’affiches.
 
 **17 novembre**
 
@@ -501,13 +501,13 @@ Reconnaissance du partenariat avec le Service pénitentiaire vaudois. Une colonn
 
 Soutien à la création d’une commission des travailleurs AI du Graap-Association
 
-**1er juillet**
+**1<sup>er</sup> juillet**
 
 Départ de Marie-Laure Del Vecchio et arrivée de Fleur Delafontaine comme intervenante psychosociale pour l’action « Maladie psychique et prison ».
 
 **25 au 30 juillet**
 
-6ème Patrouille des Sentiers
+6<sup>ème</sup> Patrouille des Sentiers
 
 **Novembre**
 
@@ -525,7 +525,7 @@ Deux membres de notre groupe de proches « *Maladie psychique et prison* »  ont
 
 Participation du Graap à l’accueil à Lausanne de la Délégation suisse aux Special Olympics World Games de Los Angeles
 
-**1er juillet**
+**1<sup>er</sup> juillet**
 
 Engagement bénévole de Marie-Laure Del Vecchio comme intervenante psychosociale pour l’action « Maladie psychique et prison ». Développement d’accompagnement de projets de proches et de patients incarcérés.
 
@@ -537,7 +537,7 @@ Le groupe de proches « Maladie psychique et prison » se réunit tous les mois 
 
 **24 mars**
 
-Le 5ème Café Prison fait un tabac. Plus de 130 personnes y ont participé
+Le 5<sup>ème</sup> Café Prison fait un tabac. Plus de 130 personnes y ont participé
 
 *Patients psychiques en prison,*
 
@@ -547,7 +547,7 @@ Le 5ème Café Prison fait un tabac. Plus de 130 personnes y ont participé
 
 {{% accordeon titre="2013" %}}
 
-1ère année de fonctionnement autonome des deux structures du Graap
+1<sup>ère</sup> année de fonctionnement autonome des deux structures du Graap
 
 Début de la mobilisation pour un projet qui capte l’intérêt des membres du comité : le RBI – revenu de base inconditionnel.
 
@@ -569,7 +569,7 @@ Début de la mobilisation pour un projet qui capte l’intérêt des membres du 
 
 **8 février**
 
-1er Café Prison. La participation dépasse toutes les attentes. *Des patients psychiques en prison. A quoi bon ? Invité officiel : Luc Recordon*
+1<sup>er</sup> Café Prison. La participation dépasse toutes les attentes. *Des patients psychiques en prison. A quoi bon ? Invité officiel : Luc Recordon*
 
 **30 mai**
 
@@ -579,7 +579,7 @@ Jean-Pierre Zbinden reprend la direction générale du Graap.
 
 **30 mai**
 
-25ème assemblée générale du Graap. Madeleine Pont est élue présidente
+25<sup>ème</sup> assemblée générale du Graap. Madeleine Pont est élue présidente
 
 Officialisation des 2 entités du Graap : Graap-Association   — Graap-Fondation
 
@@ -635,7 +635,7 @@ Adoption d’un rythme bimestriel pour la revue Diagonales.
 Le GRAAP devient membre de l’Alliance Santé psychique suisse.
 
 **Mai**
-20ème Congrès du GRAAP à Montbenon sur le thème « Dépression, burn-out. Crise et opportunité ». Premier bal du Congrès en soirée et spectacle humoristique.
+20<sup>ème</sup> Congrès du GRAAP à Montbenon sur le thème « Dépression, burn-out. Crise et opportunité ». Premier bal du Congrès en soirée et spectacle humoristique.
 
 **Août**
 Refonte des cinq lettres internes en un seul titre bimestriel « L’Echo du GRAAP » dont le premier numéro paraît ce mois-ci.
@@ -667,7 +667,7 @@ Un nouvel organigramme est mis en place. Cet organigramme a été présenté au 
 **Janvier**
 20 ans, ça se fête ! Journée rétrospective avec les membres fondateurs à Montbenon, le 14 janvier.
 
-Aboutissement du référendum contre la 5ème révision de l’AI. Le GRAAP participe au dépôt des signatures à la Chancellerie fédérale à Berne le 25 janvier.
+Aboutissement du référendum contre la 5<sup>ème</sup> révision de l’AI. Le GRAAP participe au dépôt des signatures à la Chancellerie fédérale à Berne le 25 janvier.
 
 **Avril**
 Exposition au Forum de l’Hôtel de Ville : « Graines de folie dans la ville » du 18 au 28 avril.
@@ -676,7 +676,7 @@ Exposition au Forum de l’Hôtel de Ville : « Graines de folie dans la ville �
 Congrès annuel : « La maladie psychique et les troubles borderline » les 9 et 10 mai.
 
 **Juin**
-Malgré l’investissement actif du GRAAP dans la campagne de votation, la 5ème révision de l’AI est acceptée par les citoyens suisses le 17 juin.
+Malgré l’investissement actif du GRAAP dans la campagne de votation, la 5<sup>ème</sup> révision de l’AI est acceptée par les citoyens suisses le 17 juin.
 
 **Septembre**
 Ouverture à la Roselière d’un restaurant ouvert au public. Un contrat de prestation avec l’entreprise Polyval est signé pour la livraison de repas.
@@ -699,7 +699,7 @@ Création de Grain de Sol, la chorale du GRAAP.
 **Octobre**
 Journée Folie et Créativité, « Ecrire pour guérir », au château d’Yverdon.
 
-Le GRAAP décide de soutenir le référendum contre la 5ème révision de l’AI. Il s’engage dans les comités référendaires et participe activement à la récolte des signatures.
+Le GRAAP décide de soutenir le référendum contre la 5<sup>ème</sup> révision de l’AI. Il s’engage dans les comités référendaires et participe activement à la récolte des signatures.
 
 {{% /accordeon %}}
 
@@ -710,7 +710,7 @@ L’Académie suisse de médecine consulte le GRAAP pour son projet de réglemen
 Le GRAAP propriétaire ! Signature de la promesse de vente pour l’achat d’un local dans le centre Articom à Nyon, pour héberger le centre d’accueil du GRAAP de l’Ouest vaudois, La Berge.
 
 **Juin**
-Le GRAAP reçoit le 1er juin le renouvellement de la « Certification OFAS-AI 2000 Critères et indicateurs SPAS » de PROCERT (organisme certificateur accrédité auquel s’est jointe l’APEQ), après les deux journées d’audit des 13 et 14 avril.
+Le GRAAP reçoit le 1<sup>er</sup> juin le renouvellement de la « Certification OFAS-AI 2000 Critères et indicateurs SPAS » de PROCERT (organisme certificateur accrédité auquel s’est jointe l’APEQ), après les deux journées d’audit des 13 et 14 avril.
 
 {{% /accordeon %}}
 
@@ -747,7 +747,7 @@ Suite au départ du responsable de la démarche qualité, le GRAAP a formé un g
 Le DSAS (Département de l’action sociale et de la santé) nomme la directrice du GRAAP comme membre de sa Commission d’examen des plaintes.
 
 **Août**
-Jacqueline Menth est engagée le 1er août comme médiatrice et formatrice CNV (Communication non violente, selon Marshall Rosenberg) à 50%.
+Jacqueline Menth est engagée le 1<sup>er</sup> août comme médiatrice et formatrice CNV (Communication non violente, selon Marshall Rosenberg) à 50%.
 
 **Octobre**
 Deuxième audit de maintien de la certification de la qualité, le 2 octobre.
@@ -812,12 +812,12 @@ La Rive, à Montreux, assoit le GRAAP dans les quatre coins du canton.
 Introduction de l’informatique et du courrier électronique dans tous les secteurs du GRAAP.
 
 **Avril**
-Le GRAAP a engagé le 1er avril un agent qualité à 60%, pour mettre en place la démarche qualité.
+Le GRAAP a engagé le 1<sup>er</sup> avril un agent qualité à 60%, pour mettre en place la démarche qualité.
 
 Premier « Cycle de conférences à Cery » : le GRAAP lance une campagne d’information tout public en organisant deux fois par année trois conférences sur un thème général de santé mentale.
 
 **Mai**
-Le Grain de Sel obtient le label « Fourchette verte » le 1er mai.
+Le Grain de Sel obtient le label « Fourchette verte » le 1<sup>er</sup> mai.
 
 **Juin**
 « Patients psychiques en prison », deux journées d’étude du GRAAP, les 3 et 4 juin, avec la collaboration du Service de médecine et de psychiatrie pénitentiaires et de la Société suisse de psychiatrie sociale, section romande, se déroulent à Cery, Prilly-Lausanne.
@@ -898,7 +898,7 @@ L’un de nos membres parti à la retraite nous offre de reprendre à bon prix s
 {{% accordeon titre="1994" %}}
 
 **Janvier**
-Désaccord entre la Fondation suisse Pro Mente Sana et son secrétariat romand. Pro Mente Sana ferme ce dernier et le GRAAP le reprend à son compte (services social et juridique, magazine « Tout Comme Vous »), ainsi que l’équipe des salariés et la subvention de l’OFAS, au 1er janvier.
+Désaccord entre la Fondation suisse Pro Mente Sana et son secrétariat romand. Pro Mente Sana ferme ce dernier et le GRAAP le reprend à son compte (services social et juridique, magazine « Tout Comme Vous »), ainsi que l’équipe des salariés et la subvention de l’OFAS, au 1<sup>er</sup> janvier.
 
 Madeleine Pont devient la directrice du GRAAP qui compte cinq secteurs dans son organigramme : l’accueil, le service social, les éditions et la formation, les ateliers, l’animation.
 

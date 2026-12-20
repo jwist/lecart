@@ -21,7 +21,7 @@ L’Action Maladie Psychique et Prison est heureuse d’accueillir le professeur
 
 Vaste débat pour une question brûlante d’actualité pour toutes les personnes contraintes d’exécuter une mesure thérapeutique institutionnelle dans des établissements pénitentiaires dépourvus des structures adéquates.
 
-Pour mieux cerner la problématique, nous republions l’interview de Bruno Gravier parue en trois parties à l’occasion du 13e Café Prison en 2024.
+Pour mieux cerner la problématique, nous republions l’interview de Bruno Gravier parue en trois parties à l’occasion du 13<sup>ème</sup> Café Prison en 2024.
 
 [*Catherine Favre*](/association/#comite)
 

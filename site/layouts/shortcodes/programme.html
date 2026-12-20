@@ -14,9 +14,9 @@
 {{- range sort $rencontres "jour" }}
 <div class="carte carte-rencontre" data-date="{{ .jour.Format "2006-01-02" }}">
 {{- $jour := .jour.Format "2006-01-02" }}
-<p class="carte-rencontre-date"><time datetime="{{ $jour }}">{{ partial "date-fr" .jour }}</time></p>
+<p class="carte-rencontre-date"><time datetime="{{ $jour }}">{{ partial "exposant" (partial "date-fr" .jour) }}</time></p>
 <div class="carte-texte">
-<h4>{{ .titre }}</h4>
+<h4>{{ partial "exposant" .titre }}</h4>
 {{- with .texte }}<p class="programme-texte">{{ . }}</p>{{ end }}
 {{- range hugo.Data.rencontres.rencontres }}{{ if eq ((time.AsTime .date).Format "2006-01-02") $jour }}{{ with site.GetPage (printf "/rencontres/%s" .adresse) }}
 <p class="carte-rencontre-lien"><a href="{{ .RelPermalink }}">Pour en savoir plus</a></p>{{ end }}{{ end }}{{ end }}

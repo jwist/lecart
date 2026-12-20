@@ -75,7 +75,7 @@ Il a également été relevé les difficultés rencontrées par les parents pour
 
 ## Perspectives
 
-En conclusion, Madeleine présente les perspectives pour le prochain Café Prison. L’ÉCART étant une ONG romande, il se tiendra très probablement en Valais. Ce choix fait écho à un projet actuellement en réflexion dans ce canton : à la suite de plusieurs condamnations du canton pour des placements inadaptés de personnes sous mesure, la création d’un établissement fermé d’exécution des mesures en dehors du milieu carcéral fait l’objet d’une étude. Organiser le 14e Café Prison en Valais serait une manière pour L’ÉCART de soutenir et de faire connaître cette initiative, qu’il considère porteuse d’espoir pour une prise en charge plus adaptée.
+En conclusion, Madeleine présente les perspectives pour le prochain Café Prison. L’ÉCART étant une ONG romande, il se tiendra très probablement en Valais. Ce choix fait écho à un projet actuellement en réflexion dans ce canton : à la suite de plusieurs condamnations du canton pour des placements inadaptés de personnes sous mesure, la création d’un établissement fermé d’exécution des mesures en dehors du milieu carcéral fait l’objet d’une étude. Organiser le 14<sup>ème</sup> Café Prison en Valais serait une manière pour L’ÉCART de soutenir et de faire connaître cette initiative, qu’il considère porteuse d’espoir pour une prise en charge plus adaptée.
 
 Elle annonce également que le Groupe de Proches sera prochainement invité par l’Association valaisanne d’entraide psychiatrique (AVEP) afin de présenter les enjeux liés aux troubles mentaux et à la prison.
 

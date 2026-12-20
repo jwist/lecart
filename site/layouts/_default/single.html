@@ -6,7 +6,7 @@
 <article class="page{{ if $legale }} page-legale{{ end }}" data-pagefind-body>
   {{ if $legale }}
   <div class="contenu large">
-    <h1>{{ .Title }}</h1>
+    <h1>{{ partial "exposant" .Title }}</h1>
     {{ .Content }}
   </div>
   {{ else }}

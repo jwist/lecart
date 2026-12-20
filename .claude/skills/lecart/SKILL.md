@@ -189,8 +189,8 @@ section and `CLAUDE.md` then.
 ## Do not
 
 - invent dates, names, quotes, places or numbers; ask instead.
-- "correct" a form listed under "Wording the association chose" in `CLAUDE.md` (for example
-  co-Fondatrice keeps its hyphen), here or on lecart.ch.
+- "correct" a form listed in `AGENTS.md`, the association's wording rules (co-Fondatrice, 4ème,
+  endings in superscript), here or on lecart.ch.
 - publish, delete or replace anything without a yes for that change.
 - commit unrelated files, secrets, or scratch files (scratch goes to the session scratchpad).
 - touch `layouts/` or `main.css` to fix one page's content; if a template must change, say why first.

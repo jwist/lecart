@@ -18,7 +18,7 @@ Pourtant l’ERS répond à un besoin identifié depuis les années 2000 :
 
 - offrir aux détenus souffrant de troubles mentaux une alternative à la prison dans un cadre médical sécurisé, mais non carcéral. Ce type de structure offre un suivi psychiatrique adapté, élément fondamental pour la réussite de la réinsertion.
 
-- Mais aussi, pour **répondre aux exigences du Code pénal suisse art. 59 al. 2 et 3** qui précise que l’exécution d’une mesure thérapeutique doit s’effectuer « *dans un* ***établissement psychiatrique approprié*** *ou dans un établissement d’exécution des mesures. <…> Le traitement s’effectue dans un établissement fermé tant qu’il y a lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles infractions. »* Ce n’est que depuis le 1er janvier 2007, que l’alinéa 3 du CPS autorise explicitement l’exécution d’une mesure thérapeutique dans une prison, pour autant que le traitement soit assuré par du personnel qualifié.
+- Mais aussi, pour **répondre aux exigences du Code pénal suisse art. 59 al. 2 et 3** qui précise que l’exécution d’une mesure thérapeutique doit s’effectuer « *dans un* ***établissement psychiatrique approprié*** *ou dans un établissement d’exécution des mesures. <…> Le traitement s’effectue dans un établissement fermé tant qu’il y a lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles infractions. »* Ce n’est que depuis le 1<sup>er</sup> janvier 2007, que l’alinéa 3 du CPS autorise explicitement l’exécution d’une mesure thérapeutique dans une prison, pour autant que le traitement soit assuré par du personnel qualifié.
 
 ## Un projet né en 2007
 

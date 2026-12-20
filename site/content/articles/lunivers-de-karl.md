@@ -17,7 +17,7 @@ De l’extérieur, on n’imagine pas ce que représentent les conduites accompa
 
 ## Toute une vie d’adulte en prison
 
-Il avait 21 ans, quand il a passé la porte de la prison pour la première fois. Âgé de 54 ans, il en est à sa 33e année de prison. Maintenant, il a purgé sa peine depuis très longtemps. En exécution de mesure depuis 15 ans, il peine à voir la sortie du tunnel.
+Il avait 21 ans, quand il a passé la porte de la prison pour la première fois. Âgé de 54 ans, il en est à sa 33<sup>ème</sup> année de prison. Maintenant, il a purgé sa peine depuis très longtemps. En exécution de mesure depuis 15 ans, il peine à voir la sortie du tunnel.
 
 Depuis peu, il bénéficie d’autorisations de conduite accompagnée. Ces petits moments de presque normalité.
 

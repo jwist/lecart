@@ -58,7 +58,7 @@ S’inspirer de la nouvelle science psychiatrique
 
 Pour toutes ces raisons, nous proposons une prise en charge psychiatrique s’inscrivant contre l’assimilation des malades mentaux dangereux à des délinquants. Un des fondements de la nouvelle science psychiatrique (appelée alors « aliénisme ») était de proposer un « enfermement protecteur », d’une nature radicalement différente de « l’enfermement punitif ».
 
-Comme l’institution psychiatrique du 21e siècle se veut non coercitive, sans fermeture, et proposant surtout des prises en charge de crise, force est de constater qu’un certain nombre de malades sévèrement et chroniquement atteints risque d’échapper à ce cadre basé sur la capacité du patient à coopérer volontairement et se retrouvent sans prise en charge adaptée dans des structures ouvertes. Leurs cas nécessitent de longs séjours, des cadres bienveillants, apaisés et contenants et un travail institutionnel de longue haleine, dont on peut espérer comme conséquence heureuse, une réintégration responsable dans la société.
+Comme l’institution psychiatrique du 21<sup>ème</sup> siècle se veut non coercitive, sans fermeture, et proposant surtout des prises en charge de crise, force est de constater qu’un certain nombre de malades sévèrement et chroniquement atteints risque d’échapper à ce cadre basé sur la capacité du patient à coopérer volontairement et se retrouvent sans prise en charge adaptée dans des structures ouvertes. Leurs cas nécessitent de longs séjours, des cadres bienveillants, apaisés et contenants et un travail institutionnel de longue haleine, dont on peut espérer comme conséquence heureuse, une réintégration responsable dans la société.
 
 Plus d’efficacité avec des économies à long terme
 

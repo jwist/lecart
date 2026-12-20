@@ -1,5 +1,5 @@
 ---
-title: Résumé 4e débat
+title: Résumé 4ème débat
 date: '2026-11-24T18:49:26'
 lastmod: '2026-11-24T19:02:52'
 url: /resume-4eme-debat/
@@ -25,7 +25,7 @@ Nous transmettons ici le résumé du dernier débat.
 
 Les sept autres résumés vont suivre.
 
-## 4e débat - 7 avril 2025
+## 4<sup>ème</sup> débat - 7 avril 2025
 
 ### **La prison,**
 

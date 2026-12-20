@@ -133,9 +133,7 @@ Publishing = commit to `main` and push. GitHub Actions (`.github/workflows/pages
 
 ## Wording the association chose (never "correct" these)
 
-The association reviewed the proofreading of December 2026 and kept these forms on purpose.
-Apply this on this site and on the old WordPress site (lecart.ch) alike, in any later review.
+The association's own wording rules (co-Fondatrice, ordinals such as 4ème, endings in superscript)
+are in `AGENTS.md`, for every agent. Read and apply them in every edit and review:
 
-- **co-Fondatrice** (and co-fondateur, co-fondatrice): keep the hyphen. Never change it to
-  "cofondatrice". Madeleine Pont's line on the home page stays exactly "Initiatrice, co-Fondatrice
-  du Graap", capital F included.
+@AGENTS.md

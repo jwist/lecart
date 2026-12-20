@@ -30,7 +30,7 @@
        width="{{ $defaut.Width }}" height="{{ $defaut.Height }}" alt="" fetchpriority="high"
        style="object-position: {{ $position | safeCSS }}">
   <div class="bandeau-texte">
-    <h1>{{ .Title }}</h1>
+    <h1>{{ partial "exposant" .Title }}</h1>
     {{ with .Params.sous_titre }}<p>{{ . }}</p>{{ end }}
   </div>
 </header>
