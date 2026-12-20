@@ -89,6 +89,10 @@ Septembre 2026, [*Catherine Favre*](/association/#bio-catherine-favre)
 
 RTS – 36.9  – 18 octobre 2023 :
 
-- [*Soigner en prison*](https://www.rts.ch/emissions/36-9/2023/video/soigner-en-prison-26947206.html#14400350) – RTS – 36.9 – 18 octobre 2023
-- [*L’Univers imaginaire de Raphaël*](/lunivers-imaginaire-de-raphael/)
-- [*Affaire Raphaël – dénonciation – COP 2022*](/uploads/2026/10/Affaire-Raphael-denonciation-COP-2022-2.pdf)
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="https://www.rts.ch/emissions/36-9/2023/video/soigner-en-prison-26947206.html#14400350" note="RTS – 36.9 – 18 octobre 2023" >}}Soigner en prison{{< /lien-discret >}}
+{{< lien-discret lien="/lunivers-imaginaire-de-raphael/" >}}L’Univers imaginaire de Raphaël{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/Affaire-Raphael-denonciation-COP-2022-2.pdf" >}}Affaire Raphaël – dénonciation – COP 2022{{< /lien-discret >}}
+
+</div>

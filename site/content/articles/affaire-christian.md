@@ -47,7 +47,11 @@ Le placement en foyer, la libération conditionnelle, la sortie, la levée de la
 
 Ce récit n’est pas seulement celui de Christian. Il est celui de nombreuses personnes dont la maladie psychique a croisé la justice pénale, et qui se retrouvent enfermées dans des lieux qui ne soignent pas. C’est pour elles que le Collectif 59 poursuit son engagement.
 
-- *[Brève biographie chronologique de Christian\*](/uploads/2026/10/Breve-biographie-de-Christian.pdf)*
-- *[Témoignage de la maman](/uploads/2026/11/z14-Regard-de-la-maman-sur-le-parcours-de-Christian.pdf)*
-- *[Lettre ouverte au Président du Tribunal cantonal](/uploads/2026/11/z15-Lettre-ouverte-au-President-du-Tribunal-.pdf)*
-- *[Article du Courrier du 30 juin 2021 : En prison pour trouble mental](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)*
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="/uploads/2026/10/Breve-biographie-de-Christian.pdf" >}}Brève biographie chronologique de Christian\*{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z14-Regard-de-la-maman-sur-le-parcours-de-Christian.pdf" >}}Témoignage de la maman{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z15-Lettre-ouverte-au-President-du-Tribunal-.pdf" >}}Lettre ouverte au Président du Tribunal cantonal{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf" >}}Article du Courrier du 30 juin 2021 : En prison pour trouble mental{{< /lien-discret >}}
+
+</div>

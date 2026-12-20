@@ -184,28 +184,36 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% accordeon titre="Les Newsletters de L'ÉCART" %}}
 
-- [*11 déc. 2026 – Le site web de L’ÉCART est EN LIGNE*](https://newsletter.infomaniak.com/v3/campaigns/2007956/preview?signature=20343167810852452317524abca58c323c64b25a11fe8e07193a5083014363ef)
-- [*18 déc. 2025 – L’histoire de Marc, handicapé mental condamné à la prison*](/uploads/2026/11/18-dec2025-LECART-Une-deuxieme-victoire-et-lhistoire-de-Marc-handicap-mental-condamne-a-la-prison.pdf)
-- [*28 nov. 2025 – L’ÉCART : Première VICTOIRE au Tribunal fédéral*](/uploads/2026/11/LECART-Premiere-VICTOIRE-au-Tribunal-federal.pdf)
-- [*3 nov. 2025 – Première Newsletter de L’ÉCART*](/uploads/2026/11/3-3-nov.-2025-–-Premiere-Newsletter-de-LECART.pdf)
-- [*23 juil. 2025 – L’**A**ction **M**aladie **P**sychique et **P**rison du Graap devient :  L’ÉCART – Trouble Mental et Prison*](/uploads/2026/11/Action-Maladie-psychique-et-Prison-du-Graap-Association-devient-Association-romande-LECART-Trouble-Mental-et-Prison.pdf)
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="https://newsletter.infomaniak.com/v3/campaigns/2007956/preview?signature=20343167810852452317524abca58c323c64b25a11fe8e07193a5083014363ef" >}}11 déc. 2026 – Le site web de L’ÉCART est EN LIGNE{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/18-dec2025-LECART-Une-deuxieme-victoire-et-lhistoire-de-Marc-handicap-mental-condamne-a-la-prison.pdf" >}}18 déc. 2025 – L’histoire de Marc, handicapé mental condamné à la prison{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/LECART-Premiere-VICTOIRE-au-Tribunal-federal.pdf" >}}28 nov. 2025 – L’ÉCART : Première VICTOIRE au Tribunal fédéral{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/3-3-nov.-2025-–-Premiere-Newsletter-de-LECART.pdf" >}}3 nov. 2025 – Première Newsletter de L’ÉCART{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/Action-Maladie-psychique-et-Prison-du-Graap-Association-devient-Association-romande-LECART-Trouble-Mental-et-Prison.pdf" >}}23 juil. 2025 – L’Action Maladie Psychique et Prison du Graap devient : L’ÉCART – Trouble Mental et Prison{{< /lien-discret >}}
+
+</div>
 
 {{% /accordeon %}}
 
 {{% accordeon titre="Les Publications de L'ÉCART" %}}
 
-- *[Commentaire et résumé](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf) de L’ÉCART concernant l’arrêt du TF du 7.10.2025*
-- *[Derrière les murs du pénitencier](/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf), de Catherine Favre, mars 2026*
-- [*Brochure Les mesures du Code pénal suisse, mars 2026*](/uploads/2026/03/Brochure-Les-mesures-du-CPS-mars2026.pdf)
-- [*Festival 2025 – Résumé du 4<sup>ème</sup> débat : La prison, un lieu approprié pour exécuter une mesure ?*](/resume-4eme-debat/)
-- [***Logique carcérale – logique thérapeutique- juillet 2026***](/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf)
-- [*Entre thérapie et sécurité, une tension – Claudia Andrade*](/uploads/2026/10/Entre-logique-therapeutique-et-logique-securitaire-Claudia-Andrade-V6oct-2026.pdf)
-- [*Visibiliser l’invisible –  Elix Kordo, janvier 2025*](/uploads/2026/10/Visibiliser-linvisible.pdf)
-- [*Un éloge aux Proches – Pierre Dominique Scheder – 2022*](/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf)
-- *[L’article 59, un véritable contresens](/larticle-59-un-veritable-contresens/) –* Interview de la Prof. Cristina Ferreira – p. Catherine Favre
-- [*Un établissement psychiatrique médico-légal à la place de la prison –*](/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/)Interview du Dr. D. Marcot – p. Catherine Favre – 2025
-- *[Les dérives sécuritaires de l’article 59 du Code pénal suisse](/les-derives-securitaires-de-larticle-59/)–* Interview du Prof. Bruno Gravier –  p. Catherine Favre – 2024
-- *[Un regard différent sur « le Forcené de Bienne »](/un-regard-different-sur-le-forcene-de-bienne/) –* art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf" >}}Commentaire et résumé de L’ÉCART concernant l’arrêt du TF du 7.10.2025{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf" note="de Catherine Favre, mars 2026" >}}Derrière les murs du pénitencier{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/03/Brochure-Les-mesures-du-CPS-mars2026.pdf" >}}Brochure Les mesures du Code pénal suisse, mars 2026{{< /lien-discret >}}
+{{< lien-discret lien="/resume-4eme-debat/" >}}Festival 2025 – Résumé du 4<sup>ème</sup> débat : La prison, un lieu approprié pour exécuter une mesure ?{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf" >}}Logique carcérale – logique thérapeutique- juillet 2026{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/Entre-logique-therapeutique-et-logique-securitaire-Claudia-Andrade-V6oct-2026.pdf" >}}Entre thérapie et sécurité, une tension – Claudia Andrade{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/Visibiliser-linvisible.pdf" >}}Visibiliser l’invisible – Elix Kordo, janvier 2025{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /lien-discret >}}
+{{< lien-discret lien="/larticle-59-un-veritable-contresens/" note="Interview de la Prof. Cristina Ferreira – p. Catherine Favre" >}}L’article 59, un véritable contresens{{< /lien-discret >}}
+{{< lien-discret lien="/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/" note="Interview du Dr. D. Marcot – p. Catherine Favre – 2025" >}}Un établissement psychiatrique médico-légal à la place de la prison{{< /lien-discret >}}
+{{< lien-discret lien="/les-derives-securitaires-de-larticle-59/" note="Interview du Prof. Bruno Gravier – p. Catherine Favre – 2024" >}}Les dérives sécuritaires de l’article 59 du Code pénal suisse{{< /lien-discret >}}
+{{< lien-discret lien="/un-regard-different-sur-le-forcene-de-bienne/" note="art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025" >}}Un regard différent sur « le Forcené de Bienne »{{< /lien-discret >}}
+
+</div>
 
 {{% /accordeon %}}
 
@@ -406,14 +414,22 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 
 ### Pour en savoir plus sur le Festival :
 
-- [*Neuf films – Bandes-annonces*](/uploads/2026/11/z4-Bandes-dannonce-9-Films-.pdf)
-- [*Programme dépliant*](/uploads/2026/11/z5-Programme-depliant.pdf)
-- [*Brèves bios des intervenants*](/liste-des-breves-biographies-des-intervenants/)
-- [*Thèmes des 8 débats*](/uploads/2026/11/z6-Themes-des-8-debats.pdf)
+<div class="liens-discrets">
+
+{{< lien-discret lien="/uploads/2026/11/z4-Bandes-dannonce-9-Films-.pdf" >}}Neuf films – Bandes-annonces{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z5-Programme-depliant.pdf" >}}Programme dépliant{{< /lien-discret >}}
+{{< lien-discret lien="/liste-des-breves-biographies-des-intervenants/" >}}Brèves bios des intervenants{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z6-Themes-des-8-debats.pdf" >}}Thèmes des 8 débats{{< /lien-discret >}}
+
+</div>
 
 ### Documentation en lien avec le Festival
 
-- [*L’article 59, un véritable contresens*](/larticle-59-un-veritable-contresens/) – Interview de la Prof. Cristina Ferreira – p. Catherine Favre
-- *[Un établissement psychiatrique médico-légal à la place de la prison](/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/) –*  Interview du Dr. D. Marcot – p. Catherine Favre – 2025
-- *[Les dérives sécuritaires de l’article 59 du Code pénal suisse](/les-derives-securitaires-de-larticle-59/)–* Interview du Prof. Bruno Gravier – p. Catherine Favre- 2024
-- *[Un regard différent sur « le Forcené de Bienne »](/un-regard-different-sur-le-forcene-de-bienne/) –* art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="/larticle-59-un-veritable-contresens/" note="Interview de la Prof. Cristina Ferreira – p. Catherine Favre" >}}L’article 59, un véritable contresens{{< /lien-discret >}}
+{{< lien-discret lien="/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/" note="Interview du Dr. D. Marcot – p. Catherine Favre – 2025" >}}Un établissement psychiatrique médico-légal à la place de la prison{{< /lien-discret >}}
+{{< lien-discret lien="/les-derives-securitaires-de-larticle-59/" note="Interview du Prof. Bruno Gravier – p. Catherine Favre – 2024" >}}Les dérives sécuritaires de l’article 59 du Code pénal suisse{{< /lien-discret >}}
+{{< lien-discret lien="/un-regard-different-sur-le-forcene-de-bienne/" note="art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025" >}}Un regard différent sur « le Forcené de Bienne »{{< /lien-discret >}}
+
+</div>

@@ -19,10 +19,14 @@ Ses actions reposent sur la mobilisation active des proches, dont l’engagement
 
 Son fonctionnement repose sur un principe central : **l’équivalence** entre toutes les personnes engagées dans notre mission. Les orientations et décisions, du Comité aux actions de terrain, sont prises selon un **mode de décision basé sur l’absence d’objection majeure**, qui favorise la participation et le sens des responsabilités.
 
-- [*Les Statuts – Version imprimable en pdf*](/uploads/2025/10/StatutsEcart-v2-signes-copie.docx.pdf)
-- [*Rapport d’Activité de L’ÉCART 2025*](/uploads/2026/09/No1-Rapport-dactivite-2025-.pdf)
-- [*BILAN des activités Groupe de Proches – Graap-Fondation-2025*](/uploads/2026/10/z-Bilan-2025-Graap-Fondation-RA-Groupe-de-soutien-des-proches-copie.pdf)
-- [*Bref historique de l’Action Maladie Psychique et Prison*](/uploads/2026/11/z28-Bref-historique-dAMPP.pdf)
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="/uploads/2025/10/StatutsEcart-v2-signes-copie.docx.pdf" >}}Les Statuts – Version imprimable en pdf{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/09/No1-Rapport-dactivite-2025-.pdf" >}}Rapport d’Activité de L’ÉCART 2025{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/z-Bilan-2025-Graap-Fondation-RA-Groupe-de-soutien-des-proches-copie.pdf" >}}BILAN des activités Groupe de Proches – Graap-Fondation-2025{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z28-Bref-historique-dAMPP.pdf" >}}Bref historique de l’Action Maladie Psychique et Prison{{< /lien-discret >}}
+
+</div>
 
 ## Le Comité {#comite .bande-grise}
 
@@ -78,8 +82,12 @@ Pour le Comité,
 
 Nelly Perey, Présidente
 
-- [Communiqué de presse](https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/remise-du-merite-cantonal-vaudois-1296150100)
-- [Reportage sur Madeleine Pont](https://www.vd.ch/actualites/actualite/news/1601i-remise-du-merite-cantonal-vaudois)
+<div class="liens-discrets">
+
+{{< lien-discret lien="https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/remise-du-merite-cantonal-vaudois-1296150100" >}}Communiqué de presse{{< /lien-discret >}}
+{{< lien-discret lien="https://www.vd.ch/actualites/actualite/news/1601i-remise-du-merite-cantonal-vaudois" >}}Reportage sur Madeleine Pont{{< /lien-discret >}}
+
+</div>
 
 {{% /accordeon %}}
 
@@ -319,30 +327,45 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 {{% accordeon titre="Action Maladie Psychique et Prison" %}}
 
-- [*Fil rouge 2021 – 2025*](/uploads/2026/11/FIL-ROUGE-du-28-janvier-2025.pdf)
+<div class="liens-discrets">
 
-- [*Rapport d’activité AMPP 2024*](/uploads/2026/05/Rapport-activite-AMPP-2024.pdf)
+{{< lien-discret lien="/uploads/2026/11/FIL-ROUGE-du-28-janvier-2025.pdf" >}}Fil rouge 2021 – 2025{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/05/Rapport-activite-AMPP-2024.pdf" >}}Rapport d’activité AMPP 2024{{< /lien-discret >}}
+
+</div>
 
 **13<sup>ème</sup> Café Prison – juin 2024 : « Soigner ou punir, il faut choisir ! »** **L’interview du prof. Bruno Gravier**, fondateur et médecin-chef du Service de médecine et de psychiatrie pénitentiaires du canton de Vaud (SMPP) de 1991 à 2019 :
 
-- [*Les dérives sécuritaires de l’article 59 (1/3)*](/uploads/2026/11/z30-Entretien-de-CF-avec-Prof.-B.Gravier-13.pdf)
-- [*« J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique » (2/3)*](/uploads/2026/11/z31-Entretien-de-CF-avec-Prof.-B.Gravier-23.pdf)
-- [*Gare au populisme pénal ! (3/3)*](/uploads/2026/11/z32-Entretien-de-CF-avec-Prof.-B.Gravier-33.pdf)
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="/uploads/2026/11/z30-Entretien-de-CF-avec-Prof.-B.Gravier-13.pdf" >}}Les dérives sécuritaires de l’article 59 (1/3){{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z31-Entretien-de-CF-avec-Prof.-B.Gravier-23.pdf" >}}« J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique » (2/3){{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z32-Entretien-de-CF-avec-Prof.-B.Gravier-33.pdf" >}}Gare au populisme pénal ! (3/3){{< /lien-discret >}}
+
+</div>
 
 **Dans les médias :**
 
 ***Quatre émissions de la RTS***
 
-- 36.9 du 18 janvier 2012 : [*La psychiatrie en milieu carcéral*](https://www.rts.ch/play/tv/36-9/video/la-psychiatrie-en-milieu-carceral?urn=urn:rts:video:3721584)
-- Mise au Point du 12 juin 2022 : [*Mal interné*](https://www.rts.ch/play/tv/mise-au-point/video/larticle-59--un-article-controverse?urn=urn:rts:video:13167287)
-- 36.9 du 18 octobre 2023 : [*Soigner en prison*](https://www.rts.ch/emissions/36-9/2023/video/soigner-en-prison-26947206.html#14400350)
-- Hautes Fréquences du 28 avril 2024 : [*Détenus psychiques : Le piège de lʹarticle 59*](https://www.rts.ch/audio-podcast/2024/audio/detenus-psychiques-le-piege-de-l-article-59-28485432.html)
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="https://www.rts.ch/play/tv/36-9/video/la-psychiatrie-en-milieu-carceral?urn=urn:rts:video:3721584" note="36.9 du 18 janvier 2012" >}}La psychiatrie en milieu carcéral{{< /lien-discret >}}
+{{< lien-discret lien="https://www.rts.ch/play/tv/mise-au-point/video/larticle-59--un-article-controverse?urn=urn:rts:video:13167287" note="Mise au Point du 12 juin 2022" >}}Mal interné{{< /lien-discret >}}
+{{< lien-discret lien="https://www.rts.ch/emissions/36-9/2023/video/soigner-en-prison-26947206.html#14400350" note="36.9 du 18 octobre 2023" >}}Soigner en prison{{< /lien-discret >}}
+{{< lien-discret lien="https://www.rts.ch/audio-podcast/2024/audio/detenus-psychiques-le-piege-de-l-article-59-28485432.html" note="Hautes Fréquences du 28 avril 2024" >}}Détenus psychiques : Le piège de lʹarticle 59{{< /lien-discret >}}
+
+</div>
 
 ***Trois articles de journaux***
 
-- 24 Heures, article du 13 mars 2024 : [*La Suisse condamnée par la CEDH — Manque de soins en prison : des élues vaudoises réagissent*](https://www.24heures.ch/prisons-des-elues-vaudoises-reagissent-a-la-condamnation-de-la-suisse-par-la-cedh-746701932641)
-- 24 Heures, article du 25 mars 2024 : [*Soins en prison – Derrière les barreaux, des détenus prisonniers de leur santé*](https://epaper.24heures.ch/read/124/124/2024-03-25/2)
-- 24 Heures, article du 16 avril 2024 : [*Nos juges appliquent le droit un peu à la va-vite*](https://www.24heures.ch/les-prisons-suisses-epinglees-par-la-cedh-nicolas-queloz-critique-le-systeme-863315416822)
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="https://www.24heures.ch/prisons-des-elues-vaudoises-reagissent-a-la-condamnation-de-la-suisse-par-la-cedh-746701932641" note="24 Heures, article du 13 mars 2024" >}}La Suisse condamnée par la CEDH — Manque de soins en prison : des élues vaudoises réagissent{{< /lien-discret >}}
+{{< lien-discret lien="https://epaper.24heures.ch/read/124/124/2024-03-25/2" note="24 Heures, article du 25 mars 2024" >}}Soins en prison – Derrière les barreaux, des détenus prisonniers de leur santé{{< /lien-discret >}}
+{{< lien-discret lien="https://www.24heures.ch/les-prisons-suisses-epinglees-par-la-cedh-nicolas-queloz-critique-le-systeme-863315416822" note="24 Heures, article du 16 avril 2024" >}}Nos juges appliquent le droit un peu à la va-vite{{< /lien-discret >}}
+
+</div>
 
 {{% /accordeon %}}
 
@@ -354,10 +377,14 @@ Rubrique en construction.
 
 {{% accordeon titre="Rapports d'activités du Graap-Association" %}}
 
-- [Rapport d’activités 2021](/uploads/2022/08/Rapport_Activite%CC%81_2021_Graap_Association.pdf)
-- [Rapport d’activités 2022](/uploads/2023/06/RA_2022_Graap_Association_Site-web.pdf)
-- [Rapport d’activités 2023](/uploads/2024/07/Rapport-dactivite-2023.pdf)
-- [Rapport d’activités 2024](/uploads/2025/10/graap-RA-2024.pdf)
+<div class="liens-discrets">
+
+{{< lien-discret lien="/uploads/2022/08/Rapport_Activite%CC%81_2021_Graap_Association.pdf" >}}Rapport d’activités 2021{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2023/06/RA_2022_Graap_Association_Site-web.pdf" >}}Rapport d’activités 2022{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2024/07/Rapport-dactivite-2023.pdf" >}}Rapport d’activités 2023{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2025/10/graap-RA-2024.pdf" >}}Rapport d’activités 2024{{< /lien-discret >}}
+
+</div>
 
 {{% /accordeon %}}
 

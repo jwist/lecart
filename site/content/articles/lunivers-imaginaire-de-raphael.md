@@ -27,6 +27,10 @@ Atteint de troubles du spectre autistique diagnostiqués tardivement, Raphaël s
 
 *Découvrez les œuvres spécialement réalisées pour l’Action Maladie Psychique et Prison :*
 
-- [*« Jack, un voleur au grand cœur », BD*](/uploads/2026/11/z24-Un-voleur-au-grand-coeur-BD-2.pdf)
-- [*« 59, l’article de la honte », BD*](/uploads/2026/11/z25-Larticle-de-la-honte-BD-2.pdf)
-- [Pour Madeleine](/uploads/2026/11/z26-raphael-pour-madeleine-2.pdf)
+<div class="liens-discrets">
+
+{{< lien-discret lien="/uploads/2026/11/z24-Un-voleur-au-grand-coeur-BD-2.pdf" >}}« Jack, un voleur au grand cœur », BD{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z25-Larticle-de-la-honte-BD-2.pdf" >}}« 59, l’article de la honte », BD{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z26-raphael-pour-madeleine-2.pdf" >}}Pour Madeleine{{< /lien-discret >}}
+
+</div>

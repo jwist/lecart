@@ -95,10 +95,14 @@ Une bataille de gagnée. La suivante : obtenir la suppression de l’ajout à l�
 
 {{% /colonnes %}}
 
-- [*Commentaire et résumé-Arrêt\_TF\_7.10.2025 de C. Favre*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf)
-- [*Entre logique thérapeutique et logique carcérale, une impasse structurelle*](/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf)
-- [*24Heures-28.11.2025 de Flavienne Wahli di Matteo*](/uploads/2026/11/Article-24HEURES-28.11.2025-Trouble-mental-et-prison.pdf)
-- [La santé en prison –  *Arrêt de la Cour européenne des droits de l’homme, 21 octobre 2024*](https://jusletter.weblaw.ch/juslissues/2024/1215/la-sante-des-prisonn_76ee465358.html__ONCE&login=false)
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf" >}}Commentaire et résumé-Arrêt_TF_7.10.2025 de C. Favre{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf" >}}Entre logique thérapeutique et logique carcérale, une impasse structurelle{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/Article-24HEURES-28.11.2025-Trouble-mental-et-prison.pdf" >}}24Heures-28.11.2025 de Flavienne Wahli di Matteo{{< /lien-discret >}}
+{{< lien-discret lien="https://jusletter.weblaw.ch/juslissues/2024/1215/la-sante-des-prisonn_76ee465358.html__ONCE&login=false" >}}La santé en prison – Arrêt de la Cour européenne des droits de l’homme, 21 octobre 2024{{< /lien-discret >}}
+
+</div>
 
 ## Les Affaires {#affaires}
 
