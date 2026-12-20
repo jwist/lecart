@@ -1,5 +1,6 @@
 ---
 title: Association
+bandeau: gloire-du-soleil
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-13T09:12:13'
 description: Association L’ÉCART – Trouble Mental et Prison L’Organisation L’ÉCART est une association romande sans but lucratif, régie par les articles 60 et suivants du Code civil suisse. Elle œuvre pour […]
@@ -23,9 +24,9 @@ Son fonctionnement repose sur un principe central : **l’équivalence** entre
 - [*BILAN des activités Groupe de Proches – Graap-Fondation-2025*](/uploads/2026/10/z-Bilan-2025-Graap-Fondation-RA-Groupe-de-soutien-des-proches-copie.pdf)
 - [*Bref historique de l’Action Maladie Psychique et Prison*](/uploads/2026/11/z28-Bref-historique-dAMPP.pdf)
 
-<span id="comite" class="ancre"></span>
+## Le Comité {#comite .bande-grise}
 
-## Le Comité
+{{% colonnes rapport="1-1-1" %}}
 
 <div class="cartes">
 
@@ -100,6 +101,8 @@ Accès au film : <https://www.plansfixes.ch/films/madeleine-pont/>
 
 {{% /accordeon %}}
 
+{{% colonne %}}
+
 <div class="cartes">
 
 {{< carte titre="Huguette Wist" texte="Secrétariat finances" image="/uploads/2026/12/IMG_1108-1-scaled.jpeg" >}}
@@ -118,6 +121,8 @@ En 2016, j’ai repris du bénévolat lorsque Madeleine Pont m’a relancée pou
 
 {{% /accordeon %}}
 
+{{% colonne %}}
+
 <div class="cartes">
 
 {{< carte titre="Catherine Favre" texte="Membre" image="/uploads/2026/08/Catherine-Favre-square-53b49f7bdaa098cc775968375470e0b9-7n5i23lpmuo6.jpg" >}}
@@ -134,7 +139,11 @@ Visites aux détenus, accompagnement de proches, rédaction de récits de vie et
 
 {{% /accordeon %}}
 
-## La Coordinatrice
+{{% /colonnes %}}
+
+## La Coordinatrice {.bande-grise}
+
+{{% colonnes rapport="1-1-1" %}}
 
 <div class="cartes">
 
@@ -152,9 +161,11 @@ Depuis juin 2025, je suis la **coordinatrice de l’ÉCART – Trouble Mental et
 
 {{% /accordeon %}}
 
-<span id="equipe" class="ancre"></span>
+{{% /colonnes %}}
 
-## L'Équipe
+## L'Équipe {#equipe .bande-grise}
+
+{{% colonnes rapport="1-1-1" %}}
 
 <div class="cartes">
 
@@ -172,6 +183,8 @@ Elle travaille aujourd’hui, en parallèle de ses études, dans un établisseme
 
 {{% /accordeon %}}
 
+{{% colonne %}}
+
 <div class="cartes">
 
 {{< carte titre="Jacqueline Couthon" texte="Recherchiste, documentaliste" image="/uploads/2026/10/Photo-J_Couthon-site-oct26.jpg" >}}
@@ -186,6 +199,8 @@ Depuis sa retraite elle s’implique dans les questions de santé mentale et a m
 
 {{% /accordeon %}}
 
+{{% colonne %}}
+
 <div class="cartes">
 
 {{< carte titre="Marceline Du Bois" texte="Visiteuse De Prison" image="/uploads/2026/08/No3-photo-de-Marceline.jpg" >}}
@@ -197,6 +212,8 @@ Depuis sa retraite elle s’implique dans les questions de santé mentale et a m
 Présidente de l’ANAAP de 1992 à 2005, aujourd’hui encore membre de son comité, Marceline Du Bois, pharmacienne, est engagée depuis l’été 2021 comme bénévole au sein de L’ÉCART. Elle rend visite à Karl dans une prison neuchâteloise, tissant avec lui un lien fait d’écoute, de respect et d’humanité. Invitée au congrès de l’ANAAP en 2025 pour présenter cette activité, elle intitule son intervention Liberté et prison. Elle y partage l’expérience de ces rencontres régulières, les réflexions qu’elles suscitent et la manière dont, au cœur même de la détention, une relation authentique peut ouvrir des espaces de respiration et de dignité.
 
 {{% /accordeon %}}
+
+{{% colonne %}}
 
 <div class="cartes">
 
@@ -220,6 +237,8 @@ Accompagner les personnes mourantes ainsi que les familles en deuil est un aspec
 
 {{% /accordeon %}}
 
+{{% colonne %}}
+
 <div class="cartes">
 
 {{< carte titre="Elix Kordo" texte="Chercheur.euse en sciences sociales" image="/uploads/2026/08/Elix_Kordo-scaled-square-566f01da37b38e5304238dae824d42ee-6w2gl89zposu.jpg" >}}
@@ -231,6 +250,8 @@ Accompagner les personnes mourantes ainsi que les familles en deuil est un aspec
 Diplômé d’un Master en sciences sociales de la santé, Elix Kordo se passionne pour les problématiques complexes. Le sujet des mesures thérapeutiques regroupant ses domaines d’intérêt, à la croisée de la détention, la santé psychique et les politiques publiques, c’est tout naturellement qu’iel en a fait son sujet de mémoire de fin d’étude, consacré à l’analyse des enjeux encadrant la construction des mesures thérapeutiques en problème public dans l’espace romand. Aujourd’hui chercheur·euse en sciences sociales, Elix met au service de L’ÉCART sa capacité à saisir la complexité des débats et à la restituer avec clarté et fidélité en assurant l’écriture des résumés des échanges du festival.
 
 {{% /accordeon %}}
+
+{{% colonne %}}
 
 <div class="cartes">
 
@@ -268,6 +289,8 @@ Papa depuis 2006, Pierre Dominique Scheder vit en région yverdonnoise et semble
 
 {{% /accordeon %}}
 
+{{% colonne %}}
+
 <div class="cartes">
 
 {{< carte titre="Constance Wasserman" texte="Chargée de communication" image="/uploads/2026/10/image001-1.jpg" >}}
@@ -285,6 +308,8 @@ Autrice et photographe, Constance s’intéresse aux questions de marginalisatio
 Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et en participant à faire évoluer les regards.
 
 {{% /accordeon %}}
+
+{{% /colonnes %}}
 
 ## Les Archives {#archives}
 

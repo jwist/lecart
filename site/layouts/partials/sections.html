@@ -1,0 +1,29 @@
+{{/* Cuts a page's HTML into sections, one per "##" heading, as lecart.ch lays its pages out
+     in full-width bands. Returns a list of { id, classes, html }.
+     A heading's classes pick its section's look, e.g. "## Le Comité {.bande}" for a pale green
+     band (see main.css "sections"). A "##" inside a block (two columns, image beside text)
+     stays in its block: blocks open with data-bloc and close with an empty data-fin-bloc element. */}}
+{{ $html := string . }}
+{{ $sections := slice }}
+{{ $courant := "" }}
+{{ range $i, $morceau := split $html "<h2" }}
+  {{ if eq $i 0 }}{{ $courant = $morceau }}{{ continue }}{{ end }}
+  {{ $ouverts := sub (len (findRE `data-bloc>` $courant)) (len (findRE `data-fin-bloc` $courant)) }}
+  {{ if gt $ouverts 0 }}{{ $courant = printf "%s<h2%s" $courant $morceau }}{{ continue }}{{ end }}
+  {{ $sections = $sections | append $courant }}
+  {{ $courant = printf "<h2%s" $morceau }}
+{{ end }}
+{{ $sections = $sections | append $courant }}
+{{ $out := slice }}
+{{ range $sections }}
+  {{ $s := strings.TrimSpace . }}
+  {{ if not $s }}{{ continue }}{{ end }}
+  {{ $id := "" }}{{ $classes := "" }}
+  {{ if hasPrefix $s "<h2" }}
+    {{ $tete := index (findRE `^<h2[^>]*>` $s 1) 0 }}
+    {{ with findRESubmatch `\sid="([^"]+)"` $tete 1 }}{{ $id = index (index . 0) 1 }}{{ end }}
+    {{ with findRESubmatch `\sclass="([^"]+)"` $tete 1 }}{{ $classes = index (index . 0) 1 }}{{ end }}
+  {{ end }}
+  {{ $out = $out | append (dict "id" $id "classes" $classes "html" $s) }}
+{{ end }}
+{{ return $out }}

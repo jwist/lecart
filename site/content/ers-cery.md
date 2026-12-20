@@ -1,5 +1,6 @@
 ---
 title: ERS Cery
+bandeau: spirale-bleue
 date: '2026-09-01T09:32:56'
 lastmod: '2026-12-02T10:58:11'
 description: ERS CERY Un établissement de réinsertion sécurisé Un établissement thérapeutique pour exécuter des mesures pénales et civiles L’ ERS de Cery à Prilly dans le canton de Vaud, n’a toujours […]

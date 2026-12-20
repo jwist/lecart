@@ -207,3 +207,13 @@ timeZone = "Europe/Zurich"
     name = "Cookies"
     url = "/politique-de-cookies-ue/"
     weight = 4
+
+# Uploaded images can also be page banners (bandeau: /uploads/...): mount them as assets too,
+# so Hugo can make light versions of them. Declaring a mount replaces the default one: keep assets/.
+[module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static/uploads"
+    target = "assets/uploads"

@@ -1,4 +1,5 @@
-/* Decap CMS: forms for the site's shortcodes (card grids, buttons, accordions),
+/* Decap CMS: forms for the site's shortcodes (card grids, buttons, accordions, columns,
+   image beside text),
    and a preview pane styled with the site's own stylesheet. */
 (function () {
   if (!window.CMS) return;
@@ -128,6 +129,87 @@
     toPreview: function (d) {
       return '<details class="accordeon" open><summary>' + esc(d.titre) + '</summary><div class="accordeon-corps">' +
         markdownHtml(d.contenu) + '</div></details>';
+    },
+  });
+
+  // ---------------------------------------------------------------- columns
+  // {{% colonnes rapport="1-2" fond="vert" %}} col 1 {{% colonne fond="gris" %}} col 2 {{% /colonnes %}}
+  // A block holds no other column block; it may hold cards, buttons, accordions, images.
+  var COLONNES = /^\{\{% colonnes((?:\s+[a-z]+="[^"]*")*)\s*%\}\}\n((?:(?!\{\{% \/?colonnes)[\s\S])*?)\n\{\{% \/colonnes %\}\}/;
+  var SEPARATEUR = /\n\{\{% colonne((?:\s+[a-z]+="[^"]*")*)\s*%\}\}\n/;
+  var FONDS = [{ label: 'Aucun', value: 'aucun' }, { label: 'Vert pâle', value: 'vert' },
+    { label: 'Turquoise pâle', value: 'turquoise' }, { label: 'Gris pâle', value: 'gris' }];
+  var fondArg = function (f) { return f && f !== 'aucun' ? ' fond="' + val(f) + '"' : ''; };
+
+  CMS.registerEditorComponent({
+    id: 'colonnes',
+    label: 'Colonnes (côte à côte)',
+    fields: [
+      { name: 'rapport', label: 'Largeur des colonnes', widget: 'select', default: '1-1', options: [
+        { label: 'Deux colonnes égales', value: '1-1' },
+        { label: 'Étroite à gauche, large à droite', value: '1-2' },
+        { label: 'Large à gauche, étroite à droite', value: '2-1' },
+        { label: 'Trois par ligne (grille)', value: '1-1-1' }] },
+      { name: 'colonnes', label: 'Colonnes', label_singular: 'colonne', widget: 'list', summary: '{{fields.contenu | truncate(60, "…")}}',
+        fields: [
+          { name: 'fond', label: 'Fond', widget: 'select', default: 'aucun', options: FONDS },
+          { name: 'contenu', label: 'Contenu', widget: 'markdown', editor_components: ['image', 'cartes', 'bouton', 'accordeon', 'image-texte'] },
+        ] },
+    ],
+    pattern: COLONNES,
+    fromBlock: function (m) {
+      var morceaux = ('\n' + m[2] + '\n').split(SEPARATEUR);   // [contenu, args, contenu, args, contenu...]
+      var colonnes = [{ fond: getArg(m[1], 'fond') || 'aucun', contenu: morceaux[0].trim() }];
+      for (var i = 1; i < morceaux.length; i += 2) colonnes.push({ fond: getArg(morceaux[i], 'fond') || 'aucun', contenu: morceaux[i + 1].trim() });
+      return { rapport: getArg(m[1], 'rapport') || '1-1', colonnes: colonnes };
+    },
+    toBlock: function (d) {
+      var cols = plain(d.colonnes);
+      if (!cols.length) cols = [{}];
+      var rapport = d.rapport && d.rapport !== '1-1' ? ' rapport="' + val(d.rapport) + '"' : '';
+      var out = '{{% colonnes' + rapport + fondArg(cols[0].fond) + ' %}}\n\n' + String(cols[0].contenu || '').trim();
+      cols.slice(1).forEach(function (c) { out += '\n\n{{% colonne' + fondArg(c.fond) + ' %}}\n\n' + String(c.contenu || '').trim(); });
+      return out + '\n\n{{% /colonnes %}}';
+    },
+    toPreview: function (d) {
+      return '<div class="colonnes rapport-' + esc(d.rapport || '1-1') + '">' + plain(d.colonnes).map(function (c) {
+        return '<div class="colonne' + (c.fond && c.fond !== 'aucun' ? ' fond-' + esc(c.fond) : '') + '">' + markdownHtml(c.contenu) + '</div>';
+      }).join('') + '</div>';
+    },
+  });
+
+  // ---------------------------------------------------------------- image beside text
+  var IMAGE_TEXTE = /^\{\{% image-texte((?:\s+[a-z]+="[^"]*")*)\s*%\}\}\n((?:(?!\{\{% \/?image-texte)[\s\S])*?)\n\{\{% \/image-texte %\}\}/;
+
+  CMS.registerEditorComponent({
+    id: 'image-texte',
+    label: 'Image à côté du texte',
+    fields: [
+      { name: 'image', label: 'Image', widget: 'image' },
+      { name: 'cote', label: 'Côté de l’image', widget: 'select', default: 'gauche', options: [{ label: 'À gauche', value: 'gauche' }, { label: 'À droite', value: 'droite' }] },
+      { name: 'largeur', label: 'Largeur de l’image', widget: 'select', default: '33', options: [
+        { label: 'Un quart', value: '25' }, { label: 'Un tiers', value: '33' }, { label: '40 %', value: '40' }, { label: 'La moitié', value: '50' }] },
+      { name: 'legende', label: 'Légende (sous l’image)', widget: 'string', required: false },
+      { name: 'alt', label: 'Ce que montre l’image (pour les personnes aveugles)', widget: 'string', required: false },
+      { name: 'lien', label: 'Lien de l’image (facultatif)', widget: 'string', required: false },
+      { name: 'texte', label: 'Texte', widget: 'markdown', editor_components: ['image', 'cartes', 'bouton', 'accordeon'] },
+    ],
+    pattern: IMAGE_TEXTE,
+    fromBlock: function (m) {
+      var a = m[1];
+      return { image: getArg(a, 'image'), cote: getArg(a, 'cote') || 'gauche', largeur: getArg(a, 'largeur') || '33',
+        legende: getArg(a, 'legende'), alt: getArg(a, 'alt'), lien: getArg(a, 'lien'), texte: m[2].trim() };
+    },
+    toBlock: function (d) {
+      return '{{% image-texte' + arg('image', d.image) + (d.cote === 'droite' ? ' cote="droite"' : '') +
+        (d.largeur && d.largeur !== '33' ? ' largeur="' + val(d.largeur) + '"' : '') + arg('legende', d.legende) + arg('alt', d.alt) +
+        arg('lien', d.lien) + ' %}}\n\n' + String(d.texte || '').trim() + '\n\n{{% /image-texte %}}';
+    },
+    toPreview: function (d) {
+      return '<div class="image-texte image-' + esc(d.cote || 'gauche') + '" style="--part-image:' + esc(d.largeur || '33') + '%">' +
+        '<figure class="image-texte-image"><img src="' + esc(d.image) + '" alt="' + esc(d.alt) + '">' +
+        (d.legende ? '<figcaption>' + esc(d.legende) + '</figcaption>' : '') + '</figure>' +
+        '<div class="image-texte-corps">' + markdownHtml(d.texte) + '</div></div>';
     },
   });
 

@@ -1,5 +1,6 @@
 ---
 title: Agenda
+bandeau: rayons-bleus
 url: /events/
 layout: agenda
 description: Les rencontres du Groupe de Proches, les invités et les événements de L’ÉCART.

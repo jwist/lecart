@@ -103,6 +103,12 @@ joining, and joining and sponsoring no longer means filling two forms.
 - **Legal pages** (mentions légales, conditions générales, confidentialité, cookies): no title band,
   large green title on the left, green section headings, wide column, addresses line by line.
 - **Footer** light grey, as on the original.
+- **Banners and blocks**: every main page opens with a photo banner like the original's (448 px,
+  darkened, white title), chosen from an image bank of 19 pictures (`data/ciels.yaml`). Pages are cut
+  into full-width sections at each `##` heading, with the original's pale green, turquoise and grey
+  bands, and two-column, three-per-row and image-beside-text blocks where the original has them
+  (Actions concrètes, Collectif 59, Association, Contact, Soutenir). All of it is set from the page
+  itself and has a form in the editor; see "Page layout" in the README.
 - The headings use a green a shade darker than the original's #43AD7D (#399a6d): the original's
   is too pale for headings (2.8:1 against white, the minimum is 3:1).
 

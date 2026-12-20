@@ -62,6 +62,34 @@ cd site && hugo server --environment poc
 Then open http://localhost:1313/admin/ and click "Se connecter" (no account locally). Edits are
 written straight into `site/content/` and `site/data/`, so back them up or use git first.
 
+If port 8081 is already taken (Podman's network proxy uses it), run `PORT=8082 npx decap-server` and,
+for that session only, set `local_backend: { url: http://localhost:8082/api/v1 }` in
+`site/static/admin/config.yml`.
+
+## Page layout: banners, sections and blocks
+
+The pages are built from a few pieces, the same ones lecart.ch uses. Each can be set from the page
+itself (its Markdown file or the editor), with no template to touch.
+
+| Piece | How to use it | Where it is defined |
+|---|---|---|
+| Banner at the top of a page | `bandeau: arc-en-ciel` in the front matter (editor: "Image du bandeau"). No `bandeau`: a plain title band. | `layouts/partials/bandeau.html` |
+| Image bank for the banners | 19 images in `site/assets/ciels/`, listed in `site/data/ciels.yaml` (key, description, credit, part to keep when cropping). Add one there, or in the editor under Listes › Banque d’images. | `data/ciels.yaml` |
+| Sections | Each `##` heading starts a full-width section. Add `{.bande}` (pale green), `{.bande-turquoise}` or `{.bande-grise}` at the end of the heading for a tinted band, `{.centre}` for a centred grey title, `{#name}` for an anchor. | `layouts/partials/sections.html` |
+| Two or three columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`. Options: `rapport="1-2"`, `"2-1"`, `"1-1-1"` (three per row, wraps into a grid), `fond="vert"`, `"turquoise"` or `"gris"`. Editor: "Colonnes (côte à côte)". | `layouts/shortcodes/colonnes.html` |
+| Image beside text | `{{% image-texte image="/uploads/…" %}}` text `{{% /image-texte %}}`. Options: `cote="droite"`, `largeur="40"`, `legende`, `alt`, `lien`. Editor: "Image à côté du texte". | `layouts/shortcodes/image-texte.html` |
+| Cards, buttons, accordions | as before: `cartes`/`carte`, `bouton`, `accordeon` | `layouts/shortcodes/` |
+
+Which page uses which banner (as on lecart.ch, except Contact, whose original image is only
+640 px wide): Accueil `collectif-59`, Actions concrètes `au-dessus-des-nuages`, Collectif 59
+`nuages-dores`, Association `gloire-du-soleil`, Contact `nuages-blancs-ciel-bleu`, Soutenir
+`arc-en-ciel`, ERS `spirale-bleue`; new on this site: Agenda `rayons-bleus`, Documents
+`mer-de-nuages`, Intervenants `cumulus-couchant`. The legal pages and the articles have no banner,
+as on lecart.ch.
+
+The 12 new sky photos come from Unsplash (free licence, no credit required); the photographers are
+named in `data/ciels.yaml` anyway. The six original banners were copied from lecart.ch.
+
 ## Tests
 
 ```bash

@@ -1,6 +1,7 @@
 {{ define "main" }}
-{{/* The legal pages (site.Params.pagesLegales) look as on lecart.ch: no title band,
-     a large green title on the left, green section headings, a wide column. */}}
+{{/* Pages are laid out like lecart.ch: a banner (bandeau: in the front matter) or a plain title
+     band, then one full-width section per "##" heading (see partials/sections.html).
+     The legal pages (site.Params.pagesLegales) are plain: a green title and one wide column. */}}
 {{ $legale := in (site.Params.pagesLegales | default slice) .File.ContentBaseName }}
 <article class="page{{ if $legale }} page-legale{{ end }}" data-pagefind-body>
   {{ if $legale }}
@@ -9,10 +10,12 @@
     {{ .Content }}
   </div>
   {{ else }}
-  <header class="page-titre"><h1>{{ .Title }}</h1></header>
-  <div class="contenu">
-    {{ .Content }}
-  </div>
+  {{ partial "titre-page" . }}
+  {{ range partial "sections" .Content }}
+  <section class="section{{ with .classes }} {{ . }}{{ end }}{{ with .id }} section-{{ . }}{{ end }}">
+    <div class="contenu large">{{ .html | safeHTML }}</div>
+  </section>
+  {{ end }}
   {{ end }}
 </article>
 {{ end }}

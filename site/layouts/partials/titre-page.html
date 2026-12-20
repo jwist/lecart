@@ -1,0 +1,3 @@
+{{/* The top of a page: its banner if it has one (bandeau: in the front matter), otherwise
+     the plain title band. */}}
+{{ if .Params.bandeau }}{{ partial "bandeau" . }}{{ else }}<header class="page-titre"><h1>{{ .Title }}</h1></header>{{ end }}

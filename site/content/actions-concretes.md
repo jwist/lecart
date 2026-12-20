@@ -1,12 +1,13 @@
 ---
 title: Actions concrètes
+bandeau: au-dessus-des-nuages
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-19T16:57:46'
 description: Actions concrètes Transformer la souffrance individuelle en projets communs Des actions telles que les Rencontres du Groupe de Proches, les
 url: /actions-concretes/
 ---
 
-## Transformer la souffrance individuelle en projets communs
+## Transformer la souffrance individuelle en projets communs {.bande .centre}
 
 Des actions telles que les *Rencontres du Groupe de Proches*, les *Cafés Prison*, la *Pétition* ou le *Festival Film–Santé mentale et Prison* traduisent la volonté de L’ÉCART de transformer la **souffrance individuelle en force collective.**
 
@@ -20,9 +21,9 @@ De cette solidarité émergent des initiatives concrètes et nous sommes ravies 
 
 [*Texte fondateur*](/uploads/2026/09/No1-Texte-fondateur.-copie-2.pdf)
 
-<span id="groupe-de-proches" class="ancre"></span>
+## Groupe de Proches - Trouble Mental et Prison {#groupe-de-proches}
 
-## Groupe de Proches - Trouble Mental et Prison
+{{% colonnes %}}
 
 Être proche d’une personne vivant avec un trouble mental et confrontée au système pénal, c’est porter un poids invisible : **double stigmatisation, manque d’informations, isolement, questions sans réponse.**
 
@@ -32,31 +33,29 @@ Le Groupe de Proches de patients sous main de justice se réunit chaque mois dep
 
 Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, [*Les Bulletins du Groupe de Proches*](/actions-concretes/#bulletins-acc), courriels mensuels, relaient les thèmes, les réflexions et diverses informations après chaque rencontre.
 
+{{% colonne %}}
+
 {{< agenda nombre="3" >}}
 
-## Programme des rencontres du Groupe de Proches
+{{% /colonnes %}}
 
-### 15 décembre 2026
+{{% colonnes fond="vert" %}}
 
-### Entre nous
+### Programme des rencontres du Groupe de Proches
 
-### Fête de fin d'année
+<div class="cartes">
 
-### 26 janvier 2027
+{{< carte titre="15 décembre 2026" texte="Entre nous · Fête de fin d'année" >}}
 
-### Entre nous
+{{< carte titre="26 janvier 2027" texte="Entre nous · Rencontre libre" >}}
 
-### Rencontre libre
+{{< carte titre="23 février 2027" texte="Invité : Jean Pascal Dujardin témoigne de ses 8 ans d’art. 59" >}}
 
-### 23 février 2027
+{{< carte titre="30 mars 2027" texte="Entre nous · Rencontre libre" >}}
 
-### Invité : Jean Pascal Dujardin témoigne de ses 8 ans d’art. 59
+</div>
 
-### 30 mars 2027
-
-### Entre nous
-
-### Rencontre libre
+{{% colonne fond="turquoise" %}}
 
 ### Vous êtes le proche, parent d'un patient-détenu, un ami, un curateur,
 
@@ -78,14 +77,16 @@ Animatrice du Groupe de Proches
 
 +41 79 239 69 87
 
+{{% /colonnes %}}
+
 - [*Programme des rencontres du Groupe de Proches – 1er semestre 2027*](/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf)
 - [*Programme des rencontre du Groupe de Proches – 2ème semestre 2026*](/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf)
 - [*Bulletins mensuels du Groupe de Proches – 2026*](/actions-concretes/#bulletins-acc)
 - [*Un éloge aux Proches – Pierre Dominique Scheder – 2022*](/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf)
 
-<span id="communication" class="ancre"></span>
+## Communication {#communication}
 
-## Communication
+{{% colonnes %}}
 
 ### Notre impératif : agir sur les mentalités
 
@@ -101,25 +102,29 @@ Notre site accorde une place essentielle à la **circulation des informations, �
 
 L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses Newsletters et ses publications ainsi que les médias qui ont retenus son attention. Autant d’outils pour faire évoluer les regards, réduire la stigmatisation et rappeler que la justice ne peut être humaine que si elle reconnaît la réalité des troubles psychiques et la nécessité d’un accompagnement thérapeutique.
 
+{{% colonne %}}
+
 {{< video src="/uploads/2026/09/ampp-petition-video-G.mp4" poster="/uploads/2026/09/Capture-decran-2026-09-23-a-03.34.36.png" >}}
 
 *« Les gens en détresse, il faut les piquer »*
 
 *Vidéo : Dominique Hafner, ancienne Présidente du Graap-Association*
 
-## La presse, choix et commentaires de L'ÉCART
+### La presse, choix et commentaires de L'ÉCART
 
-### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal.
+#### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal.
 
 **Lire**[*24 Heures*](https://epaper.24heures.ch/read/124/124/2025-11-28/7)**:**« *La Haute Cour recadre les autorités pénitentiaires* » et[*Les Commentaires*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf)de L’ÉCART
 
-## Cinq questions à Madeleine Pont
+### Cinq questions à Madeleine Pont
 
 La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-info***](/uploads/2026/10/prison-info-2025-02-f-2.pdf)*, 02/12/2025***,** revue de l’Office fédéral de la justice
 
-## À la Une, de L'ÉCART
+### À la Une, de L'ÉCART
 
 **Rébellion**à Bellechasse; émission RTS «**Vacarme**»; **rapport** accablant de la Commission des visiteurs vaudoise…. *[Petit tour d’horizon avec L’ÉCART.](/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf)*
+
+{{% /colonnes %}}
 
 <span id="bulletins-acc" class="ancre"></span>
 
@@ -225,9 +230,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% /accordeon %}}
 
-<span id="ers" class="ancre"></span>
-
-## Établissement de Réinsertion Sécurisé (ERS)
+## Établissement de Réinsertion Sécurisé (ERS) {#ers .bande}
 
 Actif dès le début des discussions en 2002, L’ÉCART, anciennement le GRAAP, s’engage pour la création d’un Établissement de Réinsertion Sécurisé (ERS) sur le site psychiatrique de Cery. Ce projet, attendu depuis plus de vingt ans, répond à un besoin devenu évident : offrir aux patients sous mesure thérapeutique un lieu de soins sécurisé, adapté, et distinct du milieu carcéral.
 
@@ -235,9 +238,7 @@ Notre action vise à faire avancer ce dossier essentiel pour la santé mentale, 
 
 Agir pour un ERS à Cery, c’est défendre une prise en charge juste, humaine et efficace.
 
-<span id="cafe-prison-ac" class="ancre"></span>
-
-### Café Prison
+## Café Prison {#cafe-prison-ac}
 
 <div class="cartes">
 
@@ -257,15 +258,17 @@ Agir pour un ERS à Cery, c’est défendre une prise en charge juste, humaine e
 
 - [*Liste des 13 Cafés Prison-Thèmes et Intervenants*](/uploads/2026/11/z2-Liste-des-13-Cafes-Prison-Theme-et-intervenants-.pdf)
 
-<span id="petition" class="ancre"></span>
+## Pétition : Le trouble mental n'est pas un crime {#petition}
 
-## Pétition : Le trouble mental n'est pas un crime
+{{% colonnes %}}
 
 ### Le 1er avril 2025
 
 Tambours battants – au sens littéral du terme – la pétition «Le trouble mental n’est pas un crime» a été remise au président du Grand Conseil vaudois. Plus de 3000 signatures ont été récoltées pour demander des lieux de soins spécialisés et sécurisés hors de la prison. Au vu du tabou qui entoure l’objet de cette pétition, la folie et la prison,
 
 **3074 signatures, c’est énorme !**
+
+{{% colonne %}}
 
 {{% carrousel %}}
 ![petition-image-1](/uploads/2026/09/petition-image-1.webp)
@@ -275,18 +278,28 @@ Tambours battants – au sens littéral du terme – la pétition «Le trouble m
 ![3-photo-petitionnaires-1-edited](/uploads/2026/09/3-photo-petitionnaires-1-edited.jpg)
 {{% /carrousel %}}
 
+{{% /colonnes %}}
+
+{{% colonnes %}}
+
 {{< youtube-lien id="PHvynKE59nc" poster="/uploads/2026/10/Capture-decran-2026-10-01-a-06.58.59.png" >}}
 
-## Le 12 juin 2025
+{{% colonne %}}
+
+### Le 12 juin 2025
 
 Les pétitionnaires ont développé leurs arguments devant la Commission des pétitions du Grand Conseil. À savoir :
 
 - Une personne atteinte gravement dans sa santé mentale ne doit pas croupir en prison en raison de ses troubles mentaux. Cette pratique relève d’une violation des Règles Nelson Mandela et de la Convention européenne des droits de l’homme. Convention ratifiée par la Suisse en novembre 1974.
 - Dès lors, il est demandé au Grand Conseil vaudois la création d’unités fermées spécialisées en santé mentale, garantes de la sécurité de l’individu et de la société.
 
-## Le 11 septembre 2025
+{{% /colonnes %}}
 
-### La Commission des pétitions remettait son Rapport au Grand Conseil vaudois
+{{% colonnes %}}
+
+### Le 11 septembre 2025
+
+#### La Commission des pétitions remettait son Rapport au Grand Conseil vaudois
 
 **Extrait des délibérations** :
 
@@ -298,15 +311,19 @@ Les pétitionnaires ont développé leurs arguments devant la Commission des pé
 
 - Finalement, la problématique concerne la sécurité et le fonctionnement de l’ensemble de la société. »
 
+{{% colonne %}}
+
 ![](/uploads/2026/09/Merci.png)
 
-## Depuis le 16 avril 2026, notre pétition est inscrite à l’ordre du jour du Grand Conseil.
+### Depuis le 16 avril 2026, notre pétition est inscrite à l’ordre du jour du Grand Conseil.
 
 Mais d’ores et déjà, elle peut être qualifiée de succès. Ce travail de terrain nous a permis d’aller au-devant d’un large public, dans plusieurs cantons romands, pour sensibiliser la population et expliquer la situation souvent dramatique des personnes atteintes dans leur santé mentale sous main de justice.
 
 Un grand merci aux 3074 pétitionnaires, en particulier aux proches de patients détenus, qui ont osé braver les préjugés pour témoigner et récolter des signatures dans les rues et sur les marchés. Et ce n’est pas facile de briser les tabous liés à la santé mentale et à la prison.
 
 L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouvoir plus de justice. Un lieu où chacun peut reprendre le pouvoir d’agir, pour soi, mais pour les autres aussi.
+
+{{% /colonnes %}}
 
 - [*Pétition*](/uploads/2026/11/z3-Petition-Le-trouble-mental-nest-pas-un-crime.pdf) « Le trouble mental n’est pas un crime »
 
@@ -315,13 +332,13 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 - [*Rapport*](/uploads/2026/04/Rapport-de-la-Commission-des-petitions-septembre-2025.pdf) de la Commission des pétitions – septembre 2025
 - Dans les médias : le prof. Bruno Gravier à [*l’interview (« Tribu », RTS,*](https://www.rts.ch/audio-podcast/2024/audio/prison-et-internement-en-suisse-28466262.html) 13 avril 2025)
 
-<span id="festival-04-25" class="ancre"></span>
-
-## Festival de Film avril 2025
+## Festival de Film avril 2025 {#festival-04-25}
 
 ### Que retenons-nous de ces 4 jours
 
-### Au plan de la santé
+{{% colonnes %}}
+
+#### Au plan de la santé
 
 Quatre jours d’échanges ont fait émerger un constat sans équivoque sur le plan de la santé : les prisons romandes ne sont ni conçues ni équipées pour soigner des personnes atteintes de troubles psychiques, encore moins pour mener un véritable programme thérapeutique. Détenir des patients sans horizon de sortie, dans des espaces non séparés des détenus de droit commun, expose à des situations problématiques et à des formes de maltraitance inhérentes au contexte carcéral.
 
@@ -329,7 +346,9 @@ Plusieurs responsables pénitentiaires et spécialistes, dont le Prof. Hans Wolf
 
 Une nécessité s’est imposée : créer des lieux spécifiques de soins en santé mentale, adaptés, sécurisés, pensés pour le traitement. La Prof. Kerstin von Plessen a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**— un premier pas vers une prise en charge enfin adéquate.
 
-## Au plan juridique
+{{% colonne %}}
+
+#### Au plan juridique
 
 Tout au long de ces quatre jours, et comme l’a précisé la Prof. Patricia Meylan, la loi autorise cette contradiction : Art. 59, al. 3 : « Il (ndr : le traitement) peut aussi être effectué dans un établissement pénitentiaire au sens de l’art. 76, al. 2. »
 
@@ -337,17 +356,27 @@ Cependant, comme dit plus haut, on ne peut pas soigner en punissant, pas plus qu
 
 Face à cette aporie et **tant que cette disposition subsistera, la confusion entre punition et thérapie perdurera.** La détermination de L’ÉCART est claire : il faut changer la loi.
 
+{{% /colonnes %}}
+
+{{% colonnes fond="vert" %}}
+
 **« Si la loi n’est pas juste, il faut changer la loi »,**
 
 **rappelait l’ancien conseiller d’État vaudois Pierre‑Yves Maillard.**
 
 **Avec vous, nous allons y parvenir.**
 
-## Et maintenant ?
+{{% colonne %}}
+
+### Et maintenant ?
 
 Y aura-t-il une deuxième édition ? en tous cas une suite, nous l’espérons bien, sous quelle forme ? l’avenir nous le dira.
 
 Mais une chose est sûre, L’ÉCART continuera de porter des événements capables de fédérer les incroyables énergies générées par le Festival de film Santé mentale et Prison.
+
+{{% /colonnes %}}
+
+{{% colonnes %}}
 
 ![](/uploads/2026/09/Le-Temps.png)
 
@@ -375,7 +404,9 @@ De nombreuses personnes atteintes de maladies psychiques exécutent une mesure t
 
 Santé mentale en prison à Lausanne du 4 au 7 avril, un festival de films rouvre le débat sur la prise en charge des troubles mentaux en milieu pénitentiaire.
 
-## Concrètement,
+{{% colonne %}}
+
+### Concrètement,
 
 nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
 
@@ -391,14 +422,16 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 
 {{% /accordeon %}}
 
-## Pour en savoir plus sur le Festival :
+{{% /colonnes %}}
+
+### Pour en savoir plus sur le Festival :
 
 - [*Neuf films – Bande d’annonce*](/uploads/2026/11/z4-Bandes-dannonce-9-Films-.pdf)
 - [*Programme dépliant*](/uploads/2026/11/z5-Programme-depliant.pdf)
 - [*Brèves bios des intervenants*](/liste-des-breves-biographies-des-intervenants/)
 - [*Thèmes des 8 débats*](/uploads/2026/11/z6-Themes-des-8-debats.pdf)
 
-## Documentation en lien avec le Festival
+### Documentation en lien avec le Festival
 
 - [*L’article 59, un véritable contresens*](/larticle-59-un-veritable-contresens/) – Interview du Prof. Cristina Ferreira – p.Catherine Favre
 - *[Un établissement psychiatrique médico-légal à la place de la prison](/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/) –*  Interview du Dr. D. Marcot – p. Catherine Favre – 2025

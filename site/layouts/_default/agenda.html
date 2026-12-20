@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $a := site.Params.agenda }}
 <section class="page">
-  <header class="page-titre"><h1>{{ .Title }}</h1></header>
+  {{ partial "titre-page" . }}
   <div class="contenu">
     {{ .Content }}
     <h2>À venir</h2>

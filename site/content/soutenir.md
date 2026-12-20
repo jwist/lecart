@@ -1,5 +1,6 @@
 ---
 title: Soutenir
+bandeau: arc-en-ciel
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-17T16:19:50'
 description: 'Soutenir Soutenir L’ÉCART C’est …Rejoindre un mouvement de solidarité pour une justice toujours plus humaine, donc plus sûre pour toutes et tous.Chaque geste compte : une adhésion, un don, un […]'
@@ -24,17 +25,15 @@ Chaque signe de solidarité est un bol de vitamines pour notre action.
 
 Merci de tout cœur.
 
-<span id="devenir-membre" class="ancre"></span>
-
-## Devenir membre, parrainer, soutenir
+## Devenir membre, parrainer, soutenir {#devenir-membre .bande}
 
 Un seul formulaire : cochez ce que vous souhaitez. Vous pouvez parrainer ou soutenir le Fonds de défense judiciaire sans devenir membre.
 
 {{< formulaire >}}
 
-<span id="don" class="ancre"></span>
+## Pour vos versements {#don}
 
-## Pour vos versements
+{{% colonnes %}}
 
 ### **Coordonnées bancaires**
 
@@ -58,6 +57,10 @@ Code BIC/Swift : RAIFCH22XXX
 
 *[Bulletin de versement version imprimable](/uploads/2026/08/No3-BV-L_ECART_avec_Twint.pdf)*
 
+{{% colonne %}}
+
 {{< bouton lien="https://donate.stripe.com/cNi5kDcAT7zk7Tt6wn04800" >}}Faire un don{{< /bouton >}}
 
 ![](/uploads/2026/11/Capture-decran-2026-11-30-a-09.31.37.png)
+
+{{% /colonnes %}}

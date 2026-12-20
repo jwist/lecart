@@ -1,0 +1,18 @@
+{{/* Two (or three) columns side by side, as on lecart.ch; one column under the other on phones.
+       {{% colonnes %}}
+       left column, in Markdown
+       {{% colonne %}}
+       right column
+       {{% /colonnes %}}
+     Options on colonnes: rapport="1-1" (default), "1-2" (right twice as wide), "2-1", "1-1-1"
+     (three columns: put {{% colonne %}} twice); fond="vert", "turquoise" or "gris" tints the first
+     column. On colonne: fond= tints the column it opens. */}}
+{{- $rapport := .Get "rapport" | default "1-1" -}}
+<div class="colonnes rapport-{{ $rapport }}" data-bloc>
+<div class="colonne{{ with .Get "fond" }} fond-{{ . }}{{ end }}">
+
+{{ .Inner }}
+
+</div>
+</div>
+<div data-fin-bloc hidden></div>

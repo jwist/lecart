@@ -1,29 +1,16 @@
 {{ define "main" }}
-{{/* Home page, laid out like lecart.ch: a photo hero, then one band per "##" heading of
-     content/_index.md (the heading's {#id} picks the band's style, see main.css "home"),
-     with the news (agenda + latest articles) after the "graap" band. */}}
-{{ $image := .Params.image | default "/uploads/2026/08/Collectif-59.jpg" }}
-<section class="hero" style="{{ printf "background-image: url(%q)" (partial "lien" $image) | safeCSS }}">
-  <div class="hero-inner">
-    <h1>{{ .Title }}</h1>
-    <p>{{ .Description | default site.Params.description }}</p>
-  </div>
-</section>
-
+{{/* Home page, laid out like lecart.ch: the banner (bandeau: in content/_index.md, with the
+     description under the title), then one band per "##" heading (see partials/sections.html;
+     the heading's {#id} also picks a home-only style in main.css "home"), with the news (agenda
+     + latest articles) after the "graap" band. */}}
+{{ partial "bandeau" . }}
 <div class="accueil" data-pagefind-body>
 {{ $actu := false }}
-{{ range $i, $morceau := split (string .Content) "<h2" }}
-  {{ if eq $i 0 }}
-    {{ with strings.TrimSpace $morceau }}<section class="accueil-bloc"><div class="contenu large">{{ . | safeHTML }}</div></section>{{ end }}
-  {{ else }}
-    {{ $bloc := printf "<h2%s" $morceau }}
-    {{ $id := "" }}
-    {{ with findRESubmatch `^<h2[^>]*\sid="([^"]+)"` $bloc 1 }}{{ $id = index (index . 0) 1 }}{{ end }}
-    <section class="accueil-bloc{{ with $id }} bloc-{{ . }}{{ end }}">
-      <div class="contenu large">{{ $bloc | safeHTML }}</div>
-    </section>
-    {{ if eq $id "graap" }}{{ partial "accueil-actualites" . }}{{ $actu = true }}{{ end }}
-  {{ end }}
+{{ range partial "sections" .Content }}
+  <section class="section accueil-bloc{{ with .classes }} {{ . }}{{ end }}{{ with .id }} bloc-{{ . }}{{ end }}">
+    <div class="contenu large">{{ .html | safeHTML }}</div>
+  </section>
+  {{ if eq .id "graap" }}{{ partial "accueil-actualites" $ }}{{ $actu = true }}{{ end }}
 {{ end }}
 {{ if not $actu }}{{ partial "accueil-actualites" . }}{{ end }}
 </div>

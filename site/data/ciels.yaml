@@ -1,0 +1,122 @@
+# Image bank for the banners at the top of the pages.
+#
+# A page picks its banner in its front matter by the image's key:
+#     bandeau: arc-en-ciel
+# or, to move the part of the image that stays visible when the banner crops it:
+#     bandeau: { image: arc-en-ciel, position: center top }
+# Any uploaded image also works: bandeau: /uploads/2026/08/Collectif-59.jpg
+# An entry's fichier is a file name in site/assets/ciels/, or the address of an upload (/uploads/...).
+#
+# The files live in site/assets/ciels/. Hugo makes three light WebP versions of each
+# (700, 1200 and 2000 px wide) and the browser loads the one that fits the screen.
+# position: which part stays visible: center, center top, center bottom, right center or left center
+# (a page can also give any CSS object-position, e.g. bandeau: { image: arc-en-ciel, position: "center 30%" }).
+images:
+  - cle: arc-en-ciel
+    fichier: arc-en-ciel.jpg
+    description: Nuages blancs et arc-en-ciel sur un ciel bleu
+    credit: L’ÉCART (lecart.ch)
+    position: right center
+  - cle: au-dessus-des-nuages
+    fichier: au-dessus-des-nuages.jpg
+    description: Mer de nuages vue d’avion, rayons de soleil
+    credit: Kaushik Panchal, Unsplash
+    source: https://unsplash.com/photos/0juC5JIhPks
+    position: right center
+  - cle: bleu-cumulus
+    fichier: bleu-cumulus.jpg
+    description: Cumulus blancs et rayons sur un bleu profond
+    credit: Sam Schooler, Unsplash
+    source: https://unsplash.com/photos/E9aetBe2w40
+    position: center bottom
+  - cle: collectif-59
+    fichier: /uploads/2026/08/Collectif-59.jpg
+    description: Manifestation du Collectif 59 (photo de l’accueil de lecart.ch)
+    credit: L’ÉCART (lecart.ch)
+    position: right center
+  - cle: couchant-mauve
+    fichier: couchant-mauve.jpg
+    description: Coucher de soleil mauve et rose sur la mer
+    credit: Peter Herrmann, Unsplash
+    source: https://unsplash.com/photos/NzyqHeexj3o
+    position: center
+  - cle: crepuscule-turquoise
+    fichier: crepuscule-turquoise.jpg
+    description: Nuages sombres et roses sur un ciel turquoise
+    credit: Anton Darius, Unsplash
+    source: https://unsplash.com/photos/ebHCU8n7G38
+    position: center
+  - cle: cumulus-couchant
+    fichier: cumulus-couchant.jpg
+    description: Cumulus éclairés en orange par le couchant
+    credit: Raquel Pedrotti, Unsplash
+    source: https://unsplash.com/photos/6dIQqmC9__g
+    position: center
+  - cle: cumulus-turquoise
+    fichier: cumulus-turquoise.jpg
+    description: Grands cumulus blancs sur un ciel turquoise
+    credit: Alex Machado, Unsplash
+    source: https://unsplash.com/photos/80sv993lUKI
+    position: center bottom
+  - cle: gloire-du-soleil
+    fichier: gloire-du-soleil.jpg
+    description: Ciel pommelé doré au coucher du soleil, sur un lac
+    credit: L’ÉCART (lecart.ch)
+    position: right center
+  - cle: mer-de-nuages
+    fichier: mer-de-nuages.jpg
+    description: Mer de cumulus blancs sous un ciel pâle
+    credit: Henrik, Unsplash
+    source: https://unsplash.com/photos/StPUwIKffz8
+    position: center bottom
+  - cle: nuage-ciel-profond
+    fichier: nuage-ciel-profond.jpg
+    description: Rayons de soleil derrière un grand nuage blanc
+    credit: Paul Csogi, Unsplash
+    source: https://unsplash.com/photos/wgLPy2YBXuc
+    position: center
+  - cle: nuages-blancs-ciel-bleu
+    fichier: nuages-blancs-ciel-bleu.jpg
+    description: Nuages blancs dans un ciel bleu
+    credit: engin akyurt, Unsplash
+    source: https://unsplash.com/photos/HBh8cFTfAPE
+    position: center
+  - cle: nuages-ciel-bleu
+    fichier: nuages-ciel-bleu.jpg
+    description: Nuages blancs dans un ciel bleu (petite image, 640 px)
+    credit: L’ÉCART (lecart.ch)
+    position: right center
+  - cle: nuages-dores
+    fichier: nuages-dores.jpg
+    description: Nuages dorés et sombres, lumière d’orage
+    credit: L’ÉCART (lecart.ch)
+    position: right center
+  - cle: rayons-bleus
+    fichier: rayons-bleus.jpg
+    description: Rayons de soleil sur un ciel bleu clair
+    credit: Thomas Koukas, Unsplash
+    source: https://unsplash.com/photos/ztc_dxvFsCo
+    position: center bottom
+  - cle: rayons-couchant
+    fichier: rayons-couchant.jpg
+    description: Rayons de soleil entre des nuages, fin de journée
+    credit: Bernd Dittrich, Unsplash
+    source: https://unsplash.com/photos/bOou4H9enhw
+    position: center
+  - cle: rayons-nuages-sombres
+    fichier: rayons-nuages-sombres.jpg
+    description: Rayons de lumière sous des nuages sombres
+    credit: Michael Kroul, Unsplash
+    source: https://unsplash.com/photos/Vw6Pw0EUN2w
+    position: center
+  - cle: soleil-derriere-nuage
+    fichier: soleil-derriere-nuage.jpg
+    description: Soleil derrière un nuage, rayons dorés
+    credit: Thomas Kinto, Unsplash
+    source: https://unsplash.com/photos/5K2kM0zpNxY
+    position: center top
+  - cle: spirale-bleue
+    fichier: spirale-bleue.jpg
+    description: Spirale bleue abstraite (bandeau ERS de lecart.ch)
+    credit: L’ÉCART (lecart.ch)
+    position: right center

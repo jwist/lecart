@@ -1,6 +1,6 @@
 {{ define "main" }}
 <section class="page">
-  <header class="page-titre"><h1>{{ .Title }}</h1></header>
+  {{ partial "titre-page" . }}
   <div class="contenu">
     <link href="{{ "pagefind/pagefind-ui.css" | partial "lien" }}" rel="stylesheet">
     <div id="recherche"></div>

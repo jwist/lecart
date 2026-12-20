@@ -1,0 +1,19 @@
+{{/* An image beside a text, as on lecart.ch; the image goes above the text on phones.
+       {{% image-texte image="/uploads/2026/08/le-courrier.png" %}}
+       The text, in Markdown.
+       {{% /image-texte %}}
+     Options: cote="droite" (image on the right; default left), largeur="40" (the image's share
+     of the width, in %, default 33), alt="what the image shows", legende="caption under it",
+     lien="address the image opens". */}}
+{{- $cote := .Get "cote" | default "gauche" -}}
+{{- $largeur := .Get "largeur" | default "33" -}}
+{{- $src := .Get "image" | partial "lien" -}}
+<div class="image-texte image-{{ $cote }}" style="--part-image: {{ $largeur }}%" data-bloc>
+<figure class="image-texte-image">{{ with .Get "lien" }}<a href="{{ . | partial "lien" }}">{{ end }}<img src="{{ $src }}" alt="{{ .Get "alt" }}" loading="lazy">{{ if .Get "lien" }}</a>{{ end }}{{ with .Get "legende" }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+<div class="image-texte-corps">
+
+{{ .Inner }}
+
+</div>
+</div>
+<div data-fin-bloc hidden></div>

@@ -24,7 +24,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }   /* anchored headings land below the 100px sticky header */
 body { margin: 0; font: 400 1.0625rem/1.6 "Source Sans 3", system-ui, sans-serif; color: var(--texte); background: #fff; }
 h1, h2, h3, h4 { font-family: "Poppins", system-ui, sans-serif; color: var(--gris); line-height: 1.25; font-weight: 600; }
 h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin: 0; }
@@ -109,11 +109,57 @@ img, video { max-width: 100%; height: auto; }
 @media (min-width: 900px) { .page-legale .contenu { padding-left: 2.5rem; padding-right: 0; } }   /* the original's column sits 20px right of centre */
 
 /* home: laid out like lecart.ch (photo hero, then one band per heading) */
-.hero { position: relative; display: flex; align-items: center; min-height: 454px; padding: 3rem 1rem; color: #fff; background: #26343a center right / cover no-repeat; }
-.hero::before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .32); }
-.hero-inner { position: relative; width: 100%; max-width: var(--large); margin: 0 auto; }
-.hero h1 { color: #fff; font-weight: 500; font-size: clamp(1.8rem, 3.6vw, 2.6rem); margin: 0 0 .8rem; text-shadow: 0 1px 6px rgba(0,0,0,.35); }
-.hero p { font-size: 1rem; max-width: 27rem; margin: 0; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
+/* page banner (partials/bandeau.html), measured on lecart.ch: 448px high at 1280x900, 10px from
+   the page edges (the home banner touches them), darkened 27%, white 42px title 18% of the width
+   from the top and 8% from the left */
+.bandeau { position: relative; overflow: hidden; display: flex; flex-direction: column; min-height: clamp(280px, 50vh, 560px); margin: 0 10px; padding: clamp(4.5rem, 18vw, 14.4rem) 28% 3rem 8%; color: #fff; background: #26343a; }
+.bandeau-accueil { margin: 0; }
+.bandeau-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bandeau::after { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .27); }
+.bandeau-texte { position: relative; z-index: 1; }
+.bandeau h1 { color: #fff; font-size: clamp(2rem, 4vw, 2.625rem); line-height: 1.05; margin: 0; text-shadow: 0 1px 8px rgba(0,0,0,.3); }
+.bandeau p { font-size: 1rem; max-width: 27rem; margin: .9rem 0 0; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
+@media (max-width: 700px) { .bandeau { margin: 0; padding: 7rem 1.25rem 2rem; min-height: 260px; } }
+
+/* sections: one per "##" heading (partials/sections.html). The heading's classes pick the look:
+   {.bande} pale green band, {.bande-turquoise} pale turquoise band, {.bande-grise} light grey band,
+   {.centre} centred grey title (lecart.ch's rgba(68,173,126,.12), rgba(27,193,178,.15) and #f7f7f7). */
+.section { padding: 1.6rem 0; }
+.section > .contenu > :first-child { margin-top: 0; }
+.page .section > .contenu > h2:first-child { color: var(--vert-titre); font-size: clamp(1.8rem, 3.4vw, 2.625rem); line-height: 1.1; margin: .6rem 0 1.2rem; }
+.bande { background: #e9f5f0; }
+.bande-turquoise { background: #ddf6f4; }
+.bande-grise { background: #f7f7f7; }
+.page .section.centre > .contenu > h2:first-child { text-align: center; color: var(--gris); }
+
+/* blocks inside a section: {{% colonnes %}} and {{% image-texte %}} (layouts/shortcodes/) */
+.colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 2.5rem; align-items: start; margin: 1.5rem 0; }
+.colonnes.rapport-1-2 { grid-template-columns: 1fr 2fr; }
+.colonnes.rapport-2-1 { grid-template-columns: 2fr 1fr; }
+.colonnes.rapport-1-1-1 { grid-template-columns: repeat(3, 1fr); }
+.colonne { min-width: 0; }
+.colonne > :first-child { margin-top: 0; }
+.colonne > :last-child { margin-bottom: 0; }
+.colonne.fond-vert, .colonne.fond-turquoise, .colonne.fond-gris { padding: 1.6rem 1.8rem; align-self: stretch; }
+.colonne.fond-vert { background: #e9f5f0; }
+.colonne.fond-turquoise { background: #ddf6f4; }
+.colonne.fond-gris { background: #eeeeee; }
+.colonne img { max-width: 100%; height: auto; }
+.image-texte { display: grid; grid-template-columns: var(--part-image, 33%) 1fr; gap: 1.5rem 2.5rem; align-items: start; margin: 1.5rem 0; }
+.image-texte.image-droite { grid-template-columns: 1fr var(--part-image, 33%); }
+.image-texte.image-droite .image-texte-image { order: 2; }
+.image-texte-image { margin: 0; }
+.image-texte-image img { display: block; max-width: 100%; height: auto; margin: 0 auto; }   /* a small image keeps its own size */
+.image-texte-image figcaption { font-size: .9rem; color: var(--gris); margin-top: .5rem; text-align: center; }
+.image-texte-corps { min-width: 0; }
+.image-texte-corps > :first-child { margin-top: 0; }
+@media (max-width: 800px) {
+  .colonnes, .colonnes.rapport-1-2, .colonnes.rapport-2-1, .colonnes.rapport-1-1-1 { grid-template-columns: 1fr; }
+  .image-texte, .image-texte.image-droite { grid-template-columns: 1fr; }
+  .image-texte.image-droite .image-texte-image { order: 0; }
+  .image-texte-image { max-width: 420px; }
+}
+
 .accueil-bloc { padding: 1.2rem 0; }
 .accueil-bloc h2 { color: var(--vert-titre); font-size: clamp(1.8rem, 3.4vw, 2.5rem); margin: 1.2rem 0 .8rem; }
 .accueil-bloc h2 + h3 { color: var(--vert-titre); font-weight: 400; font-size: clamp(1.4rem, 2.6vw, 1.9rem); text-align: center; margin-top: 0; }

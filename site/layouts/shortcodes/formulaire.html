@@ -1,34 +1,4 @@
-{{/* One form for messages, membership and sponsorship: the person ticks what they want
-     (nothing ticked = a plain message). Sent to the Google Apps Script web app
-     (apps-script/Code.gs), which writes the email subject from the ticks.
-     Optional: coche="adhesion" (or parrainage, fdj) ticks a box in advance.
-     Without JavaScript the browser posts straight to the web app and gets a thank-you page. */}}
-{{ $endpoint := site.Params.formulaires.endpoint }}
-{{ $coche := .Get "coche" | default "" }}
-{{ $demandes := slice
-  (dict "cle" "adhesion" "texte" "Devenir membre de L’ÉCART" "aide" "cotisation annuelle CHF 30.–")
-  (dict "cle" "parrainage" "texte" "Parrainer un patient détenu" "aide" "")
-  (dict "cle" "fdj" "texte" "Soutenir le Fonds de défense judiciaire" "aide" "")
-}}
-<form class="formulaire" id="formulaire" method="post" action="{{ $endpoint }}" data-formulaire accept-charset="UTF-8">
-  <input type="hidden" name="retour" value="{{ .Page.Permalink }}">
-  <input type="hidden" name="nojs" value="1">
-  <div class="piege" aria-hidden="true"><label>Ne pas remplir <input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></div>
-  <fieldset class="demandes">
-    <legend>Je souhaite <span class="aide">(cochez ce qui vous concerne, ou rien pour un simple message)</span></legend>
-    {{ range $demandes }}
-    <label class="choix"><input type="checkbox" name="{{ .cle }}" value="oui"{{ if eq .cle $coche }} checked{{ end }}> {{ .texte }}{{ with .aide }} <span class="aide">({{ . }})</span>{{ end }}</label>
-    {{ end }}
-  </fieldset>
-  <div class="champs">
-    <label><span class="libelle">Prénom</span> <input type="text" name="prenom" required autocomplete="given-name" maxlength="100"></label>
-    <label><span class="libelle">Nom</span> <input type="text" name="nom" required autocomplete="family-name" maxlength="100"></label>
-    <label><span class="libelle">E-mail</span> <input type="email" name="email" required autocomplete="email" maxlength="200"></label>
-    <label><span class="libelle">Téléphone <span class="aide si-soutien">obligatoire si une case est cochée</span></span> <input type="tel" name="telephone" autocomplete="tel" maxlength="40"></label>
-    <label class="large"><span class="libelle">Adresse postale <span class="aide si-soutien">obligatoire si une case est cochée</span></span> <input type="text" name="adresse" autocomplete="street-address" maxlength="300"></label>
-    <label class="large"><span class="libelle">Message <span class="aide si-message">obligatoire si aucune case n’est cochée</span></span> <textarea name="message" rows="5" maxlength="5000"></textarea></label>
-  </div>
-  <label class="choix"><input type="checkbox" name="consentement" value="oui" required> J’accepte que mes données soient utilisées pour traiter ma demande (<a href="{{ "/politique-de-confidentialite/" | partial "lien" }}">politique de confidentialité</a>).</label>
-  <button class="btn" type="submit">Envoyer</button>
-  <p class="formulaire-etat" role="status" aria-live="polite"></p>
-</form>
+{{/* The form (layouts/partials/formulaire.html). Its blank lines are removed so the form also
+     works inside a block whose content goes through Markdown (two columns, accordion): there a
+     blank line followed by an indented line would turn the rest of the form into a code block. */}}
+{{- partial "formulaire" . | replaceRE `\n[ \t]*\n` "\n" | safeHTML -}}

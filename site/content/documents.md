@@ -1,5 +1,6 @@
 ---
 title: Documents
+bandeau: mer-de-nuages
 url: /documents/
 layout: documents
 description: Rapports d’activité, bulletins, articles de presse et documents de L’ÉCART.

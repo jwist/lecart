@@ -37,7 +37,7 @@ collections:
           - { label: Bulletins, value: bulletins }
       - { label: Image, name: image, widget: image, required: false }
       - { label: Résumé (pour les listes et Google), name: description, widget: text, required: false }
-      - { label: Texte, name: body, widget: markdown, editor_components: [image, cartes, bouton, accordeon] }
+      - { label: Texte, name: body, widget: markdown, editor_components: [image, cartes, bouton, accordeon, colonnes, image-texte] }
 
   - name: pages
     label: Pages
@@ -48,8 +48,23 @@ collections:
         file: site/content/_index.md
         fields: &champs_page
           - { label: Titre, name: title, widget: string }
+          - label: Image du bandeau (en haut de la page)
+            name: bandeau
+            widget: relation
+            collection: listes
+            file: ciels
+            value_field: "images.*.cle"
+            search_fields: ["images.*.cle", "images.*.description"]
+            display_fields: ["images.*.description"]
+            required: false
+            hint: "Choisir dans la banque d’images (Listes › Banque d’images). Laisser vide : pas de bandeau, un simple titre."
           - { label: Résumé (pour Google), name: description, widget: text, required: false }
-          - { label: Texte, name: body, widget: markdown, editor_components: [image, cartes, bouton, accordeon] }
+          - label: Texte
+            name: body
+            widget: markdown
+            editor_components: [image, cartes, bouton, accordeon, colonnes, image-texte]
+            hint: "Chaque titre « ## » commence une section. Ajouter {.bande} à la fin du titre pour un fond vert pâle, {.bande-turquoise} ou {.bande-grise} pour les autres fonds."
+
       - { label: Actions concrètes, name: actions-concretes, file: site/content/actions-concretes.md, fields: *champs_page }
       - { label: Collectif 59, name: collectif-59, file: site/content/collectif-59.md, fields: *champs_page }
       - { label: Association, name: association, file: site/content/association.md, fields: *champs_page }
@@ -64,6 +79,30 @@ collections:
   - name: listes
     label: Listes
     files:
+      - label: Banque d’images (bandeaux en haut des pages)
+        name: ciels
+        file: site/data/ciels.yaml
+        fields:
+          - label: Images
+            name: images
+            widget: list
+            summary: "{{fields.description}}"
+            fields:
+              - { label: Clé (nom court, sans espace ni accent), name: cle, widget: string, pattern: ['^[a-z0-9-]+$', 'lettres minuscules, chiffres et tirets'] }
+              - { label: Image, name: fichier, widget: image, media_folder: /site/assets/ciels, public_folder: "", hint: "Une photo large (au moins 2000 px de large si possible)." }
+              - { label: Description, name: description, widget: string }
+              - { label: Crédit, name: credit, widget: string, required: false }
+              - { label: Source (adresse), name: source, widget: string, required: false }
+              - label: Partie gardée quand le bandeau recadre l’image
+                name: position
+                widget: select
+                default: center
+                options:
+                  - { label: Centre, value: center }
+                  - { label: Haut, value: center top }
+                  - { label: Bas, value: center bottom }
+                  - { label: Droite, value: right center }
+                  - { label: Gauche, value: left center }
       - label: Intervenants (biographies)
         name: intervenants
         file: site/data/intervenants.yaml
