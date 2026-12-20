@@ -22,7 +22,7 @@ Notre objectif est de réduire cet écart en défendant l’accès à des lieux 
 >
 > **Madeleine Pont**\
 > *Présidente de L’ÉCART*\
-> *Initiatrice, cofondatrice du Graap*
+> *Initiatrice, co-Fondatrice du Graap*
 
 Le logo associe ainsi les barreaux de la prison et la croix, symbole des soins et de la maladie : deux réalités entre lesquelles L’ÉCART cherche à ouvrir un autre chemin.
 

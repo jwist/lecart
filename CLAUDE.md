@@ -130,3 +130,12 @@ Publishing = commit to `main` and push. GitHub Actions (`.github/workflows/pages
 - Keep the French typography of the surrounding text (« », ’, space before : ; ! ?).
 - People in the articles are patients, detainees and their relatives: never add a surname, case
   number, address or medical detail that the person asking did not explicitly give for publication.
+
+## Wording the association chose (never "correct" these)
+
+The association reviewed the proofreading of December 2026 and kept these forms on purpose.
+Apply this on this site and on the old WordPress site (lecart.ch) alike, in any later review.
+
+- **co-Fondatrice** (and co-fondateur, co-fondatrice): keep the hyphen. Never change it to
+  "cofondatrice". Madeleine Pont's line on the home page stays exactly "Initiatrice, co-Fondatrice
+  du Graap", capital F included.

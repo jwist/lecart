@@ -6,7 +6,7 @@ url: /bulletin-26-mai-invite-justice-restaurative/
 categories:
 - bulletins
 image: /uploads/2026/09/Capture-decran-2026-09-12-a-05.54.31.png
-description: "Bulletin de la rencontre du 26 mai 2026 : la justice restaurative avec Jean-Marc Knobel, médiateur et cofondateur de l’AJURES."
+description: "Bulletin de la rencontre du 26 mai 2026 : la justice restaurative avec Jean-Marc Knobel, médiateur et co-fondateur de l’AJURES."
 ---
 
 ## La Justice restaurative
