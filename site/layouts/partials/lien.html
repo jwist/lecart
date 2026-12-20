@@ -1,0 +1,8 @@
+{{- /* Site URL for a path written as "/x/": relURL alone would drop the
+       baseURL sub-folder (e.g. /lecart/ on GitHub Pages). Other values
+       (external links, "#ancre", "mailto:") pass through relURL unchanged. */ -}}
+{{- $u := . -}}
+{{- if and (hasPrefix $u "/") (not (hasPrefix $u "//")) -}}
+  {{- $u = strings.TrimPrefix "/" $u -}}
+{{- end -}}
+{{- return ($u | relURL) -}}

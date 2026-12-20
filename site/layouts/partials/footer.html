@@ -14,13 +14,13 @@
       {{ end }}
     </div>
     <div class="pied-actions">
-      <a class="btn" href="{{ "/soutenir/#devenir-membre" | relURL }}">Devenir membre</a>
-      <a class="btn" href="{{ "/coordonnees/#newsletter" | relURL }}">S’abonner à la Newsletter</a>
+      <a class="btn" href="{{ "/soutenir/#devenir-membre" | partial "lien" }}">Devenir membre</a>
+      <a class="btn" href="{{ "/coordonnees/#newsletter" | partial "lien" }}">S’abonner à la Newsletter</a>
       <a class="btn btn-don" href="{{ site.Params.don }}" rel="noopener">Faire un don</a>
     </div>
   </div>
   <div class="pied-bas">
-    <nav aria-label="Informations légales">{{ range site.Menus.footer }}<a href="{{ .URL | relURL }}">{{ .Name }}</a>{{ end }}</nav>
+    <nav aria-label="Informations légales">{{ range site.Menus.footer }}<a href="{{ .URL | partial "lien" }}">{{ .Name }}</a>{{ end }}</nav>
     <p>© {{ now.Year }} L’ÉCART avec la précieuse collaboration de FP Services</p>
   </div>
 </footer>

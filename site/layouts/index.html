@@ -3,7 +3,7 @@
   <div class="hero-inner">
     <h1>L’ÉCART <span>Trouble Mental et Prison</span></h1>
     <p>{{ site.Params.description }}</p>
-    <p><a class="btn" href="{{ "/association/" | relURL }}">Découvrir l’association</a> <a class="btn btn-clair" href="{{ "/soutenir/" | relURL }}">Nous soutenir</a></p>
+    <p><a class="btn" href="{{ "/association/" | partial "lien" }}">Découvrir l’association</a> <a class="btn btn-clair" href="{{ "/soutenir/" | partial "lien" }}">Nous soutenir</a></p>
   </div>
 </section>
 <section class="bande" id="actualites" data-pagefind-ignore>
@@ -13,7 +13,7 @@
       <div>
         <h3>Prochains rendez-vous</h3>
         {{ partial "agenda.html" (dict "mode" "a-venir" "nombre" 3) }}
-        <p><a href="{{ "/events/" | relURL }}">Tout l’agenda →</a></p>
+        <p><a href="{{ "/events/" | partial "lien" }}">Tout l’agenda →</a></p>
       </div>
       <div>
         <h3>Derniers articles</h3>

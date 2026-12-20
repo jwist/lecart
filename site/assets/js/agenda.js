@@ -119,7 +119,14 @@
     fetch(api + '/calendars/' + encodeURIComponent(id) + '/events?' + q)
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (data) {
-        var items = (data.items || []).filter(function (e) { return e.status !== 'cancelled'; });
+        var t0 = q.get('timeMin') ? new Date(q.get('timeMin')) : null, t1 = q.get('timeMax') ? new Date(q.get('timeMax')) : null;
+        var debut = function (e) { return new Date(e.start.dateTime || e.start.date); };
+        // Google already filters and sorts; doing it here too lets a static copy of the
+        // events (the demo agenda of the preview) behave the same.
+        var items = (data.items || []).filter(function (e) {
+          return e.status !== 'cancelled' && (!t0 || new Date(e.end.dateTime || e.end.date) > t0) && (!t1 || debut(e) < t1);
+        }).sort(function (a, b) { return debut(a) - debut(b); });
+        if (!past) items = items.slice(0, n);
         if (past) {
           // a multi-day event still running is "upcoming", not "past"
           items = items.filter(function (e) { return new Date(e.end.dateTime || e.end.date) <= now; }).reverse().slice(0, n);

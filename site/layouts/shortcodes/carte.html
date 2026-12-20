@@ -1,8 +1,8 @@
 {{- $lien := .Get "lien" -}}
 <div class="carte">
-{{- with .Get "image" }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+{{- with .Get "image" }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
 <div class="carte-texte">
-{{- with .Get "titre" }}<h3>{{ if $lien }}<a href="{{ $lien | relURL }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</h3>{{ end }}
+{{- with .Get "titre" }}<h3>{{ if $lien }}<a href="{{ $lien | partial "lien" }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</h3>{{ end }}
 {{- with .Get "texte" }}<p>{{ . }}</p>{{ end }}
 </div>
 </div>

@@ -10,7 +10,7 @@
       <h2>{{ $groupe }} <small>({{ len . }})</small></h2>
       <ul class="documents">
         {{ range . }}
-        <li><a href="{{ .fichier | relURL }}" target="_blank" rel="noopener">{{ .titre }}</a> <small>PDF</small></li>
+        <li><a href="{{ .fichier | partial "lien" }}" target="_blank" rel="noopener">{{ .titre }}</a> <small>PDF</small></li>
         {{ end }}
       </ul>
       {{ end }}

@@ -1,0 +1,18 @@
+# Preview on GitHub Pages: `hugo --environment pages`
+# Served under a sub-folder (/lecart/), kept out of search engines so it does
+# not compete with lecart.ch.
+baseURL = "https://jwist.github.io/lecart/"
+
+[params]
+  noindex = true
+
+# Demo agenda: a static copy of the events (static/demo-agenda/), in the shape
+# the Google Calendar API returns, until the association's calendar exists.
+[params.agenda]
+  id = "demo"
+  apiKey = "demo"
+  apiBase = "/lecart/demo-agenda"
+
+# Forms: empty until the Apps Script web app is deployed (README, step 3).
+[params.formulaires]
+  endpoint = ""

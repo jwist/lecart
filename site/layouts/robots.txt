@@ -1,3 +1,7 @@
 User-agent: *
+{{ if site.Params.noindex -}}
+Disallow: /
+{{- else -}}
 Disallow: /recherche/
 Sitemap: {{ "sitemap.xml" | absURL }}
+{{- end }}

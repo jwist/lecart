@@ -5,6 +5,9 @@ Writes:
                                   (Google Calendar > Settings > Import & export)
   ../mock/calendar-events.json    the same events in the shape the Calendar API returns,
                                   served by the local mock for testing
+  ../site/static/demo-agenda/calendars/demo/events
+                                  the same again, as a static file: the demo agenda of
+                                  the GitHub Pages preview (config/pages/hugo.toml)
 
 Also adds the three "Groupe de Proches" meetings that are only listed as text in the
 "Programme des rencontres" block of /actions-concretes/ (17h30-19h30, Yverdon, per that page).
@@ -144,6 +147,9 @@ for it in items:
 mock = HERE.parent / "mock"
 mock.mkdir(exist_ok=True)
 json.dump({"calendarId": CAL_ID, "items": items}, open(mock / "calendar-events.json", "w"), ensure_ascii=False, indent=1)
-print(f"{len(events)} events → out/lecart-evenements.ics and mock/calendar-events.json")
+demo = HERE.parent / "site" / "static" / "demo-agenda" / "calendars" / "demo"
+demo.mkdir(parents=True, exist_ok=True)
+json.dump({"calendarId": "demo", "items": items}, open(demo / "events", "w"), ensure_ascii=False, indent=1)
+print(f"{len(events)} events → out/lecart-evenements.ics, mock/calendar-events.json and the demo agenda")
 for ev in events:
     print(f"  {ev['start']:%Y-%m-%d %H:%M}  {'all-day ' if ev['all_day'] else ''}{ev['summary']}")

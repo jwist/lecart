@@ -1,16 +1,16 @@
 <header class="entete">
   <div class="entete-inner">
-    <a class="logo" href="{{ "/" | relURL }}"><img src="{{ site.Params.logo | relURL }}" alt="L’ÉCART – Trouble Mental et Prison, accueil" width="180" height="60"></a>
+    <a class="logo" href="{{ "/" | partial "lien" }}"><img src="{{ site.Params.logo | partial "lien" }}" alt="L’ÉCART – Trouble Mental et Prison, accueil" width="180" height="60"></a>
     <button class="menu-bouton" aria-expanded="false" aria-controls="menu-principal">Menu</button>
     <nav id="menu-principal" class="menu" aria-label="Menu principal">
       <ul>
       {{ $current := . }}
       {{ range site.Menus.main }}
         <li class="{{ if .HasChildren }}a-sous-menu{{ end }}{{ if or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }} actif{{ end }}">
-          <a href="{{ .URL | relURL }}">{{ .Name }}</a>
+          <a href="{{ .URL | partial "lien" }}">{{ .Name }}</a>
           {{ if .HasChildren }}
           <ul class="sous-menu">
-            {{ range .Children }}<li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>{{ end }}
+            {{ range .Children }}<li><a href="{{ .URL | partial "lien" }}">{{ .Name }}</a></li>{{ end }}
           </ul>
           {{ end }}
         </li>
@@ -18,8 +18,8 @@
       </ul>
     </nav>
     <div class="entete-actions">
-      <a class="icone-recherche" href="{{ "/recherche/" | relURL }}" aria-label="Rechercher sur le site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></a>
-      <a class="btn btn-soutenir" href="{{ "/soutenir/" | relURL }}">Soutenir</a>
+      <a class="icone-recherche" href="{{ "/recherche/" | partial "lien" }}" aria-label="Rechercher sur le site"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></a>
+      <a class="btn btn-soutenir" href="{{ "/soutenir/" | partial "lien" }}">Soutenir</a>
     </div>
   </div>
 </header>

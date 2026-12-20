@@ -1,5 +1,5 @@
-{{ $cible := .Params.cible | relURL }}<!doctype html>
+{{ $cible := partial "lien" .Params.cible }}<!doctype html>
 <html lang="fr-CH"><head><meta charset="utf-8"><title>{{ .Title }}</title>
-<link rel="canonical" href="{{ .Params.cible | absURL }}"><meta name="robots" content="noindex">
+<link rel="canonical" href="{{ partial "lien-absolu" .Params.cible }}"><meta name="robots" content="noindex">
 <meta http-equiv="refresh" content="0; url={{ $cible }}"></head>
 <body><p><a href="{{ $cible }}">{{ .Title }}</a></p></body></html>

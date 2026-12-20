@@ -12,7 +12,7 @@
       {{ range hugo.Data.intervenants.intervenants }}
       <details class="intervenant" id="{{ .slug }}" data-nom="{{ .nom }}">
         <summary>
-          {{ with .photo }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+          {{ with .photo }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
           <span><strong>{{ .nom }}</strong>{{ with .fonction }}<br><small>{{ . }}</small>{{ end }}</span>
         </summary>
         <div class="intervenant-bio">{{ .bio | markdownify }}</div>

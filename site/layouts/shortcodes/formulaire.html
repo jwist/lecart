@@ -29,7 +29,7 @@
     {{ end }}
     <label class="large">Message <textarea name="message" rows="5" maxlength="5000" {{ if eq $type "contact" }}required{{ end }}></textarea></label>
   </div>
-  <label class="choix"><input type="checkbox" name="consentement" value="oui" required> J’accepte que mes données soient utilisées pour traiter ma demande (<a href="{{ "/politique-de-confidentialite/" | relURL }}">politique de confidentialité</a>).</label>
+  <label class="choix"><input type="checkbox" name="consentement" value="oui" required> J’accepte que mes données soient utilisées pour traiter ma demande (<a href="{{ "/politique-de-confidentialite/" | partial "lien" }}">politique de confidentialité</a>).</label>
   <button class="btn" type="submit">{{ index $libelle $type }}</button>
   <p class="formulaire-etat" role="status" aria-live="polite"></p>
 </form>

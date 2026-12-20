@@ -2,9 +2,9 @@
 <section class="page">
   <header class="page-titre"><h1>{{ .Title }}</h1></header>
   <div class="contenu">
-    <link href="{{ "pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet">
+    <link href="{{ "pagefind/pagefind-ui.css" | partial "lien" }}" rel="stylesheet">
     <div id="recherche"></div>
-    <script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
+    <script src="{{ "pagefind/pagefind-ui.js" | partial "lien" }}"></script>
     <script>
       window.addEventListener('DOMContentLoaded', function () {
         var q = new URLSearchParams(location.search).get('q') || '';

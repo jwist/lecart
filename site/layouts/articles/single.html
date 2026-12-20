@@ -8,7 +8,7 @@
   <div class="contenu">
     {{/* the featured image, unless the article body already shows it (Elementor often did) */}}
     {{ with .Params.image }}{{ $stem := replaceRE `(-\d+x\d+)?(-scaled)?\.\w+$` "" (path.Base .) }}
-    {{ if not (strings.Contains $.RawContent $stem) }}<figure class="image-une"><img src="{{ . | relURL }}" alt=""></figure>{{ end }}{{ end }}
+    {{ if not (strings.Contains $.RawContent $stem) }}<figure class="image-une"><img src="{{ . | partial "lien" }}" alt=""></figure>{{ end }}{{ end }}
     {{ .Content }}
   </div>
   {{ $related := (where site.RegularPages "Section" "articles").Related . | first 3 }}

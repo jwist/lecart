@@ -1,0 +1,6 @@
+{{- /* Same as partials/lien.html, as an absolute URL. */ -}}
+{{- $u := . -}}
+{{- if and (hasPrefix $u "/") (not (hasPrefix $u "//")) -}}
+  {{- $u = strings.TrimPrefix "/" $u -}}
+{{- end -}}
+{{- return ($u | absURL) -}}

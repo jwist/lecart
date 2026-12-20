@@ -35,6 +35,17 @@ scripts/serve-poc.sh
 Then open http://localhost:8090. The mock prints every calendar request and form submission;
 `curl http://127.0.0.1:8788/mock/outbox` shows the emails the form handler "sent".
 
+## Preview on GitHub Pages
+
+Every push to `main` rebuilds the site and publishes it at https://jwist.github.io/lecart/
+(`.github/workflows/pages.yml`, settings in `site/config/pages/hugo.toml`). This copy:
+
+- lives in a `/lecart/` sub-folder, so URLs in templates go through `partials/lien.html` and Markdown
+  links through the render hooks in `layouts/_default/_markup/`, which add the sub-folder;
+- tells search engines not to index it, so it does not compete with lecart.ch;
+- shows a demo agenda (`static/demo-agenda/`, written by `migration/events_export.py`);
+- has no form handler until the Apps Script web app is deployed (`[params.formulaires]`).
+
 ## Try the browser editor
 
 From the project folder, in two terminals:

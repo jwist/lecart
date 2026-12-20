@@ -2,6 +2,6 @@
      YouTube (no cookies, no consent banner) until the visitor chooses to watch. */}}
 {{ $id := .Get "id" }}
 <a class="youtube-lien" href="https://www.youtube.com/watch?v={{ $id }}" target="_blank" rel="noopener">
-  {{ with .Get "poster" }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+  {{ with .Get "poster" }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
   <span class="youtube-play">▶ Regarder la vidéo sur YouTube</span>
 </a>

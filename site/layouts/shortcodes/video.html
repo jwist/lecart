@@ -1,1 +1,1 @@
-<video class="video" controls preload="metadata" src="{{ .Get "src" | relURL }}"{{ with .Get "poster" }} poster="{{ . | relURL }}"{{ end }}></video>
+<video class="video" controls preload="metadata" src="{{ .Get "src" | partial "lien" }}"{{ with .Get "poster" }} poster="{{ . | partial "lien" }}"{{ end }}></video>
