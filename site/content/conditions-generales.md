@@ -2,7 +2,7 @@
 title: Conditions générales
 date: '2026-12-17T14:20:47'
 lastmod: '2026-12-17T14:23:18'
-description: 'Conditions générales Dernière mise à jour : 17 décembre 2026 Éditeur du site L’ECART – Trouble Mental et PrisonAssociation au sens des art. 60 ss du Code civil suisse, reconnue […]'
+description: "Conditions générales d’utilisation du site de L’ÉCART – Trouble Mental et Prison."
 url: /conditions-generales/
 ---
 
@@ -10,7 +10,7 @@ url: /conditions-generales/
 
 ## Éditeur du site
 
-L’ECART – Trouble Mental et Prison\
+L’ÉCART – Trouble Mental et Prison\
 Association au sens des art. 60 ss du Code civil suisse, reconnue d’utilité publique\
 Siège : Hautemorges (VD)\
 c/o Huguette Wist\

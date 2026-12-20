@@ -28,7 +28,7 @@ timeZone = "Europe/Zurich"
 [params]
   description = "Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches."
   logo = "/uploads/2026/11/cropped-Capture-decran-2026-11-09-a-15.10.51.png"
-  adresse = ["L’ÉCART – Trouble mental et prison", "Route de Pampigny 25", "1143 Apples"]
+  adresse = ["L’ÉCART – Trouble Mental et Prison", "Route de Pampigny 25", "1143 Apples"]
   email = "contact@lecart.ch"
   telephone = "+41 79 156 37 70"
   coordination = { nom = "Karen Hafsett Nye", role = "Coordinatrice de L’ÉCART · Animatrice du Groupe de Proches", email = "karen.hafsettnye@lecart.ch", telephone = "+41 79 239 69 87" }

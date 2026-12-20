@@ -2,7 +2,7 @@
 title: Politique de confidentialité
 date: '2026-10-15T15:28:32'
 lastmod: '2026-12-17T14:02:57'
-description: 'Politique de confidentialité Dernière mise à jour : 17 décembre 2026 1. Responsable du traitement L’ECART – Trouble Mental et PrisonRoute de Pampigny 251143 ApplesSuissecontact@lecart.ch La présente p'
+description: "Comment L’ÉCART – Trouble Mental et Prison traite les données personnelles recueillies sur ce site."
 url: /politique-de-confidentialite/
 ---
 
@@ -10,7 +10,7 @@ url: /politique-de-confidentialite/
 
 ### 1. Responsable du traitement
 
-L’ECART – Trouble Mental et Prison\
+L’ÉCART – Trouble Mental et Prison\
 Route de Pampigny 25\
 1143 Apples\
 Suisse\

@@ -3,7 +3,7 @@ title: ERS Cery
 bandeau: spirale-bleue
 date: '2026-09-01T09:32:56'
 lastmod: '2026-12-02T10:58:11'
-description: ERS CERY Un établissement de réinsertion sécurisé Un établissement thérapeutique pour exécuter des mesures pénales et civiles L’ ERS de Cery à Prilly dans le canton de Vaud, n’a toujours […]
+description: "L’ERS de Cery, établissement de réinsertion sécurisé prévu à Prilly, n’a toujours pas vu le jour, alors que les besoins ne cessent d’augmenter."
 url: /ers-cery/
 ---
 
@@ -12,13 +12,13 @@ url: /ers-cery/
 ## Un établissement thérapeutique pour exécuter
 des mesures pénales et civiles
 
-L’ ERS de Cery à Prilly dans le canton de Vaud, **n’a toujours pas vu le jour**. Un retard qui interroge, alors que les besoins en places pour les personnes sous mesure thérapeutique, civile ou pénale, ne cessent d’augmenter.
+L’ERS de Cery, à Prilly dans le canton de Vaud, **n’a toujours pas vu le jour**. Un retard qui interroge, alors que les besoins en places pour les personnes sous mesure thérapeutique, civile ou pénale, ne cessent d’augmenter.
 
 Pourtant l’ERS répond à un besoin identifié depuis les années 2000 :
 
 - offrir aux détenus souffrant de troubles mentaux une alternative à la prison dans un cadre médical sécurisé, mais non carcéral. Ce type de structure offre un suivi psychiatrique adapté, élément fondamental pour la réussite de la réinsertion.
 
-- Mais aussi, pour **répondre aux exigences du Code pénal suisse art 59 al 2 et 3** qui précise que l’exécution d’une mesure thérapeutique doit s’effectuer « *dans un* ***établissement psychiatrique approprié*** *ou dans un établissement d’exécution des mesures. <…> Le traitement s’effectue dans un établissement fermé tant qu’il y a lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles infractions. »* Ce n’est que depuis le 1er janvier 2007, que l’alinéa 3 du CPS autorise explicitement l’exécution d’une mesure thérapeutique dans une prison, pour autant que le traitement soit assuré par du personnel qualifié.
+- Mais aussi, pour **répondre aux exigences du Code pénal suisse art. 59 al. 2 et 3** qui précise que l’exécution d’une mesure thérapeutique doit s’effectuer « *dans un* ***établissement psychiatrique approprié*** *ou dans un établissement d’exécution des mesures. <…> Le traitement s’effectue dans un établissement fermé tant qu’il y a lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles infractions. »* Ce n’est que depuis le 1er janvier 2007, que l’alinéa 3 du CPS autorise explicitement l’exécution d’une mesure thérapeutique dans une prison, pour autant que le traitement soit assuré par du personnel qualifié.
 
 ## Un projet né en 2007
 
@@ -28,7 +28,7 @@ Une année plus tard, la direction du CHUV et le conseiller d’État Pierre-Yve
 
 En **2010** le projet d’ERS à Cery est confirmé par le Conseil d’État pour l’horizon 2015-2016, dans l’optique de désengorger une partie du pénitencier des Établissements pénitenciers de la Plaine de l’Orbe (EPO). En effet, de nombreuses personnes détenues souffrant de troubles psychiques y passent un certain nombre de mois voire d’années.
 
-Pourtant, les autorités vaudoises vont encore hésiter sur le lieu, car ils doivent trancher entre deux projets, **deux philosophies** : une structure médicalisée dans l’espace pénitentiaire de la plaine de l’Orbe, ou un espace carcéral dans l’enceinte de l’hôpital psychiatrique de Cery.
+Pourtant, les autorités vaudoises vont encore hésiter sur le lieu, car elles doivent trancher entre deux projets, **deux philosophies** : une structure médicalisée dans l’espace pénitentiaire de la Plaine de l’Orbe, ou un espace carcéral dans l’enceinte de l’hôpital psychiatrique de Cery.
 
 En **2013**, le Grand Conseil accorde un **crédit de 106,6 millions de francs** pour la **construction du nouveau complexe psychiatrique de Cery**, qui comprendra **l’ERS**, une unité de 20 lits dans l’ancien bâtiment de la psychiatrie de l’âge avancé rénové et hautement sécurisé.
 
@@ -106,6 +106,6 @@ Et avec l’engagement de toutes et tous, cet établissement verra le jour.
 | **2016** | Début du chantier |
 | **2021** | Ouverture des unités UPCHM et USPFM. |
 | **2023** | Inauguration du nouvel hôpital psychiatrique sans l’ERS |
-| **Avril 2025** | L’ERS est inclu dans la Planification hospitalière 2025-2028 du Canton de Vaud  [Calendrier de construction et de mise en service de l’Etablissement de réhabilitation sécurisé (ERS) | État de Vaud](https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/a8c78dcf-256c-4708-be5e-ade81af48b18) |
-| **Avril 2025** | Intervention au [*Festival de Film Santé Mental et Prison*](/actions-concretes/#festival-04-25) de la Prof. Kerstin von Plessen qui a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**. |
+| **Avril 2025** | L’ERS est inclus dans la Planification hospitalière 2025-2028 du Canton de Vaud  [Calendrier de construction et de mise en service de l’Etablissement de réhabilitation sécurisé (ERS) | État de Vaud](https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/a8c78dcf-256c-4708-be5e-ade81af48b18) |
+| **Avril 2025** | Intervention au [*Festival de Film Santé mentale et Prison*](/actions-concretes/#festival-04-25) de la Prof. Kerstin von Plessen qui a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**. |
 | **Mai 2025** | Réponse du Conseil d’État à la question sur l’horizon temporel pour la réalisation de l’ERS à Cery : discussions encore en cours  [Rapport de la Commission Thématique de la santé publique](https://share.google/Anq2RmvPmP3Q5UiwM) |

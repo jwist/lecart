@@ -3,19 +3,19 @@ title: Association
 bandeau: gloire-du-soleil
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-13T09:12:13'
-description: Association L’ÉCART – Trouble Mental et Prison L’Organisation L’ÉCART est une association romande sans but lucratif, régie par les articles 60 et suivants du Code civil suisse. Elle œuvre pour […]
+description: "L’ÉCART – Trouble Mental et Prison, association romande sans but lucratif : son organisation, son comité, son équipe, ses archives et son histoire."
 url: /association/
 ---
 
-## L'ÉCART - Trouble Mental et Prison
+## L’ÉCART - Trouble Mental et Prison
 
-### L'Organisation
+### L’Organisation
 
 L’ÉCART est une **association romande** sans but lucratif, régie par les articles 60 et suivants du Code civil suisse. Elle œuvre pour que **les droits humains constituent une éthique réelle et appliquée,** en particulier dans les pratiques touchant les personnes concernées par un trouble mental.
 
 L’Association veille au respect de la **Convention internationale des droits de l’homme** et des **Règles Nelson Mandela** et s’engage à **dénoncer les discriminations** ainsi qu’à garantir un **accès équitable à des soins de qualité** pour les personnes sous main de justice.
 
-Ses actions reposent sur la mobilisation active des proches, dont l’engagement renforce la capacité de l’Association à soutenir les judiciables, à développer des réseaux interdisciplinaires et à révéler les situations contraires au Code pénal suisse, aux Règles Nelson Mandela et aux normes européennes en matière de droits humains.
+Ses actions reposent sur la mobilisation active des proches, dont l’engagement renforce la capacité de l’Association à soutenir les justiciables, à développer des réseaux interdisciplinaires et à révéler les situations contraires au Code pénal suisse, aux Règles Nelson Mandela et aux normes européennes en matière de droits humains.
 
 Son fonctionnement repose sur un principe central : **l’équivalence** entre toutes les personnes engagées dans notre mission. Les orientations et décisions, du Comité aux actions de terrain, sont prises selon un **mode de décision basé sur l’absence d’objection majeure**, qui favorise la participation et le sens des responsabilités.
 
@@ -28,7 +28,7 @@ Son fonctionnement repose sur un principe central : **l’équivalence** entre
 
 {{% colonnes rapport="1-1-1" %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
 {{< carte titre="Madeleine Pont" texte="Présidente" image="/uploads/2026/11/z29-Photo-MP-sur-fond-blanc-rotated-e1796042100869.jpeg" >}}
 
@@ -40,11 +40,11 @@ Assistante sociale de formation, elle a été engagée en 1971 au Service interc
 
 Parallèlement, de 1978 à 1983, elle a été engagée à l’Université de Lausanne comme maître d’enseignement pratique à la faculté des Sciences sociales.
 
-Puis, dès 1984, engagée à la Fondation Suisse Pro Mente Sana, elle a contribué à mettre sur pied son Secrétariat romand.
+Puis, dès 1984, engagée à la Fondation suisse Pro Mente Sana, elle a contribué à mettre sur pied son Secrétariat romand.
 
-Elle a initié la création du GRAAP, Groupe Romand d’Accueil et d’Action Psychiatrique en janvier 1987, devenu association en novembre de la même année. En 1988, elle en est la directrice jusqu’en novembre 2011.
+Elle a initié la création du GRAAP, Groupe romand d’accueil et d’action psychiatrique en janvier 1987, devenu association en novembre de la même année. En 1988, elle en est la directrice jusqu’en novembre 2011.
 
-Dans le même élan, elle a développé les rencontres CORAP (COordination Romande des associations Psychiatriques) et participé activement, en 1999, à sa conversion en association, devenu l’actuelle CORAASP.(Coordination romande des associations d’action en santé psychique)
+Dans le même élan, elle a développé les rencontres CORAP (Coordination romande des associations Psychiatriques) et participé activement, en 1999, à sa conversion en association, devenue l’actuelle CORAASP (Coordination romande des associations d’action pour la santé psychique)
 
 Dès 2017, elle a initié la création d’une deuxième structure complémentaire à l’association :  le Graap-Fondation, dont elle a assuré la direction générale jusqu’à sa retraite, en 2012.
 
@@ -103,7 +103,7 @@ Accès au film : <https://www.plansfixes.ch/films/madeleine-pont/>
 
 {{% colonne %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
 {{< carte titre="Huguette Wist" texte="Secrétariat finances" image="/uploads/2026/12/IMG_1108-1-scaled.jpeg" >}}
 
@@ -115,15 +115,15 @@ De formation commerciale, j’ai travaillé et participé au développement de l
 
 A l’âge de 31 ans, je suis entrée à l’exécutif de la Commune d’Apples et y ai siégé pendant six ans en tant que Municipale, puis douze ans en tant que Syndique.
 
-En mars 1996, je suis arrivée au Graap comme bénévole pour relancer l’atelier « Poterie-artisanat ». En 1997, j’ai été engagée pour remplacer la gérante du restaurant le Grain de Sel de Lausanne. Dès son retour en 2001 et jusqu’à mon départ à la retraite, j’ai a été responsable de l’administration, de la logistique et des infrastructures du Graap.
+En mars 1996, je suis arrivée au Graap comme bénévole pour relancer l’atelier « Poterie-artisanat ». En 1997, j’ai été engagée pour remplacer la gérante du restaurant le Grain de Sel de Lausanne. Dès son retour en 2001 et jusqu’à mon départ à la retraite, j’ai été responsable de l’administration, de la logistique et des infrastructures du Graap.
 
-En 2016, j’ai repris du bénévolat lorsque Madeleine Pont m’a relancée pour l’organisation de la 6ème Patrouille des Sentiers, et en 2017, pour l’organisation du 2ème Bal de l’Entraide (30 ans du Graap). En 2018, j’ai enchaîné avec la gestion des finances et de l’administration du Graap – Association et d’AMPP.
+En 2016, j’ai repris du bénévolat lorsque Madeleine Pont m’a relancée pour l’organisation de la 6ème Patrouille des Sentiers, et en 2017, pour l’organisation du 2ème Bal de l’Entraide (30 ans du Graap). En 2018, j’ai enchaîné avec la gestion des finances et de l’administration du Graap-Association et d’AMPP.
 
 {{% /accordeon %}}
 
 {{% colonne %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
 {{< carte titre="Catherine Favre" texte="Membre" image="/uploads/2026/08/Catherine-Favre-square-53b49f7bdaa098cc775968375470e0b9-7n5i23lpmuo6.jpg" >}}
 
@@ -133,9 +133,9 @@ En 2016, j’ai repris du bénévolat lorsque Madeleine Pont m’a relancée pou
 
 Quarante ans de journalisme au compteur et toujours la même envie d’écrire, de communiquer, de transmettre ; toujours le même émerveillement face à la richesse des rencontres avec des personnes de tout horizon dont on ne croiserait pas forcément la route autrement.
 
-Alors, à l’heure de la retraite, en 2021, lorsque Madeleine m’a embarquée comme bénévole dans l‘aventure de l’Action Maladie psychique et Prison (AMPP), je n’ai pas hésité une seconde.
+Alors, à l’heure de la retraite, en 2021, lorsque Madeleine m’a embarquée comme bénévole dans l‘aventure de l’Action Maladie Psychique et Prison (AMPP), je n’ai pas hésité une seconde.
 
-Visites aux détenus, accompagnement de proches, rédaction de récits de vie et de témoignages… j’ai trouvé à l’Écart la possibilité de garder un pied dans mon métier tout en m’engageant aux côtés de personnes atteintes de troubles mentaux sous main de justice.
+Visites aux détenus, accompagnement de proches, rédaction de récits de vie et de témoignages… j’ai trouvé à L’ÉCART la possibilité de garder un pied dans mon métier tout en m’engageant aux côtés de personnes atteintes de troubles mentaux sous main de justice.
 
 {{% /accordeon %}}
 
@@ -145,7 +145,7 @@ Visites aux détenus, accompagnement de proches, rédaction de récits de vie et
 
 {{% colonnes rapport="1-1-1" %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
 {{< carte titre="Karen Hafsett Nye" texte="Coordinatrice" image="/uploads/2026/08/Karen.photo-NB-1.jpeg" >}}
 
@@ -157,17 +157,17 @@ Arrivée au Graap en mai 2020 en tant que proche d’un patient psychique déten
 
 En 2023, j’ai initié le lancement d’une pétition à l’attention du Grand Conseil vaudois, dont le titre était “La maladie mentale n’est pas un crime”.  En 2025, j’ai co-organisé le **Festival de Film Santé Mentale et Prison**, une initiative visant à sensibiliser et à ouvrir le dialogue autour de la santé mentale en milieu carcéral. Mon activité comprend aussi l’accompagnement psycho-social et judiciaire des proches et de leurs patient·e·s détenu·e·s.
 
-Depuis juin 2025, je suis la **coordinatrice de l’ÉCART – Trouble Mental et Prison**, qui poursuit et développe les actions menées auparavant par l’AMPP du Graap-Association.
+Depuis juin 2025, je suis la **coordinatrice de L’ÉCART – Trouble Mental et Prison**, qui poursuit et développe les actions menées auparavant par l’AMPP du Graap-Association.
 
 {{% /accordeon %}}
 
 {{% /colonnes %}}
 
-## L'Équipe {#equipe .bande-grise}
+## L’Équipe {#equipe .bande-grise}
 
 {{% colonnes rapport="1-1-1" %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
 {{< carte titre="Claudia Andrade" texte="Intervenante psycho-sociale" image="/uploads/2026/12/Claudia-photo-2026-2.jpg" >}}
 
@@ -185,7 +185,7 @@ Elle travaille aujourd’hui, en parallèle de ses études, dans un établisseme
 
 {{% colonne %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
 {{< carte titre="Jacqueline Couthon" texte="Recherchiste, documentaliste" image="/uploads/2026/10/Photo-J_Couthon-site-oct26.jpg" >}}
 
@@ -201,9 +201,9 @@ Depuis sa retraite elle s’implique dans les questions de santé mentale et a m
 
 {{% colonne %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
-{{< carte titre="Marceline Du Bois" texte="Visiteuse De Prison" image="/uploads/2026/08/No3-photo-de-Marceline.jpg" >}}
+{{< carte titre="Marceline Du Bois" texte="Visiteuse de prison" image="/uploads/2026/08/No3-photo-de-Marceline.jpg" >}}
 
 </div>
 
@@ -215,7 +215,7 @@ Présidente de l’ANAAP de 1992 à 2005, aujourd’hui encore membre de son com
 
 {{% colonne %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
 {{< carte titre="Nathalie Girardot" texte="Intervenante psycho-sociale" image="/uploads/2026/08/PhotoNathalie-square-ea8ff8fb0436eac4a3d106d12f0bb4f7-tybz5ugj2wkr.jpg" >}}
 
@@ -227,7 +227,7 @@ Présidente de l’ANAAP de 1992 à 2005, aujourd’hui encore membre de son com
 
 Actuellement je m’occupe de personnes atteintes dans leur développement physique et psychique, dans la dernière phase de leur vie.
 
-Passionnée par l’humain et très curieuse depuis toute jeune, je suis toujours à la recherche de nouveaux défis afin d’enrichir mon horizon et mon cœur d’aventures humaines et de découvertes. Raison pour laquelle j’ai intégré l’équipe de l’Écart en 2023. J’accompagne un détenu dans son parcours carcéral avec l’article 59, afin de le soutenir dans les phases de sa réinsertion.
+Passionnée par l’humain et très curieuse depuis toute jeune, je suis toujours à la recherche de nouveaux défis afin d’enrichir mon horizon et mon cœur d’aventures humaines et de découvertes. Raison pour laquelle j’ai intégré l’équipe de L’ÉCART en 2023. J’accompagne un détenu dans son parcours carcéral avec l’article 59, afin de le soutenir dans les phases de sa réinsertion.
 
 Maman de 4 fils, j’ai pris grand soin de ce rôle qui est pour moi un privilège.
 
@@ -239,33 +239,33 @@ Accompagner les personnes mourantes ainsi que les familles en deuil est un aspec
 
 {{% colonne %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
-{{< carte titre="Elix Kordo" texte="Chercheur.euse en sciences sociales" image="/uploads/2026/08/Elix_Kordo-scaled-square-566f01da37b38e5304238dae824d42ee-6w2gl89zposu.jpg" >}}
+{{< carte titre="Elix Kordo" texte="Chercheur·euse en sciences sociales" image="/uploads/2026/08/Elix_Kordo-scaled-square-566f01da37b38e5304238dae824d42ee-6w2gl89zposu.jpg" >}}
 
 </div>
 
-{{% accordeon titre="Le Parcours de Elix Kordo" %}}
+{{% accordeon titre="Le Parcours d’Elix Kordo" %}}
 
-Diplômé d’un Master en sciences sociales de la santé, Elix Kordo se passionne pour les problématiques complexes. Le sujet des mesures thérapeutiques regroupant ses domaines d’intérêt, à la croisée de la détention, la santé psychique et les politiques publiques, c’est tout naturellement qu’iel en a fait son sujet de mémoire de fin d’étude, consacré à l’analyse des enjeux encadrant la construction des mesures thérapeutiques en problème public dans l’espace romand. Aujourd’hui chercheur·euse en sciences sociales, Elix met au service de L’ÉCART sa capacité à saisir la complexité des débats et à la restituer avec clarté et fidélité en assurant l’écriture des résumés des échanges du festival.
+Diplômé·e d’un Master en sciences sociales de la santé, Elix Kordo se passionne pour les problématiques complexes. Le sujet des mesures thérapeutiques regroupant ses domaines d’intérêt, à la croisée de la détention, la santé psychique et les politiques publiques, c’est tout naturellement qu’iel en a fait son sujet de mémoire de fin d’études, consacré à l’analyse des enjeux encadrant la construction des mesures thérapeutiques en problème public dans l’espace romand. Aujourd’hui chercheur·euse en sciences sociales, Elix met au service de L’ÉCART sa capacité à saisir la complexité des débats et à la restituer avec clarté et fidélité en assurant l’écriture des résumés des échanges du festival.
 
 {{% /accordeon %}}
 
 {{% colonne %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
-{{< carte titre="Pierre Dominique Scheder" image="/uploads/2026/11/scheder-sur-scene2.png" >}}
+{{< carte titre="Pierre-Dominique Scheder" image="/uploads/2026/11/scheder-sur-scene2.png" >}}
 
 </div>
 
-{{% accordeon titre="Le Parcours de Pierre Dominique Scheder" %}}
+{{% accordeon titre="Le Parcours de Pierre-Dominique Scheder" %}}
 
 **Le Chansonnier**
 
 Né le 8 mars 1948 à Yverdon-les-Bains, Pierre-Dominique Scheder, à la fois psychologue, chansonnier, poète et écrivain, **cache une grande fragilité derrière son bagout** et son accent de bon vivant. Après une maturité passée à l’École supérieure de commerce, il commence des études en psychologie à l’Université de Genève, où il obtient une **Licence en psychologie génétique en 1976**.
 
-Pierre-Dominique Scheder **s’initie à la musique** dans le cadre familial: sa mère est une grande mélomane, et l’un de ses frères lui enseigne la guitare dans les années 1960. Il commence à composer ses propres chansons, joue dans des bals de campagne et de petites scènes locales, où il ne tarde pas à connaître un certain succès. Il remporte ainsi le **troisième prix des Chasseurs de son** avec *Folle jeunesse*, chanson qu’il interprète également à la télévision, chez Bernard Pichon, lors du **concours musical de l’émission *TV-Junior Actualité* en 1966**. Malgré un accent à couper au couteau et une virtuosité discutable à la guitare, ses textes justes et son jeu scénique surprennent, et Pierre Dominique Scheder fait une **entrée tonitruante** **dans le monde de la musique romande en 1973 avec *Le Déménagement*.**
+Pierre-Dominique Scheder **s’initie à la musique** dans le cadre familial : sa mère est une grande mélomane, et l’un de ses frères lui enseigne la guitare dans les années 1960. Il commence à composer ses propres chansons, joue dans des bals de campagne et de petites scènes locales, où il ne tarde pas à connaître un certain succès. Il remporte ainsi le **troisième prix des Chasseurs de son** avec *Folle jeunesse*, chanson qu’il interprète également à la télévision, chez Bernard Pichon, lors du **concours musical de l’émission *TV-Junior Actualité* en 1966**. Malgré un accent à couper au couteau et une virtuosité discutable à la guitare, ses textes justes et son jeu scénique surprennent, et Pierre-Dominique Scheder fait une **entrée tonitruante** **dans le monde de la musique romande en 1973 avec *Le Déménagement*.**
 
 Malheureusement, au moment où il décide de se lancer comme professionnel de la chanson, **on le diagnostique schizophrène.**
 
@@ -281,9 +281,9 @@ Fort de son expérience et de sa licence universitaire, Pierre-Dominique Scheder
 
 **L’Écrivain**
 
-Pierre-Dominique Scheder débute enfin dans l’écriture à la fin des années 1980. Il suit des ateliers avec Mary-Anna Barbey et Michelle Ody, et **publie six ouvrages** entre 2004 et 2010.En **2004,** il publie notamment un roman autobiographique ***L’auto jaune*, suivi en 2007 par *Grains de ciel*** et *La Joyeuse* *Hypothèse* en 2017, rouvrant, du coup **l’Académie d’Ouchy**. Il est également l’auteur de seize albums entre *C’est fou c’qu’on est riche* en 1979 et *La Farandole des bagnoles* sorti en 2010, avec le concours d’Alexandre Cellier. Son dernier album, publié en 2014, s’intitule *Encore une petite trotte*.
+Pierre-Dominique Scheder débute enfin dans l’écriture à la fin des années 1980. Il suit des ateliers avec Mary-Anna Barbey et Michelle Ody, et **publie six ouvrages** entre 2004 et 2010. En **2004,** il publie notamment un roman autobiographique ***L’auto jaune*, suivi en 2007 par *Grains de ciel*** et *La Joyeuse* *Hypothèse* en 2017, rouvrant, du coup **l’Académie d’Ouchy**. Il est également l’auteur de seize albums entre *C’est fou c’qu’on est riche* en 1979 et *La Farandole des bagnoles* sorti en 2010, avec le concours d’Alexandre Cellier. Son dernier album, publié en 2014, s’intitule *Encore une petite trotte*.
 
-Papa depuis 2006, Pierre Dominique Scheder vit en région yverdonnoise et semble désormais apaisé. Il continue néanmoins de mettre son art et son expérience au service des proches et des patients.
+Papa depuis 2006, Pierre-Dominique Scheder vit en région yverdonnoise et semble désormais apaisé. Il continue néanmoins de mettre son art et son expérience au service des proches et des patients.
 
 [*Article de 24 Heures du 21 août 2017 : Le chansonnier fou s’est réconcilié avec le réel*](https://www.24heures.ch/le-chansonnier-fou-sest-reconcilie-avec-le-reel-138513125903)
 
@@ -291,7 +291,7 @@ Papa depuis 2006, Pierre Dominique Scheder vit en région yverdonnoise et semble
 
 {{% colonne %}}
 
-<div class="cartes">
+<div class="cartes portraits">
 
 {{< carte titre="Constance Wasserman" texte="Chargée de communication" image="/uploads/2026/10/image001-1.jpg" >}}
 
@@ -313,7 +313,7 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 ## Les Archives {#archives}
 
-{{% accordeon titre="Newsletters de l'AMPP de 2021 - Juin 2025 (Rubrique en construction)" %}}
+{{% accordeon titre="Newsletters de l'AMPP de 2021 - juin 2025 (Rubrique en construction)" %}}
 
 {{% /accordeon %}}
 
@@ -323,10 +323,10 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 - [*Rapport d’activité AMPP 2024*](/uploads/2026/05/Rapport-activite-AMPP-2024.pdf)
 
-**13 Café Prison – juin 2024: « Soigner ou punir, il faut choisir ! »** **L’interview du prof. Bruno Gravier**, fondateur et médecin chef du Service de médecine et de psychiatrie pénitentiaires du canton de Vaud (SMPP) de 1991 à 2019 :
+**13e Café Prison – juin 2024 : « Soigner ou punir, il faut choisir ! »** **L’interview du prof. Bruno Gravier**, fondateur et médecin-chef du Service de médecine et de psychiatrie pénitentiaires du canton de Vaud (SMPP) de 1991 à 2019 :
 
 - [*Les dérives sécuritaires de l’article 59 (1/3)*](/uploads/2026/11/z30-Entretien-de-CF-avec-Prof.-B.Gravier-13.pdf)
-- [*«J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique» (2/3)*](/uploads/2026/11/z31-Entretien-de-CF-avec-Prof.-B.Gravier-23.pdf)
+- [*« J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique » (2/3)*](/uploads/2026/11/z31-Entretien-de-CF-avec-Prof.-B.Gravier-23.pdf)
 - [*Gare au populisme pénal ! (3/3)*](/uploads/2026/11/z32-Entretien-de-CF-avec-Prof.-B.Gravier-33.pdf)
 
 **Dans les médias :**
@@ -340,9 +340,9 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 ***Trois articles de journaux***
 
-- 24 Heures, article du 13 mars 2024 : [*La Suisse condamnée par la CEDH — Manque de soins en prison: des élues vaudoises réagissent*](https://www.24heures.ch/prisons-des-elues-vaudoises-reagissent-a-la-condamnation-de-la-suisse-par-la-cedh-746701932641)
-- 24 Heures , article du 25 mars 2024 : [*Soins en prison – Derrière les barreaux, des détenus prisonniers de leur santé*](https://epaper.24heures.ch/read/124/124/2024-03-25/2)
-- 24 Heures , article du 16 avril 2024 : [*Nos juges appliquent le droit un peu à la va-vite*](https://www.24heures.ch/les-prisons-suisses-epinglees-par-la-cedh-nicolas-queloz-critique-le-systeme-863315416822)
+- 24 Heures, article du 13 mars 2024 : [*La Suisse condamnée par la CEDH — Manque de soins en prison : des élues vaudoises réagissent*](https://www.24heures.ch/prisons-des-elues-vaudoises-reagissent-a-la-condamnation-de-la-suisse-par-la-cedh-746701932641)
+- 24 Heures, article du 25 mars 2024 : [*Soins en prison – Derrière les barreaux, des détenus prisonniers de leur santé*](https://epaper.24heures.ch/read/124/124/2024-03-25/2)
+- 24 Heures, article du 16 avril 2024 : [*Nos juges appliquent le droit un peu à la va-vite*](https://www.24heures.ch/les-prisons-suisses-epinglees-par-la-cedh-nicolas-queloz-critique-le-systeme-863315416822)
 
 {{% /accordeon %}}
 
@@ -363,13 +363,13 @@ Rubrique en construction.
 
 <span id="historique" class="ancre"></span>
 
-## Les racines de L'ÉCART
+## Les racines de L’ÉCART
 
 ***Fondé en 1987***, le GRAAP (Groupe romand d’accueil et d’action psychiatrique) accompagne les personnes concernées par la maladie psychique et leurs proches. Engagé pour la compréhension de la maladie, la déstigmatisation et l’inclusion, il a construit son action avec les premiers concernés.
 
-***En 2012,*** Le GRAAP se dote d’une entité complémentaire : le Graap-Fondation.
+***En 2012,*** le GRAAP se dote d’une entité complémentaire : le Graap-Fondation.
 
-***Le 25 juin 2025***, le Graap-Association est dissout, la Fondation devient l’unique dépositaire du nom [GRAAP](https://graap.ch/), tandis que l’association romande L’ÉCART – Trouble Mental et Prison reprend l’« Action Maladie Psychique et Prison ».
+***Le 25 juin 2025***, le Graap-Association est dissous, la Fondation devient l’unique dépositaire du nom [GRAAP](https://graap.ch/), tandis que l’association romande L’ÉCART – Trouble Mental et Prison reprend l’« Action Maladie Psychique et Prison ».
 
 {{% accordeon titre="2021" %}}
 
@@ -387,7 +387,7 @@ Le site se porte bien et a évolué positivement avec plus de 10’000 visites u
 
 **Action Maladie Psychique et Prison**
 
-Le groupe de proches a été particulièrement actif avec 11 rencontres. La réalisation du film « Un monde de fou » du réalisateur François Kohler est au stade de la recherche de fonds. Le Collectif 59 – libérez Christian a été créé le 30 juin, ainsi qu’une page sur Facebook. 10 envois de « Nouvelles » à plus de 600 adresses emails ont été envoyées. 8 articles sont parus, entre autres dans 24Heures, Le Courrier et le Journal de Morges.
+Le groupe de proches a été particulièrement actif avec 11 rencontres. La réalisation du film « Un monde de fou » du réalisateur François Kohler est au stade de la recherche de fonds. Le Collectif 59 – libérez Christian a été créé le 30 juin, ainsi qu’une page sur Facebook. 10 envois de « Nouvelles » à plus de 600 adresses emails ont été envoyés. 8 articles sont parus, entre autres dans 24 Heures, Le Courrier et le Journal de Morges.
 
 {{% /accordeon %}}
 
@@ -395,7 +395,7 @@ Le groupe de proches a été particulièrement actif avec 11 rencontres. La réa
 
 **Janvier**
 
-Participation Dominique Hafner et de 2 membres du groupe des proches de détenus psychiques à un atelier de travail organisé par Agile pour la rédaction d’un rapport à l’attention du Comité de l’ONU pour les droits des personnes handicapées.
+Participation de Dominique Hafner et de 2 membres du groupe des proches de détenus psychiques à un atelier de travail organisé par Agile pour la rédaction d’un rapport à l’attention du Comité de l’ONU pour les droits des personnes handicapées.
 
 **Mars**
 
@@ -441,11 +441,11 @@ Témoignage de membres du groupe de proches de détenus patients psychiques lors
 
 **Juin**
 
-Assemblée générale du Graap-A le 26 juin, suivie de la conférence « Maladies psychiques et cannabis légal (CBD) par le Prof. Jacques Besson
+Assemblée générale du Graap-A le 26 juin, suivie de la conférence « Maladies psychiques et cannabis légal (CBD) » par le Prof. Jacques Besson
 
 **Septembre**
 
-AMPP : Rencontre à l’AVEP Monthey avec le Groupe de Proches maladie psychique et prison Valais : invitée : Mme Zenhäusern, assisstante sociale, pénitencier de Crêtelongue
+AMPP : Rencontre à l’AVEP Monthey avec le Groupe de Proches maladie psychique et prison Valais : invitée : Mme Zenhäusern, assistante sociale, pénitencier de Crêtelongue
 
 **Décembre**
 
@@ -455,15 +455,15 @@ Délégation auprès d’Agile lors de leur Conférence sur les Droits de l’Ho
 
 {{% accordeon titre="2018" %}}
 
-**Mars**Egalité pour les personnes handicapées: le Graap – A et AGILE manifestent à Berne.
+**Mars** Egalité pour les personnes handicapées : le Graap – A et AGILE manifestent à Berne.
 
-**Avril**9e Café Prison: «Prise en charge de la violence chez les patients psychiques ; limites de l’hôpital, limites de la prison.»
+**Avril** 9e Café Prison : « Prise en charge de la violence chez les patients psychiques ; limites de l’hôpital, limites de la prison. »
 
-**Juin**Maladie Psychique et Prison : Une première ! Les proches de patients-détenus témoignent à l’UNIL (DAS en Psychologie légale et psychiatrie forensique)
+**Juin** Maladie Psychique et Prison : Une première ! Les proches de patients-détenus témoignent à l’UNIL (DAS en Psychologie légale et psychiatrie forensique)
 
-**Octobre**Participation aux campagnes contre la surveillance des assurées et contre l’initiative «le droit suisse au lieu des juges étrangers».
+**Octobre** Participation aux campagnes contre la surveillance des assurés et contre l’initiative « le droit suisse au lieu des juges étrangers ».
 
-**Décembre**Neuf patients psychiques ont témoigné sur les conditions inhumaines lors du transport des détenus dans un document qui a été remis aux Conseillers d’Etat Pierre-Yves Maillard et Béatrice Métraux.
+**Décembre** Neuf patients psychiques ont témoigné sur les conditions inhumaines lors du transport des détenus dans un document qui a été remis aux Conseillers d’Etat Pierre-Yves Maillard et Béatrice Métraux.
 
 {{% /accordeon %}}
 
@@ -471,25 +471,25 @@ Délégation auprès d’Agile lors de leur Conférence sur les Droits de l’Ho
 
 **16 janvier**
 
-30 ans ça se fête ! l’Association offre 8000.- Fr à la Fondation afin de créer un poste de pair praticien. Carole Mock quittera le poste de secrétaire-comptable et va occuper le premier poste salarié du Graap-F en tant que paire-praticienne au 1er février 2018
+30 ans ça se fête ! L’Association offre 8000.- Fr à la Fondation afin de créer un poste de pair-praticien. Carole Mock quittera le poste de secrétaire-comptable et va occuper le premier poste salarié du Graap-F en tant que paire-praticienne au 1er février 2018
 
 **3 avril**
 
-*8e Café Prison : La santé dans les prisons – Solution, attentes, frustrations*
+*8e Café Prison : La santé dans les prisons – Solutions, attentes, frustrations*
 
 **Juin**
 
-La 30ème assemblée générale a été une réussite. Les membres ont eu la possibilité de retracer l’historique du Graap avec un grand quizz et une exposition s’affiches.
+La 30ème assemblée générale a été une réussite. Les membres ont eu la possibilité de retracer l’historique du Graap avec un grand quiz et une exposition d’affiches.
 
 **17 novembre**
 
-Bal de l’entraide – plus de 600 personnes. Les dons et participations financières, ainsi une vente aux enchères d’œuvres réalisées par les artistes du Graap ont permis de contribuer à équiper une nouvelle cuisine professionnelle pour le centre La Rive du Graap-Fondation.
+Bal de l’entraide – plus de 600 personnes. Les dons et participations financières, ainsi qu’une vente aux enchères d’œuvres réalisées par les artistes du Graap ont permis de contribuer à équiper une nouvelle cuisine professionnelle pour le centre La Rive du Graap-Fondation.
 
 {{% /accordeon %}}
 
 {{% accordeon titre="2016" %}}
 
-**4 Mars**
+**4 mars**
 
 Reconnaissance du partenariat avec le Service pénitentiaire vaudois. Une colonne de présentation du Graap figure dans le Rapport sur la politique pénitentiaire au Conseil d’Etat vaudois. 2e et 3e Cafés Prison
 
@@ -501,21 +501,21 @@ Reconnaissance du partenariat avec le Service pénitentiaire vaudois. Une colonn
 
 Soutien à la création d’une commission des travailleurs AI du Graap-Association
 
-**1 juillet**
+**1er juillet**
 
 Départ de Marie-Laure Del Vecchio et arrivée de Fleur Delafontaine comme intervenante psychosociale pour l’action « Maladie psychique et prison ».
 
-**25 au 30 Juillet**
+**25 au 30 juillet**
 
 6ème Patrouille des Sentiers
 
 **Novembre**
 
-Deux membres de notre groupe de proches «*Maladie psychique et prison*»  ont participé au congrès de l’ANAAP à Neuchâtel, dont le thème était : «*Les proches, des partenaires qui comptent*» et le titre de leur intervention : «*De l’impuissance à l’action – la prise en compte des proches*»
+Deux membres de notre groupe de proches « *Maladie psychique et prison* »  ont participé au congrès de l’ANAAP à Neuchâtel, dont le thème était : « *Les proches, des partenaires qui comptent* » et le titre de leur intervention : « *De l’impuissance à l’action – la prise en compte des proches* »
 
 **14 novembre**
 
-*7e Café Prison : Quelles étapes à franchir lors de l’exécution de la mesure?*
+*7e Café Prison : Quelles étapes à franchir lors de l’exécution de la mesure ?*
 
 {{% /accordeon %}}
 
@@ -523,11 +523,11 @@ Deux membres de notre groupe de proches «*Maladie psychique et prison*»  ont p
 
 **Juin**
 
-Participation du Graap à l’accueil à Lausanne de la Délégation suisse au Special Olympic games au World Games de Los Angeles
+Participation du Graap à l’accueil à Lausanne de la Délégation suisse aux Special Olympics World Games de Los Angeles
 
-**1 juillet**
+**1er juillet**
 
-Engagement bénévole de Marie-Laure del Vecchio comme intervenante psychosociale pour l’action « Maladie psychique et prison ». Développement d’accompagnement de projets de proches et de patients incarcérés.
+Engagement bénévole de Marie-Laure Del Vecchio comme intervenante psychosociale pour l’action « Maladie psychique et prison ». Développement d’accompagnement de projets de proches et de patients incarcérés.
 
 {{% /accordeon %}}
 
@@ -537,7 +537,7 @@ Le groupe de proches « Maladie psychique et prison » se réunit tous les mois 
 
 **24 mars**
 
-Le 5ème Café-Prison fait un tabac. Plus de 130 personnes y ont participé
+Le 5ème Café Prison fait un tabac. Plus de 130 personnes y ont participé
 
 *Patients psychiques en prison,*
 
@@ -553,13 +553,13 @@ Début de la mobilisation pour un projet qui capte l’intérêt des membres du 
 
 **29 avril 2013**
 
-*3**e* *Café Prison : PROCHES DE MALADES PSYCHIQUES EN PRISON*
+*3e Café Prison : PROCHES DE MALADES PSYCHIQUES EN PRISON*
 
 *LEUR VIE ‒ LEUR PLACE ‒ LEUR RÔLE*
 
 **11 novembre 2013**
 
-*4**e* *Café Prison : PATIENTS PSYCHIQUES INCARCÉRÉS*
+*4e Café Prison : PATIENTS PSYCHIQUES INCARCÉRÉS*
 
 *LEUR SORTIE SE PRÉPARE DANS LA PRISON*
 
@@ -569,7 +569,7 @@ Début de la mobilisation pour un projet qui capte l’intérêt des membres du 
 
 **8 février**
 
-1er Café-Prison. La participation dépasse toutes les attentes. *Des patients psychiques en prison. A quoi bon? Invité officiel : Luc Recordon*
+1er Café Prison. La participation dépasse toutes les attentes. *Des patients psychiques en prison. A quoi bon ? Invité officiel : Luc Recordon*
 
 **30 mai**
 
@@ -601,7 +601,7 @@ Congrès du Graap sur le rôle des proches de patients psychiques. Première imp
 La proposition du Comité du Graap de créer une fondation faisant le pendant de l’association est validée lors d’une assemblée générale extraordinaire.
 
 **Juillet**
-La 5e édition de la Patrouille des Sentiers réunit plus de 250 personnes dans le Jura. Cette semaine de marche sera suivie par une équipe de l’émission «Temps Présent».
+La 5e édition de la Patrouille des Sentiers réunit plus de 250 personnes dans le Jura. Cette semaine de marche sera suivie par une équipe de l’émission « Temps Présent ».
 
 **Décembre**
 Signature de l’acte de création du Graap-Fondation.
@@ -620,7 +620,7 @@ Le Comité crée une Commission de politique sociale pour le GRAAP.
 Répondant à une invitation de l’OAI, le GRAAP est présent au Comptoir suisse à Lausanne.
 
 **Novembre**
-Participation de 2 membres du GRAAP pour la troisième fois au colloque de l’AQRP (Association québécoise pour la réadaptation psychosociale) dont le thème est «Vaincre la stigmatisation un enjeu collectif».
+Participation de 2 membres du GRAAP pour la troisième fois au colloque de l’AQRP (Association québécoise pour la réadaptation psychosociale) dont le thème est « Vaincre la stigmatisation un enjeu collectif ».
 
 {{% /accordeon %}}
 
@@ -635,10 +635,10 @@ Adoption d’un rythme bimestriel pour la revue Diagonales.
 Le GRAAP devient membre de l’Alliance Santé psychique suisse.
 
 **Mai**
-20ème Congrès du GRAAP à Montbenon sur le thème «Dépression, burn-out. Crise et opportunité». Premier bal du Congrès en soirée et spectacle humoristique.
+20ème Congrès du GRAAP à Montbenon sur le thème « Dépression, burn-out. Crise et opportunité ». Premier bal du Congrès en soirée et spectacle humoristique.
 
 **Août**
-Refonte des cinq lettres internes en un seul titre bimestriel «L’Echo du GRAAP» dont le premier numéro paraît ce mois-ci.
+Refonte des cinq lettres internes en un seul titre bimestriel « L’Echo du GRAAP » dont le premier numéro paraît ce mois-ci.
 
 **Septembre**
 Le peuple suisse accepte le financement additionnel de l’AI grâce à la mobilisation des Romands.
@@ -658,7 +658,7 @@ La Berge à Nyon signe un contrat avec la Fondation Baud. C’est un contrat de 
 Une délégation de 3 membres du GRAAP a participé au XIVe colloque de l’AQRP (Association québécoise pour la réadaptation psychosociale) « Rétablissement et citoyenneté dans l’espace francophone ». 2 membres sont intervenus lors d’une conférence (Les mouvements d’usagers, un exemple suisse) et d’un atelier (Affirmer sa citoyenneté dans le cadre de la démocratie suisse).
 
 **Décembre**
-Un nouvel organigramme est mis en place. Cet organigramme a été présenté au comité et à l’APers (Assemblée du personnel). Le Conseil de direction (CoDir) se compose de 4 directeurs qui dirigent 4 départements. Un Conseil de direction élargi (CoDirE) inclus les responsables des 14 secteurs représentant les 4 secteurs géographiques, la garderie La Ronde, 2 représentants pour le secteur des Ressources administratives et humaines, le secteur de la Communication, le secteur des prestations transverses.
+Un nouvel organigramme est mis en place. Cet organigramme a été présenté au comité et à l’APers (Assemblée du personnel). Le Conseil de direction (CoDir) se compose de 4 directeurs qui dirigent 4 départements. Un Conseil de direction élargi (CoDirE) inclut les responsables des 14 secteurs représentant les 4 secteurs géographiques, la garderie La Ronde, 2 représentants pour le secteur des Ressources administratives et humaines, le secteur de la Communication, le secteur des prestations transverses.
 
 {{% /accordeon %}}
 
@@ -670,10 +670,10 @@ Un nouvel organigramme est mis en place. Cet organigramme a été présenté au 
 Aboutissement du référendum contre la 5ème révision de l’AI. Le GRAAP participe au dépôt des signatures à la Chancellerie fédérale à Berne le 25 janvier.
 
 **Avril**
-Exposition au Forum de l’Hôtel de Ville: «Graines de folie dans la ville» du 18 au 28 avril.
+Exposition au Forum de l’Hôtel de Ville : « Graines de folie dans la ville » du 18 au 28 avril.
 
 **Mai**
-Congrès annuel: «La maladie psychique et les troubles borderline» les 9 et 10 mai.
+Congrès annuel : « La maladie psychique et les troubles borderline » les 9 et 10 mai.
 
 **Juin**
 Malgré l’investissement actif du GRAAP dans la campagne de votation, la 5ème révision de l’AI est acceptée par les citoyens suisses le 17 juin.
@@ -697,7 +697,7 @@ Création de la commission de formation pour le perfectionnement de tous.
 Création de Grain de Sol, la chorale du GRAAP.
 
 **Octobre**
-Journée Folie et Créativité, «Ecrire pour guérir», au château d’Yverdon.
+Journée Folie et Créativité, « Ecrire pour guérir », au château d’Yverdon.
 
 Le GRAAP décide de soutenir le référendum contre la 5ème révision de l’AI. Il s’engage dans les comités référendaires et participe activement à la récolte des signatures.
 
@@ -710,7 +710,7 @@ L’Académie suisse de médecine consulte le GRAAP pour son projet de réglemen
 Le GRAAP propriétaire ! Signature de la promesse de vente pour l’achat d’un local dans le centre Articom à Nyon, pour héberger le centre d’accueil du GRAAP de l’Ouest vaudois, La Berge.
 
 **Juin**
-Le GRAAP reçoit le 1er juin le renouvellement de la «Certification OFAS-AI 2000 Critères et indicateurs SPAS» de PROCERT (organisme certificateur accrédité auquel s’est joint l’APEQ), après les deux journées d’audit des 13 et 14 avril.
+Le GRAAP reçoit le 1er juin le renouvellement de la « Certification OFAS-AI 2000 Critères et indicateurs SPAS » de PROCERT (organisme certificateur accrédité auquel s’est jointe l’APEQ), après les deux journées d’audit des 13 et 14 avril.
 
 {{% /accordeon %}}
 
@@ -735,7 +735,7 @@ Ouverture d’un atelier (selon art. 73 OFAS) : Service social – Entraide.
 
 **Février**
 
-Première participation du GRAAP à une commission fédérale, «Politique nationale de la santé». Pascale Deppierraz et Dominique Scheder le représentent.
+Première participation du GRAAP à une commission fédérale, « Politique nationale de la santé ». Pascale Deppierraz et Dominique Scheder le représentent.
 
 **Mars**
 Ouverture d’un atelier d’expression artistique (selon art. 73 LAI) à La Chotte, à Prilly, et de son équipe de théâtre, Les Fous de la Rampe.
@@ -753,7 +753,7 @@ Jacqueline Menth est engagée le 1er août comme médiatrice et formatrice CNV (
 Deuxième audit de maintien de la certification de la qualité, le 2 octobre.
 
 **Automne**
-Branle-bas de combat suite à l’annonce de mesures d’allègement budgétaire de la Confédération. Face à la menace de fermeture d’ateliers, lancement de la pétition «Non au licenciement des travailleurs AI ; oui à la réinsertion sociale et professionnelle» ; 4500 signatures récoltées en dix jours.
+Branle-bas de combat suite à l’annonce de mesures d’allègement budgétaire de la Confédération. Face à la menace de fermeture d’ateliers, lancement de la pétition « Non au licenciement des travailleurs AI ; oui à la réinsertion sociale et professionnelle » ; 4500 signatures récoltées en dix jours.
 
 {{% /accordeon %}}
 
@@ -762,19 +762,19 @@ Branle-bas de combat suite à l’annonce de mesures d’allègement budgétaire
 Les ateliers d’écriture du GRAAP sont invités à Paris pour le Congrès international du Non-Faire. Dominique Scheder, Nelly Perey, Sylvie Trolliet, André Lauener interviendront avec quatre exposés.
 
 **Janvier**
-Le GRAAP reçoit la «Certification OFAS-AI 2000 Critères et indicateurs SPAS», de l’APEQ, le 11 janvier, après les deux journées d’audit de certification des 13 et 14 décembre.
+Le GRAAP reçoit la « Certification OFAS-AI 2000 Critères et indicateurs SPAS », de l’APEQ, le 11 janvier, après les deux journées d’audit de certification des 13 et 14 décembre.
 
 **Mars**
-Dernière parution du «Curieux».
+Dernière parution du « Curieux ».
 
 **Avril**
-Dernière parution du mensuel romand de la santé mentale sous le nom de «Tout Comme Vous».
+Dernière parution du mensuel romand de la santé mentale sous le nom de « Tout Comme Vous ».
 
 **Juin**
 Nouveau statut pour la Halte-Jeux qui devient une garderie-nurserie accueillant 22 enfants et offrant 6 postes de réinsertion pour des travailleurs au bénéfice d’une prestation de l’AI.
 
 **Juillet**
-Première parution du nouveau mensuel romand de la santé mentale, «Diagonales».
+Première parution du nouveau mensuel romand de la santé mentale, « Diagonales ».
 
 **Novembre**
 Premier audit de suivi de la démarche qualité, les 7 et 8 novembre.
@@ -784,7 +784,7 @@ Premier audit de suivi de la démarche qualité, les 7 et 8 novembre.
 {{% accordeon titre="2001" %}}
 
 **Janvier**
-«Le Curieux» devient un journal trimestriel vaudois de la santé mentale et tire à 30 000 exemplaires.
+« Le Curieux » devient un journal trimestriel vaudois de la santé mentale et tire à 30 000 exemplaires.
 
 **Mai**
 Sortie du CD du GRAAP-Cabaret réunissant les artistes du GRAAP, le 16 mai.
@@ -792,7 +792,7 @@ Sortie du CD du GRAAP-Cabaret réunissant les artistes du GRAAP, le 16 mai.
 Plus de 750 personnes participent au 12e congrès du GRAAP sur la maniaco-dépression, les 16 et 17 mai. Parmi les conférenciers figure Marshall Rosenberg, fondateur de la CNV (communication non violente). Dès cette date, le congrès annuel a lieu en duplex, à la salle Paderewski et à la salle des fêtes du Casino de Montbenon.
 
 **Septembre**
-Première journée organisée par le groupe Animation du GRAAP, le 27 septembre : «Folie et Créativité». Sylvie Trolliet anime cette journée.
+Première journée organisée par le groupe Animation du GRAAP, le 27 septembre : « Folie et Créativité ». Sylvie Trolliet anime cette journée.
 
 **Décembre**
 Deux journées d’audit de la démarche qualité, les 13 et 14 décembre. Obtention de la certification par l’APEQ (Agence pour la promotion et l’évaluation de la qualité dans les institutions sanitaires et sociales).
@@ -814,13 +814,13 @@ Introduction de l’informatique et du courrier électronique dans tous les sect
 **Avril**
 Le GRAAP a engagé le 1er avril un agent qualité à 60%, pour mettre en place la démarche qualité.
 
-Premier «Cycle de conférences à Cery» : le GRAAP lance une campagne d’information tout public en organisant deux fois par année trois conférences sur un thème général de santé mentale.
+Premier « Cycle de conférences à Cery » : le GRAAP lance une campagne d’information tout public en organisant deux fois par année trois conférences sur un thème général de santé mentale.
 
 **Mai**
-Le Grain de Sel obtient le label «Fourchette verte» le 1er mai.
+Le Grain de Sel obtient le label « Fourchette verte » le 1er mai.
 
 **Juin**
-«Patients psychiques en prison», deux journées d’étude du GRAAP, les 3 et 4 juin, avec la collaboration du Service de médecine et de psychiatrie pénitentiaires et de la Société suisse de psychiatrie sociale, section romande, se déroulent à Cery, Prilly-Lausanne.
+« Patients psychiques en prison », deux journées d’étude du GRAAP, les 3 et 4 juin, avec la collaboration du Service de médecine et de psychiatrie pénitentiaires et de la Société suisse de psychiatrie sociale, section romande, se déroulent à Cery, Prilly-Lausanne.
 
 **Octobre**
 Nyon : le GRAAP inaugure et développe La Berge, centre d’accueil pour l’Ouest vaudois.
@@ -851,7 +851,7 @@ Le Bateau, à Yverdon, première antenne du GRAAP en dehors de Lausanne, est ina
 
 Le 15 mars, coup d’envoi du FC GRAAP.
 
-Interviewé par le journal «24 Heures», Dominique Scheder commence par : «Nous, les fous…»
+Interviewé par le journal « 24 Heures », Dominique Scheder commence par : « Nous, les fous… »
 
 **Avril**
 Le salon de coiffure Corporella ouvre ses portes le 8 avril. Il est inauguré en mai.
@@ -888,7 +888,7 @@ Le GRAAP dénonce l’attachement des patients psychiques à leur lit. Il lance 
 Le GRAAP inaugure ses nouveaux locaux à la rue de la Borde 23.
 
 **Mars**
-Afin de favoriser son intégration dans le quartier, le GRAAP crée un journal trimestriel, «Le Curieux», journal tiré à 10 000 exemplaires et distribué aux habitants du Nord lausannois.
+Afin de favoriser son intégration dans le quartier, le GRAAP crée un journal trimestriel, « Le Curieux », journal tiré à 10 000 exemplaires et distribué aux habitants du Nord lausannois.
 
 **Mai**
 L’un de nos membres parti à la retraite nous offre de reprendre à bon prix son atelier de menuiserie. Le Brico-Service voit le jour à Prilly. Six mois plus tard, dans un local attenant, s’ouvre un centre d’accueil, bar à café, La Chotte.
@@ -898,14 +898,14 @@ L’un de nos membres parti à la retraite nous offre de reprendre à bon prix s
 {{% accordeon titre="1994" %}}
 
 **Janvier**
-Désaccord entre la Fondation suisse Pro Mente Sana et son secrétariat romand. Pro Mente Sana ferme ce dernier et le GRAAP le reprend à son compte (services social et juridique, magazine «Tout Comme Vous»), ainsi que l’équipe des salariés et la subvention de l’OFAS, au 1er janvier.
+Désaccord entre la Fondation suisse Pro Mente Sana et son secrétariat romand. Pro Mente Sana ferme ce dernier et le GRAAP le reprend à son compte (services social et juridique, magazine « Tout Comme Vous »), ainsi que l’équipe des salariés et la subvention de l’OFAS, au 1er janvier.
 
-Madeleine Pont devient la directrice du GRAAP qui compte cinq secteurs dans son organigramme: l’accueil, le service social, les éditions et la formation, les ateliers, l’animation.
+Madeleine Pont devient la directrice du GRAAP qui compte cinq secteurs dans son organigramme : l’accueil, le service social, les éditions et la formation, les ateliers, l’animation.
 
-La Pax Assurance refuse de louer des locaux de la Borde au GRAAP : «Vous comprenez bien qu’une association de patients psychiques va dévaloriser l’immeuble», argumente le responsable des gérances. Soit dit en passant, un sex-shop a alors pignon sur rue, deux numéros d’entrée plus bas.
+La Pax Assurance refuse de louer des locaux de la Borde au GRAAP : « Vous comprenez bien qu’une association de patients psychiques va dévaloriser l’immeuble », argumente le responsable des gérances. Soit dit en passant, un sex-shop a alors pignon sur rue, deux numéros d’entrée plus bas.
 
 **Juin**
-Yvette Jaggi, alors syndique, intervient auprès des propriétaires en les priant de revoir leur décision : «La Commune de Lausanne ne saurait tolérer qu’une partie de sa population soit l’objet de discriminations.»
+Yvette Jaggi, alors syndique, intervient auprès des propriétaires en les priant de revoir leur décision : « La Commune de Lausanne ne saurait tolérer qu’une partie de sa population soit l’objet de discriminations. »
 
 {{% /accordeon %}}
 
@@ -919,13 +919,13 @@ Le Grain de Sel est trop petit, beaucoup trop petit pour accueillir toutes les p
 Le GRAAP branche l’Oreille de nuit, une permanence téléphonique personnalisée entre des personnes en difficulté et une équipe d’écoutants.
 
 **Novembre**
-Premier passage à la Télévision Suisse Romande le 5 novembre: présentation du Grain de sel. Dans le cadre de l’émission «Tel Quel», des patients témoignent à visage découvert de la folie et présentent le GRAAP comme une action de solidarité, cogérée et promue directement par les personnes concernées.
+Premier passage à la Télévision Suisse Romande le 5 novembre : présentation du Grain de Sel. Dans le cadre de l’émission « Tel Quel », des patients témoignent à visage découvert de la folie et présentent le GRAAP comme une action de solidarité, cogérée et promue directement par les personnes concernées.
 
 {{% /accordeon %}}
 
 {{% accordeon titre="1992" %}}
 
-Congrès du GRAAP : «Les proches, quel rôle?»
+Congrès du GRAAP : « Les proches, quel rôle ? »
 
 Jumelage avec une association de patients polonais. Une délégation du GRAAP se rendra en Pologne et les Polonais viendront deux fois à Lausanne.
 
@@ -945,7 +945,7 @@ Le Groupe de narratologie de Cery se réunit régulièrement autour du Dr Gérar
 
 En collaboration avec les ateliers de la Fondation Eben-Hézer, des après-midi de petits travaux occupationnels s’organisent, au Grain de Sel, dans une ambiance fort conviviale.
 
-Antonio travaille au Grain de Sel comme cuisinier. Il est la première personne envoyée en «chantier de secours» par ce qui s’appelait alors l’Office du chômage, actuellement ORP (Office régional de placement) qui offre des emplois temporaires subventionnés (ETS).
+Antonio travaille au Grain de Sel comme cuisinier. Il est la première personne envoyée en « chantier de secours » par ce qui s’appelait alors l’Office du chômage, actuellement ORP (Office régional de placement) qui offre des emplois temporaires subventionnés (ETS).
 
 **Juin**
 Grâce à la ténacité de nos membres et à l’efficacité de nos services social et juridique, l’accès des patients à leur dossier médical est reconnu par un courrier du médecin cantonal adressé à la direction de Cery.
@@ -963,11 +963,11 @@ Le Service de la sécurité sociale de la Ville de Lausanne octroie un prêt de 
 Dominique Scheder, psychologue, entreprend une reconversion professionnelle comme animateur. Après un an et demi, il prend la responsabilité de l’animation au GRAAP et met sur pied divers ateliers d’expression. Madeleine Pont quitte son statut de bénévole et touche un 30% de salaire d’assistante sociale, en tant que coordinatrice.
 
 **Mars**
-Premier congrès du GRAAP au Casino de Montbenon : 450 personnes, patients, proches et professionnels, s’informent. Le thème de ce premier congrès : «La schizophrénie, en savoir plus.».
+Premier congrès du GRAAP au Casino de Montbenon : 450 personnes, patients, proches et professionnels, s’informent. Le thème de ce premier congrès : « La schizophrénie, en savoir plus. ».
 
 Premier camp de vacances du GRAAP qui se renouvellera chaque année.
 
-Premiers cabarets et vernissages dans les murs du «petit» Grain de Sel qui permettent à des artistes confirmés ou à des amateurs de s’exprimer.
+Premiers cabarets et vernissages dans les murs du « petit » Grain de Sel qui permettent à des artistes confirmés ou à des amateurs de s’exprimer.
 
 Pierre Matthey, pasteur, coanime, à quinzaine, un groupe de réflexion, la Halte spirituelle.
 
@@ -988,23 +988,23 @@ La solidarité effective et efficace du GRAAP permet d’accompagner plusieurs c
 **Janvier**
 La Loterie Romande offre 80 000 francs qui permettent la création d’un lieu d’accueil.
 
-La rédaction et la publication du magazine «Tout Comme Vous» sont remises à Pro Mente Sana. Luc Pont en devient le rédacteur responsable.
+La rédaction et la publication du magazine « Tout Comme Vous » sont remises à Pro Mente Sana. Luc Pont en devient le rédacteur responsable.
 
 **Novembre**
 Le GRAAP signe le 25 novembre son premier bail et s’installe à la rue Aloys-Fauquez 13, à Lausanne.
 
 **Décembre**
-Inauguration du restaurant Au Grain de Sel, premier centre d’accueil, offrant une activité utile et la possibilité de prendre des responsabilités pour les personnes atteintes de troubles psychiques. Son mot d’ordre: un lieu dans la ville où toujours trouver quelqu’un à qui parler.
+Inauguration du restaurant Au Grain de Sel, premier centre d’accueil, offrant une activité utile et la possibilité de prendre des responsabilités pour les personnes atteintes de troubles psychiques. Son mot d’ordre : un lieu dans la ville où toujours trouver quelqu’un à qui parler.
 
 {{% /accordeon %}}
 
 {{% accordeon titre="1987" %}}
 
 **Janvier**
-Madeleine Pont, alors assistante sociale au secrétariat romand de la Fondation suisse Pro Mente Sana, invite, le 14 janvier, sept personnes souffrant de troubles psychiques et deux personnes proches de patients, au centre de loisirs de la PPU (Polyclinique psychiatrique universitaire), à la rue César-Roux à Lausanne. A la suite de cette première séance, le groupe décide de se rencontrer tous les mercredis soir. Le groupe d’entraide du GRAAP est ainsi né. Un premier procès-verbal est rédigé, il s’intitule «Le Rapporteur». Les buts généraux du groupe sont fixés.
+Madeleine Pont, alors assistante sociale au secrétariat romand de la Fondation suisse Pro Mente Sana, invite, le 14 janvier, sept personnes souffrant de troubles psychiques et deux personnes proches de patients, au centre de loisirs de la PPU (Policlinique psychiatrique universitaire), à la rue César-Roux à Lausanne. A la suite de cette première séance, le groupe décide de se rencontrer tous les mercredis soir. Le groupe d’entraide du GRAAP est ainsi né. Un premier procès-verbal est rédigé, il s’intitule « Le Rapporteur ». Les buts généraux du groupe sont fixés.
 
 **Avril**
-Sortie de presse du premier numéro du magazine «Tout Comme Vous», le 22 avril. Une petite équipe de membres travaille au bureau de Pro Mente Sana, à l’avenue Ruchonnet à Lausanne, et envoie des informations sur le GRAAP. A cette documentation, ils joignent un bulletin de versement. Cette activité régulière, assurée par une équipe d’une dizaine de membres, devient le premier atelier protégé du GRAAP.
+Sortie de presse du premier numéro du magazine « Tout Comme Vous », le 22 avril. Une petite équipe de membres travaille au bureau de Pro Mente Sana, à l’avenue Ruchonnet à Lausanne, et envoie des informations sur le GRAAP. A cette documentation, ils joignent un bulletin de versement. Cette activité régulière, assurée par une équipe d’une dizaine de membres, devient le premier atelier protégé du GRAAP.
 
 **Novembre**
 Le GRAAP se constitue en association et signe ses statuts le 25 novembre. Son comité est composé uniquement de personnes concernées par la psychiatrie.

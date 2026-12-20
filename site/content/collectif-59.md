@@ -3,17 +3,17 @@ title: Collectif 59
 bandeau: nuages-dores
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-10T13:34:30'
-description: Collectif 59 Le Collectif 59 Une mobilisation née d’une injustice En 2021, les proches se mobilisent pour la première fois
+description: "Une mobilisation née d’une injustice : depuis 2021, les proches se mobilisent publiquement pour que les troubles mentaux soient soignés, et non punis."
 url: /collectif-59/
 ---
 
 ## Le Collectif 59
 
-### Une mobilisation née d'une injustice
+### Une mobilisation née d’une injustice
 
 {{% image-texte image="/uploads/2026/08/le-courrier.png" alt="Une du Courrier : « Justice, Christian en prison pour trouble mental »" %}}
 
-En 2021, les proches se mobilisent pour la première fois publiquement : ils rédigent une lettre ouverte au Président du Tribunal et manifestent devant le Tribunal cantonal en lançant un appel devenu emblématique : «**Libérez Christian ! Sa place n’est pas en prison.**»
+En 2021, les proches se mobilisent pour la première fois publiquement : ils rédigent une lettre ouverte au Président du Tribunal et manifestent devant le Tribunal cantonal en lançant un appel devenu emblématique : « **Libérez Christian ! Sa place n’est pas en prison.** »
 
 Ce cri rappelle une évidence trop souvent oubliée : **les troubles mentaux se soignent, ils ne se punissent pas.**
 
@@ -77,7 +77,7 @@ Elle donne énormément de son temps à notre cause et aux traitements de nos do
 
 *Sortie de fin d’année 2025 et fête du succès des deux arrêts fédéraux*
 
-*déclarant le placement à Colonie ouverte des EPO illégale.*
+*déclarant le placement à la Colonie ouverte des EPO illégal.*
 
 ![](/uploads/2026/08/Sortie.png)
 
@@ -91,11 +91,11 @@ Le TF a notamment jugé que l’exécution d’une mesure thérapeutique en mili
 
 Une mesure au sens de l’art. 59 CPS doit être exécutée dans une institution adaptée, **hors la prison.**
 
-Une bataille de gagnée. La suivante : obtenir la suppression de l’ajout à art. 59 al. 3 CPS : «**Il peut aussi être effectué dans un établissement pénitentiaire»** !
+Une bataille de gagnée. La suivante : obtenir la suppression de l’ajout à l’art. 59 al. 3 CPS : « **Il peut aussi être effectué dans un établissement pénitentiaire »** !
 
 {{% /colonnes %}}
 
-- [*Commentaire et résumé-Arrêt\_TF\_7.10.2025 de C. Favre*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf)
+- [*Commentaire et résumé-Arrêt\_TF\_7.10.2025 de C. Favre*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf)
 - [*Entre logique thérapeutique et logique carcérale, une impasse structurelle*](/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf)
 - [*24Heures-28.11.2025 de Flavienne Wahli di Matteo*](/uploads/2026/11/Article-24HEURES-28.11.2025-Trouble-mental-et-prison.pdf)
 - [La santé en prison –  *Arrêt de la Cour européenne des droits de l’homme, 21 octobre 2024*](https://jusletter.weblaw.ch/juslissues/2024/1215/la-sante-des-prisonn_76ee465358.html__ONCE&login=false)
@@ -114,7 +114,7 @@ Vous retrouverez dans cette rubrique le récit de certaines de ces « Affaires �
 
 {{< liste-articles categorie="affaires" style="grille" >}}
 
-## L'Univers de ... {#univers-de .bande}
+## L’Univers de … {#univers-de .bande}
 
 {{% colonnes %}}
 

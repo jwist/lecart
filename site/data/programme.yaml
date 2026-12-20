@@ -16,13 +16,15 @@ periode: 1er semestre 2027
 rencontres:
   - date: 2027-01-26
     titre: Entre Nous
+    texte: RENCONTRE LIBRE
 
   - date: 2027-02-23
     titre: "Invité : Jean-Pascal Dujardin"
-    texte: témoigne de ses 8 ans d’art. 59 et du succès de la démarche auprès de la CEDH
+    texte: témoigne de ses 8 ans d’art. 59
 
   - date: 2027-03-30
     titre: Entre Nous
+    texte: RENCONTRE LIBRE
 
   - date: 2027-04-01
     titre: Événement spécial
@@ -34,6 +36,8 @@ rencontres:
 
   - date: 2027-05-25
     titre: Entre Nous
+    texte: RENCONTRE LIBRE
 
   - date: 2027-06-29
     titre: Assemblée générale annuelle de L’ÉCART
+    texte: Précisions à venir.

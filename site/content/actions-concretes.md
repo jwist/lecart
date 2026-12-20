@@ -3,7 +3,7 @@ title: Actions concrètes
 bandeau: au-dessus-des-nuages
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-19T16:57:46'
-description: Actions concrètes Transformer la souffrance individuelle en projets communs Des actions telles que les Rencontres du Groupe de Proches, les
+description: "Transformer la souffrance individuelle en projets communs : Rencontres du Groupe de Proches, Cafés Prison, pétition et Festival Film–Santé mentale et Prison."
 url: /actions-concretes/
 ---
 
@@ -15,7 +15,7 @@ Ces actions témoignent de la volonté de L’ÉCART de reconnaître et **mettre
 
 En 2011, lors du 22e Congrès du Graap, **des proches de patients‑détenus ont pris la parole publiquement pour la première fois,** révélant l’existence d’un groupe de personnes engagé face à une réalité longtemps passée sous silence.
 
-Leurs interventions à ce congrès a mis en évidence une **injustice profonde**: l’incarcération de personnes souffrant de troubles mentaux faute de structures réellement adaptées.
+Leurs interventions à ce congrès ont mis en évidence une **injustice profonde** : l’incarcération de personnes souffrant de troubles mentaux faute de structures réellement adaptées.
 
 De cette solidarité émergent des initiatives concrètes et nous sommes ravies de vous les présenter dans cette page.
 
@@ -49,7 +49,7 @@ Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, 
 
 {{% colonne fond="turquoise" %}}
 
-### Vous êtes le proche, parent d'un patient-détenu, un ami, un curateur,
+### Vous êtes le proche, parent d’un patient-détenu, un ami, un curateur,
 
 🌿 Vous aimeriez être entendu, discuter, partager votre expérience, être informé,
 
@@ -78,7 +78,7 @@ Animatrice du Groupe de Proches
 {{% /accordeon %}}
 
 - [*Programme des rencontres du Groupe de Proches – 1er semestre 2027*](/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf)
-- [*Programme des rencontre du Groupe de Proches – 2ème semestre 2026*](/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf)
+- [*Programme des rencontres du Groupe de Proches – 2e semestre 2026*](/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf)
 - [*Bulletins mensuels du Groupe de Proches – 2026*](/actions-concretes/#bulletins-acc)
 - [*Un éloge aux Proches – Pierre Dominique Scheder – 2022*](/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf)
 
@@ -98,7 +98,7 @@ La presse — écrite, audiovisuelle ou numérique — constitue un véritable t
 
 Notre site accorde une place essentielle à la **circulation des informations, à la communication.**
 
-L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses Newsletters et ses publications ainsi que les médias qui ont retenus son attention. Autant d’outils pour faire évoluer les regards, réduire la stigmatisation et rappeler que la justice ne peut être humaine que si elle reconnaît la réalité des troubles psychiques et la nécessité d’un accompagnement thérapeutique.
+L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses Newsletters et ses publications ainsi que les médias qui ont retenu son attention. Autant d’outils pour faire évoluer les regards, réduire la stigmatisation et rappeler que la justice ne peut être humaine que si elle reconnaît la réalité des troubles psychiques et la nécessité d’un accompagnement thérapeutique.
 
 {{% colonne %}}
 
@@ -108,19 +108,19 @@ L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses New
 
 *Vidéo : Dominique Hafner, ancienne Présidente du Graap-Association*
 
-### La presse, choix et commentaires de L'ÉCART
+### La presse, choix et commentaires de L’ÉCART
 
 #### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal.
 
-**Lire**[*24 Heures*](https://epaper.24heures.ch/read/124/124/2025-11-28/7)**:**« *La Haute Cour recadre les autorités pénitentiaires* » et[*Les Commentaires*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf)de L’ÉCART
+**Lire** [*24 Heures*](https://epaper.24heures.ch/read/124/124/2025-11-28/7) **:**« *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf) de L’ÉCART
 
 ### Cinq questions à Madeleine Pont
 
-La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-info***](/uploads/2026/10/prison-info-2025-02-f-2.pdf)*, 02/12/2025***,** revue de l’Office fédéral de la justice
+La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-info***](/uploads/2026/10/prison-info-2025-02-f-2.pdf)*, 02/12/2025*, revue de l’Office fédéral de la justice
 
-### À la Une, de L'ÉCART
+### À la Une, de L’ÉCART
 
-**Rébellion**à Bellechasse; émission RTS «**Vacarme**»; **rapport** accablant de la Commission des visiteurs vaudoise…. *[Petit tour d’horizon avec L’ÉCART.](/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf)*
+**Rébellion** à Bellechasse ; émission RTS « **Vacarme** » ; **rapport** accablant de la Commission des visiteurs vaudoise… *[Petit tour d’horizon avec L’ÉCART.](/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf)*
 
 {{% /colonnes %}}
 
@@ -181,8 +181,8 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 {{% accordeon titre="Les Newsletters de L'ÉCART" %}}
 
 - [*11 déc. 2026 – Le site web de L’ÉCART est EN LIGNE*](https://newsletter.infomaniak.com/v3/campaigns/2007956/preview?signature=20343167810852452317524abca58c323c64b25a11fe8e07193a5083014363ef)
-- [*18 déc.2025 – L’histoire de Marc, handicapé mental condamné à la prison*](/uploads/2026/11/18-dec2025-LECART-Une-deuxieme-victoire-et-lhistoire-de-Marc-handicap-mental-condamne-a-la-prison.pdf)
-- [*28 nov.2025 – L’ÉCART : Première VICTOIRE au Tribunal fédéral*](/uploads/2026/11/LECART-Premiere-VICTOIRE-au-Tribunal-federal.pdf)
+- [*18 déc. 2025 – L’histoire de Marc, handicapé mental condamné à la prison*](/uploads/2026/11/18-dec2025-LECART-Une-deuxieme-victoire-et-lhistoire-de-Marc-handicap-mental-condamne-a-la-prison.pdf)
+- [*28 nov. 2025 – L’ÉCART : Première VICTOIRE au Tribunal fédéral*](/uploads/2026/11/LECART-Premiere-VICTOIRE-au-Tribunal-federal.pdf)
 - [*3 nov. 2025 – Première Newsletter de L’ÉCART*](/uploads/2026/11/3-3-nov.-2025-–-Premiere-Newsletter-de-LECART.pdf)
 - [*23 juil. 2025 – L’**A**ction **M**aladie **P**sychique et **P**rison du Graap devient :  L’ÉCART – Trouble Mental et Prison*](/uploads/2026/11/Action-Maladie-psychique-et-Prison-du-Graap-Association-devient-Association-romande-LECART-Trouble-Mental-et-Prison.pdf)
 
@@ -193,37 +193,37 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 - *[Commentaire et résumé](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf) de L’ÉCART concernant l’arrêt du TF du 7.10.2025*
 - *[Derrière les murs du pénitencier](/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf), de Catherine Favre, mars 2026*
 - [*Brochure Les mesures du Code pénal suisse, mars 2026*](/uploads/2026/03/Brochure-Les-mesures-du-CPS-mars2026.pdf)
-- [*Festival 2025 – Résumé du 4ème débat : La prison, un lieu approprié pour exécuter une mesure ?*](/resume-4eme-debat/)
-- [***Logique carcérale – logique thérapeutique- juillet 2026***](/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf)
-- [*Entre thérapie et sécurité, une tension – Claudia-Andrade*](/uploads/2026/10/Entre-logique-therapeutique-et-logique-securitaire-Claudia-Andrade-V6oct-2026.pdf)
+- [*Festival 2025 – Résumé du 4e débat : La prison, un lieu approprié pour exécuter une mesure ?*](/resume-4eme-debat/)
+- [***Logique carcérale – logique thérapeutique- juillet 2026***](/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf)
+- [*Entre thérapie et sécurité, une tension – Claudia Andrade*](/uploads/2026/10/Entre-logique-therapeutique-et-logique-securitaire-Claudia-Andrade-V6oct-2026.pdf)
 - [*Visibiliser l’invisible –  Elix Kordo, janvier 2025*](/uploads/2026/10/Visibiliser-linvisible.pdf)
 - [*Un éloge aux Proches – Pierre Dominique Scheder – 2022*](/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf)
-- *[L’article 59, un véritable contresens](/larticle-59-un-veritable-contresens/) –* Interview du Prof. Cristina Ferreira – p. Catherine Favre
-- [*Un établissement psychiatrique médico-légal à la place de la prison –*](/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/)Interview du Dr. D. Marcot – p.Catherine Favre-2025
-- *[Les dérives sécuritaires de l’article 59 du Code pénal suisse](/les-derives-securitaires-de-larticle-59/)–* Interview du Prof. Bruno Gravier –  p.Catherine Favre – 2024
-- *[Un regard différent sur «le Forcené de Bienne»](/un-regard-different-sur-le-forcene-de-bienne/) –* art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025
+- *[L’article 59, un véritable contresens](/larticle-59-un-veritable-contresens/) –* Interview de la Prof. Cristina Ferreira – p. Catherine Favre
+- [*Un établissement psychiatrique médico-légal à la place de la prison –*](/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/)Interview du Dr. D. Marcot – p. Catherine Favre – 2025
+- *[Les dérives sécuritaires de l’article 59 du Code pénal suisse](/les-derives-securitaires-de-larticle-59/)–* Interview du Prof. Bruno Gravier –  p. Catherine Favre – 2024
+- *[Un regard différent sur « le Forcené de Bienne »](/un-regard-different-sur-le-forcene-de-bienne/) –* art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025
 
 {{% /accordeon %}}
 
 {{% accordeon titre="Les Médias, nos choix" %}}
 
 - *[#prison-info](https://www.bj.admin.ch/bj/fr/home/sicherheit/smv/prison-info.html), revue de l’exécution des peines et mesures de l’Office fédéral de la justice pose Cinq questions à Madeleine Pont. La présidente de L’ÉCART répond à Patricia Meylan [en p. 35 de #prison-info, 02/12/2025](/uploads/2026/03/prison-info-2025-02-f-2.pdf)*
-- *[Article de 24 Heures du 28 nov. 2025](https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595) : «Trouble mental et prison: la Haute Cour recadre les autorités pénitentiaires »*
+- *[Article de 24 Heures du 28 nov. 2025](https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595) : « Trouble mental et prison : la Haute Cour recadre les autorités pénitentiaires »*
 - *[Article de 24 Heures](https://www.24heures.ch/vaud-conditions-de-detention-a-la-croisee-jugees-illicites-214926520013) du 5 janvier 2026, Dominique Botti – « La Croisée déclarée illégale… »*
-- **«Les portes du pénitencier»**, «[Va*carme*](https://www.rts.ch/audio-podcast/2026/audio/vacarme-les-portes-du-penitencier-29137273.html)*»* RTS-La première, 2->6 février 2026, série de cinq émissions
-- «Les [*Echos de Vacarme*](https://www.rts.ch/audio-podcast/2026/audio/les-echos-de-vacarme-les-portes-du-penitencier-29142598.html)*»*, RTS-La première, 9 février 2026, réactions d’auditeurs et interventions de Hans Wolff et Julie de Dardel
+- **« Les portes du pénitencier »**, « [Va*carme*](https://www.rts.ch/audio-podcast/2026/audio/vacarme-les-portes-du-penitencier-29137273.html)* »* RTS-La Première, 2->6 février 2026, série de cinq émissions
+- « Les [*Echos de Vacarme*](https://www.rts.ch/audio-podcast/2026/audio/les-echos-de-vacarme-les-portes-du-penitencier-29142598.html)* »*, RTS-La Première, 9 février 2026, réactions d’auditeurs et interventions de Hans Wolff et Julie de Dardel
 
-- **Rébellion à Bellechasse** (FR) le 2 février 2026 «Révolte sans précédent lundi soir à la prison de Bellechasse», [*RTS Forum*](https://www.rts.ch/play/tv/forum/video/des-dizaines-de-detenus-se-revoltent-contre-leurs-conditions-de-detention-dans-la-prison-de-bellechasse-fr?urn=urn:rts:video:1a35c5d3-5bbb-3294-8512-1b54816098b8)
-- «Des détenus se barricadent pour dénoncer leurs conditions de détention», [24 Heures, Téo Nania, 5 février](https://www.24heures.ch/bellechasse-des-dizaines-de-detenus-se-revoltent-a-la-prison-965311097215)
-- «**Le Cahier des doléances des détenus de Bellechasse**» – l*’[AFDDDF](https://associationaf3df.wixsite.com/af3df),* Aide fribourgeoise de défense des droits des détenus et leurs familles
-- «**Soutien militant aux détenus**», un courrier des lecteurs à lire dans *[La Liberté](https://www.laliberte.ch/articles/opinions/courrier-des-lecteurs/soutien-militant-aux-detenus-1299328)* du 13 février 2026
+- **Rébellion à Bellechasse** (FR) le 2 février 2026 « Révolte sans précédent lundi soir à la prison de Bellechasse », [*RTS Forum*](https://www.rts.ch/play/tv/forum/video/des-dizaines-de-detenus-se-revoltent-contre-leurs-conditions-de-detention-dans-la-prison-de-bellechasse-fr?urn=urn:rts:video:1a35c5d3-5bbb-3294-8512-1b54816098b8)
+- « Des détenus se barricadent pour dénoncer leurs conditions de détention », [24 Heures, Téo Nania, 5 février](https://www.24heures.ch/bellechasse-des-dizaines-de-detenus-se-revoltent-a-la-prison-965311097215)
+- « **Le Cahier des doléances des détenus de Bellechasse** » – l*’[AFDDDF](https://associationaf3df.wixsite.com/af3df),* Aide fribourgeoise de défense des droits des détenus et leurs familles
+- « **Soutien militant aux détenus** », un courrier des lecteurs à lire dans *[La Liberté](https://www.laliberte.ch/articles/opinions/courrier-des-lecteurs/soutien-militant-aux-detenus-1299328)* du 13 février 2026
 
-- «**La future zone d’attente carcérale franchit une étape importante»** : [communication du Conseil d’État vaudois](https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/la-future-zone-dattente-carcerale-franchit-une-etape-importante) à propos des futures 60 places de détention provisoire à Orbe, BIC 5 février 2026
-- «**Les prisons suisses à l’étroit face à la surpopulation carcérale**» : [ATS](https://www.swissinfo.ch/fre/les-prisons-suisses-%C3%A0-l%27%C3%A9troit-face-%C3%A0-la-surpopulation-carc%C3%A9rale/90946273) fait le point sur la surpopulation carcérale, un problème récurrent lourd de conséquences pour les conditions de vie des prisonniers et le respect des droits humains.
+- « **La future zone d’attente carcérale franchit une étape importante »** : [communication du Conseil d’État vaudois](https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/la-future-zone-dattente-carcerale-franchit-une-etape-importante) à propos des futures 60 places de détention provisoire à Orbe, BIC 5 février 2026
+- « **Les prisons suisses à l’étroit face à la surpopulation carcérale** » : [ATS](https://www.swissinfo.ch/fre/les-prisons-suisses-%C3%A0-l%27%C3%A9troit-face-%C3%A0-la-surpopulation-carc%C3%A9rale/90946273) fait le point sur la surpopulation carcérale, un problème récurrent lourd de conséquences pour les conditions de vie des prisonniers et le respect des droits humains.
 - « **Les prisons de la plaine de l’Orbe dans un tourbillon de transformations** » [*24 Heures*](https://www.24heures.ch/orbe-le-guide-des-chantiers-carceraux-vaudois-jusquen-2032-819678731844) Philippe Maspoli, Fabien Lapierre, 19 mars 2026
 - Article Le Temps du 28 mars 2025, Fati Mansour – [*La prison renforce l’image du fou dangereux.pdf*](/uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf)
-- Article Le Courrier du 1er avril 2025, Sophie Dupont – [*En Prison jusqu’à quand? .pdf*](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)
-- Article de  » 24 Heures du 3 avril 2025, Haddou Romaric – [*« Pour les détenus, il faut des cliniques psychiatriques de jour ».pdf*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf)
+- Article Le Courrier du 1er avril 2025, Sophie Dupont – [*En Prison jusqu’à quand ? .pdf*](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)
+- Article de 24 Heures du 3 avril 2025, Romaric Haddou – [*« Pour les détenus, il faut des cliniques psychiatriques de jour ».pdf*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf)
 - **#prison-info 2/ 2024, pp.4-29** [*La revue de l’exécution des peines et mesures*](https://www.bj.admin.ch/dam/fr/sd-web/86gsMrwYsYHn/2024-02.pdf)
 
 {{% /accordeon %}}
@@ -256,13 +256,13 @@ Agir pour un ERS à Cery, c’est défendre une prise en charge juste, humaine e
 
 - [*Liste des 13 Cafés Prison-Thèmes et Intervenants*](/uploads/2026/11/z2-Liste-des-13-Cafes-Prison-Theme-et-intervenants-.pdf)
 
-## Pétition : Le trouble mental n'est pas un crime {#petition}
+## Pétition : Le trouble mental n’est pas un crime {#petition}
 
 {{% colonnes %}}
 
 ### Le 1er avril 2025
 
-Tambours battants – au sens littéral du terme – la pétition «Le trouble mental n’est pas un crime» a été remise au président du Grand Conseil vaudois. Plus de 3000 signatures ont été récoltées pour demander des lieux de soins spécialisés et sécurisés hors de la prison. Au vu du tabou qui entoure l’objet de cette pétition, la folie et la prison,
+Tambour battant – au sens littéral du terme – la pétition « Le trouble mental n’est pas un crime » a été remise au président du Grand Conseil vaudois. Plus de 3000 signatures ont été récoltées pour demander des lieux de soins spécialisés et sécurisés hors de la prison. Au vu du tabou qui entoure l’objet de cette pétition, la folie et la prison,
 
 **3074 signatures, c’est énorme !**
 
@@ -323,7 +323,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 {{% /colonnes %}}
 
-- [*Pétition*](/uploads/2026/11/z3-Petition-Le-trouble-mental-nest-pas-un-crime.pdf) « Le trouble mental n’est pas un crime »
+- [*Pétition*](/uploads/2026/11/z3-Petition-Le-trouble-mental-nest-pas-un-crime.pdf) « Le trouble mental n’est pas un crime »
 
 - [*Le clip*](/actions-concretes/#petition) du réalisateur Michel Finazzi lors de la récolte de signatures
 - [*Lettre*](/uploads/2026/04/aa-Lettre-ouverte-au-President-coul.pdf) au Président du Grand Conseil
@@ -332,7 +332,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 ## Festival de Film avril 2025 {#festival-04-25}
 
-### Que retenons-nous de ces 4 jours
+### Que retenons-nous de ces 4 jours ?
 
 {{% colonnes %}}
 
@@ -380,7 +380,7 @@ Mais une chose est sûre, L’ÉCART continuera de porter des événements capab
 
 ***Vendredi 28 mars 2025, Fati Mansour***
 
-[«La prison renforce l’image du fou dangereux »](https://www.letemps.ch/suisse/vaud/madeleine-pont-pionniere-du-soutien-aux-malades-psychiques-l-incarceration-contribue-a-renforcer-cette-image-du-fou-dangereux?utm_medium=partage-social&utm_source=mail) | [Article en pdf](/uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf)
+[« La prison renforce l’image du fou dangereux »](https://www.letemps.ch/suisse/vaud/madeleine-pont-pionniere-du-soutien-aux-malades-psychiques-l-incarceration-contribue-a-renforcer-cette-image-du-fou-dangereux?utm_medium=partage-social&utm_source=mail) | [Article en pdf](/uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf)
 
 VAUD  Un festival inédit, intitulé Santé mentale et prison, aura lieu en avril à Lausanne avec projections de films et débats. L’occasion de revenir sur cette thématique très sensible avec Madeleine Pont, la fondatrice du Groupe romand d’accueil et d’action psychiatrique.
 
@@ -394,11 +394,11 @@ De nombreuses personnes atteintes de maladies psychiques exécutent une mesure t
 
 ![](/uploads/2026/09/24h.png)
 
-***Article de «24 Heures du 3 avril 2025,*** *Haddou Romaric*
+***Article de 24 Heures du 3 avril 2025,*** *Romaric Haddou*
 
-[*«Pour les détenus, il faut des cliniques psychiatriques de jour»*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf) | [*Article en pdf*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf)
+[*« Pour les détenus, il faut des cliniques psychiatriques de jour »*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf) | [*Article en pdf*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf)
 
-**«Il faut des cliniques psychiatriques de jour pour les détenus»**
+**« Il faut des cliniques psychiatriques de jour pour les détenus »**
 
 Santé mentale en prison à Lausanne du 4 au 7 avril, un festival de films rouvre le débat sur la prise en charge des troubles mentaux en milieu pénitentiaire.
 
@@ -406,15 +406,15 @@ Santé mentale en prison à Lausanne du 4 au 7 avril, un festival de films rouvr
 
 ### Concrètement,
 
-nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
+nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
 
-Essentiel pour documenter la problématique de la santé mentale en prison, cet important travail de retranscription réalisé par Elix Kordo, a été rendu possible grâce à la générosité de Patricia Meylan, Dr jur. Spécialisée en droit pénal à l’université de Fribourg. C’est en mémoire de l’engagement de Madame Wilma Baer pour les personnes atteintes d’un handicap, que Madame Meylan a généreusement couvert les frais de rédaction de ces actes. Qu’elle voie dans ces quelques lignes la manifestation de notre entière gratitude. Grâce elle et à Elix, nous conserverons une trace concrète de ces quatre jours d’échanges exceptionnels.
+Essentiel pour documenter la problématique de la santé mentale en prison, cet important travail de retranscription réalisé par Elix Kordo, a été rendu possible grâce à la générosité de Patricia Meylan, Dr jur., spécialisée en droit pénal à l’Université de Fribourg. C’est en mémoire de l’engagement de Madame Wilma Baer pour les personnes atteintes d’un handicap, que Madame Meylan a généreusement couvert les frais de rédaction de ces actes. Qu’elle voie dans ces quelques lignes la manifestation de notre entière gratitude. Grâce à elle et à Elix, nous conserverons une trace concrète de ces quatre jours d’échanges exceptionnels.
 
 {{% accordeon titre="Les résumés des 4 débats et 4 dialogues croisés - Par Elix Kordo" %}}
 
 **La prison est-elle un lieu approprié pour exécuter une mesure thérapeutique ?**
 
-{{< bouton lien="/resume-4eme-debat/" >}}L'article{{< /bouton >}}
+{{< bouton lien="/resume-4eme-debat/" >}}L’article{{< /bouton >}}
 
 1er résumé, les 7 autres vont suivre.
 
@@ -424,14 +424,14 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 
 ### Pour en savoir plus sur le Festival :
 
-- [*Neuf films – Bande d’annonce*](/uploads/2026/11/z4-Bandes-dannonce-9-Films-.pdf)
+- [*Neuf films – Bandes-annonces*](/uploads/2026/11/z4-Bandes-dannonce-9-Films-.pdf)
 - [*Programme dépliant*](/uploads/2026/11/z5-Programme-depliant.pdf)
 - [*Brèves bios des intervenants*](/liste-des-breves-biographies-des-intervenants/)
-- [*Thèmes des 8 débats*](/uploads/2026/11/z6-Themes-des-8-debats.pdf)
+- [*Thèmes des 8 débats*](/uploads/2026/11/z6-Themes-des-8-debats.pdf)
 
 ### Documentation en lien avec le Festival
 
-- [*L’article 59, un véritable contresens*](/larticle-59-un-veritable-contresens/) – Interview du Prof. Cristina Ferreira – p.Catherine Favre
+- [*L’article 59, un véritable contresens*](/larticle-59-un-veritable-contresens/) – Interview de la Prof. Cristina Ferreira – p. Catherine Favre
 - *[Un établissement psychiatrique médico-légal à la place de la prison](/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/) –*  Interview du Dr. D. Marcot – p. Catherine Favre – 2025
 - *[Les dérives sécuritaires de l’article 59 du Code pénal suisse](/les-derives-securitaires-de-larticle-59/)–* Interview du Prof. Bruno Gravier – p. Catherine Favre- 2024
-- *[Un regard différent sur «le Forcené de Bienne»](/un-regard-different-sur-le-forcene-de-bienne/) –* art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025
+- *[Un regard différent sur « le Forcené de Bienne »](/un-regard-different-sur-le-forcene-de-bienne/) –* art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025

@@ -6,16 +6,16 @@ url: /affaire-christian/
 categories:
 - affaires
 image: /uploads/2026/10/christian-graap-1.png
-description: Affaire Christian « Libérez Christian ! La maladie psychique n’est pas un crime, mais un trouble qui se soigne. » Ce cri, lancé en juin 2021 par les parents de Christian*, sa
+description: "« Libérez Christian ! » : en juin 2021, ses parents, sa curatrice et l’animatrice du Groupe de Proches dénoncent l’enfermement d’un patient-détenu privé des soins dont il a besoin."
 ---
 
 ![](/uploads/2026/10/christian-graap-1.png)
 
-«*Libérez Christian ! La maladie psychique n’est pas un crime, mais un trouble qui se soigne.*»
+« *Libérez Christian ! La maladie psychique n’est pas un crime, mais un trouble qui se soigne.* »
 
 Ce cri, lancé en juin 2021 par les parents de Christian\*, sa curatrice et l’animatrice du Groupe de Proches, a révélé une injustice que vivent de nombreuses familles : en prison, un patient-détenu ne peut recevoir les soins spécialisés dont il a besoin. Leur lettre ouverte dénonçait une situation intenable : Christian avait purgé sa peine, mais restait enfermé dans un lieu inadapté, alors que son rétablissement exigeait un accompagnement psychiatrique dans une institution spécialisée.
 
-Une peine de prison qui sanctionnait certes une infraction. Mais sincèrement, une bagarre entre ex-bons copains sans lésion corporelle graveaurait-elle vraiment conduit Christian à la prison s’il n’avait pas été en plein délire psychotique au moment des faits ?
+Une peine de prison qui sanctionnait certes une infraction. Mais sincèrement, une bagarre entre ex-bons copains sans lésion corporelle grave aurait-elle vraiment conduit Christian à la prison s’il n’avait pas été en plein délire psychotique au moment des faits ?
 
 \* Pseudonyme
 
@@ -50,4 +50,4 @@ Ce récit n’est pas seulement celui de Christian. Il est celui de nombreuses p
 - *[Brève biographie chronologique de Christian\*](/uploads/2026/10/Breve-biographie-de-Christian.pdf)*
 - *[Témoignage de la maman](/uploads/2026/11/z14-Regard-de-la-maman-sur-le-parcours-de-Christian.pdf)*
 - *[Lettre ouverte au Président du Tribunal cantonal](/uploads/2026/11/z15-Lettre-ouverte-au-President-du-Tribunal-.pdf)*
-- *[Article de Le Courrier du 30 juin 2021: En prison pour trouble mental](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)*
+- *[Article du Courrier du 30 juin 2021 : En prison pour trouble mental](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)*

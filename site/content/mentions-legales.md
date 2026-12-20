@@ -2,7 +2,7 @@
 title: Mentions légales
 date: '2026-10-15T15:13:44'
 lastmod: '2026-10-15T15:27:35'
-description: 'Mentions légales Dernière mise à jour : 15 octobre 2026 Éditeur du site L’ECART – Trouble Mental et Prison Association au sens des art. 60 ss du Code civil suisse […]'
+description: "Mentions légales du site de L’ÉCART – Trouble Mental et Prison."
 url: /mentions-legales/
 ---
 
@@ -10,7 +10,7 @@ url: /mentions-legales/
 
 ### Éditeur du site
 
-L’ECART – Trouble Mental et Prison
+L’ÉCART – Trouble Mental et Prison
 Association au sens des art. 60 ss du Code civil suisse
 Siège : Hautemorges (VD)
 c/o Huguette Wist

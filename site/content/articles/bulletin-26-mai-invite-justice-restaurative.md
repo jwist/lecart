@@ -6,14 +6,14 @@ url: /bulletin-26-mai-invite-justice-restaurative/
 categories:
 - bulletins
 image: /uploads/2026/09/Capture-decran-2026-09-12-a-05.54.31.png
-description: La Justice restaurative avec Jean-Marc Knobel Son expérience de plus de 30 années de travail social a permis à Jean-Marc Knobel d’acquérir les compétences relationnelles nécessaires à l’exercice de la
+description: "Bulletin de la rencontre du 26 mai 2026 : la justice restaurative avec Jean-Marc Knobel, médiateur et cofondateur de l’AJURES."
 ---
 
 ## La Justice restaurative
 avec
 Jean-Marc Knobel
 
-Son expérience de plus de 30 années de travail social a permis à Jean-Marc Knobel d’acquérir les compétences relationnelles nécessaires à l’exercice de la médiation. Qu’il pratique depuis bientôt 20 ans, particulièrement dans le domaine pénal mineurs et majeurs. Il est également impliqué dans le développement de la justice restaurative en Suisse romande par le biais de l’Association pour la Justice Restaurative en Suisse (AJURES) qu’il a contribué à fonder.
+Son expérience de plus de 30 années de travail social a permis à Jean-Marc Knobel d’acquérir les compétences relationnelles nécessaires à l’exercice de la médiation, qu’il pratique depuis bientôt 20 ans, particulièrement dans le domaine pénal mineurs et majeurs. Il est également impliqué dans le développement de la justice restaurative en Suisse romande par le biais de l’Association pour la Justice Restaurative en Suisse (AJURES) qu’il a contribué à fonder.
 
 ## Accueil
 
@@ -29,41 +29,41 @@ Jean-Marc Knobel a décrit avec enthousiasme les trois principales méthodes de 
 
 ## 1° Médiation directe auteur-victime
 
-Cette méthode, courante en Belgique, a été lancée à la prison de La Brenaz (GE) en collaboration avec l’[AJURES](https://ajures.ch/justice-restaurative/). Jean-Marc Knobel a assisté à une rencontre où, en 20 minutes, la peur de l’agresseur a disparu quand la victime a réalisé que son agresseur pourrait être son fils et que l’agresseur a réalisé qu’il avait fait du mal à une personne qui pourrait- être sa mère).
+Cette méthode, courante en Belgique, a été lancée à la prison de La Brenaz (GE) en collaboration avec l’[AJURES](https://ajures.ch/justice-restaurative/). Jean-Marc Knobel a assisté à une rencontre où, en 20 minutes, la peur de l’agresseur a disparu quand la victime a réalisé que son agresseur pourrait être son fils et que l’agresseur a réalisé qu’il avait fait du mal à une personne qui pourrait être sa mère.
 
 Il y a aussi l’exemple d’une agression sur une infirmière. Après la médiation, si l’auteur a récidivé, il n’a pas fait de mal physiquement, il y a donc eu des progrès.
 
 ## 2° Dialogues restauratifs
 
-Avec cette méthode, des groupes de discussion sont organisés en prison entre des victimes et des personnes responsables d’infractions similaires. Il n’existe pas de lien direct entre eux. Basée sur le [Projet Sycomore](http://www.prisonfellowship-rj.ch/fr/qu-est-ce-que-le-projet-sycomore.html), cette méthode fait partie des prestations offertes par le [Swiss RJ Forum](https://swissrjforum.ch/fr/ce-que-nous-proposons/) . C’est le top, nous dit-il.
+Avec cette méthode, des groupes de discussion sont organisés en prison entre des victimes et des personnes responsables d’infractions similaires. Il n’existe pas de lien direct entre eux. Basée sur le [Projet Sycomore](http://www.prisonfellowship-rj.ch/fr/qu-est-ce-que-le-projet-sycomore.html), cette méthode fait partie des prestations offertes par le [Swiss RJ Forum](https://swissrjforum.ch/fr/ce-que-nous-proposons/). C’est le top, nous dit-il.
 
 ## 3° Rencontre entre une victime et un auteur sans lien direct entre eux.
 
-Cette démarche part du principe que l’agresseur reconnaisse que ce qu’il a fait est grave.
+Cette démarche part du principe que l’agresseur reconnaît que ce qu’il a fait est grave.
 
-Jean-Marc Knobel donne l’exemple de personnes atteinte de pédophilie dont on sait qu’ils nient leurs actes jusqu’au bout. Ce déni est pour eux une protection, mais ce mur peut être fissuré par le dialogue restauratif. On peut soigner la posture de « c’est l’autre qui est fautif » nous dit-il.
+Jean-Marc Knobel donne l’exemple de personnes atteintes de pédophilie dont on sait qu’elles nient leurs actes jusqu’au bout. Ce déni est pour eux une protection, mais ce mur peut être fissuré par le dialogue restauratif. On peut soigner la posture de « c’est l’autre qui est fautif » nous dit-il.
 
 Le rôle du médiateur, dans ce cas, est d’évaluer quelles sont les chances de succès d’une médiation ; s’il n’y a pas du tout de reconnaissance de la gravité des faits, la démarche de justice restaurative n’est pas à conseiller.
 
-J.M Knobel nous présente le livre de Mathieu Menegaux « Impardonnable », paru en janvier 2025 (éditions Grasset), où il est question de cette méthode. Très intéressant.
+J.-M. Knobel nous présente le livre de Mathieu Menegaux « Impardonnable », paru en janvier 2025 (éditions Grasset), où il est question de cette méthode. Très intéressant.
 
-## Quelles notes concernant la discussion
+## Quelques notes concernant la discussion
 
-Que faire lorsque les auteurs de délits se sentent victimes d’une certaine justice, celle liée à l’art.59 par exemple, et qu’ils en éprouvent une grande colère. Comment alors restaurer leur confiance en la justice ?
+Que faire lorsque les auteurs de délits se sentent victimes d’une certaine justice, celle liée à l’art. 59 par exemple, et qu’ils en éprouvent une grande colère. Comment alors restaurer leur confiance en la justice ?
 
 Pour Jean-Marc Knobel, la réponse de la société n’est pas adéquate dans le sens où il y a banalisation de l’enfermement. Il est difficile d’avoir la bonne réponse, mais la sanction peut être donnée sans rabaisser et humilier.
 
 Pour les mineurs, l’accord de médiation peut faire office de jugement. Ce serait nécessaire aussi pour les adultes.
 
-La médiation, c’est aussi pour nos proches qui sont sous mesure institutionnelle ? ça vous est arrivé pratiquer une médiation avec une personne ayant des troubles psychiques ?
+La médiation, c’est aussi pour nos proches qui sont sous mesure institutionnelle ? Ça vous est arrivé de pratiquer une médiation avec une personne ayant des troubles psychiques ?
 
 Le chemin de réparation ne se fait pas en une séance. C’est un long cheminement. Mais c’est possible, bien sûr.
 
 Comment ça se fait, concrètement ?
 
-C’est facile. Il faut envoyer un mail à l’AJURES. On peut aussi laisser un message sur son site web. L’un des quatorze médiateurs de l’association pourra contacter l’auteur d’une infraction, si c’est lui demande, mais auparavant, le médiateur devra demander une autorisation à l’un des psychiatres partenaires avant d’entamer la démarche.
+C’est facile. Il faut envoyer un mail à l’AJURES. On peut aussi laisser un message sur son site web. L’un des quatorze médiateurs de l’association pourra contacter l’auteur d’une infraction, si c’est lui qui le demande, mais auparavant, le médiateur devra demander une autorisation à l’un des psychiatres partenaires avant d’entamer la démarche.
 
-Les coûts de la médiation sont pris en charge par l’AJURES, qui dispose actuellement d’un fonds CHF 20’000.- à cet effet pour les détenus vaudois.
+Les coûts de la médiation sont pris en charge par l’AJURES, qui dispose actuellement d’un fonds de CHF 20’000.- à cet effet pour les détenus vaudois.
 
 ## Des ouvertures, mais un développement qui prend du temps
 
@@ -75,7 +75,7 @@ Pour le Conseil d’État du canton de Vaud3, la justice restaurative est un out
 
 Mais pour Jean-Marc Knobel, ça n’est de loin pas suffisant ! Ainsi les EPO ont ouvert la possibilité de cercles familiaux (rencontres entre des détenus et leur famille), mais uniquement pour des personnes ayant des soucis d’addictions.
 
-L’AJURES demande qu’un article consacré à la justice restaurative soit intégré dans le Code Pénal Suisse, afin de faire avancer les choses.
+L’AJURES demande qu’un article consacré à la justice restaurative soit intégré dans le Code pénal suisse, afin de faire avancer les choses.
 
 Nous aussi, avec nos proches détenus (en cas d’intérêt de leur part), pouvons faire avancer les choses si nous nous annonçons auprès de l’AJURES pour une médiation (contact direct auteur-victime) ou pour toute autre forme de justice restaurative. La demande crée l’offre !
 

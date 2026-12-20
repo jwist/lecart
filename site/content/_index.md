@@ -2,7 +2,7 @@
 title: L’ÉCART – Trouble Mental et Prison
 date: '2026-08-28T08:21:06'
 lastmod: '2026-12-02T10:53:50'
-description: Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches
+description: "Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches."
 image: /uploads/2026/08/Collectif-59.jpg
 bandeau: collectif-59
 sous_titre: Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches
@@ -14,7 +14,7 @@ aliases:
 
 Nous avons choisi le nom L’ÉCART pour rappeler l’écart entre l’esprit de l’art. 59 du Code pénal suisse, pensé dans une perspective thérapeutique, et la réalité carcérale vécue par les patients auteurs d’infraction.
 
-Notre objectif est de réduire cet écart en défendant l’accès à des lieux de soins fermés, adaptés aux personnes souﬀrant de graves troubles mentaux : à l’écart, oui — mais hors la prison.
+Notre objectif est de réduire cet écart en défendant l’accès à des lieux de soins fermés, adaptés aux personnes souffrant de graves troubles mentaux : à l’écart, oui — mais hors la prison.
 
 > **« Tout comme on ne peut monter et descendre un escalier en même temps, entre soigner et punir, il faut choisir !**
 >
@@ -22,11 +22,11 @@ Notre objectif est de réduire cet écart en défendant l’accès à des lieux 
 >
 > **Madeleine Pont**\
 > *Présidente de L’ÉCART*\
-> *Initiatrice, co-Fondatrice du Graap*
+> *Initiatrice, cofondatrice du Graap*
 
 Le logo associe ainsi les barreaux de la prison et la croix, symbole des soins et de la maladie : deux réalités entre lesquelles L’ÉCART cherche à ouvrir un autre chemin.
 
-## Du Graap à L'ÉCART {#graap}
+## Du Graap à L’ÉCART {#graap}
 
 ### Une nouvelle aventure solidaire
 
@@ -48,7 +48,7 @@ L’ÉCART mène également un travail de **sensibilisation publique**. Elle met
 
 {{< carte titre="Café Prison" texte="Café Prison, le prochain en Valais ?" image="/uploads/2026/08/Affiche-Cafe-Prison-13-l.webp" lien="/actions-concretes/#cafe-prison-ac" >}}
 
-{{< carte titre="La Pétition" texte="«Le trouble mental n’est pas un crime» a été déposée au Grand Conseil en avril 2025. Elle est à l’ordre du jour du Grand conseil vaudois." image="/uploads/2026/08/Petition.png" lien="/actions-concretes/#petition" >}}
+{{< carte titre="La Pétition" texte="«Le trouble mental n’est pas un crime» a été déposée au Grand Conseil en avril 2025. Elle est à l’ordre du jour du Grand Conseil vaudois." image="/uploads/2026/08/Petition.png" lien="/actions-concretes/#petition" >}}
 
 {{< carte titre="Festival de Films Santé Mentale et Prison Avril 2025" texte="Publication du premier résumé des huit tables rondes" image="/uploads/2026/08/Festival-Film.png" lien="/actions-concretes/#festival-04-25" >}}
 
@@ -66,7 +66,7 @@ L’ÉCART mène également un travail de **sensibilisation publique**. Elle met
 
 ## Des Partenaires {#partenaires}
 
-La force de l’action de l’ÉCART repose sur des alliances solides, durables et engagées.\
-Chacun de nos partenaires contribuent à faire avancer une cause commune : rendre la justice la plus humaine possible.
+La force de l’action de L’ÉCART repose sur des alliances solides, durables et engagées.\
+Chacun de nos partenaires contribue à faire avancer une cause commune : rendre la justice la plus humaine possible.
 
 [![Graap](/uploads/2026/08/No6-Graap-F_logo_Couleur-RVB-JPG.jpeg)](https://graap.ch/) [![Coraasp](/uploads/2026/08/No7-Coraasp.png)](https://www.coraasp.ch/) [![Canton de Vaud, DSAS](/uploads/2026/09/Sans-titre.png)](https://www.vd.ch/dsas/dgcs)

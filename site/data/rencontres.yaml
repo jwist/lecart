@@ -9,7 +9,7 @@
 #    fin: 2027-05-26                        # optional: last day, for an event over several days
 #    heure: 17h30                           # optional
 #    titre: "Invité : Prénom Nom"           # shown on the card and as the page title
-#    theme: "À bâton rompu avec notre invité"
+#    theme: "À bâtons rompus avec notre invité"
 #    lieu: À notre stam à Yverdon
 #    organisateur: l’ANAAP                  # optional, for events organised by others
 #    image: /uploads/2027/04/affiche.jpg    # the card's picture (also at the top of the page)
@@ -46,7 +46,7 @@ rencontres:
     date: 2026-11-24
     heure: 17h30
     titre: "Invitée : Mme Cindy Steinmann"
-    theme: À bâton rompu avec notre invitée
+    theme: À bâtons rompus avec notre invitée
     lieu: À notre stam à Yverdon
     image: /uploads/2026/10/Capture-decran-2026-10-06-a-14.34.51.png
     texte: |
@@ -114,7 +114,7 @@ rencontres:
     date: 2026-09-29
     heure: 17h30
     titre: Les Rencontres du Groupe de Proches
-    theme: À bâton rompu avec notre invité
+    theme: À bâtons rompus avec notre invité
     lieu: À notre stam à Yverdon
     image: /uploads/2026/09/Nader-P.png
 
@@ -122,7 +122,7 @@ rencontres:
     date: 2026-09-25
     fin: 2026-09-26
     heure: de 8 h à 17 h
-    titre: Forum Critique du Carcéral
+    titre: Forum critique du carcéral
     theme: Réserver la date
     lieu: Lausanne
     image: /uploads/2026/08/Forum-09.26.jpg

@@ -7,7 +7,7 @@ categories:
 - affaires
 - affaire-en-cours
 image: /uploads/2026/08/imageAffaires.png
-description: "2015 , condamné à 15 mois de prison sous art. 59 CPS. \n 2026 , il est toujours en prison, pourquoi"
+description: "2015, condamné à 15 mois de prison sous art. 59 CPS. 2026, il est toujours en prison, pourquoi ?"
 ---
 
 ## Onze ans de “thérapie” derrière les barreaux
@@ -40,7 +40,7 @@ L’ordonnance pénale sanctionne un épisode survenu en soins aigus, alors que 
 
 Il a peur — l’infirmière le confirme. Et c’est dans ce contexte que surviennent un coup de pied et une morsure.
 
-Comment comprendre qu’une réaction d’un patient en crise psychotique devienne matière à sanction pénale ? en plus dans un établissement dont la mission première est de soigner ?
+Comment comprendre qu’une réaction d’un patient en crise psychotique devienne matière à sanction pénale ? En plus, dans un établissement dont la mission première est de soigner ?
 
 **Une contradiction qui interroge**
 
@@ -52,7 +52,7 @@ Curabilis n’a donné aucune suite disciplinaire aux incidents des 16 mars et 1
 
 **Une question de fond**
 
-Me Gruber se demande sincèrement si cette dénonciation tardive pourrait-elle être liée à la plainte déposée par Joseph pour violences disproportionnées ?
+Me Gruber se demande sincèrement si cette dénonciation tardive pourrait être liée à la plainte déposée par Joseph pour violences disproportionnées ?
 
 Plus largement, en logique carcérale est-ce possible que des symptômes liés à une maladie psychique ne soient pas interprétés comme des infractions pénales ?
 
@@ -64,7 +64,7 @@ Lire [*“Opposition–Plainte”*](/uploads/2026/03/Aff.-Joseph-Oppo-ordo-penal
 
 ## 2. Recours à la Cour européenne des droits de l’homme
 
-En août 2023, avec l’appui de L’ÉCART, Joseph dépose un recours à la Cour européenne des droits humains (CEDH).
+En août 2023, avec l’appui de L’ÉCART, Joseph dépose un recours à la Cour européenne des droits de l’homme (CEDH).
 
 Incarcéré en 2015, condamné en 2017, il a passé des années dans des établissements strictement carcéraux, totalement inadaptés à l’exécution d’une mesure thérapeutique :
 
@@ -116,7 +116,7 @@ Avec l’appui de son avocate et du Fonds de défense judiciaire du Collectif 59
 
 ## Enfin un lieu de soins
 
-📆  Ce n’est qu’au début de 2023, que Joseph est transféré à l’Unité de mesures de Curabilis. Pour la première fois depuis des années, il bénéficie d’un cadre légalement approprié et de soins adaptés.
+📆  Ce n’est qu’au début de 2023 que Joseph est transféré à l’Unité de mesures de Curabilis. Pour la première fois depuis des années, il bénéficie d’un cadre légalement approprié et de soins adaptés.
 
 📆 À fin avril 2026, un placement en foyer est évoqué sérieusement.
 

@@ -3,11 +3,11 @@ title: Soutenir
 bandeau: arc-en-ciel
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-17T16:19:50'
-description: 'Soutenir Soutenir L’ÉCART C’est …Rejoindre un mouvement de solidarité pour une justice toujours plus humaine, donc plus sûre pour toutes et tous.Chaque geste compte : une adhésion, un don, un […]'
+description: "Adhérer, faire un don ou parrainer : rejoindre un mouvement de solidarité pour une justice plus humaine, donc plus sûre pour toutes et tous."
 url: /soutenir/
 ---
 
-## Soutenir L'ÉCART
+## Soutenir L’ÉCART
 
 **C’est …**
 **Rejoindre** un mouvement de solidarité pour une justice toujours **plus humaine, donc plus sûre pour toutes et tous.**
@@ -19,7 +19,7 @@ Chaque geste compte : une adhésion, un don, un parrainage… tout renforce notr
 
 **Parrainer,** c’est soutenir durablement le **Fonds de défense judiciaire** (FDJ) et permettre à des patients sous main de justice d’accéder à une défense, jusqu’à la Cour européenne des droits humains si nécessaire.
 
-L’ÉCART étant reconnu d’utilité publique, les dons sont déductibles fiscalement.
+L’ÉCART étant reconnue d’utilité publique, les dons sont déductibles fiscalement.
 
 Chaque signe de solidarité est un bol de vitamines pour notre action.
 
@@ -44,7 +44,7 @@ Rte de Bière 3\
 1143 Apples
 
 **L’ÉCART – Trouble Mental et Prison**\
-Rte de Pampigny 25\
+Route de Pampigny 25\
 1143 Apples
 
 IBAN CH85 8080 8005 5800 3774 3\

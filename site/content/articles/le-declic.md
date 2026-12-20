@@ -5,9 +5,9 @@ lastmod: '2026-09-12T05:13:32'
 url: /le-declic/
 categories:
 - temoignages
-description: Le déclic Notes d’entretien réécrites le 22 juillet 2022, par Catherine Favre, lues et approuvées par Marc (prénom d’emprunt)
+description: "Notes d’entretien réécrites le 22 juillet 2022 par Catherine Favre, lues et approuvées par Marc (prénom d’emprunt)."
 ---
 
 Notes d’entretien réécrites le 22 juillet 2022, par Catherine Favre, lues et approuvées par Marc (prénom d’emprunt)
 
-{{< bouton lien="/uploads/2026/09/Le-declic.pdf" >}}L'article{{< /bouton >}}
+{{< bouton lien="/uploads/2026/09/Le-declic.pdf" >}}L’article{{< /bouton >}}

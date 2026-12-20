@@ -6,7 +6,7 @@ url: /lunivers-imaginaire-de-raphael/
 categories:
 - univers-de
 image: /uploads/2026/08/imageAffaires.png
-description: "2015, condamné à 15 mois de prison sous art. 59 CPS. \n2026, il est toujours en prison, pourquoi"
+description: "Raphaël, 32 ans, dont presque sept passés en prison sous l’article 59, écrit et dessine des mangas peuplés de justiciers au grand cœur."
 ---
 
 *Article publié le 11 mars 2026*
@@ -19,7 +19,7 @@ Raphaël, 32 ans dont presque sept années passées en prison soumis à l’arti
 
 Imprégnées des codes de la culture manga, ses bandes dessinées racontent les aventures de personnages de tout acabit : des êtres cruels et sans scrupules souvent. Mais ses véritables héros sont toujours des justiciers au grand cœur, des êtres confrontés à des situations désespérées et à la violence du monde.
 
-Car, c’est peut-être aussi de lui que parle Raphaël, alias Koteru Yantsu, son nom d’artiste. Avec une certaine malice et une ironie douce-amère, il évoque en toile de fond ses propres sentiments d’injustice et d’impuissance face au «système» qui l’écrase.
+Car, c’est peut-être aussi de lui que parle Raphaël, alias Koteru Yantsu, son nom d’artiste. Avec une certaine malice et une ironie douce-amère, il évoque en toile de fond ses propres sentiments d’injustice et d’impuissance face au « système » qui l’écrase.
 
 Atteint de troubles du spectre autistique diagnostiqués tardivement, Raphaël s’invente d’autres mondes où les drames finissent par céder la place à des épilogues heureux.
 
@@ -27,6 +27,6 @@ Atteint de troubles du spectre autistique diagnostiqués tardivement, Raphaël s
 
 *Découvrez les œuvres spécialement réalisées pour l’Action Maladie Psychique et Prison :*
 
-- [*«Jack, un voleur au grand cœur», BD*](/uploads/2026/11/z24-Un-voleur-au-grand-coeur-BD-2.pdf)
-- [*«59, l’article de la honte», BD*](/uploads/2026/11/z25-Larticle-de-la-honte-BD-2.pdf)
+- [*« Jack, un voleur au grand cœur », BD*](/uploads/2026/11/z24-Un-voleur-au-grand-coeur-BD-2.pdf)
+- [*« 59, l’article de la honte », BD*](/uploads/2026/11/z25-Larticle-de-la-honte-BD-2.pdf)
 - [Pour Madeleine](/uploads/2026/11/z26-raphael-pour-madeleine-2.pdf)

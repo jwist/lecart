@@ -6,14 +6,14 @@ url: /affaire-joseph/
 categories:
 - bulletins
 image: /uploads/2026/09/Kathrin-Gruber.jpg
-description: Bulletin – 24 fév. Invite-KG Mot de bienvenue Karen souhaite la bienvenue aux douze participant·es à cette deuxième rencontre, tenue dans un lieu original, à l’étage de la libraire « Clef
+description: "Bulletin de la rencontre du 24 février 2026 à la librairie « Clef de Sol », à Vevey, avec notre invitée Maître Kathrin Gruber, l’avocate de L’ÉCART."
 ---
 
-## Bulletin - 24 fév. Invite-KG
+## Bulletin - 24 fév. Invitée : Me K. Gruber
 
 ### Mot de bienvenue
 
-Karen souhaite la bienvenue aux douze participant·es à cette deuxième rencontre, tenue dans un lieu original, à l’étage de la libraire « Clef de Sol », à Vevey. C’est Astrid qui nous reçoit et animera le tour de table, afin que chacun puisse dire où il en est avec ce qu’il vit, avant l’arrivée de notre invitée du jour, *Maître Kathrin Gruber*, l’avocate de L’ÉCART.
+Karen souhaite la bienvenue aux douze participant·es à cette deuxième rencontre, tenue dans un lieu original, à l’étage de la librairie « Clef de Sol », à Vevey. C’est Astrid qui nous reçoit et animera le tour de table, afin que chacun puisse dire où il en est avec ce qu’il vit, avant l’arrivée de notre invitée du jour, *Maître Kathrin Gruber*, l’avocate de L’ÉCART.
 
 ## Tour de table
 
@@ -37,17 +37,17 @@ D’autres constatent au contraire que leur proche a fini par comprendre qu’il
 
 ## Des exigences irréalistes, mais des dettes bien réelles
 
-D’autres parents se sentent démunis, surpris d’apprendre encore et toujours de nouvelles choses. Un rapport concernant leurs fils qui est à Curabilis depuis 13 mois leur apprend par exemple qu’il a plusieurs actes de défaut de bien et que ses amendes non payées sont transformées en jours de prison supplémentaires. De plus on exigence de lui qu’il organise régulièrement un parloir familial. Alors qu’il souffre de troubles autistiques !
+D’autres parents se sentent démunis, surpris d’apprendre encore et toujours de nouvelles choses. Un rapport concernant leur fils qui est à Curabilis depuis 13 mois leur apprend par exemple qu’il a plusieurs actes de défaut de biens et que ses amendes non payées sont transformées en jours de prison supplémentaires. De plus on exige de lui qu’il organise régulièrement un parloir familial. Alors qu’il souffre de troubles autistiques !
 
 ## Informations utiles
 
 **📌** ***Divers***
 
-- **Livre de Eric Imseng**
+- **Livre d’Eric Imseng**
   - « Lueurs au creux de l’ombre » (entretiens avec un aumônier dans les prisons)
 
 - **Émission Vacarme**, du 26 au 30 janv. 2026
-  - L’excellente série de 5 reportages qui nous apporte un regard différent de ce qui se passe derrière les murs des Établissements pénitentiaires de la plaine de lʹOrbe. Cette série se termine avec l’émission *Les Échos de vacarme* et la participation du Prof. Hans Wolff ainsi que Julie de Dardel. Pour écouter :
+  - L’excellente série de 5 reportages qui nous apporte un regard différent de ce qui se passe derrière les murs des Établissements pénitentiaires de la plaine de lʹOrbe. Cette série se termine avec l’émission *Les Échos de Vacarme* et la participation du Prof. Hans Wolff ainsi que Julie de Dardel. Pour écouter :
 
 - <https://www.rts.ch/audio-podcast/2026/audio/prison-1-5-en-colonie-fermee-29132766.html>
 - <https://www.rts.ch/audio-podcast/2026/audio/prison-2-5-la-cle-des-champs-29132770.html>
@@ -58,7 +58,7 @@ D’autres parents se sentent démunis, surpris d’apprendre encore et toujours
 
 **📌** ***Liste des thèmes / intervenants proposés pour des prochaines invitations***
 
-- Aborder la question des finances avec un·e spécialiste : comment éviter les poursuites lorsque la majorité des dettes sont des dettes d’impôts, d’assurances maladies, de frais de justice ?  Se mettre en faillite personnelle ?
+- Aborder la question des finances avec un·e spécialiste : comment éviter les poursuites lorsque la majorité des dettes sont des dettes d’impôts, d’assurances maladie, de frais de justice ?  Se mettre en faillite personnelle ?
 - Intervention possible de Julie de Dardel, juriste ayant réalisé une étude sur les causes de la surpopulation carcérale dans le canton de Genève et qui pourrait aborder aussi la problématique qui nous touche, l’art. 59 du CPS.
 
 ## Questions - réponses
@@ -69,7 +69,7 @@ Voici les principaux enseignements :
 
 ## Mesures thérapeutiques en prison : que change la jurisprudence récente ?
 
-Les proches s’interrogent : après que le Tribunal fédéral a jugé que la Colonie ouverte des EPO n’était pas un lieu adéquat pour exécuter une mesure thérapeutique (arrêts d’octobre et novembre 2025), pourrait-il aussi considérer illégal un placement en secteur fermé d’un établissement pénitentiaire, genre La Colonie fermée, Bochuz, etc. ?
+Les proches s’interrogent : après que le Tribunal fédéral a jugé que la Colonie ouverte des EPO n’était pas un lieu adéquat pour exécuter une mesure thérapeutique (arrêts d’octobre et novembre 2025), pourrait-il aussi considérer illégal un placement en secteur fermé d’un établissement pénitentiaire, genre la Colonie fermée, Bochuz, etc. ?
 
 Me Gruber clarifie :
 

@@ -2,7 +2,7 @@
 title: Politique de cookies
 date: '2026-10-15T15:45:32'
 lastmod: '2026-12-01T04:05:01'
-description: Politique des cookies
+description: "Les cookies utilisés sur le site de L’ÉCART et la manière de gérer votre consentement."
 url: /politique-de-cookies-ue/
 aliases:
 - /politique-de-cookies/
@@ -10,7 +10,7 @@ aliases:
 
 ## Politique des cookies
 
-*Cette politique de cookies a été mise à jour pour la dernière fois le 15 octobre 2026 et s’applique aux citoyens et aux résidents permanents légaux de l’Espace Économique Européen et de la Suisse.*
+*Cette politique de cookies a été mise à jour pour la dernière fois le 15 octobre 2026 et s’applique aux citoyens et aux résidents permanents légaux de l’Espace économique européen et de la Suisse.*
 
 ## 1. Introduction
 
@@ -36,7 +36,7 @@ Les cookies de marketing/suivi sont des cookies ou toute autre forme de stockage
 
 ### 4.3 Réseaux sociaux
 
-Sur notre site web, nous avons inclus du contenu provenant de LinkedIn et Facebook pour promouvoir des pages web (par exemple, « like », « pin ») ou les partager (par exemple, « tweet ») sur des réseaux sociaux comme LinkedIn et Facebook. Ce contenu est intégré grâce un code obtenu de LinkedIn et Facebook et place des cookies. Ce contenu peut stocker et traiter certaines informations à des fins de publicité personnalisée.
+Sur notre site web, nous avons inclus du contenu provenant de LinkedIn et Facebook pour promouvoir des pages web (par exemple, « like », « pin ») ou les partager (par exemple, « tweet ») sur des réseaux sociaux comme LinkedIn et Facebook. Ce contenu est intégré grâce à un code obtenu de LinkedIn et Facebook et place des cookies. Ce contenu peut stocker et traiter certaines informations à des fins de publicité personnalisée.
 
 Veuillez lire la déclaration de confidentialité de ces réseaux sociaux (qui peut être modifiée régulièrement) afin de savoir ce qu’ils font de vos données (personnelles) traitées en utilisant ces cookies. Les données récupérées sont anonymisées autant que possible. LinkedIn et Facebook se trouvent aux États-Unis.
 
@@ -48,7 +48,7 @@ La page Agenda peut afficher le calendrier de L’ÉCART tel que le présente Go
 
 ### 6. Consentement
 
-Lorsque vous visitez notre site web pour la première fois, nous vous montrerons une fenêtre contextuelle avec une explication sur les cookies. Dès que vous cliquez sur « Enregistrer les préférences » vous nous autorisez à utiliser les catégories de cookies et d’extensions que vous avez sélectionnés dans la fenêtre contextuelle, comme décrit dans la présente politique de cookies. Vous pouvez désactiver l’utilisation des cookies via votre navigateur, mais veuillez noter que notre site web pourrait ne plus fonctionner correctement.
+Lorsque vous visitez notre site web pour la première fois, nous vous montrerons une fenêtre contextuelle avec une explication sur les cookies. Dès que vous cliquez sur « Enregistrer les préférences » vous nous autorisez à utiliser les catégories de cookies et d’extensions que vous avez sélectionnées dans la fenêtre contextuelle, comme décrit dans la présente politique de cookies. Vous pouvez désactiver l’utilisation des cookies via votre navigateur, mais veuillez noter que notre site web pourrait ne plus fonctionner correctement.
 
 ### 6.1 Gérez vos réglages de consentement
 
@@ -75,11 +75,11 @@ Pour exercer ces droits, veuillez nous contacter. Veuillez vous référer aux co
 
 Pour des questions et/ou des commentaires sur notre politique de cookies et cette déclaration, veuillez nous contacter en utilisant les coordonnées suivantes :
 
-L'ECART – Trouble Mental et Prison\
+L’ÉCART – Trouble Mental et Prison\
 Route de Pampigny 25\
 1143 Apples\
 Suisse\
 Site web : [https://lecart.ch](/)\
-E-mail : contact@ex.comlecart.ch
+E-mail : contact@lecart.ch
 
 Cette politique de cookies a été synchronisée avec [cookiedatabase.org](https://cookiedatabase.org/) le (pas encore synchronisés).

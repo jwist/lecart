@@ -203,6 +203,8 @@ img, video { max-width: 100%; height: auto; }
 .cartes { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.2rem; margin: 1.5rem 0; }
 .carte { background: #fff; border: 1px solid var(--bord); border-radius: var(--rayon); overflow: hidden; }
 .carte img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+/* Portraits (<div class="cartes portraits">): square, kept near the top so heads are whole */
+.cartes.portraits .carte img { aspect-ratio: 1/1; object-position: center 15%; }
 .carte-texte { padding: .8rem 1rem; }
 .carte-texte h3 { margin: 0 0 .3em; font-size: 1.05rem; }
 .carte-texte p { margin: 0; font-size: .98rem; }

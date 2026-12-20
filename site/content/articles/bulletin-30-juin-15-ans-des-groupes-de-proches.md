@@ -6,7 +6,7 @@ url: /bulletin-30-juin-15-ans-des-groupes-de-proches/
 categories:
 - bulletins
 image: /uploads/2026/09/Capture-decran-2026-09-12-a-07.26.26.png
-description: Rencontre du 30 juin 2026 – Stam Groupe de Proches 15 ans Aux origines du Groupe de Proches Après avoir clos la première Assemblée générale dans l’histoire de l’ÉCART avec
+description: "Rencontre du 30 juin 2026 : après la première Assemblée générale de L’ÉCART, le Groupe de Proches fête ses 15 ans."
 ---
 
 ## Rencontre du 30 juin 2026 - Stam
@@ -17,7 +17,7 @@ description: Rencontre du 30 juin 2026 – Stam Groupe de Proches 15 ans Aux ori
 
 ## Aux origines du Groupe de Proches
 
-Après avoir clos la première Assemblée générale dans l’histoire de l’ÉCART avec succès, sous une chaleur écrasante que les 31personnes présentes tentent d’apprivoiser à coups d’éventails et de gorgées d’eau, la deuxième partie est consacrée aux 15 ans du Groupe de Proches. Madeleine Pont, notre présidente, propose alors de remonter aux origines de cette aventure collective avant d’ouvrir, dans un second temps, un temps d’échange consacré aux projets à venir.
+Après avoir clos la première Assemblée générale dans l’histoire de L’ÉCART avec succès, sous une chaleur écrasante que les 31 personnes présentes tentent d’apprivoiser à coups d’éventails et de gorgées d’eau, la deuxième partie est consacrée aux 15 ans du Groupe de Proches. Madeleine Pont, notre présidente, propose alors de remonter aux origines de cette aventure collective avant d’ouvrir, dans un second temps, un temps d’échange consacré aux projets à venir.
 
 Pour revenir sur les origines, elle invite à la rejoindre sur scène trois personnes qui ont joué un rôle déterminant dans la création et le développement du groupe. Il y a tout d’abord Irene, qui a été la première à se tourner vers le GRAAP pour partager la réalité à laquelle les proches de patients détenus font face. Puis Éliane, première membre du comité d’organisation des Cafés Prison, et Ruth, qui lui a succédé.
 
@@ -29,11 +29,11 @@ Madeleine revient sur l’étincelle qui a donné naissance à ce projet en 2011
 
 Le texte de cette intervention au Congrès a valeur de *Texte fondateur* pour L’ÉCART. Il est le premier acte public du Groupe de Proches.
 
-## Le texte fondateur : des revendications toujours d'actualité
+## Le texte fondateur : des revendications toujours d’actualité
 
 Irene, l’une des proches présentes lors de l’élaboration du texte fondateur, donne lecture des propositions rédigées à l’époque. Le groupe évoque en premier lieu la création d’un espace de réflexion et d’échange sous la forme de Cafés Prison. Le texte appelle également à une représentation des proches au sein des commissions du Département de l’intérieur, et plus particulièrement du Service pénitentiaire. Si, depuis lors, treize Cafés Prison ont vu le jour, les proches restent encore aujourd’hui exclus des instances pénitentiaires et ne bénéficient d’aucune représentation institutionnelle.
 
-## Transformer l'épreuve en action
+## Transformer l’épreuve en action
 
 Irene partage ensuite un témoignage spontané et particulièrement émouvant sur le tout premier Café Prison. Elle se souvient avoir préparé cette rencontre avec le médecin responsable des soins psychiatriques de l’établissement où son fils était incarcéré depuis plusieurs années et souffrait profondément de sa situation. Malgré cette épreuve, elle a choisi de poursuivre la collaboration, convaincue que, si elle ne pouvait peut-être pas sauver son propre fils, il était essentiel de maintenir le dialogue avec les institutions afin que d’autres personnes puissent, à l’avenir, faire l’expérience de davantage de justice.
 
@@ -51,7 +51,7 @@ Madeleine revient ensuite sur une autre action marquante du Groupe de Proches : 
 
 ## Les fourgons : sensibiliser autrement
 
-À propos de ces fourgons, il est proposé de relancer une démarche auprès des autorités notamment par l’envoi d’un nouveau courrier aux deux chefs d’état concernés (MM V. Venizelos Chef du département de la sécurité et R. Nordmann, Chef du département de la santé), voire le lancement d’une pétition.
+À propos de ces fourgons, il est proposé de relancer une démarche auprès des autorités notamment par l’envoi d’un nouveau courrier aux deux conseillers d’État concernés (MM. V. Venizelos, chef du département de la sécurité et R. Nordmann, Chef du département de la santé), voire le lancement d’une pétition.
 
 Toujours sur ce sujet des fourgons, il a été suggéré de recourir au théâtre comme outil de sensibilisation. L’idée serait de mettre en scène, à travers de courtes saynètes, les réalités vécues par les patients détenus lors des transferts en fourgon cellulaire. Une collaboration avec une troupe de théâtre pourrait être explorée. Dans la même perspective, il a été évoqué une installation artistique inspirée du film *Thorberg* : une cellule de 9 m² reconstituée dans un musée permettant au public de faire l’expérience concrète de la détention. Il propose de s’inspirer de ce type de dispositif immersif, éventuellement sous la forme d’une installation itinérante accompagnée d’un dispositif sonore, voire de la reconstitution d’un fourgon cellulaire.
 
@@ -67,7 +67,7 @@ Il est proposé de relancer la démarche auprès de Vassilis Venizelos (Chef du 
 
 ## Mieux accompagner la sortie de détention
 
-Un père aborde ensuite la préparation à la sortie de prison. Il témoigne de la libération récente de son fils et déplore l’absence d’accompagnement en amont. Il décrit un manque de coordination concernant le suivi médical et psychiatrique, la médication, les rendez-vous de prise en charge, les aspects pratiques du retour à la vie civile ainsi que le soutien social. Il souligne qu’en l’absence d’un entourage ou d’un curateur, des détenus peuvent être libérés sans aucun soutien, sans d’agent de probation, ni de case-manager. Une maman confirme cette constatation.
+Un père aborde ensuite la préparation à la sortie de prison. Il témoigne de la libération récente de son fils et déplore l’absence d’accompagnement en amont. Il décrit un manque de coordination concernant le suivi médical et psychiatrique, la médication, les rendez-vous de prise en charge, les aspects pratiques du retour à la vie civile ainsi que le soutien social. Il souligne qu’en l’absence d’un entourage ou d’un curateur, des détenus peuvent être libérés sans aucun soutien, sans agent de probation, ni de case-manager. Une maman confirme cette constatation.
 
 La problématique du mode de distribution des médicaments en détention est aussi évoquée. Elle mériterait aussi une réflexion approfondie. Un thème d’enquête pour une Newsletter ?
 
@@ -75,8 +75,8 @@ Il a également été relevé les difficultés rencontrées par les parents pour
 
 ## Perspectives
 
-En conclusion, Madeleine présente les perspectives pour le prochain Cafés Prison. L’ÉCART étant une ONG romande, il se tiendra très probablement en Valais. Ce choix fait écho à un projet actuellement en réflexion dans ce canton : à la suite de plusieurs condamnations du canton pour des placements inadaptés de personnes sous mesure, la création d’un établissement fermé d’exécution des mesures en dehors du milieu carcéral fait l’objet d’une étude. Organiser le 14ème Café Prison en Valais serait une manière pour L’ÉCART de soutenir et de faire connaître cette initiative, qu’il considère porteuse d’espoir pour une prise en charge plus adaptée.
+En conclusion, Madeleine présente les perspectives pour le prochain Café Prison. L’ÉCART étant une ONG romande, il se tiendra très probablement en Valais. Ce choix fait écho à un projet actuellement en réflexion dans ce canton : à la suite de plusieurs condamnations du canton pour des placements inadaptés de personnes sous mesure, la création d’un établissement fermé d’exécution des mesures en dehors du milieu carcéral fait l’objet d’une étude. Organiser le 14e Café Prison en Valais serait une manière pour L’ÉCART de soutenir et de faire connaître cette initiative, qu’il considère porteuse d’espoir pour une prise en charge plus adaptée.
 
 Elle annonce également que le Groupe de Proches sera prochainement invité par l’Association valaisanne d’entraide psychiatrique (AVEP) afin de présenter les enjeux liés aux troubles mentaux et à la prison.
 
-*Anaïs Raeber, 13 Juillet 2026*
+*Anaïs Raeber, 13 juillet 2026*

@@ -5,7 +5,7 @@ lastmod: '2026-11-30T10:16:22'
 url: /une-eloge-poetique-aux-proches/
 categories:
 - temoignages
-description: Un éloge poétique aux Proches Intervention de Pierre-Dominique Scheder au 32e congrès du Graap 2022 La lampe de proches Si lointains et si proches
+description: "« La lampe de proches » : intervention de Pierre-Dominique Scheder au 32e congrès du Graap, en 2022."
 ---
 
 ### Intervention de [Pierre-Dominique Scheder](/association/#equipe) au 32e congrès du Graap 2022
@@ -14,4 +14,4 @@ description: Un éloge poétique aux Proches Intervention de Pierre-Dominique Sc
 
 *Si lointains et si proches*
 
-{{< bouton lien="/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf" >}}L'article{{< /bouton >}}
+{{< bouton lien="/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf" >}}L’article{{< /bouton >}}

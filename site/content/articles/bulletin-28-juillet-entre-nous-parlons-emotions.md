@@ -6,7 +6,7 @@ url: /bulletin-28-juillet-entre-nous-parlons-emotions/
 categories:
 - bulletins
 image: /uploads/2026/09/Capture-decran-2026-09-12-a-05.54.31.png
-description: ENTRE NOUS – Rencontre du 28 juillet 2026 Parcours de valeurs Un programme autour des émotions présenté par Astrid Karen étant en vacances, les huit personnes présentes ont été accueillies
+description: "Bulletin de la rencontre du 28 juillet 2026 à Vevey : un programme autour des émotions, le Parcours de valeurs, présenté par Astrid."
 ---
 
 ## ENTRE NOUS - Rencontre du 28 juillet 2026
@@ -49,11 +49,11 @@ Une autre famille observe une amélioration notable chez leur proche, qui a pu s
 
 ## Parlons « Émotions »
 
-Comme annoncé, Astrid nous a présenté le *Parcours de Valeurs*, une méthodologie développée par l’entreprise pour laquelle elle travaille, Global Human Values. Partant de l’idée qu’un changement positif, profond et durable est possible, même dans les contextes les plus difficiles, cette méthode a pour objectif d’alimenter la réflexion personnelle sur des thèmes tels que la responsabilisation et l’acquisition de compétences humaines, etc.
+Comme annoncé, Astrid nous a présenté le *Parcours de valeurs*, une méthodologie développée par l’entreprise pour laquelle elle travaille, Global Human Values. Partant de l’idée qu’un changement positif, profond et durable est possible, même dans les contextes les plus difficiles, cette méthode a pour objectif d’alimenter la réflexion personnelle sur des thèmes tels que la responsabilisation et l’acquisition de compétences humaines, etc.
 
-Cette méthode, *Parcours de Valeurs* est testée depuis 4 ans dans les prisons vaudoises. La demande des détenus passe par les aumôniers. Astrid relève qu’il a été constaté que, lorsque les personnes détenues peuvent explorer leurs valeurs, comprendre leurs mécanismes de fonctionnement, revisiter certaines décisions de vie et se reconnecter avec leur responsabilité personnelle, des transformations significatives deviennent possibles.
+Cette méthode, *Parcours de valeurs*, est testée depuis 4 ans dans les prisons vaudoises. La demande des détenus passe par les aumôniers. Astrid relève qu’il a été constaté que, lorsque les personnes détenues peuvent explorer leurs valeurs, comprendre leurs mécanismes de fonctionnement, revisiter certaines décisions de vie et se reconnecter avec leur responsabilité personnelle, des transformations significatives deviennent possibles.
 
-Elle nous en présente le programme : Il s’agit de 6 séances hebdomadaires en groupe de 5 à 10 personnes (6 personnes en prison) lors desquelles une réflexion est proposée, ainsi que des exercices concrets autour de **six valeurs clés**, choisies pour leur impact dans les parcours de réinsertion et de transformation personnelle :
+Elle nous en présente le programme : il s’agit de 6 séances hebdomadaires en groupe de 5 à 10 personnes (6 personnes en prison) lors desquelles une réflexion est proposée, ainsi que des exercices concrets autour de **six valeurs clés**, choisies pour leur impact dans les parcours de réinsertion et de transformation personnelle :
 
 - **Relations humaines** – Recréer du lien dans le respect mutuel
 - **Écoute active** – Apprendre à comprendre avant de vouloir être compris

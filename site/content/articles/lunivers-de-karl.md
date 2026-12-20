@@ -6,20 +6,20 @@ url: /lunivers-de-karl/
 categories:
 - univers-de
 image: /uploads/2026/08/imageAffaires.png
-description: "2015, condamné à 15 mois de prison sous art. 59 CPS. \n2026, il est toujours en prison, pourquoi"
+description: "Des mots pour tenir debout : l’univers de Karl et ce que représentent les sorties accompagnées pour les détenus."
 ---
 
 *Article publié le 11 mars 2026*
 
 ## Des mots pour tenir debout
 
-De l’extérieur, on n’imagine pas ce que représente les conduites accompagnées pour les détenus. Accordées au compte-goutte, très encadrées, ces sorties constituent souvent la seule occasion de se retrouver en famille hors du cadre glacial de la prison, la seule occasion d’entrevoir des paysages presque oubliés, de respirer l’air du dehors, l’air du monde « normal », un tout premier pas vers le long processus menant à la liberté.
+De l’extérieur, on n’imagine pas ce que représentent les conduites accompagnées pour les détenus. Accordées au compte-gouttes, très encadrées, ces sorties constituent souvent la seule occasion de se retrouver en famille hors du cadre glacial de la prison, la seule occasion d’entrevoir des paysages presque oubliés, de respirer l’air du dehors, l’air du monde « normal », un tout premier pas vers le long processus menant à la liberté.
 
 ## Toute une vie d’adulte en prison
 
-Il avait 21 ans, quand il a passé la porte de la prison pour la première fois. Âgé de 54 ans, il en est à sa 33ème année de prison. Maintenant, il a purgé sa peine depuis très longtemps. En exécution de mesure depuis 15 ans, il peine à voir la sortie du tunnel.
+Il avait 21 ans, quand il a passé la porte de la prison pour la première fois. Âgé de 54 ans, il en est à sa 33e année de prison. Maintenant, il a purgé sa peine depuis très longtemps. En exécution de mesure depuis 15 ans, il peine à voir la sortie du tunnel.
 
-Depuis peu, il bénéfice d’autorisations de conduite accompagnée. Ces petits moments de presque normalité.
+Depuis peu, il bénéficie d’autorisations de conduite accompagnée. Ces petits moments de presque normalité.
 
 Dans le texte à découvrir ici, il raconte la sortie organisée à l’occasion de l’anniversaire de sa mère.
 
