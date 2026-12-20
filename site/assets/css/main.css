@@ -1,4 +1,5 @@
 /* L’ÉCART – prototype stylesheet. Colours and fonts taken from the current Elementor kit. */
+@font-face { font-family: "Poppins"; font-weight: 400; font-display: swap; src: url("../fonts/poppins-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Poppins"; font-weight: 500; font-display: swap; src: url("../fonts/poppins-latin-500-normal.woff2") format("woff2"); }
 @font-face { font-family: "Poppins"; font-weight: 600; font-display: swap; src: url("../fonts/poppins-latin-600-normal.woff2") format("woff2"); }
 @font-face { font-family: "Source Sans 3"; font-weight: 400; font-display: swap; src: url("../fonts/source-sans-3-latin-400-normal.woff2") format("woff2"); }
@@ -14,7 +15,8 @@
   --gris: #54595F;        /* secondary */
   --texte: #3f4449;       /* body text; the live site’s #7A7A7A fails WCAG contrast */
   --fond-clair: #f3f8f5;
-  --vert-titre: #399a6d;  /* the site's green, a shade darker so large headings reach 3:1 */
+  --vert-titre: #399a6d;
+  --vert-bouton: #338460;  /* the original's button green #43AD7D, darkened until white text reaches 4.5:1 */  /* the site's green, a shade darker so large headings reach 3:1 */
   --bord: #dfe6e2;
   --rayon: 10px;
   --largeur: 760px;
@@ -43,28 +45,40 @@ img, video { max-width: 100%; height: auto; }
 .btn-clair:hover { background: var(--vert-fonce); color: #fff; }
 
 /* header and menu */
-.entete { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--bord); }
-.entete-inner { max-width: var(--large); margin: 0 auto; padding: .5rem 1rem; display: flex; align-items: center; gap: 1rem; }
-.logo img { display: block; height: 60px; width: auto; }
-.menu { margin-left: auto; }
-.menu > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .2rem; }
+/* header, measured on lecart.ch: 100px high, full width, logo 225px wide at the left,
+   menu in Poppins 16px #1c244b with a ▾ for submenus and a 1px underline on hover and on the
+   current item, Soutenir pill and search icon on the right. */
+.entete { position: sticky; top: 0; z-index: 50; background: #fff; }
+.entete-inner { min-height: 100px; padding: 0 1rem 0 1.5rem; display: flex; align-items: center; gap: 1.5rem; }
+.logo img { display: block; width: 225px; height: auto; }
+.menu { flex: 1; display: flex; justify-content: center; }
+.menu > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.45rem; }
 .menu li { position: relative; }
-.menu a { display: block; padding: .6rem .7rem; text-decoration: none; color: var(--gris); font-family: "Poppins", sans-serif; font-weight: 500; font-size: .95rem; }
-.menu .actif > a, .menu a:hover { color: var(--vert-fonce); }
-.sous-menu { display: none; position: absolute; left: 0; top: 100%; min-width: 250px; background: #fff; list-style: none; margin: 0; padding: .4rem 0; border: 1px solid var(--bord); border-radius: var(--rayon); box-shadow: 0 8px 20px rgba(0,0,0,.08); }
-.sous-menu a { font-weight: 400; font-family: "Source Sans 3", sans-serif; font-size: 1rem; }
+.menu a { display: flex; align-items: center; gap: .55rem; text-decoration: none; color: #1c244b; font-family: "Poppins", sans-serif; font-weight: 400; font-size: 1rem; }
+.menu > ul > li > a { padding: 5px 0; border-bottom: 1px solid transparent; }
+.menu > ul > li > a:hover, .menu > ul > li.actif > a { color: #324a6d; border-bottom-color: #324a6d; }
+.menu .fleche { width: 10px; height: 6px; fill: currentColor; }
+.sous-menu { display: none; position: absolute; left: 0; top: 100%; min-width: 240px; background: #f3f5f8; list-style: none; margin: 0; padding: 0; z-index: 60; }
+.sous-menu a { padding: 13px 20px; }
+.sous-menu a:hover { color: #324a6d; background: #e8ecf1; }
 .a-sous-menu:hover > .sous-menu, .a-sous-menu:focus-within > .sous-menu { display: block; }
-.entete-actions { display: flex; align-items: center; gap: .5rem; }
-.icone-recherche svg { width: 24px; height: 24px; fill: none; stroke: var(--gris); stroke-width: 2; display: block; }
-.menu-bouton { display: none; margin-left: auto; background: none; border: 2px solid var(--gris); border-radius: 6px; padding: .4rem .8rem; font: inherit; font-weight: 600; color: var(--gris); cursor: pointer; }
+.entete-actions { display: flex; align-items: center; gap: 1.3rem; }
+.btn-soutenir { display: inline-block; background: var(--vert-bouton); color: #fff; font-family: "Poppins", sans-serif; font-size: 1rem; padding: 7px 30px; border-radius: 100px; text-decoration: none; border: 1px solid var(--vert-bouton); }
+.btn-soutenir:hover { background: #fff; color: var(--vert-bouton); }
+.icone-recherche svg { width: 25px; height: 25px; fill: #1c244b; display: block; }
+.menu-bouton { display: none; margin-left: auto; background: none; border: 2px solid #1c244b; border-radius: 6px; padding: .4rem .8rem; font: inherit; font-weight: 600; color: #1c244b; cursor: pointer; }
 
-@media (max-width: 1080px) {
+@media (max-width: 1100px) {
+  .entete-inner { min-height: 80px; padding: 0 1rem; gap: 1rem; }
+  .logo img { width: 180px; }
   .menu-bouton { display: block; }
   .menu { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--bord); max-height: calc(100vh - 80px); overflow: auto; }
   .menu.ouvert { display: block; }
-  .menu > ul { flex-direction: column; padding: .5rem 1rem 1rem; }
-  .sous-menu { display: block; position: static; border: 0; box-shadow: none; padding: 0 0 0 1rem; }
-  .entete-actions { margin-left: 0; }
+  .menu > ul { flex-direction: column; gap: 0; padding: .5rem 1rem 1rem; }
+  .menu > ul > li > a { padding: .6rem 0; border-bottom: 0; }
+  .menu .fleche { display: none; }
+  .sous-menu { display: block; position: static; background: none; padding: 0 0 0 1rem; }
+  .sous-menu a { padding: .45rem 0; }
   .btn-soutenir { display: none; }
 }
 
@@ -226,15 +240,33 @@ img, video { max-width: 100%; height: auto; }
 .documents small { color: var(--gris); }
 
 /* footer */
-.pied { background: #efefef; color: #3f4449; margin-top: 3rem; }   /* light grey, as on lecart.ch */
-.pied a { color: #3f4449; }
-.pied a.btn { color: #fff; }
-.pied-inner { max-width: var(--large); margin: 0 auto; padding: 2.5rem 1rem 1rem; display: grid; grid-template-columns: 1fr 1fr auto; gap: 2rem; }
-.pied-actions { display: flex; flex-direction: column; align-items: stretch; }
-.pied-actions .btn { text-align: center; }
-.pied-bas { max-width: var(--large); margin: 0 auto; padding: 1rem; border-top: 1px solid #d6d6d6; font-size: .9rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-.pied-bas nav a { margin-right: 1rem; }
-@media (max-width: 800px) { .pied-inner { grid-template-columns: 1fr; } }
+/* footer, measured on lecart.ch: #efefef, three columns over the full width, grey medium-weight
+   text 17px/26px, pink e-mail links, three 297x50 buttons with 20px corners 40px apart.
+   Text #6b6b6b and buttons #338460 are a shade darker than the original's #7A7A7A / #43AD7D for contrast. */
+.pied { background: #efefef; color: #6b6b6b; font-weight: 500; font-size: 17px; line-height: 26px; }
+.pied a { color: #6b6b6b; text-decoration: none; }
+.pied a[href^="mailto:"] { color: #c23062; }
+.pied a:hover { text-decoration: underline; }
+.pied .tel { font-size: 16px; }
+.pied-inner { display: grid; grid-template-columns: 328fr 445fr 445fr; padding: 10px; min-height: 310px; }
+.pied-col { padding: 30px; }
+.pied-col:first-child { padding-left: 20px; }
+.pied-col p { margin: 0; }
+.pied-petit { margin-top: 1.6rem; font-size: 13px; line-height: 1.5; color: #6a6a6a; }
+.pied-petit nav { display: flex; flex-wrap: wrap; column-gap: .8rem; }
+.pied-petit nav a { font-size: 13px; white-space: nowrap; }
+.pied-petit p { font-size: 11px; line-height: 1.5; }
+.pied-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 40px; }
+.btn-pied { display: block; width: 297px; max-width: 100%; text-align: center; background: var(--vert-bouton); color: #fff !important; font-size: 16px; line-height: 26px; padding: 12px 24px; border-radius: 20px; text-decoration: none !important; }
+.btn-pied:hover { background: var(--vert-fonce); }
+@media (max-width: 800px) {
+  .pied-inner { display: flex; flex-direction: column; }
+  .pied-col { padding: 20px 10px; }
+  .pied-actions { gap: 16px; }
+  .pied-col:first-child { display: contents; }            /* on phones the small print goes last */
+  .pied-col:first-child > p { padding: 20px 10px; }
+  .pied-petit { order: 9; margin: 0; padding: 10px 10px 20px; }
+}
 
 /* newsletter embed spacing */
 #newsletter-inscription { margin: 1.5rem 0; }

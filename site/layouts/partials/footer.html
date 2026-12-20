@@ -1,26 +1,27 @@
+{{/* Laid out like lecart.ch: light grey, three columns (association, coordinator, three
+     buttons), the legal links and the credit in small print under the first column. */}}
 <footer class="pied">
   <div class="pied-inner">
-    <div>
-      <p><strong>{{ index site.Params.adresse 0 }}</strong><br>{{ range after 1 site.Params.adresse }}{{ . }}<br>{{ end }}
+    <div class="pied-col">
+      <p>{{ range site.Params.adresse }}{{ . }}<br>{{ end }}
       <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br>
-      <a href="tel:{{ replace site.Params.telephone " " "" }}">{{ site.Params.telephone }}</a></p>
-      <p><a href="{{ site.Params.linkedin }}" rel="noopener">LinkedIn</a></p>
+      <a class="tel" href="tel:{{ replace site.Params.telephone " " "" }}">{{ site.Params.telephone }}</a></p>
+      <div class="pied-petit">
+        <nav aria-label="Informations légales">{{ range site.Menus.footer }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
+        <p>© {{ now.Year }} L’ÉCART avec la précieuse collaboration de <em>FP Services</em></p>
+      </div>
     </div>
-    <div>
+    <div class="pied-col">
       {{ with site.Params.coordination }}
-      <p><strong>{{ .nom }}</strong><br>{{ .role }}<br>
+      <p>{{ .nom }}<br>{{ range split .role " · " }}{{ . }}<br>{{ end }}
       <a href="mailto:{{ .email }}">{{ .email }}</a><br>
-      <a href="tel:{{ replace .telephone " " "" }}">{{ .telephone }}</a></p>
+      <a class="tel" href="tel:{{ replace .telephone " " "" }}">{{ .telephone }}</a></p>
       {{ end }}
     </div>
-    <div class="pied-actions">
-      <a class="btn" href="{{ "/soutenir/?demande=adhesion#devenir-membre" | partial "lien" }}">Devenir membre</a>
-      <a class="btn" href="{{ "/coordonnees/#newsletter" | partial "lien" }}">S’abonner à la Newsletter</a>
-      <a class="btn btn-don" href="{{ site.Params.don }}" rel="noopener">Faire un don</a>
+    <div class="pied-col pied-actions">
+      <a class="btn-pied" href="{{ "/soutenir/?demande=adhesion#devenir-membre" | partial "lien" }}">Devenir membre</a>
+      <a class="btn-pied" href="{{ "/coordonnees/#newsletter" | partial "lien" }}">S’abonner à la Newsletter</a>
+      <a class="btn-pied" href="{{ site.Params.don }}" rel="noopener">Faire un don</a>
     </div>
-  </div>
-  <div class="pied-bas">
-    <nav aria-label="Informations légales">{{ range site.Menus.footer }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
-    <p>© {{ now.Year }} L’ÉCART avec la précieuse collaboration de FP Services</p>
   </div>
 </footer>

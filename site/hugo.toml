@@ -62,19 +62,24 @@ timeZone = "Europe/Zurich"
     weight = 1
   [[menus.main]]
     parent = "accueil"
+    name = "Agenda"
+    url = "/events/"
+    weight = 2
+  [[menus.main]]
+    parent = "accueil"
     name = "Des Actions concrètes"
     url = "/#actions-concretes"
-    weight = 2
+    weight = 3
   [[menus.main]]
     parent = "accueil"
     name = "Le Collectif 59"
     url = "/#collectif-59"
-    weight = 3
+    weight = 4
   [[menus.main]]
     parent = "accueil"
     name = "Des Partenaires"
     url = "/#partenaires"
-    weight = 4
+    weight = 5
 
   [[menus.main]]
     identifier = "actions"
@@ -148,11 +153,6 @@ timeZone = "Europe/Zurich"
     url = "/collectif-59/#adresses-utiles"
     weight = 6
 
-  [[menus.main]]
-    identifier = "agenda"
-    name = "Agenda"
-    url = "/events/"
-    weight = 4
 
   [[menus.main]]
     identifier = "association"
