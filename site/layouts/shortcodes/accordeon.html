@@ -1,4 +1,6 @@
-<details class="accordeon" data-bloc>
+{{/* A folding block: {{% accordeon titre="…" id="…" %}} Markdown {{% /accordeon %}}.
+     With an id, a link to /page/#id opens the block on arrival (assets/js/menu.js). */}}
+<details class="accordeon"{{ with .Get "id" }} id="{{ . }}"{{ end }} data-bloc>
 <summary>{{ .Get "titre" }}</summary>
 <div class="accordeon-corps">
 

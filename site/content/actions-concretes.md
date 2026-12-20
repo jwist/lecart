@@ -71,7 +71,7 @@ Animatrice du Groupe de Proches
 
 {{% /colonnes %}}
 
-{{% accordeon titre="Rencontres et événements passés" %}}
+{{% accordeon titre="Rencontres et événements passés" id="rencontres-passees" %}}
 
 {{< rencontres passees >}}
 

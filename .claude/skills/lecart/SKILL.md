@@ -66,21 +66,52 @@ Also ask, every time it applies:
 3. Add it to `data/documents.yaml` (group "Bulletins du Groupe de Proches").
 4. Ask whether it also needs an article (category `bulletins`), as past bulletins had.
 
-### Groupe de Proches programme (the cards on Actions concrètes)
-The meetings are listed in `site/data/programme.yaml`, one entry each: `date` (YYYY-MM-DD),
-`titre` (first line, bold), `texte` (optional second line). Add, change or remove entries there;
-never edit the cards in the page. Past meetings hide themselves, so a new semester means adding
-the new dates and deleting the old ones. This list is separate from the Google Calendar: ask
-whether the same meetings should also go into the calendar (Agenda page).
+### Groupe de Proches: the three kinds of meeting information
+Actions concrètes, section "Groupe de Proches", shows meetings in three places. Pick the right
+one from the request; when in doubt, ask.
 
-### Rencontre with its own page ("À l'affiche" on Actions concrètes)
-Copy the template at the top of `site/data/rencontres.yaml` and fill it in: `adresse` (the page
-is `/event/<adresse>/`, check it is free), `date`, `heure`, `titre`, `theme`, `lieu`, `image`,
-optional `texte`, `liens`, `organisateur`, `fin`, and `inscription: true` for "S’annoncer à Karen".
-Ask for the picture (an invitation, a poster or the guest's photo, with their agreement) and do not
-invent the time or the place. The card shows under "À l'affiche" until the day after, then moves
-to "Rencontres et événements passés" by itself. If the semester programme (`programme.yaml`) has
-the same day, its card links to the page automatically. Ask whether it also goes in the calendar.
+| Request sounds like | Where | What it shows |
+|---|---|---|
+| "le programme du semestre", "ajoute le 25 mai", a printed programme | `site/data/programme.yaml` | short cards: date band, title, one line |
+| "une rencontre avec un invité", "mets l'invitation en ligne", a poster or a guest's photo | `site/data/rencontres.yaml` | a card under "À l'affiche" with picture, and its own page `/event/<adresse>/` |
+| "ajoute au calendrier", a date people should subscribe to | Google Calendar (recipe below) | the Agenda page and the home page |
+
+The same meeting may go in two or three of them: ask once ("aussi dans le programme et/ou le
+calendrier ?"). Keep the wording identical in each (names with the same spelling and hyphens,
+e.g. "Jean-Pascal Dujardin"): `grep -rn` the name in `site/data` and `site/content` and fix any
+other spelling, saying so.
+
+#### Semester programme (`programme.yaml`)
+- One entry per meeting: `date` (YYYY-MM-DD), `titre` (bold first line), `texte` (optional second
+  line). `periode` at the top is the line under the heading ("1er semestre 2027").
+- Order does not matter (sorted by date); past meetings hide themselves in the browser.
+- New semester: change `periode`, add the new dates, delete the old ones (they are hidden anyway).
+- Change or cancel a meeting: edit or delete its entry; nothing else to touch.
+- "1er" for the first of the month is written by the site; type the date as 2027-04-01.
+- Spell-check the French (accents, "Précisions à venir"), keep the association's capitals
+  ("Entre Nous"), and show the corrections in the answer.
+
+#### Rencontre with its own page (`rencontres.yaml`)
+- Copy the template at the top of the file and fill it in: `adresse` (the page is
+  `/event/<adresse>/`: lower case, no accents, hyphens; check it is free with
+  `grep -n adresse: site/data/rencontres.yaml`), `date`, optional `fin` (last day), `heure`,
+  `titre`, `theme`, `lieu`, `organisateur`, `image`, `texte` (Markdown), `liens` (buttons:
+  `titre` + `url`), `inscription: true` (adds "S’annoncer à Karen", text at the top of the file).
+- Ask for the picture (invitation, poster, or the guest's photo with their agreement) and never
+  invent the time or the place: leave `heure` out if nobody gave it.
+- Pictures go to `site/static/uploads/<year>/<month>/`; convert a big PNG photo to JPEG
+  (`sips -s format jpeg -s formatOptions 82 in.png --out out.jpg`).
+- It shows under "À l'affiche" until the day after (`fin`, or `date`), then moves by itself to the
+  accordion "Rencontres et événements passés". A programme card on the same day links to the page.
+- Change a rencontre: edit its entry. Remove one: ask first (its address may be in e-mails
+  already sent); keep old entries, they make the history.
+- Never change an existing `adresse`: old links and e-mails point at it. (One old entry,
+  Dujardin, keeps the WordPress address `invitee-mme-cindy-steinmann` for that reason.)
+- Links to use in e-mails or other pages: the page `/event/<adresse>/`, the next rencontres
+  `/actions-concretes/#a-l-affiche`, the past ones `/actions-concretes/#rencontres-passees`
+  (opens the accordion on arrival).
+- Trap: the page itself has no date on purpose; Hugo does not publish pages dated in the future,
+  so never add `dates` to `site/content/rencontres/_content.gotmpl`.
 
 ### Event in the agenda
 Events live in the public Google Calendar whose ID is `[params.agenda] id` in the settings of the
@@ -98,6 +129,8 @@ If the calendar ID is empty or "demo", the site has no real calendar yet: say so
   menu links point at the anchors.
 - Layout requests ("put this next to that", "on a green background"): use the blocks in
   `CLAUDE.md` (columns, image beside text, bands). Do not add CSS for one page.
+- A link that should open an accordion: give the accordion an `id` (`{{% accordeon titre="…"
+  id="…" %}}`) and link to `/page/#id`; it opens on arrival and scrolls to it.
 
 ### Document for the documents page
 Add `titre`, `groupe`, `mis_en_ligne` (YYYY-MM) and `fichier` to `site/data/documents.yaml`, in

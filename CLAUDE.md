@@ -71,7 +71,7 @@ Blocks (shortcodes) in the text:
 | Image beside text | `{{% image-texte image="/uploads/…" cote="droite" largeur="40" legende="…" alt="…" %}}` text `{{% /image-texte %}}` |
 | Cards | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
-| Accordion | `{{% accordeon titre="…" %}}` text `{{% /accordeon %}}` |
+| Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival (also when the id is on a `<span class="ancre">` just before it) |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |
 | Rencontres | `{{< rencontres >}}` (next ones, "À l'affiche") and `{{< rencontres passees >}}`: cards from `data/rencontres.yaml` linking to each page; a rencontre moves to the past list by itself |
 | Article list | `{{< liste-articles categorie="temoignages" >}}` |

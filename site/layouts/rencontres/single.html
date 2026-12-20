@@ -17,7 +17,7 @@
           {{ with $r.texte }}{{ . | $.RenderString (dict "display" "block") }}{{ end }}
           {{ with $r.liens }}<p class="rencontre-liens">{{ range . }}{{ $externe := or (hasPrefix .url "http") (strings.HasSuffix .url ".pdf") }}<a class="btn" href="{{ .url | partial "lien" }}"{{ if $externe }} target="_blank" rel="noopener"{{ end }}>{{ .titre }}</a> {{ end }}</p>{{ end }}
           {{ if $r.inscription }}{{ with hugo.Data.rencontres.inscription }}<div class="rencontre-inscription">{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}{{ end }}
-          <p class="rencontre-retour"><a href="{{ "/actions-concretes/#a-l-affiche" | partial "lien" }}">Toutes les rencontres et événements</a></p>
+          <p class="rencontre-retour"><a href="{{ "/actions-concretes/#a-l-affiche" | partial "lien" }}">Prochaines rencontres</a> · <a href="{{ "/actions-concretes/#rencontres-passees" | partial "lien" }}">Rencontres et événements passés</a></p>
         </div>
       </div>
     </div>
