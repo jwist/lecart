@@ -6,12 +6,12 @@ baseURL = "https://jwist.github.io/lecart/"
 [params]
   noindex = true
 
-# Demo agenda: a static copy of the events (static/demo-agenda/), in the shape
-# the Google Calendar API returns, until the association's calendar exists.
+# Agenda: test calendar "Lecart" (public) in a personal Google account. The API key is
+# public by design (every browser receives it); in Google Cloud it is restricted to the
+# Calendar API and to https://jwist.github.io/* and http://localhost:1313/*.
 [params.agenda]
-  id = "demo"
-  apiKey = "demo"
-  apiBase = "/lecart/demo-agenda"
+  id = "ae1d22e15eaefd4cbfad3488c1b68f42df5f1533b4138097b97675ead407a94c@group.calendar.google.com"
+  apiKey = "AIzaSyBDM_K4GQXZy71bbH_X32ENCocjuW-Ypz0"
 
 # Forms: test deployment of apps-script/Code.gs in a personal Google account
 # (mail to that account, copy in the "lecart.ch – formulaires (test du prototype)" Sheet).

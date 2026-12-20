@@ -25,7 +25,7 @@ def check(name, ok, detail=""):
 
 pages = {}
 for f in PUB.rglob("*.html"):
-    if "pagefind" in f.parts or "admin" in f.parts:   # admin/ is the editor (Decap CMS), not a public page
+    if "pagefind" in f.parts:   # the search index, not a page
         continue
     pages[f] = BeautifulSoup(f.read_text(), "html.parser")
 redirects = {f: s for f, s in pages.items() if s.select_one('meta[http-equiv="refresh"]')}

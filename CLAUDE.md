@@ -1,0 +1,125 @@
+# lecart.ch: project notes for Claude
+
+The website of L’ÉCART – Trouble Mental et Prison, an association in French-speaking
+Switzerland. It is a static Hugo site rebuilt from the old WordPress site (lecart.ch).
+Content is French Markdown. There is no web editor: changes go through Claude with the
+`lecart` skill (`.claude/skills/lecart/SKILL.md`), which holds the step-by-step recipes.
+This file holds the facts about the site.
+
+The repository is **public** (github.com/jwist/lecart). Never write a password, API secret or
+personal address into it.
+
+## Where things are
+
+| What | Where |
+|---|---|
+| Pages | `site/content/*.md` (`_index.md` is the home page) |
+| Articles (news, testimonies, bulletins, affaires) | `site/content/articles/<slug>.md` |
+| Images, PDFs, videos | `site/static/uploads/<year>/<month>/`, linked as `/uploads/<year>/<month>/<file>` |
+| Banner images | `site/assets/ciels/`, listed in `site/data/ciels.yaml` |
+| Documents page (PDF list) | `site/data/documents.yaml` |
+| Speakers' bios | `site/data/intervenants.yaml` |
+| Menu, contact details, site settings | `site/hugo.toml` |
+| Settings per build | `site/config/pages/` (GitHub Pages preview), `site/config/poc/` (local, against the mock) |
+| Templates and blocks | `site/layouts/` (`shortcodes/` are the blocks used in the text) |
+| Styles and scripts | `site/assets/css/main.css`, `site/assets/js/` |
+| Form handler (Google Apps Script) | `apps-script/Code.gs`, tests in `apps-script/test.mjs` |
+| Local stand-in for Google | `mock/server.mjs` (port 8788) |
+| Site checks | `tests/check_site.py` |
+| What was tested, open questions | `EVALUATION.md` |
+
+## Content format
+
+An article:
+
+```markdown
+---
+title: Témoignage de la maman de Christian
+date: '2026-12-20T10:00:00'
+url: /temoignage-de-la-maman-de-christian/
+categories:
+- temoignages
+image: /uploads/2026/12/photo.jpg
+description: One or two sentences, shown in lists and by Google.
+---
+
+Text in Markdown.
+```
+
+- Categories in use: `affaires`, `affaire-en-cours`, `temoignages`, `univers-de`, `bulletins`,
+  `non-classe`. Each has a page at `/category/<name>/`; Collectif 59 lists `affaires`,
+  `univers-de` and `temoignages`. The home page shows the latest articles of any category.
+- `url` is the page address. Old articles keep their WordPress address; a new one uses its slug:
+  lower case, no accents, words joined by hyphens, and not already used by another page
+  (`grep -rh '^url:' site/content`).
+- A page has `title`, `description` and usually `bandeau` (the banner key from `data/ciels.yaml`).
+
+## Page layout blocks
+
+Each `##` heading starts a full-width section. At the end of the heading:
+`{.bande}` pale green band, `{.bande-turquoise}`, `{.bande-grise}`, `{.centre}` centred grey title,
+`{#name}` anchor (menu links point at these: do not rename one without updating `hugo.toml`).
+
+Blocks (shortcodes) in the text:
+
+| Block | Syntax |
+|---|---|
+| Columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`; options `rapport="1-2"`, `"2-1"`, `"1-1-1"` (three per row); `fond="vert"`, `"turquoise"`, `"gris"` on `colonnes` (first column) or on each `colonne` |
+| Image beside text | `{{% image-texte image="/uploads/…" cote="droite" largeur="40" legende="…" alt="…" %}}` text `{{% /image-texte %}}` |
+| Cards | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
+| Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
+| Accordion | `{{% accordeon titre="…" %}}` text `{{% /accordeon %}}` |
+| Article list | `{{< liste-articles categorie="temoignages" >}}` |
+| Agenda | `{{< agenda nombre="3" >}}` |
+| Video | `{{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}`, YouTube: `{{< youtube-lien id="…" >}}` |
+| Form, newsletter | `{{< formulaire >}}`, `{{< newsletter >}}` |
+
+`{{% %}}` blocks contain Markdown; `{{< >}}` blocks take their content as is.
+The README's "Page layout" section explains the banners and blocks in more detail.
+
+## Agenda and forms (Google)
+
+- **Agenda**: the browser reads a public Google Calendar through the Calendar API
+  (`assets/js/agenda.js`), using `[params.agenda]` in the build's settings (`id`, `apiKey`).
+  So a new event is a calendar entry, not a file in this repository, and it shows on the site
+  without a rebuild. Event text: title, place (`location`, linked to a map), description (simple
+  HTML: bold, italics, links, lists). Events have no pictures.
+  The calendar must be public with "See all event details" (with "free/busy only" events show as
+  "(sans titre)"). Test calendar "Lecart": ID and key in `site/config/pages/hugo.toml`.
+- **Forms**: one form (message, membership, sponsorship) posts to the Apps Script web app in
+  `[params.formulaires] endpoint`. It emails the association and copies each answer into a Google
+  Sheet. After changing `apps-script/Code.gs`, the person who owns the script pastes it into the
+  Apps Script editor and deploys a new version; the address stays the same.
+
+## Credentials (where they are, never what they are)
+
+- **GitHub**: pushes use the local `gh` login and SSH key of the person running Claude. Account
+  `jwist`, repository `jwist/lecart`.
+- **Google**: the Apps Script and the test Sheet ("lecart.ch – formulaires (test du prototype)")
+  live in the Google account of the person who deployed them. The calendar ID and the Calendar
+  API key go in `[params.agenda]`; the key is public by design (it is sent to every browser), so it
+  must be restricted to the Calendar API and to the site's address in Google Cloud.
+- `site/config/test-google/` is git-ignored: local test settings that point at the real Apps Script.
+
+## Build, check, preview, publish
+
+```bash
+scripts/build.sh poc                                     # build + search index, against the mock
+uv run --quiet --no-project --with beautifulsoup4 python -I tests/check_site.py   # 15 checks
+```
+
+Preview with the mock (agenda and forms work offline): `node mock/server.mjs` in one terminal,
+`cd site && hugo server --environment poc` in another, then http://localhost:1313.
+
+Publishing = commit to `main` and push. GitHub Actions (`.github/workflows/pages.yml`) builds with
+`--environment pages` and publishes https://jwist.github.io/lecart/ in about 30 seconds
+(`gh run watch -R jwist/lecart`). lecart.ch itself is still the old WordPress site.
+
+## Rules
+
+- Commit and push only when the person asks for it.
+- No em-dashes in text written for the site or the docs.
+- Python only through `uv run` (never pip).
+- Keep the French typography of the surrounding text (« », ’, space before : ; ! ?).
+- People in the articles are patients, detainees and their relatives: never add a surname, case
+  number, address or medical detail that the person asking did not explicitly give for publication.

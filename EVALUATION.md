@@ -4,8 +4,8 @@ Date: 20 December 2026. Hugo 0.172, Pagefind 1.6, tested in Chromium (desktop 12
 
 **Short answer:** the static version holds the whole site. All content was converted
 automatically and every feature tested works.
-Two points still need a real Google account to confirm (below). The browser editor for
-volunteers works on every page, with forms for cards, buttons and accordions.
+Two points still need a real Google account to confirm (below). Changes are made through Claude
+Code with the `lecart` skill; there is no web editor.
 
 ## What was migrated
 
@@ -108,59 +108,30 @@ joining, and joining and sponsoring no longer means filling two forms.
   into full-width sections at each `##` heading, with the original's pale green, turquoise and grey
   bands, and two-column, three-per-row and image-beside-text blocks where the original has them
   (Actions concrètes, Collectif 59, Association, Contact, Soutenir). All of it is set from the page
-  itself and has a form in the editor; see "Page layout" in the README.
+  itself; see "Page layout" in the README.
 - The headings use a green a shade darker than the original's #43AD7D (#399a6d): the original's
   is too pale for headings (2.8:1 against white, the minimum is 3:1).
 
 ## Not tested, or only partly
 
-1. **The real Google Calendar.** The page code was tested against a mock that copies Google's
-   answers and headers (checked against the real service earlier in this work). It needs one run
-   against the association's calendar and API key.
+1. **The association's own Google Calendar.** Tested on 20 December 2026 with a real public test
+   calendar and a restricted API key: the event's title, date, time, place (map link), description
+   (bold, italics, link) and the "add to my calendar" link all show on the Agenda page and on
+   Actions concrètes; requests from other sites are refused. Two traps: the calendar must be public
+   with **"See all event details"** (with "free/busy only" the events show as "(sans titre)"), and the
+   key's website restriction must name the site's address only (`https://lecart.ch/*`), not a page
+   path, because browsers send only the address. Still to do: the same with the association's
+   calendar and a key in its own Google account.
 
-## The browser editor (Decap CMS)
+## Editing: Claude instead of a web editor
 
-Tested locally with `decap-server` on a backed-up copy of the content, which was restored afterwards.
-
-| Task | Result |
-|---|---|
-| Log in, list content | French interface; 25 articles, the pages and the speaker list all load |
-| New article (title, date, category, bold text) | Saved as a clean Markdown file; on the site, its category page and the home page within seconds |
-| One-sentence edit on Association (117 shortcodes, raw HTML) | Every shortcode and HTML tag saved byte for byte; still 52 accordions on the page. The editor tidies some Markdown on save (list markers, YAML quoting): cosmetic, renders the same |
-| Edit text inside a card shortcode (`Présidente` to `Présidente & fondatrice`) | Saved as typed, rendered correctly |
-| Add a speaker, with photo upload | Saved; appears on the bios page and gets its old-style address (`/dre-anne-testeuse/`) |
-| Required field left empty | Save refused with a clear French message |
-
-**First verdict:** usable for articles, bios and plain text, but cards and accordions showed as raw
-`{{< carte titre="…" >}}` code, easy to break. So I added:
-
-- **Forms for the three shortcodes** (`site/assets/js/admin.js`): a card grid is a list of cards
-  (title, text, image, link) that can be added, removed and reordered; a button is text + link; an
-  accordion is a title + its own text editor, which can hold card grids and buttons.
-  All three are in the "+" menu, next to Image (Decap's "Code Block" is hidden).
-- **A preview pane that looks like the site**: same stylesheet, fonts, cards and accordions.
-- **Every page in the editor**: Actions concrètes, Collectif 59, Coordonnées, ERS Cery and the
-  legal pages were added to the four already there, each with its Google summary.
-
-Tested again in the browser, on a backed-up copy, restored afterwards:
-
-| Task | Result |
-|---|---|
-| All 94 grids, buttons and accordions in the content read into the forms and write back | Identical (checked on every block, and in the browser on Association: 65 forms, no raw code left) |
-| Save Association after a one-word edit | All 117 shortcodes and all HTML tags byte-identical |
-| Change a card's text, add a card, rename an accordion | Saved exactly those three changes; 14 cards on the page |
-| Straight quotes typed in a card | Turned into typographic quotes, so they cannot break the code |
-| Change the text of the donate button | Saved and rendered correctly |
-
-Still raw text in the editor: the one-line tags for the forms, the agenda, article lists, the
-newsletter, the videos and the carousel (12 lines on the whole site). Volunteers have no reason to touch them.
-
-Before going online:
-- The media library only shows images uploaded through the editor; the 164 migrated files sit in dated
-  sub-folders it does not browse. Fine for new content; old images are still reachable by URL.
-- The first save of the speaker list reformats the whole YAML file (indentation only, content identical).
-  Do it once on purpose so later changes show as small diffs.
-- Online, it needs a git host login (GitHub, or Codeberg through Gitea/Forgejo) instead of `decap-server`.
+A browser editor (Decap CMS) was built and tested first: it handled articles, bios, cards, buttons,
+accordions, columns and banners, and saved the content byte for byte. It was then removed
+(December 2026), for three reasons: online it needs a login service that GitHub Pages does not
+provide; the people who edit the site would still need training; and Claude Code can make the same
+changes from a plain request or a document, with the site's checks run before anything is published.
+The recipes are in `.claude/skills/lecart/`. The editor is in the git history (commit 547b1e7) if it
+is ever wanted back.
 
 ## What changes compared with WordPress
 
@@ -168,8 +139,8 @@ Before going online:
 - **Event pages no longer exist on the site.** Each event is a card on `/events/`; old
   `/event/…` addresses lead there.
 - **The bios are one page** instead of 34 posts; old addresses open the right entry.
-- **Some layout is simpler.** Elementor's side-by-side columns became single-column text
-  or card grids. Nothing was dropped, but pages are longer to scroll on desktop.
+- **Same layout blocks, fewer of them.** The pages use the original's banners, bands, columns and
+  image-beside-text blocks; Elementor's finer spacing and animations are not copied.
 - **The documents page is new**: the live site has no list of its 79 PDFs.
 - **No accessibility toolbar.** The pages meet the contrast and structure basics instead.
 - **No visitor statistics.** Infomaniak's server logs, or a cookie-free counter, if wanted.
@@ -191,6 +162,7 @@ Before going online:
 - **Personal data through Google** (from our earlier discussion): forms from relatives of detained
   patients would be stored by Google. The alternative is a ~30-line PHP script on the Infomaniak
   hosting with the same checks as `Code.gs`; the calendar can stay on Google either way.
-- **Who edits, and how**: the browser editor for most people, Markdown files for whoever maintains the site.
+- **Who edits, and how**: Claude Code with the `lecart` skill needs a person with the repository and a
+  Claude account; volunteers send text and pictures to that person.
 - **Hosting the build**: build on a computer and upload to Infomaniak, or build automatically from
   a git repository.
