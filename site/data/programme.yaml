@@ -1,0 +1,28 @@
+# Programme of the Groupe de Proches meetings, shown as cards on Actions concrètes
+# ({{< programme >}}, layouts/shortcodes/programme.html).
+#
+# One entry per meeting:
+#   date:  the day, YYYY-MM-DD (shown in French on the card's dark band: "26 janvier 2027")
+#   titre: the first line, in bold (e.g. "Entre nous", "Invité : …")
+#   texte: optional, the line under it
+#
+# Order does not matter: the cards are sorted by date. A meeting disappears from the page by
+# itself the day after it took place, so old entries can stay here until the next clean-up.
+# This list is typed by hand; the calendar (Agenda page) is separate.
+
+rencontres:
+  - date: 2026-12-15
+    titre: Entre nous
+    texte: Fête de fin d'année
+
+  - date: 2027-01-26
+    titre: Entre nous
+    texte: Rencontre libre
+
+  - date: 2027-02-23
+    titre: "Invité : Jean Pascal Dujardin"
+    texte: témoigne de ses 8 ans d’art. 59
+
+  - date: 2027-03-30
+    titre: Entre nous
+    texte: Rencontre libre

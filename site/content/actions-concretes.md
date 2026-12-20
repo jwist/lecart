@@ -43,17 +43,7 @@ Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, 
 
 ### Programme des rencontres du Groupe de Proches
 
-<div class="cartes">
-
-{{< carte titre="15 décembre 2026" texte="Entre nous · Fête de fin d'année" >}}
-
-{{< carte titre="26 janvier 2027" texte="Entre nous · Rencontre libre" >}}
-
-{{< carte titre="23 février 2027" texte="Invité : Jean Pascal Dujardin témoigne de ses 8 ans d’art. 59" >}}
-
-{{< carte titre="30 mars 2027" texte="Entre nous · Rencontre libre" >}}
-
-</div>
+{{< programme >}}
 
 {{% colonne fond="turquoise" %}}
 

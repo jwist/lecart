@@ -145,6 +145,18 @@
 
   document.querySelectorAll('[data-agenda]').forEach(load);
 
+  // Meeting programme (data/programme.yaml): hide the meetings whose day has passed, here
+  // rather than at build time so the page stays right between two builds.
+  document.querySelectorAll('[data-programme]').forEach(function (liste) {
+    var d = new Date(), aujourdhui = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    var restantes = 0;
+    liste.querySelectorAll('[data-date]').forEach(function (c) {
+      if (c.getAttribute('data-date') < aujourdhui) c.hidden = true; else restantes++;
+    });
+    var vide = liste.querySelector('.programme-vide');
+    if (vide && !restantes) vide.hidden = false;
+  });
+
   // Agenda page: Google's calendar view, loaded only once the visitor agrees (it connects to
   // Google, which may set cookies). The choice is kept in localStorage, not in a cookie.
   // Month view on a computer, list view on a phone, where the month grid is too cramped.

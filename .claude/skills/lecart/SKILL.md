@@ -66,6 +66,13 @@ Also ask, every time it applies:
 3. Add it to `data/documents.yaml` (group "Bulletins du Groupe de Proches").
 4. Ask whether it also needs an article (category `bulletins`), as past bulletins had.
 
+### Groupe de Proches programme (the cards on Actions concrètes)
+The meetings are listed in `site/data/programme.yaml`, one entry each: `date` (YYYY-MM-DD),
+`titre` (first line, bold), `texte` (optional second line). Add, change or remove entries there;
+never edit the cards in the page. Past meetings hide themselves, so a new semester means adding
+the new dates and deleting the old ones. This list is separate from the Google Calendar: ask
+whether the same meetings should also go into the calendar (Agenda page).
+
 ### Event in the agenda
 Events live in the public Google Calendar whose ID is `[params.agenda] id` in the settings of the
 build that is published (`site/config/pages/hugo.toml` for the GitHub preview, `site/hugo.toml`

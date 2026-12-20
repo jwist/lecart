@@ -17,6 +17,7 @@ personal address into it.
 | Articles (news, testimonies, bulletins, affaires) | `site/content/articles/<slug>.md` |
 | Images, PDFs, videos | `site/static/uploads/<year>/<month>/`, linked as `/uploads/<year>/<month>/<file>` |
 | Banner images | `site/assets/ciels/`, listed in `site/data/ciels.yaml` |
+| Groupe de Proches meeting programme (cards on Actions concrètes) | `site/data/programme.yaml` |
 | Documents page (PDF list) | `site/data/documents.yaml` |
 | Speakers' bios | `site/data/intervenants.yaml` |
 | Menu, contact details, site settings | `site/hugo.toml` |
@@ -70,6 +71,7 @@ Blocks (shortcodes) in the text:
 | Cards | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
 | Accordion | `{{% accordeon titre="…" %}}` text `{{% /accordeon %}}` |
+| Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |
 | Article list | `{{< liste-articles categorie="temoignages" >}}` |
 | Agenda | `{{< agenda nombre="3" >}}` |
 | Video | `{{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}`, YouTube: `{{< youtube-lien id="…" >}}` |

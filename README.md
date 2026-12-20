@@ -77,6 +77,7 @@ itself (its Markdown file), with no template to touch.
 | Two or three columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`. Options: `rapport="1-2"`, `"2-1"`, `"1-1-1"` (three per row, wraps into a grid), `fond="vert"`, `"turquoise"` or `"gris"`. | `layouts/shortcodes/colonnes.html` |
 | Compact tile | `{{% encadre %}}` short lines (end a line with `\` to keep the next one in the same group) `{{% /encadre %}}`, for contact or bank details. Option `fond="turquoise"` or `"gris"`. | `layouts/shortcodes/encadre.html` |
 | Image beside text | `{{% image-texte image="/uploads/…" %}}` text `{{% /image-texte %}}`. Options: `cote="droite"`, `largeur="40"`, `legende`, `alt`, `lien`. | `layouts/shortcodes/image-texte.html` |
+| Meeting programme | `{{< programme >}}` shows the meetings listed in `site/data/programme.yaml` (`date`, `titre`, `texte`) as cards with the date on a dark green band, sorted by date. A meeting disappears the day after it took place, without a rebuild. | `layouts/shortcodes/programme.html` |
 | Cards, buttons, accordions | as before: `cartes`/`carte`, `bouton`, `accordeon` | `layouts/shortcodes/` |
 
 Which page uses which banner (as on lecart.ch, except Contact, whose original image is only
