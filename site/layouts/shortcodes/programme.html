@@ -17,7 +17,7 @@
 <p class="carte-rencontre-date"><time datetime="{{ $jour }}">{{ partial "date-fr" .jour }}</time></p>
 <div class="carte-texte">
 <h4>{{ .titre }}</h4>
-{{- with .texte }}<p>{{ . }}</p>{{ end }}
+{{- with .texte }}<p class="programme-texte">{{ . }}</p>{{ end }}
 {{- range hugo.Data.rencontres.rencontres }}{{ if eq ((time.AsTime .date).Format "2006-01-02") $jour }}{{ with site.GetPage (printf "/rencontres/%s" .adresse) }}
 <p class="carte-rencontre-lien"><a href="{{ .RelPermalink }}">Pour en savoir plus</a></p>{{ end }}{{ end }}{{ end }}
 </div>

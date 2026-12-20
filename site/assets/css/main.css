@@ -137,6 +137,8 @@ img, video { max-width: 100%; height: auto; }
 .colonnes.rapport-1-2 { grid-template-columns: 1fr 2fr; }
 .colonnes.rapport-2-1 { grid-template-columns: 2fr 1fr; }
 .colonnes.rapport-1-1-1 { grid-template-columns: repeat(3, 1fr); }
+/* three columns: a block with a single column (one person alone) puts it in the middle */
+.colonnes.rapport-1-1-1 > .colonne:only-child { grid-column: 2; }
 .colonne { min-width: 0; }
 .colonne > :first-child { margin-top: 0; }
 .colonne > :last-child { margin-bottom: 0; }
@@ -161,6 +163,7 @@ img, video { max-width: 100%; height: auto; }
 .image-texte-corps > :first-child { margin-top: 0; }
 @media (max-width: 800px) {
   .colonnes, .colonnes.rapport-1-2, .colonnes.rapport-2-1, .colonnes.rapport-1-1-1 { grid-template-columns: 1fr; }
+  .colonnes.rapport-1-1-1 > .colonne:only-child { grid-column: auto; }
   .image-texte, .image-texte.image-droite { grid-template-columns: 1fr; }
   .image-texte.image-droite .image-texte-image { order: 0; }
   .image-texte-image { max-width: 420px; }
@@ -212,6 +215,10 @@ img, video { max-width: 100%; height: auto; }
 /* meeting programme (shortcode programme): the date on a dark green band */
 .programme { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 .programme-periode { margin: -.3rem 0 0; font-size: 1.05rem; }
+/* programme cards: everything centred, title in italics, second line in capitals */
+.programme .carte-rencontre-date, .programme .carte-texte { text-align: center; }
+.programme .carte-texte h4 { font-style: italic; }
+.programme .programme-texte { text-transform: uppercase; letter-spacing: .02em; }
 .carte-rencontre { display: flex; flex-direction: column; }
 .carte-rencontre[hidden] { display: none; }   /* past meeting */
 .carte-rencontre-date { margin: 0; background: var(--vert-bouton); color: #fff; padding: .55rem 1rem; font-family: Poppins, system-ui, sans-serif; font-weight: 600; font-size: 1.05rem; }
