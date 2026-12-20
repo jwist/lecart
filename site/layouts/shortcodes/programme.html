@@ -2,6 +2,11 @@
        {{< programme >}}
      Each card: the date on a dark green band, then the title in bold and the text, and a link
      to the rencontre's page when data/rencontres.yaml has one on the same day.
+     The calendar icon on the band downloads an .ics file (partials/ics.html) to add the meeting
+     to one's own calendar: 17h30 to 19h30 at the stam in Yverdon unless the entry gives
+     heure, fin or lieu.
+     Only the next 4 meetings show (option nombre="…"); a button with a triangle under them
+     unfolds the following ones (assets/js/agenda.js).
      The optional "periode" (e.g. "1er semestre 2027") shows above the cards.
      Past meetings are hidden in the browser (assets/js/agenda.js), so the page stays right
      between two builds; without JavaScript every meeting shows. */}}
@@ -10,18 +15,30 @@
 {{- with hugo.Data.programme.periode }}
 <p class="programme-periode">{{ replaceRE `^1er ` "1<sup>er</sup> " . | safeHTML }}</p>
 {{- end }}
-<div class="cartes programme" data-programme>
+{{- $nombre := int (.Get "nombre" | default 4) }}
+<div class="cartes programme" data-programme="{{ $nombre }}">
 {{- range sort $rencontres "jour" }}
 <div class="carte carte-rencontre" data-date="{{ .jour.Format "2006-01-02" }}">
 {{- $jour := .jour.Format "2006-01-02" }}
-<p class="carte-rencontre-date"><time datetime="{{ $jour }}">{{ partial "exposant" (partial "date-fr" .jour) }}</time></p>
+{{- $page := "" }}
+{{- range hugo.Data.rencontres.rencontres }}{{ if eq ((time.AsTime .date).Format "2006-01-02") $jour }}{{ with site.GetPage (printf "/rencontres/%s" .adresse) }}{{ $page = . }}{{ end }}{{ end }}{{ end }}
+{{- $lien := absURL "/actions-concretes/" }}{{ with $page }}{{ $lien = .Permalink }}{{ end }}
+{{- $date := partial "date-fr" .jour }}
+{{- $ics := partial "ics" (dict
+      "jour" .jour "debut" (.heure | default "17h30") "fin" (.fin | default "19h30")
+      "titre" (printf "L’ÉCART – %s" .titre) "texte" .texte
+      "lieu" (.lieu | default "À notre stam à Yverdon")
+      "url" $lien
+      "nom" (printf "lecart-%s" $jour)) }}
+<p class="carte-rencontre-date"><a class="ajout-agenda" href="{{ $ics }}" download="lecart-{{ $jour }}.ics" title="Ajouter à mon agenda" aria-label="Ajouter le {{ $date }} à mon agenda"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg></a><time datetime="{{ $jour }}">{{ partial "exposant" $date }}</time></p>
 <div class="carte-texte">
 <h4>{{ partial "exposant" .titre }}</h4>
 {{- with .texte }}<p class="programme-texte">{{ . }}</p>{{ end }}
-{{- range hugo.Data.rencontres.rencontres }}{{ if eq ((time.AsTime .date).Format "2006-01-02") $jour }}{{ with site.GetPage (printf "/rencontres/%s" .adresse) }}
-<p class="carte-rencontre-lien"><a href="{{ .RelPermalink }}">Pour en savoir plus</a></p>{{ end }}{{ end }}{{ end }}
+{{- with $page }}
+<p class="carte-rencontre-lien"><a href="{{ .RelPermalink }}">Pour en savoir plus</a></p>{{ end }}
 </div>
 </div>
 {{- end }}
 <p class="programme-vide" hidden>Le prochain programme sera bientôt publié.</p>
+<button type="button" class="programme-suite" aria-expanded="false" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M5 8h14l-7 9z"/></svg><span>Voir les rencontres suivantes</span></button>
 </div>

@@ -1,0 +1,46 @@
+{{- /* A calendar file (.ics, iCalendar) for one meeting, so a visitor can add it to their own
+       calendar. Takes a dict:
+         jour   the day (time.Time or YYYY-MM-DD)
+         debut  start time, "17h30", "17 h 30" or "17:30"
+         fin    end time, same forms
+         titre  the event's name;  texte  optional detail;  lieu  the place;  url  a page to link
+         nom    the file name, without ".ics"
+       Publishes the file once and returns its address. Times are Swiss local time (Europe/Zurich),
+       written in UTC in the file so summer time is right everywhere. */ -}}
+{{- $jour := (time.AsTime .jour).Format "2006-01-02" -}}
+{{- $heure := dict -}}
+{{- range $k, $v := dict "debut" .debut "fin" .fin -}}
+  {{- $h := replaceRE `\s+` "" $v | replaceRE `[h:]` ":" -}}
+  {{- if strings.HasSuffix $h ":" }}{{ $h = printf "%s00" $h }}{{ end -}}
+  {{- if not (strings.Contains $h ":") }}{{ $h = printf "%s:00" $h }}{{ end -}}
+  {{- $p := split $h ":" -}}
+  {{- $h = printf "%02d:%02d:00" (int (strings.TrimLeft "0" (index $p 0) | default "0")) (int (strings.TrimLeft "0" (index $p 1) | default "0")) -}}
+  {{- $heure = merge $heure (dict $k ((time.AsTime (printf "%sT%s" $jour $h) "Europe/Zurich").UTC.Format "20060102T150405Z")) -}}
+{{- end -}}
+{{- /* text values: escape \ ; , and line breaks as iCalendar requires */ -}}
+{{- $esc := dict -}}
+{{- range $k, $v := dict "titre" .titre "texte" (.texte | default "") "lieu" (.lieu | default "") "url" (.url | default "") -}}
+  {{- $v = $v | plainify | htmlUnescape | replaceRE `\\` `\\` | replaceRE `;` `\;` | replaceRE `,` `\,` | replaceRE `\r?\n` `\n` -}}
+  {{- $esc = merge $esc (dict $k $v) -}}
+{{- end -}}
+{{- $desc := $esc.texte -}}
+{{- with $esc.url }}{{ $desc = cond (eq $desc "") . (printf `%s\n\n%s` $desc .) }}{{ end -}}
+{{- $l := slice
+    "BEGIN:VCALENDAR"
+    "VERSION:2.0"
+    "PRODID:-//L’ÉCART – Trouble Mental et Prison//lecart.ch//FR"
+    "CALSCALE:GREGORIAN"
+    "METHOD:PUBLISH"
+    "BEGIN:VEVENT"
+    (printf "UID:%s@lecart.ch" .nom)
+    (printf "DTSTAMP:%s" (now.UTC.Format "20060102T150405Z"))
+    (printf "DTSTART:%s" $heure.debut)
+    (printf "DTEND:%s" $heure.fin)
+    (printf "SUMMARY:%s" $esc.titre)
+-}}
+{{- with $esc.lieu }}{{ $l = $l | append (printf "LOCATION:%s" .) }}{{ end -}}
+{{- with $desc }}{{ $l = $l | append (printf "DESCRIPTION:%s" .) }}{{ end -}}
+{{- with $esc.url }}{{ $l = $l | append (printf "URL:%s" .) }}{{ end -}}
+{{- $l = $l | append "END:VEVENT" "END:VCALENDAR" -}}
+{{- $fichier := resources.FromString (printf "agenda/%s.ics" .nom) (printf "%s\r\n" (delimit $l "\r\n")) -}}
+{{- return $fichier.RelPermalink -}}

@@ -5,6 +5,9 @@
 #   date:  the day, YYYY-MM-DD (shown in French on the card's dark band: "26 janvier 2027")
 #   titre: the first line, in bold (e.g. "Entre nous", "Invité : …")
 #   texte: optional, the line under it
+#   heure: optional start time (default 17h30);  fin: optional end time (default 19h30)
+#   lieu:  optional place (default "À notre stam à Yverdon")
+#          heure, fin and lieu go into the calendar file (.ics) behind the icon on each card.
 # periode: optional, shown under the heading (e.g. "1er semestre 2027")
 #
 # Order does not matter: the cards are sorted by date. A meeting disappears from the page by
@@ -33,6 +36,7 @@ rencontres:
   - date: 2027-04-27
     titre: La rencontre aura lieu en Valais
     texte: Précisions à venir.
+    lieu: En Valais (précisions à venir)
 
   - date: 2027-05-25
     titre: Entre Nous

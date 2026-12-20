@@ -222,6 +222,17 @@ img, video { max-width: 100%; height: auto; }
 .carte-rencontre { display: flex; flex-direction: column; }
 .carte-rencontre[hidden] { display: none; }   /* past meeting */
 .carte-rencontre-date { margin: 0; background: var(--vert-bouton); color: #fff; padding: .55rem 1rem; font-family: Poppins, system-ui, sans-serif; font-weight: 600; font-size: 1.05rem; }
+/* only the next meetings show; the button with the triangle unfolds the others */
+.carte-rencontre.replie { display: none; }
+.programme-suite { grid-column: 1 / -1; justify-self: center; display: inline-flex; align-items: center; gap: .35rem; margin-top: .2rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: 999px; background: #fff; color: var(--vert-fonce); font: inherit; font-size: .95rem; cursor: pointer; }
+.programme-suite:hover, .programme-suite:focus-visible { background: var(--vert-bouton); color: #fff; }
+.programme-suite svg { transition: transform .2s; }
+.programme-suite[aria-expanded="true"] svg { transform: rotate(180deg); }
+.programme-suite[hidden] { display: none; }
+/* calendar icon on the band, top left: downloads the meeting as an .ics file */
+.programme .carte-rencontre-date { position: relative; padding-left: 2.4rem; padding-right: 2.4rem; }
+.ajout-agenda { position: absolute; left: .55rem; top: 50%; transform: translateY(-50%); display: flex; color: #fff; opacity: .9; padding: .2rem; border-radius: 4px; }
+.ajout-agenda:hover, .ajout-agenda:focus-visible { opacity: 1; background: rgba(255,255,255,.18); }
 .carte-rencontre .carte-texte h4 { margin: 0 0 .2em; font-size: 1rem; font-family: inherit; color: inherit; }
 .carte-rencontre-lien { margin: .4rem 0 0; font-size: .95rem; }
 /* rencontres (shortcode rencontres, data/rencontres.yaml): cards that link to their page */

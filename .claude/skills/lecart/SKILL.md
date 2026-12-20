@@ -85,6 +85,10 @@ other spelling, saying so.
 - One entry per meeting: `date` (YYYY-MM-DD), `titre` (bold first line), `texte` (optional second
   line). `periode` at the top is the line under the heading ("1er semestre 2027").
 - Order does not matter (sorted by date); past meetings hide themselves in the browser.
+- Only the next 4 meetings show; a button with a triangle unfolds the following ones.
+- The calendar icon on each card downloads an .ics file: 17h30 to 19h30 at the stam in Yverdon,
+  unless the entry gives `heure`, `fin` or `lieu`. Ask for these when a meeting is elsewhere or
+  at another time.
 - New semester: change `periode`, add the new dates, delete the old ones (they are hidden anyway).
 - Change or cancel a meeting: edit or delete its entry; nothing else to touch.
 - "1er" for the first of the month is written by the site; type the date as 2027-04-01.

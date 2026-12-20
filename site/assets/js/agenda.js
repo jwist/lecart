@@ -155,6 +155,22 @@
     });
     var vide = liste.querySelector('.programme-vide');
     if (vide && !restantes) vide.hidden = false;
+    // Only the next few meetings show; the button with the triangle unfolds the others.
+    var nombre = parseInt(liste.getAttribute('data-programme'), 10) || 4;
+    var suivantes = Array.prototype.filter.call(liste.querySelectorAll('[data-date]'), function (c) { return !c.hidden; }).slice(nombre);
+    var bouton = liste.querySelector('.programme-suite');
+    if (!bouton || !suivantes.length) return;
+    var texte = bouton.querySelector('span');
+    function plier(replie) {
+      suivantes.forEach(function (c) { c.classList.toggle('replie', replie); });
+      bouton.setAttribute('aria-expanded', String(!replie));
+      texte.textContent = replie
+        ? (suivantes.length > 1 ? 'Voir les ' + suivantes.length + ' rencontres suivantes' : 'Voir la rencontre suivante')
+        : 'Masquer les rencontres suivantes';
+    }
+    plier(true);
+    bouton.hidden = false;
+    bouton.addEventListener('click', function () { plier(bouton.getAttribute('aria-expanded') === 'true'); });
   });
 
   // Rencontres (data/rencontres.yaml): a rencontre moves from "À l'affiche" to the past list
