@@ -12,6 +12,7 @@
   --vert: #43AD7D;        /* primary */
   --vert-fonce: #2e7d59;  /* darker green for text and buttons (contrast ≥ 4.5:1 on white) */
   --turquoise: #1BC1B2;   /* accent */
+  --turquoise-titre: #0f766d;   /* turquoise for subsection titles: ≥ 4.5:1 on white and on the pale bands */
   --gris: #54595F;        /* secondary */
   --texte: #3f4449;       /* body text; the live site’s #7A7A7A fails WCAG contrast */
   --fond-clair: #f3f8f5;
@@ -31,6 +32,9 @@ h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin: 0; }
 h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); margin: 2.2em 0 .6em; }
 h3 { font-size: 1.2rem; font-weight: 500; margin: 1.6em 0 .4em; }
 h4 { font-size: 1.05rem; font-weight: 500; }
+/* subsection titles in the page text, turquoise as on lecart.ch (#1BC1B2 darkened to reach 4.5:1) */
+.page .contenu h3:not(.carte h3) { color: var(--turquoise-titre); font-weight: 600; font-size: 1.25rem; }
+.page .contenu h4 { font-size: 1.15rem; }
 a { color: var(--vert-fonce); }
 a:hover { color: var(--gris); }
 img, video { max-width: 100%; height: auto; }
@@ -147,6 +151,8 @@ img, video { max-width: 100%; height: auto; }
 .encadre.fond-vert { background: #e9f5f0; } .encadre.fond-turquoise { background: #ddf6f4; } .encadre.fond-gris { background: #eeeeee; }
 .encadre p { margin: 0 0 .75rem; }
 .encadre > :last-child { margin-bottom: 0; }
+.encadre h4 { margin: 0 0 .35rem; }
+.colonne .encadre { margin: 0 0 .9rem; }   /* tiles in a column sit closer together */
 .encadre a[href^="tel:"] { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
 .colonne.fond-vert, .colonne.fond-turquoise, .colonne.fond-gris { padding: 1.6rem 1.8rem; align-self: stretch; }
 .colonne.fond-vert { background: #e9f5f0; }
@@ -277,6 +283,11 @@ a.carte-rencontre img { aspect-ratio: auto; max-height: 340px; object-fit: conta
 .accordeon summary::after { content: "+"; position: absolute; right: 1.1rem; top: .7rem; font-size: 1.4rem; color: var(--vert-fonce); }
 .accordeon[open] summary::after { content: "–"; }
 .accordeon-corps { padding: 0 1.1rem 1rem; }
+/* a lone link in a box shaped like a closed accordion (shortcode boite-lien) */
+sup { line-height: 0; }   /* superscripts (4ème, 1er) do not make their line taller */
+a.boite-lien { display: block; padding: .9rem 2.5rem .9rem 1.1rem; position: relative; font-family: "Poppins", sans-serif; font-weight: 500; color: var(--gris); text-decoration: none; }
+a.boite-lien::after { content: "+"; position: absolute; right: 1.1rem; top: .7rem; font-size: 1.4rem; color: var(--vert-fonce); }
+a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton); color: var(--vert-fonce); }
 
 /* carousel */
 .carrousel { position: relative; margin: 1.5rem 0; }
@@ -286,6 +297,12 @@ a.carte-rencontre img { aspect-ratio: auto; max-height: 340px; object-fit: conta
 .carrousel-nav { display: flex; justify-content: center; gap: .5rem; margin-top: .5rem; }
 .carrousel-nav button { background: #fff; border: 2px solid var(--vert-fonce); color: var(--vert-fonce); border-radius: 999px; width: 2.4rem; height: 2.4rem; font-size: 1.2rem; cursor: pointer; }
 .video { display: block; max-width: 100%; max-height: 75vh; margin: 1rem auto; border-radius: var(--rayon); background: #000; }
+/* video with a quote beside it and a caption (shortcode video, citation="…" legende="…") */
+.video-citation { margin: .4rem 0 1.4rem; }
+.video-citation.avec-citation { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: .4rem 1.2rem; align-items: start; }
+.video-citation .video { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; margin: 0; }
+.video-citation blockquote { margin: .4rem 0 0; padding: 0; border: 0; background: none; font-style: italic; text-align: center; }
+.video-citation figcaption { grid-column: 1 / -1; text-align: center; font-style: italic; font-size: .95rem; }
 
 /* agenda */
 .agenda { margin: 1rem 0 2rem; }

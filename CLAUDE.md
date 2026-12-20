@@ -67,16 +67,17 @@ Blocks (shortcodes) in the text:
 | Block | Syntax |
 |---|---|
 | Columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`; options `rapport="1-2"`, `"2-1"`, `"1-1-1"` (three per row); `fond="vert"`, `"turquoise"`, `"gris"` on `colonnes` (first column) or on each `colonne` |
-| Compact tile (contact or bank details) | `{{% encadre %}}` lines ending in `\` stay together, a blank line starts a group `{{% /encadre %}}`; option `fond="turquoise"` or `"gris"` (default pale green) |
+| Compact tile (contact or bank details, or one item of a list such as the press items on Actions concrètes) | `{{% encadre %}}` lines ending in `\` stay together, a blank line starts a group `{{% /encadre %}}`; option `fond="turquoise"` or `"gris"` (default pale green) |
 | Image beside text | `{{% image-texte image="/uploads/…" cote="droite" largeur="40" legende="…" alt="…" %}}` text `{{% /image-texte %}}` |
 | Cards | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
 | Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival (also when the id is on a `<span class="ancre">` just before it) |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |
 | Rencontres | `{{< rencontres >}}` (next ones, "À l'affiche") and `{{< rencontres passees >}}`: cards from `data/rencontres.yaml` linking to each page; a rencontre moves to the past list by itself |
+| Link in a box (looks like a closed accordion, "+" on the right) | `{{< boite-lien lien="/uploads/…pdf" >}}Title{{< /boite-lien >}}` |
 | Article list | `{{< liste-articles categorie="temoignages" >}}` |
 | Agenda | `{{< agenda nombre="3" >}}` |
-| Video | `{{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}`, YouTube: `{{< youtube-lien id="…" >}}` |
+| Video | `{{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}`; options `largeur="60"` (percent of the column), `citation="…"` (short quote beside a small video, as on lecart.ch), `legende="…"` (caption under it), YouTube: `{{< youtube-lien id="…" >}}` |
 | Form, newsletter | `{{< formulaire >}}`, `{{< newsletter >}}` |
 
 `{{% %}}` blocks contain Markdown; `{{< >}}` blocks take their content as is.

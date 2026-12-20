@@ -1,1 +1,18 @@
-<video class="video" controls preload="metadata" src="{{ .Get "src" | partial "lien" }}"{{ with .Get "poster" }} poster="{{ . | partial "lien" }}"{{ end }}></video>
+{{- /* A video: {{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}
+       Options:
+         largeur="60"    at most that percentage of the column's width (smaller, centred)
+         citation="…"    a short quote shown beside the video (the video is then small, as on lecart.ch)
+         legende="…"     a caption under the video (and the quote) */ -}}
+{{- $attrs := "" -}}
+{{- with .Get "poster" }}{{ $attrs = printf ` poster="%s"` (. | partial "lien") }}{{ end -}}
+{{- with .Get "largeur" }}{{ $attrs = printf `%s style="max-width: %d%%"` $attrs (int .) }}{{ end -}}
+{{- $video := printf `<video class="video" controls preload="metadata" src="%s"%s></video>` (.Get "src" | partial "lien") $attrs -}}
+{{- if or (.Get "citation") (.Get "legende") }}
+<figure class="video-citation{{ if .Get "citation" }} avec-citation{{ end }}">
+{{ $video | safeHTML }}
+{{- with .Get "citation" }}<blockquote>{{ . | $.Page.RenderString }}</blockquote>{{ end }}
+{{- with .Get "legende" }}<figcaption>{{ . | $.Page.RenderString }}</figcaption>{{ end }}
+</figure>
+{{- else }}
+{{ $video | safeHTML }}
+{{- end }}

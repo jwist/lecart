@@ -61,12 +61,8 @@ Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, 
 
 Pour plus d’information, contactez Karen notre animatrice. Un accueil individuel peut être organisé avant les rencontres.
 
-Karen Hafsett Nye
-
-Animatrice du Groupe de Proches
-
-[karen.hafsettnye@lecart.ch](mailto:karen.hafsettnye@lecart.ch)
-
+**Karen Hafsett Nye**, animatrice du Groupe de Proches\
+[karen.hafsettnye@lecart.ch](mailto:karen.hafsettnye@lecart.ch)\
 +41 79 239 69 87
 
 {{% /colonnes %}}
@@ -77,10 +73,10 @@ Animatrice du Groupe de Proches
 
 {{% /accordeon %}}
 
-- [*Programme des rencontres du Groupe de Proches – 1<sup>er</sup> semestre 2027*](/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf)
-- [*Programme des rencontres du Groupe de Proches – 2<sup>ème</sup> semestre 2026*](/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf)
-- [*Bulletins mensuels du Groupe de Proches – 2026*](/actions-concretes/#bulletins-acc)
-- [*Un éloge aux Proches – Pierre Dominique Scheder – 2022*](/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf)
+{{< boite-lien lien="/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf" >}}Programme des rencontres du Groupe de Proches – 1<sup>er</sup> semestre 2027{{< /boite-lien >}}
+{{< boite-lien lien="/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf" >}}Programme des rencontres du Groupe de Proches – 2<sup>ème</sup> semestre 2026{{< /boite-lien >}}
+{{< boite-lien lien="/actions-concretes/#bulletins-acc" >}}Bulletins mensuels du Groupe de Proches – 2026{{< /boite-lien >}}
+{{< boite-lien lien="/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /boite-lien >}}
 
 ## Communication {#communication}
 
@@ -102,25 +98,33 @@ L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses New
 
 {{% colonne %}}
 
-{{< video src="/uploads/2026/09/ampp-petition-video-G.mp4" poster="/uploads/2026/09/Capture-decran-2026-09-23-a-03.34.36.png" >}}
-
-*« Les gens en détresse, il faut les piquer »*
-
-*Vidéo : Dominique Hafner, ancienne Présidente du Graap-Association*
+{{< video src="/uploads/2026/09/ampp-petition-video-G.mp4" poster="/uploads/2026/09/Capture-decran-2026-09-23-a-03.34.36.png" citation="« Les gens en détresse, il faut les piquer »" legende="Vidéo : Dominique Hafner, ancienne Présidente du Graap-Association" >}}
 
 ### La presse, choix et commentaires de L’ÉCART
 
+{{% encadre %}}
+
 #### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal.
 
-**Lire** [*24 Heures*](https://epaper.24heures.ch/read/124/124/2025-11-28/7) **:**« *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf) de L’ÉCART
+**Lire** [*24 Heures*](https://epaper.24heures.ch/read/124/124/2025-11-28/7) **:** « *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf) de L’ÉCART
 
-### Cinq questions à Madeleine Pont
+{{% /encadre %}}
+
+{{% encadre %}}
+
+#### Cinq questions à Madeleine Pont
 
 La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-info***](/uploads/2026/10/prison-info-2025-02-f-2.pdf)*, 02/12/2025*, revue de l’Office fédéral de la justice
 
-### À la Une, de L’ÉCART
+{{% /encadre %}}
+
+{{% encadre %}}
+
+#### À la Une, de L’ÉCART
 
 **Rébellion** à Bellechasse ; émission RTS « **Vacarme** » ; **rapport** accablant de la Commission des visiteurs vaudoise… *[Petit tour d’horizon avec L’ÉCART.](/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf)*
+
+{{% /encadre %}}
 
 {{% /colonnes %}}
 
