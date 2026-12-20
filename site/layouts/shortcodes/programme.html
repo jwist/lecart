@@ -1,14 +1,19 @@
 {{/* Meeting programme as cards, read from data/programme.yaml (sorted by date).
        {{< programme >}}
      Each card: the date on a dark green band, then the title in bold and the text.
+     The optional "periode" (e.g. "1er semestre 2027") shows above the cards.
      Past meetings are hidden in the browser (assets/js/agenda.js), so the page stays right
      between two builds; without JavaScript every meeting shows. */}}
 {{- $rencontres := slice -}}
 {{- range hugo.Data.programme.rencontres }}{{ $rencontres = $rencontres | append (merge . (dict "jour" (time.AsTime .date))) }}{{ end -}}
+{{- with hugo.Data.programme.periode }}
+<p class="programme-periode">{{ replaceRE `^1er ` "1<sup>er</sup> " . | safeHTML }}</p>
+{{- end }}
 <div class="cartes programme" data-programme>
 {{- range sort $rencontres "jour" }}
 <div class="carte carte-rencontre" data-date="{{ .jour.Format "2006-01-02" }}">
-<p class="carte-rencontre-date"><time datetime="{{ .jour.Format "2006-01-02" }}">{{ .jour | time.Format ":date_long" }}</time></p>
+{{- $texteDate := .jour | time.Format ":date_long" }}{{ if eq .jour.Day 1 }}{{ $texteDate = replaceRE `^1 ` "1er " $texteDate }}{{ end }}
+<p class="carte-rencontre-date"><time datetime="{{ .jour.Format "2006-01-02" }}">{{ $texteDate }}</time></p>
 <div class="carte-texte">
 <h4>{{ .titre }}</h4>
 {{- with .texte }}<p>{{ . }}</p>{{ end }}

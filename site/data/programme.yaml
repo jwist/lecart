@@ -5,24 +5,35 @@
 #   date:  the day, YYYY-MM-DD (shown in French on the card's dark band: "26 janvier 2027")
 #   titre: the first line, in bold (e.g. "Entre nous", "Invité : …")
 #   texte: optional, the line under it
+# periode: optional, shown under the heading (e.g. "1er semestre 2027")
 #
 # Order does not matter: the cards are sorted by date. A meeting disappears from the page by
 # itself the day after it took place, so old entries can stay here until the next clean-up.
 # This list is typed by hand; the calendar (Agenda page) is separate.
 
-rencontres:
-  - date: 2026-12-15
-    titre: Entre nous
-    texte: Fête de fin d'année
+periode: 1er semestre 2027
 
+rencontres:
   - date: 2027-01-26
-    titre: Entre nous
-    texte: Rencontre libre
+    titre: Entre Nous
 
   - date: 2027-02-23
     titre: "Invité : Jean Pascal Dujardin"
-    texte: témoigne de ses 8 ans d’art. 59
+    texte: témoigne de ses 8 ans d’art. 59 et du succès de la démarche auprès de la CEDH
 
   - date: 2027-03-30
-    titre: Entre nous
-    texte: Rencontre libre
+    titre: Entre Nous
+
+  - date: 2027-04-01
+    titre: Événement spécial
+    texte: Un poisson sautera hors de son bocal
+
+  - date: 2027-04-27
+    titre: La rencontre aura lieu en Valais
+    texte: Précisions à venir.
+
+  - date: 2027-05-25
+    titre: Entre Nous
+
+  - date: 2027-06-29
+    titre: Assemblée générale annuelle de L’ÉCART

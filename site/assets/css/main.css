@@ -209,6 +209,7 @@ img, video { max-width: 100%; height: auto; }
 .grille-articles { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.4rem; margin: 1.5rem 0; }
 /* meeting programme (shortcode programme): the date on a dark green band */
 .programme { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.programme-periode { margin: -.3rem 0 0; font-size: 1.05rem; }
 .carte-rencontre { display: flex; flex-direction: column; }
 .carte-rencontre[hidden] { display: none; }   /* past meeting */
 .carte-rencontre-date { margin: 0; background: var(--vert-bouton); color: #fff; padding: .55rem 1rem; font-family: Poppins, system-ui, sans-serif; font-weight: 600; font-size: 1.05rem; }
