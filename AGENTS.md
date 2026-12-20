@@ -20,3 +20,8 @@ site (lecart.ch) alike, in any later review.
     stay plain text ("Résumé 4ème débat"), and new templates that show such text on the page pass it
     through `partial "exposant"`. Never in `<title>`, meta tags or attributes.
   - On WordPress, use the editor's superscript button (or `<sup>…</sup>` in the text view).
+- **The modern spelling (rectifications of 1990) is preferred** wherever both spellings are
+  accepted: "le Graap-Association est dissout" (not dissous), "au compte-goutte", "aout",
+  "reconnait". Never "correct" a modern spelling back to the traditional one. When you write or
+  fix a word, use the modern spelling. Do not convert existing traditional spellings across the
+  site without asking (that is a separate decision).

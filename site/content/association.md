@@ -369,7 +369,7 @@ Rubrique en construction.
 
 ***En 2012,*** le GRAAP se dote d’une entité complémentaire : le Graap-Fondation.
 
-***Le 25 juin 2025***, le Graap-Association est dissous, la Fondation devient l’unique dépositaire du nom [GRAAP](https://graap.ch/), tandis que l’association romande L’ÉCART – Trouble Mental et Prison reprend l’« Action Maladie Psychique et Prison ».
+***Le 25 juin 2025***, le Graap-Association est dissout, la Fondation devient l’unique dépositaire du nom [GRAAP](https://graap.ch/), tandis que l’association romande L’ÉCART – Trouble Mental et Prison reprend l’« Action Maladie Psychique et Prison ».
 
 {{% accordeon titre="2021" %}}
 

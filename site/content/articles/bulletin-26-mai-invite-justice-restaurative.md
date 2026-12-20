@@ -39,7 +39,7 @@ Avec cette méthode, des groupes de discussion sont organisés en prison entre d
 
 ## 3° Rencontre entre une victime et un auteur sans lien direct entre eux.
 
-Cette démarche part du principe que l’agresseur reconnaît que ce qu’il a fait est grave.
+Cette démarche part du principe que l’agresseur reconnait que ce qu’il a fait est grave.
 
 Jean-Marc Knobel donne l’exemple de personnes atteintes de pédophilie dont on sait qu’elles nient leurs actes jusqu’au bout. Ce déni est pour eux une protection, mais ce mur peut être fissuré par le dialogue restauratif. On peut soigner la posture de « c’est l’autre qui est fautif » nous dit-il.
 

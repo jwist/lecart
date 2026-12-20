@@ -13,7 +13,7 @@ description: "Des mots pour tenir debout : l’univers de Karl et ce que représ
 
 ## Des mots pour tenir debout
 
-De l’extérieur, on n’imagine pas ce que représentent les conduites accompagnées pour les détenus. Accordées au compte-gouttes, très encadrées, ces sorties constituent souvent la seule occasion de se retrouver en famille hors du cadre glacial de la prison, la seule occasion d’entrevoir des paysages presque oubliés, de respirer l’air du dehors, l’air du monde « normal », un tout premier pas vers le long processus menant à la liberté.
+De l’extérieur, on n’imagine pas ce que représentent les conduites accompagnées pour les détenus. Accordées au compte-goutte, très encadrées, ces sorties constituent souvent la seule occasion de se retrouver en famille hors du cadre glacial de la prison, la seule occasion d’entrevoir des paysages presque oubliés, de respirer l’air du dehors, l’air du monde « normal », un tout premier pas vers le long processus menant à la liberté.
 
 ## Toute une vie d’adulte en prison
 
