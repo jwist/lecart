@@ -41,6 +41,12 @@ Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, 
 
 {{% /colonnes %}}
 
+{{% accordeon titre="Rencontres et événements passés" id="rencontres-passees" %}}
+
+{{< rencontres passees >}}
+
+{{% /accordeon %}}
+
 {{% colonnes fond="vert" %}}
 
 ### Programme des rencontres du Groupe de Proches
@@ -66,12 +72,6 @@ Pour plus d’information, contactez Karen notre animatrice. Un accueil individu
 +41 79 239 69 87
 
 {{% /colonnes %}}
-
-{{% accordeon titre="Rencontres et événements passés" id="rencontres-passees" %}}
-
-{{< rencontres passees >}}
-
-{{% /accordeon %}}
 
 {{< boite-lien lien="/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf" >}}Programme des rencontres du Groupe de Proches – 1<sup>er</sup> semestre 2027{{< /boite-lien >}}
 {{< boite-lien lien="/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf" >}}Programme des rencontres du Groupe de Proches – 2<sup>ème</sup> semestre 2026{{< /boite-lien >}}
@@ -240,25 +240,27 @@ Notre action vise à faire avancer ce dossier essentiel pour la santé mentale, 
 
 Agir pour un ERS à Cery, c’est défendre une prise en charge juste, humaine et efficace.
 
+{{< lien-discret lien="/ers-cery/" >}}L’ERS de Cery{{< /lien-discret >}}
+
 ## Café Prison {#cafe-prison-ac}
 
-<div class="cartes">
+<div class="cartes image-gauche">
 
-{{< carte titre="Des Cafés Prison, pourquoi ?" texte="« Des patients psychiques en prison. À quoi bon ? » Dès le premier Café Prison, le 8 février 2012, la question est posée sans détour. L’objectif est d’instaurer un dialogue ouvert entre proches, public et professionnels, afin de rendre visible une réalité méconnue : l’incarcération de personnes atteintes de graves troubles mentaux sous main de justice." >}}
+{{< carte image="/uploads/2026/08/affiche_1ercafeprison.jpg" titre="Des Cafés Prison, pourquoi ?" texte="« Des patients psychiques en prison. À quoi bon ? » Dès le premier Café Prison, le 8 février 2012, la question est posée sans détour. L’objectif est d’instaurer un dialogue ouvert entre proches, public et professionnels, afin de rendre visible une réalité méconnue : l’incarcération de personnes atteintes de graves troubles mentaux sous main de justice." >}}
 
-{{< carte titre="Comprendre une réalité méconnue" texte="Ces Cafés contribuent à mieux faire connaître la problématique de la détention de patients psychiques en prison et à dépasser les préjugés. Ils rappellent que, pour les familles, la situation représente une véritable double peine : à la souffrance liée à la maladie s’ajoutent les stéréotypes blessants, comme « S’il est en prison, c’est qu’il l’a mérité », qui assimilent la maladie à une faute." >}}
+{{< carte image="/uploads/2026/09/Capture-decran-2026-09-12-a-06.15.10-1086x1536.png" titre="Comprendre une réalité méconnue" texte="Ces Cafés contribuent à mieux faire connaître la problématique de la détention de patients psychiques en prison et à dépasser les préjugés. Ils rappellent que, pour les familles, la situation représente une véritable double peine : à la souffrance liée à la maladie s’ajoutent les stéréotypes blessants, comme « S’il est en prison, c’est qu’il l’a mérité », qui assimilent la maladie à une faute." >}}
 
-{{< carte titre="Briser les stéréotypes" texte="Les treize Cafés Prison organisés depuis 2012, avec des intervenants de tout premier plan, ont permis d’ouvrir le débat et de démystifier la maladie psychique en contexte pénal. Ils ont mis en lumière les paradoxes d’une loi qui autorise l’exécution de mesures thérapeutiques dans un lieu aussi délétère que la prison." >}}
+{{< carte image="/uploads/2026/08/Affiche-Graap-10e-Cafe-prison.jpg" titre="Briser les stéréotypes" texte="Les treize Cafés Prison organisés depuis 2012, avec des intervenants de tout premier plan, ont permis d’ouvrir le débat et de démystifier la maladie psychique en contexte pénal. Ils ont mis en lumière les paradoxes d’une loi qui autorise l’exécution de mesures thérapeutiques dans un lieu aussi délétère que la prison." >}}
 
-{{< carte titre="Une démarche structurée et respectueuse" texte="Pour garantir un espace d'échange sûr et équitable, la Charte des Cafés Prison a été élaborée en 2015, accompagnée de règles de l'animation toujours en vigueur. Le but demeure inchangé : offrir une écoute respectueuse de l'expérience de toutes les parties concernées par cette question de société majeure." lien="/uploads/2026/09/3-Charte_Cafe-Prison_validee-07-09-2015.pdf" >}}
+{{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-11-2022-.jpg" titre="Une démarche structurée et respectueuse" texte="Pour garantir un espace d'échange sûr et équitable, la Charte des Cafés Prison a été élaborée en 2015, accompagnée de règles de l'animation toujours en vigueur. Le but demeure inchangé : offrir une écoute respectueuse de l'expérience de toutes les parties concernées par cette question de société majeure." lien="/uploads/2026/09/3-Charte_Cafe-Prison_validee-07-09-2015.pdf" >}}
 
-{{< carte titre="Un engagement qui se poursuit" texte="De 2012 à 2024, treize Cafés Prison ont été organisés. Sous l’égide de L’ÉCART, cette dynamique se poursuit. Une 14e édition, décentralisée en Valais, est d’ores et déjà prévue pour cet automne. Tous les cantons sont concernés par le manque de lieux thérapeutiques sécurisés et par les difficultés liées à l’exécution de mesures thérapeutiques en prison. Peut-être qu’une solution s’ébauche en Valais ?" >}}
+{{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-12-2023.001-copie.jpeg" titre="Un engagement qui se poursuit" texte="De 2012 à 2024, treize Cafés Prison ont été organisés. Sous l’égide de L’ÉCART, cette dynamique se poursuit. Une 14e édition, décentralisée en Valais, est d’ores et déjà prévue pour cet automne. Tous les cantons sont concernés par le manque de lieux thérapeutiques sécurisés et par les difficultés liées à l’exécution de mesures thérapeutiques en prison. Peut-être qu’une solution s’ébauche en Valais ?" >}}
 
-{{< carte titre="L’esprit des Cafés Prison" texte="Si la localisation évolue, l’esprit fondateur demeure : faire de chaque rencontre une plateforme d’échanges entre proches de patients-détenus, professionnel·le·s de la justice, de la santé, des prisons et du social. Car c’est ensemble, dans la confrontation des expériences et la circulation des savoirs, que nous pourrons faire réellement bouger les lignes." >}}
+{{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-13-l.webp" titre="L’esprit des Cafés Prison" texte="Si la localisation évolue, l’esprit fondateur demeure : faire de chaque rencontre une plateforme d’échanges entre proches de patients-détenus, professionnel·le·s de la justice, de la santé, des prisons et du social. Car c’est ensemble, dans la confrontation des expériences et la circulation des savoirs, que nous pourrons faire réellement bouger les lignes." >}}
 
 </div>
 
-- [*Liste des 13 Cafés Prison-Thèmes et Intervenants*](/uploads/2026/11/z2-Liste-des-13-Cafes-Prison-Theme-et-intervenants-.pdf)
+{{< lien-discret lien="/uploads/2026/11/z2-Liste-des-13-Cafes-Prison-Theme-et-intervenants-.pdf" >}}Liste des 13 Cafés Prison : thèmes et intervenants (PDF){{< /lien-discret >}}
 
 ## Pétition : Le trouble mental n’est pas un crime {#petition}
 

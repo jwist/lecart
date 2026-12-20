@@ -71,10 +71,12 @@ Blocks (shortcodes) in the text:
 | Image beside text | `{{% image-texte image="/uploads/…" cote="droite" largeur="40" legende="…" alt="…" %}}` text `{{% /image-texte %}}` |
 | Cards | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
+| Discreet link (white outlined pill, centred; document icon for a PDF, arrow for a page) | `{{< lien-discret lien="/uploads/…pdf" >}}Label (PDF){{< /lien-discret >}}` |
+| Cards with the picture on the left, two per row | `<div class="cartes image-gauche">` around the `{{< carte image="…" … >}}` |
 | Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival (also when the id is on a `<span class="ancre">` just before it) |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |
 | Rencontres | `{{< rencontres >}}` (next ones, "À l'affiche") and `{{< rencontres passees >}}`: cards from `data/rencontres.yaml` linking to each page; a rencontre moves to the past list by itself |
-| Link in a box (looks like a closed accordion, "+" on the right) | `{{< boite-lien lien="/uploads/…pdf" >}}Title{{< /boite-lien >}}` |
+| Link in a box (looks like a closed accordion, "+" on the right; accordions and these boxes that follow one another alternate white and pale green by themselves) | `{{< boite-lien lien="/uploads/…pdf" >}}Title{{< /boite-lien >}}` |
 | Article list | `{{< liste-articles categorie="temoignages" >}}` |
 | Agenda | `{{< agenda nombre="3" >}}` |
 | Video | `{{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}`; options `largeur="60"` (percent of the column), `citation="…"` (short quote beside a small video, as on lecart.ch), `legende="…"` (caption under it), YouTube: `{{< youtube-lien id="…" >}}` |

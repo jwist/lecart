@@ -32,3 +32,22 @@
   ouvrir();
   window.addEventListener('hashchange', ouvrir);
 })();
+
+// Accordions and link boxes that follow one another alternate white and pale green, so a long
+// run of them is easier to read. A run ends at anything else (text, a heading, a block).
+(function () {
+  function precedent(el) {
+    // the box just before el, or null if something else comes between them
+    var p = el.previousElementSibling;
+    while (p && (p.hidden || p.hasAttribute('data-fin-bloc'))) p = p.previousElementSibling;
+    if (!p && el.matches('a.boite-lien')) return precedent(el.parentElement);   // first link of its <p>
+    if (!p) return null;
+    if (p.matches('.accordeon')) return p;
+    if (p.tagName === 'P' && p.children.length && p.querySelectorAll(':scope > a.boite-lien').length === p.children.length) return p.lastElementChild;
+    return null;
+  }
+  document.querySelectorAll('.accordeon').forEach(function (el) {
+    var p = precedent(el);
+    if (p && !p.classList.contains('alterne')) el.classList.add('alterne');
+  });
+})();

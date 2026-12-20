@@ -214,6 +214,13 @@ img, video { max-width: 100%; height: auto; }
 .carte img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
 /* Portraits (<div class="cartes portraits">): square, kept near the top so heads are whole */
 .cartes.portraits .carte img { aspect-ratio: 1/1; object-position: center 15%; }
+/* Cards with the picture on the left and the text on the right, two per row
+   (<div class="cartes image-gauche">, Café Prison posters as on lecart.ch); stacked on phones */
+.cartes.image-gauche { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cartes.image-gauche .carte { display: grid; grid-template-columns: 38% 1fr; align-items: start; }
+.cartes.image-gauche .carte img { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; padding: .8rem 0 .8rem .8rem; }
+@media (max-width: 800px) { .cartes.image-gauche { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .cartes.image-gauche .carte { grid-template-columns: 1fr; } .cartes.image-gauche .carte img { max-width: 60%; margin: 0 auto; padding: .8rem 0 0; } }
 .carte-texte { padding: .8rem 1rem; }
 .carte-texte h3 { margin: 0 0 .3em; font-size: 1.05rem; }
 .carte-texte p { margin: 0; font-size: .98rem; }
@@ -235,6 +242,10 @@ img, video { max-width: 100%; height: auto; }
 .programme-suite svg { transition: transform .2s; }
 .programme-suite[aria-expanded="true"] svg { transform: rotate(180deg); }
 .programme-suite[hidden] { display: none; }
+/* a lone link as a small outlined pill with a document icon (shortcode lien-discret) */
+.lien-discret { text-align: center; margin: 1.2rem 0; }
+.lien-discret a { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem 1rem; border: 1px solid var(--vert-bouton); border-radius: 999px; background: #fff; color: var(--vert-fonce); text-decoration: none; font-size: .95rem; transition: background .15s, color .15s; }
+.lien-discret a:hover, .lien-discret a:focus-visible { background: #fff; color: var(--gris); border-color: var(--vert-fonce); box-shadow: 0 0 0 1px var(--vert-fonce); }   /* stays white on hover: only the border thickens */
 /* calendar icon on the band, top left: downloads the meeting as an .ics file */
 .programme .carte-rencontre-date { position: relative; padding-left: 2.4rem; padding-right: 2.4rem; }
 .ajout-agenda { position: absolute; left: .55rem; top: 50%; transform: translateY(-50%); display: flex; color: #fff; opacity: .9; padding: .2rem; border-radius: 4px; }
@@ -283,6 +294,7 @@ a.carte-rencontre img { aspect-ratio: auto; max-height: 340px; object-fit: conta
 .accordeon summary::after { content: "+"; position: absolute; right: 1.1rem; top: .7rem; font-size: 1.4rem; color: var(--vert-fonce); }
 .accordeon[open] summary::after { content: "–"; }
 .accordeon-corps { padding: 0 1.1rem 1rem; }
+.accordeon.alterne { background: #f1f8f4; }   /* every other one in a run (assets/js/menu.js) */
 /* a lone link in a box shaped like a closed accordion (shortcode boite-lien) */
 sup { line-height: 0; }   /* superscripts (4ème, 1er) do not make their line taller */
 a.boite-lien { display: block; padding: .9rem 2.5rem .9rem 1.1rem; position: relative; font-family: "Poppins", sans-serif; font-weight: 500; color: var(--gris); text-decoration: none; }
