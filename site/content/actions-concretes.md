@@ -350,9 +350,16 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 ## Festival de Film avril 2025 {#festival-04-25}
 
+{{% encadre %}}
+
 ### Que retenons-nous de ces 4 jours ?
 
-{{% colonnes %}}
+{{% colonnes rapport="1-2-2" %}}
+
+![Affiche du Festival de film Santé mentale et Prison, 4 au 7 avril 2025](/uploads/2026/11/Graap-AMPP_Affiche-200x420_Festival-de-film-scaled.jpg)
+{.affiche}
+
+{{% colonne %}}
 
 #### Au plan de la santé
 
@@ -373,6 +380,8 @@ Cependant, comme dit plus haut, on ne peut pas soigner en punissant, pas plus qu
 Face à cette aporie et **tant que cette disposition subsistera, la confusion entre punition et thérapie perdurera.** La détermination de L’ÉCART est claire : il faut changer la loi.
 
 {{% /colonnes %}}
+
+{{% /encadre %}}
 
 {{< citation source="rappelait l’ancien conseiller d’État vaudois Pierre‑Yves Maillard." suite="Avec vous, nous allons y parvenir." >}}« Si la loi n’est pas juste, il faut changer la loi »,{{< /citation >}}
 

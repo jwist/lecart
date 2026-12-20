@@ -75,7 +75,7 @@ Blocks (shortcodes) in the text:
 | Press article in a compact list (logo left, title, date, summary, links) | `{{< presse logo="…png" journal="Le Temps" titre="« … »" date="…" lien="https://…" pdf="/uploads/….pdf" >}}Summary{{< /presse >}}` |
 | Quotation in a pale green band | `{{< citation source="rappelait …" suite="…" >}}« … »{{< /citation >}}` |
 | Several discreet links in one centred row | `<div class="liens-discrets">`, a blank line, one `lien-discret` per line, a blank line, `</div>` |
-| A list of articles as pills in two columns, with author and date under each | `<div class="liens-discrets liens-notes">` around `lien-discret` lines with `note="Interview de … – 2025"` |
+| A list of articles as same-width buttons in two columns, author and date in grey inside each | `<div class="liens-discrets liens-notes">` around `lien-discret` lines with `note="Interview de … – 2025"` |
 | Cards with the picture on the left, two per row | `<div class="cartes image-gauche">` around the `{{< carte image="…" … >}}` |
 | An image on its own, centred, 80% wide, rounded corners | `![description](/uploads/….png)` then `{.image-centree}` on the next line |
 | Photos sliding by themselves (3 at a time, one step every 5 s, CSS only; still for people who reduce motion) | `{{< defile >}}` then one `![description](/uploads/….jpg)` per line, then `{{< /defile >}}` |

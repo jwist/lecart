@@ -141,6 +141,7 @@ img, video { max-width: 100%; height: auto; }
 .colonnes.rapport-1-2 { grid-template-columns: 1fr 2fr; }
 .colonnes.rapport-2-1 { grid-template-columns: 2fr 1fr; }
 .colonnes.rapport-1-1-1 { grid-template-columns: repeat(3, 1fr); }
+.colonnes.rapport-1-2-2 { grid-template-columns: 1fr 2fr 2fr; }
 /* three columns: a block with a single column (one person alone) puts it in the middle */
 .colonnes.rapport-1-1-1 > .colonne:only-child { grid-column: 2; }
 .colonne { min-width: 0; }
@@ -152,6 +153,10 @@ img, video { max-width: 100%; height: auto; }
 .encadre p { margin: 0 0 .75rem; }
 .encadre > :last-child { margin-bottom: 0; }
 .encadre h4 { margin: 0 0 .35rem; }
+.encadre > h3:first-child { margin-top: 0; }
+/* a poster in a narrow column: {.affiche} on the line under the image; smaller and centred on phones */
+.affiche img { width: 100%; height: auto; border-radius: var(--rayon); display: block; }
+@media (max-width: 800px) { .affiche img { max-width: 11rem !important; margin: 0 auto; } }
 .colonne .encadre { margin: 0 0 .9rem; }   /* tiles in a column sit closer together */
 .encadre a[href^="tel:"] { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
 .colonne.fond-vert, .colonne.fond-turquoise, .colonne.fond-gris { padding: 1.6rem 1.8rem; align-self: stretch; }
@@ -168,7 +173,7 @@ img, video { max-width: 100%; height: auto; }
 .image-texte-corps { min-width: 0; }
 .image-texte-corps > :first-child { margin-top: 0; }
 @media (max-width: 800px) {
-  .colonnes, .colonnes.rapport-1-2, .colonnes.rapport-2-1, .colonnes.rapport-1-1-1 { grid-template-columns: 1fr; }
+  .colonnes, .colonnes.rapport-1-2, .colonnes.rapport-2-1, .colonnes.rapport-1-1-1, .colonnes.rapport-1-2-2 { grid-template-columns: 1fr; }
   .colonnes.rapport-1-1-1 > .colonne:only-child { grid-column: auto; }
   .image-texte, .image-texte.image-droite { grid-template-columns: 1fr; }
   .image-texte.image-droite .image-texte-image { order: 0; }
@@ -245,15 +250,17 @@ img, video { max-width: 100%; height: auto; }
 /* a lone link as a small outlined pill with a document icon (shortcode lien-discret) */
 .lien-discret { text-align: center; margin: 1.2rem 0; }
 /* several of them in a centred row that wraps: <div class="liens-discrets"> around them */
-.liens-discrets { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; margin: 1.5rem 0; }
-.liens-discrets .lien-discret { margin: 0; }
+.liens-discrets { display: grid; grid-template-columns: repeat(auto-fit, 16rem); justify-content: center; gap: .6rem; margin: 1.5rem 0; }
+.liens-discrets .lien-discret { margin: 0; display: flex; }
+.liens-discrets .lien-discret a { width: 100%; justify-content: center; text-align: center; }   /* same width for every button of the row */
 .liens-discrets > p:empty { display: none; }   /* the empty paragraphs Markdown leaves around the pills */
 .lien-discret svg { flex-shrink: 0; }
-/* a list of articles: two columns of pills, each with a small grey line under it (lien-discret note="…") */
-.liens-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 1.5rem; }
-.liens-notes .lien-discret { text-align: left; }
-.lien-note { display: block; font-size: .85rem; color: #5f6b66; margin: .3rem 0 0 1rem; }
-@media (max-width: 700px) { .liens-notes { grid-template-columns: 1fr; } }
+/* a list of articles: two columns of same-width buttons, author and date in grey under the title (lien-discret note="…") */
+.liens-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; gap: .6rem 1rem; }
+.liens-notes .lien-discret a { justify-content: flex-start; text-align: left; border-radius: 12px; padding: .6rem 1rem; }
+.liens-notes .lien-texte { flex: 1; }
+.lien-note { display: block; font-size: .82rem; color: #5f6b66; margin-top: .15rem; }
+@media (max-width: 700px) { .liens-notes, .liens-discrets { grid-template-columns: 1fr; } }
 /* press articles in a compact list (shortcode presse): logo in a fixed box, then title, date, summary, links */
 .presse-article { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--bord); }
 .presse-article:last-of-type { border-bottom: 0; }
