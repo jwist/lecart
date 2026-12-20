@@ -12,6 +12,7 @@
   --gris: #54595F;        /* secondary */
   --texte: #3f4449;       /* body text; the live site’s #7A7A7A fails WCAG contrast */
   --fond-clair: #f3f8f5;
+  --vert-titre: #399a6d;  /* the site's green, a shade darker so large headings reach 3:1 */
   --bord: #dfe6e2;
   --rayon: 10px;
   --largeur: 760px;
@@ -76,14 +77,44 @@ img, video { max-width: 100%; height: auto; }
 .etiquette { display: inline-block; background: var(--vert-fonce); color: #fff; border-radius: 999px; padding: .1em .8em; font-size: .85rem; text-decoration: none; margin: 0 .2em; }
 .image-une img { border-radius: var(--rayon); display: block; margin: 0 auto; max-height: 480px; width: auto; }
 
-/* home */
-.hero { background: linear-gradient(135deg, var(--vert-fonce), var(--turquoise)); color: #fff; padding: 4rem 1rem; }
-.hero-inner { max-width: var(--large); margin: 0 auto; }
-.hero h1 { color: #fff; font-size: clamp(2.2rem, 6vw, 3.6rem); }
-.hero h1 span { display: block; font-weight: 500; font-size: .5em; }
-.hero p { font-size: 1.25rem; max-width: 40rem; }
-.bande { background: var(--fond-clair); }
-.bande h2 { margin-top: 0; padding-top: 2rem; }
+/* legal pages, as on lecart.ch */
+.page-legale .contenu { padding-top: 2rem; }
+.page-legale h1 { color: var(--vert-titre); margin-bottom: .4rem; }
+.page-legale .contenu h2, .page-legale .contenu h3 { font-family: "Source Sans 3", system-ui, sans-serif; font-weight: 600; color: var(--vert-titre); font-size: clamp(1.4rem, 2.6vw, 1.75rem); margin: 1.3em 0 .35em; }
+
+/* home: laid out like lecart.ch (photo hero, then one band per heading) */
+.hero { position: relative; display: flex; align-items: center; min-height: 454px; padding: 3rem 1rem; color: #fff; background: #26343a center right / cover no-repeat; }
+.hero::before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .32); }
+.hero-inner { position: relative; width: 100%; max-width: var(--large); margin: 0 auto; }
+.hero h1 { color: #fff; font-weight: 500; font-size: clamp(1.8rem, 3.6vw, 2.6rem); margin: 0 0 .8rem; text-shadow: 0 1px 6px rgba(0,0,0,.35); }
+.hero p { font-size: 1rem; max-width: 27rem; margin: 0; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
+.accueil-bloc { padding: 1.2rem 0; }
+.accueil-bloc h2 { color: var(--vert-titre); font-size: clamp(1.8rem, 3.4vw, 2.5rem); margin: 1.2rem 0 .8rem; }
+.accueil-bloc h2 + h3 { color: var(--vert-titre); font-weight: 400; font-size: clamp(1.4rem, 2.6vw, 1.9rem); text-align: center; margin-top: 0; }
+.bloc-pourquoi, .bloc-actualites { background: #eef7f2; }
+.bloc-pourquoi .contenu { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto 1fr auto; column-gap: 4rem; align-items: start; }   /* the quote spans rows 2-3: the 1fr row takes its extra height */
+.bloc-pourquoi .contenu > * { grid-column: 1; }
+.bloc-pourquoi .contenu > h2 { grid-column: 1 / -1; color: #1d2327; text-align: center; }
+.bloc-pourquoi .contenu > blockquote { grid-column: 2; grid-row: 2 / span 2; border: 0; margin: 1em 0 0; padding: 0; font-style: normal; }
+.bloc-pourquoi .contenu > p:last-child { grid-column: 1 / -1; text-align: center; font-size: .9rem; margin-top: 1.5rem; }
+.bloc-graap h2 { text-align: center; margin-bottom: .2rem; }
+.bloc-graap li a { font-style: italic; }
+.bloc-partenaires p:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
+.bloc-partenaires p:last-child img { width: auto; height: auto; max-width: 150px; max-height: 80px; display: block; }   /* sizes as on lecart.ch */
+/* action cards: picture on the left, text on the right, two per row */
+.accueil .cartes { grid-template-columns: 1fr 1fr; gap: 2rem 3rem; }
+.accueil .carte { display: grid; grid-template-columns: 170px 1fr; gap: 1.4rem; align-items: start; border: 0; background: none; border-radius: 0; }
+.accueil .carte img { aspect-ratio: auto; width: 100%; height: auto; max-height: 230px; object-fit: contain; object-position: left top; }
+.accueil .carte-texte { padding: .3rem 0 0; }
+.accueil .carte-texte h3 { font-size: 1.1rem; }
+.accueil .carte-texte h3 a { color: #1d2327; text-decoration: none; }
+.accueil .carte-texte h3 a:hover { color: var(--vert-fonce); text-decoration: underline; }
+.accueil .carte-texte p { font-size: .95rem; }
+@media (max-width: 800px) {
+  .bloc-pourquoi .contenu { display: block; }
+  .accueil .cartes { grid-template-columns: 1fr; }
+  .accueil .carte { grid-template-columns: 120px 1fr; gap: 1rem; }
+}
 .actu { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
 @media (max-width: 800px) { .actu { grid-template-columns: 1fr; } }
 .liste-simple { padding-left: 1.1em; }
@@ -145,10 +176,18 @@ img, video { max-width: 100%; height: auto; }
 .formulaire .champs { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1rem; margin-bottom: 1rem; }
 .formulaire label { display: block; font-weight: 600; }
 .formulaire .large { grid-column: 1 / -1; }
+.formulaire .champs > label { display: flex; flex-direction: column; justify-content: flex-end; }   /* boxes line up when a hint wraps */
 .formulaire input[type=text], .formulaire input[type=email], .formulaire input[type=tel], .formulaire textarea { display: block; width: 100%; margin-top: .25rem; padding: .6rem .7rem; font: inherit; border: 1px solid #b9c4be; border-radius: 6px; background: #fff; }
 .formulaire fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
 .formulaire legend { font-weight: 600; margin-bottom: .3rem; }
 .formulaire .choix { font-weight: 400; margin: .3rem 0 1rem; }
+.formulaire .demandes .choix { margin: .35rem 0; }
+.formulaire .aide { font-weight: 400; font-size: .9em; color: #5d6369; }
+.formulaire .libelle > .aide::before { content: "("; } .formulaire .libelle > .aide::after { content: ")"; }
+.formulaire legend > .aide::before, .formulaire legend > .aide::after, .formulaire .choix > .aide::before, .formulaire .choix > .aide::after { content: none; }
+/* with JavaScript, show each hint only when it applies */
+.formulaire.avec-js .si-soutien, .formulaire.mode-soutien .si-message { display: none; }
+.formulaire.mode-soutien .si-soutien { display: inline; }
 .formulaire .piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .formulaire-etat { margin: .8rem 0 0; font-weight: 600; }
 .formulaire-etat.ok { color: var(--vert-fonce); }
@@ -175,12 +214,13 @@ img, video { max-width: 100%; height: auto; }
 .documents small { color: var(--gris); }
 
 /* footer */
-.pied { background: #2f3438; color: #e9eeeb; margin-top: 3rem; }
-.pied a { color: #fff; }
+.pied { background: #efefef; color: #3f4449; margin-top: 3rem; }   /* light grey, as on lecart.ch */
+.pied a { color: #3f4449; }
+.pied a.btn { color: #fff; }
 .pied-inner { max-width: var(--large); margin: 0 auto; padding: 2.5rem 1rem 1rem; display: grid; grid-template-columns: 1fr 1fr auto; gap: 2rem; }
 .pied-actions { display: flex; flex-direction: column; align-items: stretch; }
 .pied-actions .btn { text-align: center; }
-.pied-bas { max-width: var(--large); margin: 0 auto; padding: 1rem; border-top: 1px solid #4a5157; font-size: .9rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+.pied-bas { max-width: var(--large); margin: 0 auto; padding: 1rem; border-top: 1px solid #d6d6d6; font-size: .9rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
 .pied-bas nav a { margin-right: 1rem; }
 @media (max-width: 800px) { .pied-inner { grid-template-columns: 1fr; } }
 

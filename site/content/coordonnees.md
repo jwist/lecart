@@ -24,7 +24,7 @@ IBAN CH85 8080 8005 5800 3774 3
 
 ## Formulaire de contact
 
-{{< formulaire type="contact" >}}
+{{< formulaire >}}
 
 <span id="newsletter" class="ancre"></span>
 

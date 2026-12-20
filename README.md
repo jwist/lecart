@@ -1,8 +1,9 @@
 # lecart.ch – static prototype (Hugo)
 
 A prototype of lecart.ch rebuilt as a static site, to judge whether the WordPress site can be
-replaced. Events come from a public Google Calendar; the three forms go to a Google Apps Script
-that emails the association and keeps a copy in a Google Sheet.
+replaced. Events come from a public Google Calendar; the site's form (one form: a message, membership,
+sponsorship, ticked as wanted) goes to a Google Apps Script that emails the association, with a
+subject saying what the request is about, and keeps a copy in a Google Sheet.
 
 The results of the tests are in [EVALUATION.md](EVALUATION.md).
 
@@ -99,7 +100,9 @@ ones: `events.md`, `intervenants.md`, `documents.md`, `recherche.md`, `redirecti
    Web app, *Execute as: Me*, *Who has access: Anyone*. Copy the `/exec` URL.
    Set the time zone to Europe/Zurich in both the Sheet (File > Settings) and the script's
    project settings, or the dates in the Sheet are in US time.
+   To change the code later and keep the same URL: paste the new `Code.gs`, save, then
+   Deploy > Manage deployments > pencil > Version: *New version* > Deploy.
 4. Put the calendar ID, the API key and the `/exec` URL in `site/hugo.toml`
    (`[params.agenda]` and `[params.formulaires]`).
 5. `scripts/build.sh` and upload `site/public/` to the web hosting.
-6. Send the contact form once from the real site and check the email and the Sheet row.
+6. Send the form once from the real site and check the email and the Sheet row.

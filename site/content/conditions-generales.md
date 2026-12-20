@@ -10,14 +10,14 @@ url: /conditions-generales/
 
 ## Éditeur du site
 
-L’ECART – Trouble Mental et Prison
-Association au sens des art. 60 ss du Code civil suisse, reconnue d’utilité publique
-Siège : Hautemorges (VD)
-c/o Huguette Wist
-Route de Pampigny 25
-1143 Apples
-Suisse
-Contact : [contact@lecart.ch](mailto:contact@lecart.ch)
+L’ECART – Trouble Mental et Prison\
+Association au sens des art. 60 ss du Code civil suisse, reconnue d’utilité publique\
+Siège : Hautemorges (VD)\
+c/o Huguette Wist\
+Route de Pampigny 25\
+1143 Apples\
+Suisse\
+Contact : [contact@lecart.ch](mailto:contact@lecart.ch)\
 Téléphone : +41 79 156 37 70
 
 ## Objet et champ d’application

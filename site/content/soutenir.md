@@ -26,13 +26,11 @@ Merci de tout cœur.
 
 <span id="devenir-membre" class="ancre"></span>
 
-## Devenir membre
+## Devenir membre, parrainer, soutenir
 
-{{< formulaire type="adhesion" >}}
+Un seul formulaire : cochez ce que vous souhaitez. Vous pouvez parrainer ou soutenir le Fonds de défense judiciaire sans devenir membre.
 
-## Parrainer
-
-{{< formulaire type="parrainage" >}}
+{{< formulaire >}}
 
 <span id="don" class="ancre"></span>
 

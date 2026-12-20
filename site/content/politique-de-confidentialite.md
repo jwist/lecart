@@ -10,10 +10,10 @@ url: /politique-de-confidentialite/
 
 ### 1. Responsable du traitement
 
-L’ECART – Trouble Mental et Prison
-Route de Pampigny 25
-1143 Apples
-Suisse
+L’ECART – Trouble Mental et Prison\
+Route de Pampigny 25\
+1143 Apples\
+Suisse\
 [contact@lecart.ch](mailto:contact@lecart.ch)
 
 La présente politique est établie conformément à la loi fédérale sur la protection des données (LPD).

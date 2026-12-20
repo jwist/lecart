@@ -71,11 +71,11 @@ Pour exercer ces droits, veuillez nous contacter. Veuillez vous référer aux co
 
 Pour des questions et/ou des commentaires sur notre politique de cookies et cette déclaration, veuillez nous contacter en utilisant les coordonnées suivantes :
 
-L'ECART – Trouble Mental et Prison
-Route de Pampigny 25
-1143 Apples
-Suisse
-Site web : [https://lecart.ch](/)
+L'ECART – Trouble Mental et Prison\
+Route de Pampigny 25\
+1143 Apples\
+Suisse\
+Site web : [https://lecart.ch](/)\
 E-mail : contact@ex.comlecart.ch
 
 Cette politique de cookies a été synchronisée avec [cookiedatabase.org](https://cookiedatabase.org/) le (pas encore synchronisés).

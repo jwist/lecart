@@ -1,8 +1,18 @@
 {{ define "main" }}
-<article class="page" data-pagefind-body>
+{{/* The legal pages (site.Params.pagesLegales) look as on lecart.ch: no title band,
+     a large green title on the left, green section headings, a wide column. */}}
+{{ $legale := in (site.Params.pagesLegales | default slice) .File.ContentBaseName }}
+<article class="page{{ if $legale }} page-legale{{ end }}" data-pagefind-body>
+  {{ if $legale }}
+  <div class="contenu large">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </div>
+  {{ else }}
   <header class="page-titre"><h1>{{ .Title }}</h1></header>
   <div class="contenu">
     {{ .Content }}
   </div>
+  {{ end }}
 </article>
 {{ end }}

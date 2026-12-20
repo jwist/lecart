@@ -10,20 +10,20 @@ url: /mentions-legales/
 
 ### Éditeur du site
 
-L’ECART – Trouble Mental et Prison
-Association au sens des art. 60 ss du Code civil suisse
-Siège : Hautemorges (VD)
-c/o Huguette Wist
-Route de Pampigny 25
-1143 Apples
-Suisse
+L’ECART – Trouble Mental et Prison\
+Association au sens des art. 60 ss du Code civil suisse\
+Siège : Hautemorges (VD)\
+c/o Huguette Wist\
+Route de Pampigny 25\
+1143 Apples\
+Suisse\
 Contact : [contact@lecart.ch](mailto:contact@lecart.ch)
 
 ### Hébergement
 
-Infomaniak Network SA
-Rue Eugène-Marziano 25
-1227 Les Acacias (GE)
+Infomaniak Network SA\
+Rue Eugène-Marziano 25\
+1227 Les Acacias (GE)\
 Suisse
 
 ### Réalisation du site

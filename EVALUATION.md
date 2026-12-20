@@ -38,11 +38,11 @@ Conversion is a script (`migration/convert.py`), so it can be re-run on the day 
 | Agenda when Google is down | Mock returns errors | Pass: message + link to the Google calendar |
 | Agenda safety | Event text containing scripts and `javascript:` links | Pass: removed, nothing runs |
 | API key restriction | Request from another website | Pass: refused (403) |
-| Contact, membership, sponsorship forms | Filled in the browser, delivered to the real `Code.gs` (run by the mock) | Pass: 1 email each, 1 Sheet row each, in a tab per form |
+| The form (message, membership, sponsorship) | Filled in the browser with different boxes ticked, delivered to the real `Code.gs` (run by the mock) | Pass: 1 email and 1 Sheet row each; subjects "Parrainage", "Adhésion + Fonds de défense (avec message)", "Message" |
 | Form spam protection | Hidden decoy field, sending within 3 s, 6th message in an hour from one address | Pass: blocked (decoy gets a fake "thank you") |
 | Forms without JavaScript | Plain form post | Pass: the script answers with a thank-you page |
 | Forms and CORS | Same request sent as JSON | Blocked by the browser, as expected with Apps Script; the site sends form data, which works |
-| Form handler logic | 9 automated tests (header injection, formulas in Sheets, length limits, missing config…) | 9/9 pass |
+| Form handler logic | 12 automated tests (subjects, required fields per tick, pages built before the merge, header injection, formulas in Sheets, Zurich time…) | 12/12 pass |
 | Newsletter (Infomaniak) | Embed copied unchanged; loaded, not submitted | Pass: form and anti-spam widget load, no cookies set |
 | Donations | Stripe link, TWINT PDF | Pass (links unchanged) |
 | Site search | Pagefind: "Curabilis", "temoignage" (no accent), "article 59" | Pass: 38 pages indexed, accents ignored |
@@ -69,8 +69,42 @@ contact form sent from the local site:
 | Incomplete form | Refused (`champs`), nothing sent |
 
 One thing to set when installing it for real: the time zone. The new spreadsheet and script were
-on US Pacific time (17:04 Zurich showed as 5:04). Set Europe/Zurich in the spreadsheet
-(File > Settings) and in the Apps Script project settings.
+on US Pacific time (14:04 Zurich showed as 5:04). Set Europe/Zurich in the spreadsheet
+(File > Settings) and in the Apps Script project settings. The script now also writes the
+email's "Reçu le" date in Zurich time whatever the project setting.
+
+## One form instead of three
+
+The contact, membership and sponsorship forms are now one form. The person ticks what they
+want: *Devenir membre*, *Parrainer un patient détenu*, *Soutenir le Fonds de défense
+judiciaire*, any combination, or nothing for a plain message. So sponsoring no longer means
+joining, and joining and sponsoring no longer means filling two forms.
+
+- **Email subject** says what it is about, in a fixed order: `[lecart.ch] Adhésion + Parrainage – Anne Exemple`,
+  `[lecart.ch] Fonds de défense (avec message) – …`, `[lecart.ch] Message – …`. Gmail filters can
+  sort on these words. The body starts with a "Demande :" line.
+- **Sheet**: one "demandes" tab, with an "Objet" column holding the same words, so one filter shows
+  all memberships, for example.
+- **Required fields** follow the ticks: phone and postal address for a membership or a
+  sponsorship, a message when nothing is ticked. The page and the script check the same rules.
+- The same form is on Soutenir and on Coordonnées. A link can tick a box in advance:
+  `/soutenir/?demande=adhesion` (the footer's *Devenir membre* button does this).
+- Pages still open in someone's browser with the old forms keep working: the script accepts both.
+
+## Layout closer to lecart.ch
+
+- **Home page**, in the original's order: photo hero, "Pourquoi L'ÉCART ?" on a light green band
+  (text left, quote right), "Du Graap à L'ÉCART", the six action cards with their pictures
+  (picture left, text right, two per row), Collectif 59, partner logos. The migration had missed
+  these nine pictures; they are now in `site/static/uploads/`. The agenda and latest articles sit
+  after "Du Graap à L'ÉCART", where the original menu's "Les Actualités" points (the original page
+  has no such section). The text stays plain Markdown in `content/_index.md`; each `##` heading's
+  `{#id}` picks its band's look.
+- **Legal pages** (mentions légales, conditions générales, confidentialité, cookies): no title band,
+  large green title on the left, green section headings, wide column, addresses line by line.
+- **Footer** light grey, as on the original.
+- The headings use a green a shade darker than the original's #43AD7D (#399a6d): the original's
+  is too pale for headings (2.8:1 against white, the minimum is 3:1).
 
 ## Not tested, or only partly
 

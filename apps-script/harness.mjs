@@ -8,6 +8,7 @@ export function loadScript({ props = { DESTINATAIRE: 'contact@lecart.ch', SHEET_
   const outbox = [];
   const sheets = {};
   const cache = new Map();
+  const zones = [];   // time zones Code.gs formats dates in
   const output = (content, mime) => ({ content, mime, setMimeType(m) { this.mime = m; return this; }, setTitle(t) { this.title = t; return this; }, getContent() { return this.content; } });
   const ctx = {
     MailApp: { sendEmail: (m) => { outbox.push(m); }, getRemainingDailyQuota: () => 100 },
@@ -21,10 +22,10 @@ export function loadScript({ props = { DESTINATAIRE: 'contact@lecart.ch', SHEET_
     PropertiesService: { getScriptProperties: () => ({ getProperty: (k) => props[k] ?? null }) },
     ContentService: { createTextOutput: (s) => output(s, 'text'), MimeType: { JSON: 'application/json' } },
     HtmlService: { createHtmlOutput: (s) => output(s, 'text/html') },
-    Utilities: { formatDate: (d) => d.toISOString().slice(0, 10) },
+    Utilities: { formatDate: (d, tz, fmt) => { zones.push(tz); return d.toISOString().slice(0, 10) + (/HH/.test(fmt) ? ' ' + d.toISOString().slice(11, 16) : ''); } },
   };
   function sheetObj(n) { return { getLastRow: () => sheets[n].length, appendRow: (r) => sheets[n].push(r) }; }
   vm.createContext(ctx);
   vm.runInContext(readFileSync(new URL('./Code.gs', import.meta.url), 'utf8'), ctx, { filename: 'Code.gs' });
-  return { doPost: (parameter) => ctx.doPost({ parameter, parameters: {} }), doGet: () => ctx.doGet({}), outbox, sheets, cache };
+  return { doPost: (parameter) => ctx.doPost({ parameter, parameters: {} }), doGet: () => ctx.doGet({}), outbox, sheets, cache, zones };
 }

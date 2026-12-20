@@ -33,6 +33,8 @@ timeZone = "Europe/Zurich"
   coordination = { nom = "Karen Hafsett Nye", role = "Coordinatrice de L’ÉCART · Animatrice du Groupe de Proches", email = "karen.hafsettnye@lecart.ch", telephone = "+41 79 239 69 87" }
   linkedin = "https://www.linkedin.com/company/lecart-tmp/"
   don = "https://donate.stripe.com/cNi5kDcAT7zk7Tt6wn04800"
+  # pages shown in the plain "legal" style (layouts/_default/single.html)
+  pagesLegales = ["mentions-legales", "conditions-generales", "politique-de-confidentialite", "politique-de-cookies-ue"]
 
   # Google Calendar: a public calendar, read in the browser through the Calendar API.
   # id: from Google Calendar > Settings > Integrate calendar > Calendar ID

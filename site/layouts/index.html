@@ -1,34 +1,30 @@
 {{ define "main" }}
-<section class="hero">
+{{/* Home page, laid out like lecart.ch: a photo hero, then one band per "##" heading of
+     content/_index.md (the heading's {#id} picks the band's style, see main.css "home"),
+     with the news (agenda + latest articles) after the "graap" band. */}}
+{{ $image := .Params.image | default "/uploads/2026/08/Collectif-59.jpg" }}
+<section class="hero" style="{{ printf "background-image: url(%q)" (partial "lien" $image) | safeCSS }}">
   <div class="hero-inner">
-    <h1>L’ÉCART <span>Trouble Mental et Prison</span></h1>
-    <p>{{ site.Params.description }}</p>
-    <p><a class="btn" href="{{ "/association/" | partial "lien" }}">Découvrir l’association</a> <a class="btn btn-clair" href="{{ "/soutenir/" | partial "lien" }}">Nous soutenir</a></p>
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Description | default site.Params.description }}</p>
   </div>
 </section>
-<section class="bande" id="actualites" data-pagefind-ignore>
-  <div class="contenu large">
-    <h2>Les Actualités</h2>
-    <div class="actu">
-      <div>
-        <h3>Prochains rendez-vous</h3>
-        {{ partial "agenda.html" (dict "mode" "a-venir" "nombre" 3) }}
-        <p><a href="{{ "/events/" | partial "lien" }}">Tout l’agenda →</a></p>
-      </div>
-      <div>
-        <h3>Derniers articles</h3>
-        <ul class="liste-simple">
-        {{ range first 5 (where site.RegularPages "Section" "articles").ByDate.Reverse }}
-          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time></li>
-        {{ end }}
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-<div class="page" data-pagefind-body>
-  <div class="contenu">
-    {{ .Content }}
-  </div>
+
+<div class="accueil" data-pagefind-body>
+{{ $actu := false }}
+{{ range $i, $morceau := split (string .Content) "<h2" }}
+  {{ if eq $i 0 }}
+    {{ with strings.TrimSpace $morceau }}<section class="accueil-bloc"><div class="contenu large">{{ . | safeHTML }}</div></section>{{ end }}
+  {{ else }}
+    {{ $bloc := printf "<h2%s" $morceau }}
+    {{ $id := "" }}
+    {{ with findRESubmatch `^<h2[^>]*\sid="([^"]+)"` $bloc 1 }}{{ $id = index (index . 0) 1 }}{{ end }}
+    <section class="accueil-bloc{{ with $id }} bloc-{{ . }}{{ end }}">
+      <div class="contenu large">{{ $bloc | safeHTML }}</div>
+    </section>
+    {{ if eq $id "graap" }}{{ partial "accueil-actualites" . }}{{ $actu = true }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ if not $actu }}{{ partial "accueil-actualites" . }}{{ end }}
 </div>
 {{ end }}
