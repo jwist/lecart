@@ -145,10 +145,29 @@
 
   document.querySelectorAll('[data-agenda]').forEach(load);
 
-  // Agenda page: Google's month view is too cramped on a phone, so show its list view there.
-  if (window.matchMedia('(max-width: 700px)').matches) {
-    document.querySelectorAll('iframe[data-agenda-google]').forEach(function (f) {
-      f.src = f.src.replace('mode=MONTH', 'mode=AGENDA');
+  // Agenda page: Google's calendar view, loaded only once the visitor agrees (it connects to
+  // Google, which may set cookies). The choice is kept in localStorage, not in a cookie.
+  // Month view on a computer, list view on a phone, where the month grid is too cramped.
+  var CHOIX = 'lecart-agenda-google';
+  function showGoogle(box) {
+    var f = document.createElement('iframe');
+    var etroit = window.matchMedia('(max-width: 700px)');
+    f.title = 'Agenda de L’ÉCART (Google Agenda)';
+    f.src = box.getAttribute('data-agenda-google').replace('mode=MONTH', etroit.matches ? 'mode=AGENDA' : 'mode=MONTH');
+    box.textContent = '';
+    box.appendChild(f);
+    etroit.addEventListener('change', function (e) {
+      f.src = f.src.replace(e.matches ? 'mode=MONTH' : 'mode=AGENDA', e.matches ? 'mode=AGENDA' : 'mode=MONTH');
     });
   }
+  document.querySelectorAll('[data-agenda-google]').forEach(function (box) {
+    var accepte = false;
+    try { accepte = localStorage.getItem(CHOIX) === 'oui'; } catch (e) {}
+    if (accepte) { showGoogle(box); return; }
+    var b = box.querySelector('button');
+    if (b) b.addEventListener('click', function () {
+      try { localStorage.setItem(CHOIX, 'oui'); } catch (e) {}
+      showGoogle(box);
+    });
+  });
 })();

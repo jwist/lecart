@@ -23,12 +23,14 @@ La présente politique est établie conformément à la loi fédérale sur la pr
 - **Visite du site :** lors de chaque visite, le serveur d’hébergement enregistre automatiquement des informations techniques : adresse IP, date et heure de l’accès, page consultée, site de provenance, navigateur et système d’exploitation. Ces données servent uniquement à assurer le fonctionnement et la sécurité du site, et sont supprimées automatiquement après un délai limité.
 - **Formulaires (adhésion, parrainage, contact) :** nom et prénom, adresse e-mail, téléphone, adresse postale et message. Ces données servent uniquement à traiter votre demande et à gérer les relations avec nos membres et soutiens.
 - **Newsletter :** adresse e-mail, nom et prénom, pour vous envoyer nos informations. Chaque envoi contient un lien de désinscription.
+- **Agenda :** les événements de l’agenda sont lus chez Google Agenda par votre navigateur ; Google reçoit alors votre adresse IP. Sur la page Agenda, le calendrier de Google ne s’affiche que si vous cliquez sur « Afficher le calendrier » ; Google peut alors déposer ses propres cookies. Ce choix est retenu dans votre navigateur (stockage local, sans cookie).
 - **Dons en ligne :** les paiements sont traités par Stripe. L’association ne reçoit ni ne conserve vos données de carte bancaire.
 - **Cookies :** le site utilise des cookies, décrits dans notre [Politique relative aux cookies](/politique-de-cookies/). Les cookies non nécessaires ne sont déposés qu’avec votre consentement.
 
 ### 3. Prestataires
 
 - **Infomaniak Network SA (Suisse) :** hébergement du site, messagerie et envoi de la newsletter.
+- **Google Ireland Limited (Irlande) :** affichage de l’agenda (Google Agenda). Google peut transférer certaines données vers d’autres pays, notamment les États-Unis, avec les garanties prévues par la loi.
 - **Stripe Payments Europe Ltd (Irlande) :** traitement des dons. Stripe peut transférer certaines données vers d’autres pays, notamment les États-Unis, avec les garanties prévues par la loi.
 - **TWINT SA (Suisse)** : traitement des dons effectués par TWINT, via Stripe. Les données liées à votre compte TWINT sont traitées par TWINT SA selon sa propre politique de confidentialité.
 

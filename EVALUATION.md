@@ -139,8 +139,8 @@ is ever wanted back.
 - **Event pages no longer exist on the site.** The Agenda page (`/events/`) shows Google's own
   calendar view (month view, list view on phones) under the subscribe buttons; the home page and
   Actions concrètes show the next 3 events as cards. Old `/event/…` addresses lead to `/events/`.
-  The calendar view is a Google frame: visitors of that page contact Google, which the privacy
-  and cookie pages should mention.
+  The calendar view is a Google frame, so it loads only after a click on "Afficher le calendrier"
+  (remembered in the browser's local storage, not a cookie); the privacy and cookie pages say so.
 - **The bios are one page** instead of 34 posts; old addresses open the right entry.
 - **Same layout blocks, fewer of them.** The pages use the original's banners, bands, columns and
   image-beside-text blocks; Elementor's finer spacing and animations are not copied.

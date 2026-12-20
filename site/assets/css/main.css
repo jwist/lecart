@@ -244,6 +244,8 @@ img, video { max-width: 100%; height: auto; }
 .abonnement { background: var(--fond-clair); border-radius: var(--rayon); padding: .2rem 1.2rem 1rem; }
 .agenda-google { margin: 2rem 0 .5rem; border: 1px solid #e3e3e3; border-radius: var(--rayon); overflow: hidden; }
 .agenda-google iframe { display: block; width: 100%; height: 660px; border: 0; }
+.agenda-google-accord { min-height: 260px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 2rem 1.5rem; background: var(--fond-clair); }
+.agenda-google-accord p { max-width: 34rem; margin: .4rem 0; }
 .agenda-google-lien { font-size: .9rem; text-align: right; }
 @media (max-width: 700px) { .agenda-google iframe { height: 520px; } }
 

@@ -1,7 +1,8 @@
 {{ define "main" }}
 {{/* Agenda page: the intro text, the subscribe buttons, then Google's own calendar view (month
-     view on a computer, list view on a phone: see assets/js/agenda.js). The home page and Actions
-     concrètes keep their short "next events" lists (partials/agenda.html). */}}
+     view on a computer, list view on a phone). The frame is loaded only after a click, because it
+     connects to Google, which may set cookies (see assets/js/agenda.js and the privacy page).
+     The home page and Actions concrètes keep their short "next events" lists (partials/agenda.html). */}}
 {{ $a := site.Params.agenda }}
 <section class="page">
   {{ partial "titre-page" . }}
@@ -17,10 +18,20 @@
       </p>
     </div>
     {{ $src := printf "https://calendar.google.com/calendar/embed?src=%s&ctz=%s&hl=fr&wkst=2&mode=MONTH&showTitle=0&showPrint=0&showCalendars=0&showTz=0&bgcolor=%%23ffffff" (. | urlquery) ($a.fuseau | default "Europe/Zurich" | urlquery) }}
-    <div class="agenda-google">
-      <iframe src="{{ $src }}" data-agenda-google title="Agenda de L’ÉCART (Google Agenda)" loading="lazy"></iframe>
+    <div class="agenda-google" data-agenda-google="{{ $src }}">
+      <div class="agenda-google-accord">
+        <p><strong>Le calendrier est affiché par Google Agenda.</strong></p>
+        <p>En l’affichant, votre navigateur se connecte à Google, qui peut déposer des cookies
+          (<a href="{{ "/politique-de-confidentialite/" | partial "lien" }}">politique de confidentialité</a>).
+          Votre choix est retenu sur cet appareil.</p>
+        <p><button type="button" class="btn">Afficher le calendrier</button></p>
+      </div>
     </div>
-    <p class="agenda-google-lien"><a href="{{ $src }}" target="_blank" rel="noopener">Ouvrir l’agenda en grand</a></p>
+    <p class="agenda-google-lien"><a href="{{ $src }}" target="_blank" rel="noopener">Ouvrir l’agenda dans Google</a></p>
+    {{ else }}
+    {{ warnf "agenda: params.agenda.id is empty, the Agenda page shows no calendar (%s)" hugo.Environment }}
+    <p class="agenda-etat">L’agenda en ligne n’est pas encore disponible. Pour connaître les prochaines rencontres,
+      <a href="{{ "/coordonnees/" | partial "lien" }}">contactez-nous</a>.</p>
     {{ end }}
   </div>
 </section>

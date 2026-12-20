@@ -40,6 +40,10 @@ Sur notre site web, nous avons inclus du contenu provenant de LinkedIn et Facebo
 
 Veuillez lire la déclaration de confidentialité de ces réseaux sociaux (qui peut être modifiée régulièrement) afin de savoir ce qu’ils font de vos données (personnelles) traitées en utilisant ces cookies. Les données récupérées sont anonymisées autant que possible. LinkedIn et Facebook se trouvent aux États-Unis.
 
+### 4.4 Agenda (Google Agenda)
+
+La page Agenda peut afficher le calendrier de L’ÉCART tel que le présente Google Agenda. Ce calendrier ne s’affiche qu’après un clic sur « Afficher le calendrier » ; Google peut alors déposer ses propres cookies. Votre choix est retenu dans votre navigateur (stockage local) ; pour le retirer, effacez les données du site dans votre navigateur. Google se trouve aux États-Unis.
+
 ## 5. Cookies placés
 
 ### 6. Consentement
