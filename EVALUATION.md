@@ -54,17 +54,27 @@ Conversion is a script (`migration/convert.py`), so it can be re-run on the day 
 
 Automated: `tests/check_site.py` (15 checks, all pass) and `apps-script/test.mjs` (9 tests, all pass).
 
+## Forms with the real Google (20 December 2026)
+
+`Code.gs` deployed as a web app in a personal Gmail account, with a new Google Sheet, then a
+contact form sent from the local site:
+
+| Check | Result |
+|---|---|
+| Google's redirect after a form is sent | Carries `Access-Control-Allow-Origin: *`, as does the final answer, so the page can read it |
+| Same request sent as JSON | Google's preflight answer has no CORS header: blocked, as expected. The site sends form data |
+| On the page | "Merci, votre message a bien été envoyé" after about 3 seconds |
+| Email | Arrived in Gmail ("[lecart.ch] Message du site – Test Prototype"), sent from the account that owns the script |
+| Spreadsheet | Row added in a new "contact" tab, header row created, line breaks in the message kept |
+| Incomplete form | Refused (`champs`), nothing sent |
+
+One thing to set when installing it for real: the time zone. The new spreadsheet and script were
+on US Pacific time (17:04 Zurich showed as 5:04). Set Europe/Zurich in the spreadsheet
+(File > Settings) and in the Apps Script project settings.
+
 ## Not tested, or only partly
 
-1. **The Apps Script redirect header.** After a form is sent, Google answers with a redirect.
-   For the browser to read the "thank you", that redirect must carry
-   `Access-Control-Allow-Origin: *`. I checked that Google's final answer carries it, and the
-   common form-to-Sheets setups depend on the redirect carrying it too, but I could not check
-   the redirect itself without a deployed script. If it turns out wrong, the message still
-   arrives; only the on-page confirmation fails, and the fix is to send with
-   `mode: 'no-cors'` and show the thank-you without reading the reply.
-   **Check this with the first real submission.**
-2. **The real Google Calendar.** The page code was tested against a mock that copies Google's
+1. **The real Google Calendar.** The page code was tested against a mock that copies Google's
    answers and headers (checked against the real service earlier in this work). It needs one run
    against the association's calendar and API key.
 

@@ -44,7 +44,7 @@ Every push to `main` rebuilds the site and publishes it at https://jwist.github.
   links through the render hooks in `layouts/_default/_markup/`, which add the sub-folder;
 - tells search engines not to index it, so it does not compete with lecart.ch;
 - shows a demo agenda (`static/demo-agenda/`, written by `migration/events_export.py`);
-- has no form handler until the Apps Script web app is deployed (`[params.formulaires]`).
+- sends its forms to a test deployment of `Code.gs` in a personal Google account (`[params.formulaires]`).
 
 ## Try the browser editor
 
@@ -97,8 +97,9 @@ ones: `events.md`, `intervenants.md`, `documents.md`, `recherche.md`, `redirecti
    `apps-script/Code.gs`. Project settings > Script properties: `DESTINATAIRE` (the address that
    receives the forms) and `SHEET_ID` (the id in the Sheet's URL). Deploy > New deployment >
    Web app, *Execute as: Me*, *Who has access: Anyone*. Copy the `/exec` URL.
+   Set the time zone to Europe/Zurich in both the Sheet (File > Settings) and the script's
+   project settings, or the dates in the Sheet are in US time.
 4. Put the calendar ID, the API key and the `/exec` URL in `site/hugo.toml`
    (`[params.agenda]` and `[params.formulaires]`).
 5. `scripts/build.sh` and upload `site/public/` to the web hosting.
-6. **First check after deployment:** send the contact form once from the real site. See
-   EVALUATION.md, open point 1.
+6. Send the contact form once from the real site and check the email and the Sheet row.
