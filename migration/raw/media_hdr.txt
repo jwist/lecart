@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Sun, 20 Dec 2026 09:13:00 GMT
+server: Apache
+x-robots-tag: noindex
+x-content-type-options: nosniff
+access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link
+access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type
+x-wp-total: 215
+x-wp-totalpages: 3
+link: <https://lecart.ch/wp-json/wp/v2/media?per_page=100&page=2>; rel="next"
+allow: GET
+vary: Origin,X-FORWARDED-PROTO,Accept-Encoding
+strict-transport-security: max-age=16000000
+content-type: application/json; charset=UTF-8
+

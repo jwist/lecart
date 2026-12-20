@@ -1,0 +1,12 @@
+# Prototype environment: `hugo --environment poc`
+# Calendar and forms point at the local mock (mock/server.mjs), which behaves
+# like Google (CORS headers, Apps Script redirect) and runs the real Code.gs.
+baseURL = "http://localhost:8090/"
+
+[params.agenda]
+  id = "lecart-poc@group.calendar.google.com"
+  apiKey = "POC-KEY"
+  apiBase = "http://127.0.0.1:8788/calendar/v3"
+
+[params.formulaires]
+  endpoint = "http://127.0.0.1:8788/macros/s/POC/exec"

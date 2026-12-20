@@ -1,0 +1,11 @@
+{{/* The 34 speaker bios were separate WordPress posts (/marc-boivin/ …).
+     They now live on one page; keep the old addresses working by sending
+     each one to its entry on that page. URLs come from [permalinks] redirections. */}}
+{{ range hugo.Data.intervenants.intervenants }}
+  {{ $.AddPage (dict
+      "path" .slug
+      "title" .nom
+      "kind" "page"
+      "params" (dict "cible" (printf "/liste-des-breves-biographies-des-intervenants/#%s" .slug))
+  ) }}
+{{ end }}

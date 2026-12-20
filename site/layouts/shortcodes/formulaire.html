@@ -1,0 +1,35 @@
+{{/* Forms are sent to the Google Apps Script web app (apps-script/Code.gs).
+     Without JavaScript the browser posts straight to it and gets a thank-you page. */}}
+{{ $type := .Get "type" }}
+{{ $endpoint := site.Params.formulaires.endpoint }}
+{{ $libelle := dict "contact" "Envoyer le message" "adhesion" "Devenir membre" "parrainage" "Envoyer" }}
+<form class="formulaire" method="post" action="{{ $endpoint }}" data-formulaire="{{ $type }}" accept-charset="UTF-8">
+  <input type="hidden" name="type" value="{{ $type }}">
+  <input type="hidden" name="retour" value="{{ .Page.Permalink }}">
+  <input type="hidden" name="nojs" value="1">
+  <div class="piege" aria-hidden="true"><label>Ne pas remplir <input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+  {{ if eq $type "parrainage" }}
+  <fieldset>
+    <legend>Je souhaite</legend>
+    <label class="choix"><input type="radio" name="choix" value="Soutenir le Fonds de défense judiciaire" required> Soutenir le Fonds de défense judiciaire</label>
+    <label class="choix"><input type="radio" name="choix" value="Parrainer un patient détenu"> Parrainer un patient détenu</label>
+  </fieldset>
+  {{ end }}
+  <div class="champs">
+    {{ if eq $type "contact" }}
+    <label>Prénom <input type="text" name="prenom" required autocomplete="given-name" maxlength="100"></label>
+    <label>Nom <input type="text" name="nom" required autocomplete="family-name" maxlength="100"></label>
+    {{ else }}
+    <label class="large">Nom et prénom <input type="text" name="nom" required autocomplete="name" maxlength="200"></label>
+    {{ end }}
+    <label>E-mail <input type="email" name="email" required autocomplete="email" maxlength="200"></label>
+    <label>Téléphone <input type="tel" name="telephone" {{ if ne $type "contact" }}required {{ end }}autocomplete="tel" maxlength="40"></label>
+    {{ if ne $type "contact" }}
+    <label class="large">Adresse <input type="text" name="adresse" required autocomplete="street-address" maxlength="300"></label>
+    {{ end }}
+    <label class="large">Message <textarea name="message" rows="5" maxlength="5000" {{ if eq $type "contact" }}required{{ end }}></textarea></label>
+  </div>
+  <label class="choix"><input type="checkbox" name="consentement" value="oui" required> J’accepte que mes données soient utilisées pour traiter ma demande (<a href="{{ "/politique-de-confidentialite/" | relURL }}">politique de confidentialité</a>).</label>
+  <button class="btn" type="submit">{{ index $libelle $type }}</button>
+  <p class="formulaire-etat" role="status" aria-live="polite"></p>
+</form>

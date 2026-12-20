@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="page">
+  <header class="page-titre"><h1>{{ .Title }}</h1></header>
+  <div class="contenu" data-pagefind-body>
+    {{ .Content }}
+    {{ $ordre := slice "Bulletins du Groupe de Proches" "Affaires et témoignages" "Entretiens, interviews et analyses" "Pétition et lettres ouvertes" "Presse et communication" "Programmes, Cafés Prison et Festival" "Rapports, statuts et historique" "Autres documents" }}
+    {{ range $ordre }}
+      {{ $groupe := . }}
+      {{ with where hugo.Data.documents "groupe" $groupe }}
+      <h2>{{ $groupe }} <small>({{ len . }})</small></h2>
+      <ul class="documents">
+        {{ range . }}
+        <li><a href="{{ .fichier | relURL }}" target="_blank" rel="noopener">{{ .titre }}</a> <small>PDF</small></li>
+        {{ end }}
+      </ul>
+      {{ end }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}

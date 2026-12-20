@@ -1,0 +1,6 @@
+pages: 11  articles: 25  intervenants: 34  documents: 79  assets: 164
+[liste-des-breves-biographies-des-intervenants] page skipped: rebuilt from data/intervenants.yaml
+[les-mentions-legales] page skipped: empty duplicate of /mentions-legales/
+[politique-de-cookies-ue] Complianz text kept as is; must be rewritten (the static site sets no cookies)
+[ers-cery-2] page skipped: published test page (content: 'Test')
+widgets: [["text-editor.default", 468], ["heading.default", 251], ["spacer.default", 49], ["button.default", 17], ["nested-accordion.default", 16], ["image.default", 15], ["icon-box.default", 12], ["call-to-action.default", 11], ["form.default", 3], ["image-box.default", 3], ["posts.cards", 3], ["video.default", 2], ["shortcode.default", 1], ["html.default", 1], ["loop-carousel.post", 1], ["image-carousel.default", 1]]

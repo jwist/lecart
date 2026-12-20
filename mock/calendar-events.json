@@ -1,0 +1,193 @@
+{
+ "calendarId": "lecart-poc@group.calendar.google.com",
+ "items": [
+  {
+   "kind": "calendar#event",
+   "id": "poc000",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc000",
+   "summary": "Forum Critique du Carcéral",
+   "description": "<p><strong>Réserver la date</strong></p>\n<blockquote class=\"wp-embedded-content\" data-secret=\"YF378PIS5z\"><p><a href=\"https://grea.ch/agenda/forum-critique-du-carceral/\" target=\"_blank\" rel=\"noopener\">Forum critique du carcéral</a></p></blockquote>\n<p><iframe class=\"wp-embedded-content\" sandbox=\"allow-scripts\" security=\"restricted\" style=\"position: absolute; visibility: hidden;\" title=\"« Forum critique du carcéral » — GREA - Groupement Romand d&amp;apos;Études des Addictions\" src=\"https://grea.ch/agenda/forum-critique-du-carceral/embed/#?secret=QRLB7E3zT5#?secret=YF378PIS5z\" data-secret=\"YF378PIS5z\" width=\"600\" height=\"338\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"></iframe></p>",
+   "location": "Lausanne",
+   "start": {
+    "dateTime": "2026-09-25T08:00:00+02:00",
+    "timeZone": "Europe/Zurich"
+   },
+   "end": {
+    "dateTime": "2026-09-26T17:00:00+02:00",
+    "timeZone": "Europe/Zurich"
+   },
+   "iCalUID": "wp-event-375@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc001",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc001",
+   "summary": "Les Rencontres du Groupe de Proches",
+   "description": "Prochaine rencontre : 29 septembre 17h30\nLieu : À notre stam à Yverdon\n\nThème : À bâton rompu avec notre invité",
+   "start": {
+    "date": "2026-09-29"
+   },
+   "end": {
+    "date": "2026-09-30"
+   },
+   "iCalUID": "wp-event-570@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc002",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc002",
+   "summary": "Mois de la santé mentale",
+   "description": "<h3><img decoding=\"async\" class=\"alignnone size-medium wp-image-2135\" src=\"https://lecart.ch/wp-content/uploads/2026/10/image003-300x69.png\" alt=\"\" width=\"300\" height=\"69\" srcset=\"https://lecart.ch/wp-content/uploads/2026/10/image003-300x69.png 300w, https://lecart.ch/wp-content/uploads/2026/10/image003.png 544w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></h3>\n<h3><a href=\"https://santepsy.ch/actualite/mois-de-la-sante-mentale-2025/\" target=\"_blank\" rel=\"noopener\">Mois de la santé mentale 2025 | SantéPsy.ch</a></h3>\n<p><a href=\"https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/un-mois-pour-cultiver-les-liens-sociaux-et-preserver-la-sante-mentale\" target=\"_blank\" rel=\"noopener\">Vaud</a></p>\n<p><a href=\"https://www.ne.ch/themes/sante/promotion-de-la-sante-et-prevention/mois-de-la-sante-mentale\" target=\"_blank\" rel=\"noopener\">Neuchâtel</a></p>\n<p><a href=\"https://fondationo2.ch/projet/mois-de-la-sante-mentale/\" target=\"_blank\" rel=\"noopener\">Genève</a></p>\n<p style=\"font-weight: 400;\"><a href=\"https://www.fr.ch/dsas/mois-de-la-sante-mentale-2026\" target=\"_blank\" rel=\"noopener\">Fribourg</a></p>",
+   "start": {
+    "date": "2026-10-01"
+   },
+   "end": {
+    "date": "2026-11-01"
+   },
+   "iCalUID": "wp-event-1692@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc003",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc003",
+   "summary": "Séminaire SOPSY/ Le Graap",
+   "description": "Organisé par SOPSY/ Le Graap\n \n\nDate : 9 octobre, de 9 h.- 17 h 30\n\nLieu : Auditoire Christian Müller, CHUV – Site de Cery, Prilly\n\nPolyphonie du récit de soi :\n\nexpériences vécues, savoirs et pratiques\n\nPour en savoir plus (https://so-psy.ch/polyphonie-recit-soi/)",
+   "start": {
+    "date": "2026-10-09"
+   },
+   "end": {
+    "date": "2026-10-10"
+   },
+   "iCalUID": "wp-event-575@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc004",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc004",
+   "summary": "Invité : Michal Epstein Lavi",
+   "description": "<p><b><img fetchpriority=\"high\" decoding=\"async\" class=\"alignnone size-medium wp-image-2140\" src=\"https://lecart.ch/wp-content/uploads/2026/10/image-300x201.png\" alt=\"\" width=\"300\" height=\"201\" srcset=\"https://lecart.ch/wp-content/uploads/2026/10/image-300x201.png 300w, https://lecart.ch/wp-content/uploads/2026/10/image-768x514.png 768w, https://lecart.ch/wp-content/uploads/2026/10/image.png 900w\" sizes=\"(max-width: 300px) 100vw, 300px\" /></b></p>\n<p><b>DEUX THÉRAPIES NON VERBALES : </b><b></b><b>LE BRAINSPOTTING ET L’EMDR</b><b></b></p>\n<p><b>Présentée par Michal Epstein Lavi</b><b></b></p>\n<p><em>Psychologue et psychothérapeute FSP, spécialisée en psychotraumatologie</em><i></i></p>\n<p><strong>Conférence &#8211; Débat</strong></p>\n<p><strong>Organisé par :</strong> l’ANAAP</p>\n<p><b>Date </b>: 14 octobre 2026, de 19 h 30 à 21 h 30</p>\n<p><b>Lieu : </b>Esplanade,<span class=\"Apple-converted-space\"> </span>Rue de la Pierre-à-Mazel 10 – Neuchâtel</p>\n<p><a href=\"https://anaap.ch/wp-content/uploads/2026/09/Flyer-conference_A4.pdf\" target=\"_blank\" rel=\"noopener\"><b>En savoir plus sur la conférence</b></a></p>",
+   "start": {
+    "date": "2026-10-14"
+   },
+   "end": {
+    "date": "2026-10-15"
+   },
+   "iCalUID": "wp-event-1699@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc005",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc005",
+   "summary": "Entre Nous",
+   "description": "Prochaine rencontre : 27 octobre 2026 17h30\n\nLieu : À notre stam à Yverdon\n\nThème : Entre Nous\n\n \n\n \n\nS’annoncer à Karen :\n\n+41 79 239 69 87\n\nkaren.hafsettnye@lecart.ch (mailto:%20Karen.HafsettNye@lecart.ch)",
+   "start": {
+    "date": "2026-10-27"
+   },
+   "end": {
+    "date": "2026-10-28"
+   },
+   "iCalUID": "wp-event-577@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc006",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc006",
+   "summary": "Invitée Mme Cindy Steinmann",
+   "description": "<p>Invitée :<br />\nMme Cindy Steinmann</p>\n<table style=\"border: none; width: auto; margin: 0 0 1.5em; font-size: inherit; background: transparent;\">\n<tbody>\n<tr style=\"background: transparent;\">\n<td style=\"border: none; padding: 4px 30px 4px 0; vertical-align: top; background: transparent;\"><strong>Prochaine rencontre :</strong></td>\n<td style=\"border: none; padding: 4px 0; background: transparent;\">24 novembre 2026 17h30</td>\n</tr>\n<tr style=\"background: transparent;\">\n<td style=\"border: none; padding: 4px 30px 4px 0; vertical-align: top; background: transparent;\"><strong>Lieu :</strong></td>\n<td style=\"border: none; padding: 4px 0; background: transparent;\">À notre stam à Yverdon</td>\n</tr>\n<tr style=\"background: transparent;\">\n<td style=\"border: none; padding: 4px 30px 4px 0; vertical-align: top; background: transparent;\"><strong>Thème :</strong></td>\n<td style=\"border: none; padding: 4px 0; background: transparent;\">À bâton rompu avec notre invitée</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Mme Cindy Steinmann</strong><br />\nCheffe de service adj., Directrice de la réinsertion,<br />\nService pénitentiaire – VD</p>\n<p>S’annoncer à Karen :<br />\n+41 79 239 69 87<br />\n<a href=\"mailto:karen.hafsettnye@lecart.ch\">karen.hafsettnye@lecart.ch</a></p>",
+   "start": {
+    "date": "2026-11-24"
+   },
+   "end": {
+    "date": "2026-11-25"
+   },
+   "iCalUID": "wp-event-1618@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc007",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc007",
+   "summary": "Groupe de Proches : Entre nous – Fête de fin d’année",
+   "description": "Rencontre du Groupe de Proches. Une invitation est envoyée par e-mail aux membres du groupe.",
+   "location": "Yverdon-les-Bains",
+   "start": {
+    "dateTime": "2026-12-15T17:30:00+01:00",
+    "timeZone": "Europe/Zurich"
+   },
+   "end": {
+    "dateTime": "2026-12-15T19:30:00+01:00",
+    "timeZone": "Europe/Zurich"
+   },
+   "iCalUID": "programme-2026-12-15@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc008",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc008",
+   "summary": "Groupe de Proches : Entre nous – Rencontre libre",
+   "description": "Rencontre du Groupe de Proches. Une invitation est envoyée par e-mail aux membres du groupe.",
+   "location": "Yverdon-les-Bains",
+   "start": {
+    "dateTime": "2027-01-26T17:30:00+01:00",
+    "timeZone": "Europe/Zurich"
+   },
+   "end": {
+    "dateTime": "2027-01-26T19:30:00+01:00",
+    "timeZone": "Europe/Zurich"
+   },
+   "iCalUID": "programme-2027-01-26@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc009",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc009",
+   "summary": "Invité Jean-Pascal Dujardin",
+   "description": "Invité :\n\nJean-Pascal Dujardin\n\nProchaine rencontre :\n23 février 2027\n\nLieu :\nÀ notre stam à Yverdon\n\nThème :\nJean-Pascal Dujardin témoigne de ses 8 ans d’art. 59 et du succès de la démarche auprès de la CEDH.\n\nAffaire Jean-Pascal Dujardin (https://lecart.ch/affaire-jean-pascal-dujardin/)\n\n \n\nS’annoncer à Karen :\n\n+41 79 239 69 87\n\nkaren.hafsettnye@lecart.ch (mailto:karen.hafsettnye@lecart.ch)",
+   "start": {
+    "date": "2027-02-23"
+   },
+   "end": {
+    "date": "2027-02-24"
+   },
+   "iCalUID": "wp-event-3609@lecart.ch",
+   "eventType": "default"
+  },
+  {
+   "kind": "calendar#event",
+   "id": "poc010",
+   "status": "confirmed",
+   "htmlLink": "https://www.google.com/calendar/event?eid=poc010",
+   "summary": "Groupe de Proches : Entre nous – Rencontre libre",
+   "description": "Rencontre du Groupe de Proches. Une invitation est envoyée par e-mail aux membres du groupe.",
+   "location": "Yverdon-les-Bains",
+   "start": {
+    "dateTime": "2027-03-30T17:30:00+02:00",
+    "timeZone": "Europe/Zurich"
+   },
+   "end": {
+    "dateTime": "2027-03-30T19:30:00+02:00",
+    "timeZone": "Europe/Zurich"
+   },
+   "iCalUID": "programme-2027-03-30@lecart.ch",
+   "eventType": "default"
+  }
+ ]
+}

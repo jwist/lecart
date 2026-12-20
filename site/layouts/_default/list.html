@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="page">
+  <header class="page-titre"><h1>{{ .Title }}</h1></header>
+  <div class="contenu large">
+    {{ .Content }}
+    <div class="grille-articles">
+      {{ range .Pages.ByDate.Reverse }}{{ partial "carte-article.html" . }}{{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

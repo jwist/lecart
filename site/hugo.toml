@@ -1,0 +1,207 @@
+baseURL = "https://lecart.ch/"
+locale = "fr-CH"
+defaultContentLanguage = "fr"
+title = "L’ÉCART – Trouble Mental et Prison"
+enableRobotsTXT = true
+removePathAccents = true
+timeZone = "Europe/Zurich"
+
+[taxonomies]
+  category = "categories"
+
+[permalinks]
+  articles = "/:slug/"
+  categories = "/category/:slug/"
+  redirections = "/:contentbasename/"
+
+[markup.goldmark.renderer]
+  unsafe = true   # content keeps a few HTML anchors and wrappers from the migration
+
+[markup.goldmark.parser.attribute]
+  block = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[params]
+  description = "Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches."
+  logo = "/uploads/2026/11/cropped-Capture-decran-2026-11-09-a-15.10.51.png"
+  adresse = ["L’ÉCART – Trouble mental et prison", "Route de Pampigny 25", "1143 Apples"]
+  email = "contact@lecart.ch"
+  telephone = "+41 79 156 37 70"
+  coordination = { nom = "Karen Hafsett Nye", role = "Coordinatrice de L’ÉCART · Animatrice du Groupe de Proches", email = "karen.hafsettnye@lecart.ch", telephone = "+41 79 239 69 87" }
+  linkedin = "https://www.linkedin.com/company/lecart-tmp/"
+  don = "https://donate.stripe.com/cNi5kDcAT7zk7Tt6wn04800"
+
+  # Google Calendar: a public calendar, read in the browser through the Calendar API.
+  # id: from Google Calendar > Settings > Integrate calendar > Calendar ID
+  # apiKey: Google Cloud API key restricted to the Calendar API and to https://lecart.ch/*
+  [params.agenda]
+    id = ""
+    apiKey = ""
+    apiBase = "https://www.googleapis.com/calendar/v3"
+    fuseau = "Europe/Zurich"
+
+  # Forms: URL of the Google Apps Script web app (apps-script/Code.gs), ends in /exec
+  [params.formulaires]
+    endpoint = ""
+
+[menus]
+  [[menus.main]]
+    identifier = "accueil"
+    name = "Accueil"
+    url = "/"
+    weight = 1
+  [[menus.main]]
+    parent = "accueil"
+    name = "Les Actualités"
+    url = "/#actualites"
+    weight = 1
+  [[menus.main]]
+    parent = "accueil"
+    name = "Des Actions concrètes"
+    url = "/#actions-concretes"
+    weight = 2
+  [[menus.main]]
+    parent = "accueil"
+    name = "Le Collectif 59"
+    url = "/#collectif-59"
+    weight = 3
+  [[menus.main]]
+    parent = "accueil"
+    name = "Des Partenaires"
+    url = "/#partenaires"
+    weight = 4
+
+  [[menus.main]]
+    identifier = "actions"
+    name = "Actions concrètes"
+    url = "/actions-concretes/"
+    weight = 2
+  [[menus.main]]
+    parent = "actions"
+    name = "Groupe de Proches"
+    url = "/actions-concretes/#groupe-de-proches"
+    weight = 1
+  [[menus.main]]
+    parent = "actions"
+    name = "Communication"
+    url = "/actions-concretes/#communication"
+    weight = 2
+  [[menus.main]]
+    parent = "actions"
+    name = "ERS"
+    url = "/actions-concretes/#ers"
+    weight = 3
+  [[menus.main]]
+    parent = "actions"
+    name = "Café Prison"
+    url = "/actions-concretes/#cafe-prison-ac"
+    weight = 4
+  [[menus.main]]
+    parent = "actions"
+    name = "Pétition"
+    url = "/actions-concretes/#petition"
+    weight = 5
+  [[menus.main]]
+    parent = "actions"
+    name = "Festival Film 04.2025"
+    url = "/actions-concretes/#festival-04-25"
+    weight = 6
+
+  [[menus.main]]
+    identifier = "collectif"
+    name = "Collectif 59"
+    url = "/collectif-59/"
+    weight = 3
+  [[menus.main]]
+    parent = "collectif"
+    name = "Les Affaires"
+    url = "/collectif-59/#affaires"
+    weight = 1
+  [[menus.main]]
+    parent = "collectif"
+    name = "L’Univers de…"
+    url = "/collectif-59/#univers-de"
+    weight = 2
+  [[menus.main]]
+    parent = "collectif"
+    name = "Témoignages"
+    url = "/collectif-59/#temoignages"
+    weight = 3
+  [[menus.main]]
+    parent = "collectif"
+    name = "Assurances sociales et détention"
+    url = "/collectif-59/#assurances"
+    weight = 4
+  [[menus.main]]
+    parent = "collectif"
+    name = "Documentation"
+    url = "/collectif-59/#documentation"
+    weight = 5
+  [[menus.main]]
+    parent = "collectif"
+    name = "Adresses utiles"
+    url = "/collectif-59/#adresses-utiles"
+    weight = 6
+
+  [[menus.main]]
+    identifier = "agenda"
+    name = "Agenda"
+    url = "/events/"
+    weight = 4
+
+  [[menus.main]]
+    identifier = "association"
+    name = "Association"
+    url = "/association/"
+    weight = 5
+  [[menus.main]]
+    parent = "association"
+    name = "Le Comité"
+    url = "/association/#comite"
+    weight = 1
+  [[menus.main]]
+    parent = "association"
+    name = "L’Équipe"
+    url = "/association/#equipe"
+    weight = 2
+  [[menus.main]]
+    parent = "association"
+    name = "Les Archives"
+    url = "/association/#archives"
+    weight = 3
+  [[menus.main]]
+    parent = "association"
+    name = "Historique"
+    url = "/association/#historique"
+    weight = 4
+  [[menus.main]]
+    parent = "association"
+    name = "Documents"
+    url = "/documents/"
+    weight = 5
+
+  [[menus.main]]
+    identifier = "contact"
+    name = "Contact"
+    url = "/coordonnees/"
+    weight = 6
+
+  [[menus.footer]]
+    name = "Mentions légales"
+    url = "/mentions-legales/"
+    weight = 1
+  [[menus.footer]]
+    name = "Confidentialité"
+    url = "/politique-de-confidentialite/"
+    weight = 2
+  [[menus.footer]]
+    name = "Conditions générales"
+    url = "/conditions-generales/"
+    weight = 3
+  [[menus.footer]]
+    name = "Cookies"
+    url = "/politique-de-cookies-ue/"
+    weight = 4

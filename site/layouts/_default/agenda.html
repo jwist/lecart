@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{ $a := site.Params.agenda }}
+<section class="page">
+  <header class="page-titre"><h1>{{ .Title }}</h1></header>
+  <div class="contenu">
+    {{ .Content }}
+    <h2>À venir</h2>
+    {{ partial "agenda.html" (dict "mode" "a-venir" "nombre" 20) }}
+    {{ with $a.id }}
+    <div class="abonnement">
+      <h2>Suivre l’agenda</h2>
+      <p>Les événements s’ajoutent d’eux-mêmes à votre agenda si vous vous y abonnez.</p>
+      <p>
+        <a class="btn" href="https://calendar.google.com/calendar/render?cid={{ . | urlquery }}" rel="noopener">Ajouter à Google Agenda</a>
+        <a class="btn btn-clair" href="webcal://calendar.google.com/calendar/ical/{{ . | urlquery }}/public/basic.ics">S’abonner (Apple, Outlook…)</a>
+      </p>
+    </div>
+    {{ end }}
+    <h2>Événements passés</h2>
+    {{ partial "agenda.html" (dict "mode" "passes" "nombre" 30) }}
+  </div>
+</section>
+{{ end }}

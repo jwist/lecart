@@ -1,0 +1,3 @@
+{{- $lien := .Get "lien" -}}
+{{- $externe := or (hasPrefix $lien "http") (strings.HasSuffix $lien ".pdf") -}}
+<a class="btn" href="{{ $lien | relURL }}"{{ if $externe }} target="_blank" rel="noopener"{{ end }}>{{ .Inner | .Page.RenderString }}</a>

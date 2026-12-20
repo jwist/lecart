@@ -1,0 +1,8 @@
+{{ $js := slice (resources.Get "js/menu.js") }}
+{{ $nom := "menu" }}
+{{ if or (.HasShortcode "agenda") (eq .Layout "agenda") .IsHome }}{{ $js = $js | append (resources.Get "js/agenda.js") }}{{ $nom = print $nom "-agenda" }}{{ end }}
+{{ if .HasShortcode "formulaire" }}{{ $js = $js | append (resources.Get "js/formulaires.js") }}{{ $nom = print $nom "-formulaires" }}{{ end }}
+{{ if .HasShortcode "carrousel" }}{{ $js = $js | append (resources.Get "js/carrousel.js") }}{{ $nom = print $nom "-carrousel" }}{{ end }}
+{{ if eq .Layout "intervenants" }}{{ $js = $js | append (resources.Get "js/intervenants.js") }}{{ $nom = print $nom "-intervenants" }}{{ end }}
+{{ $bundle := $js | resources.Concat (printf "js/%s.js" $nom) | minify | fingerprint }}
+<script src="{{ $bundle.RelPermalink }}" defer></script>

@@ -1,0 +1,25 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $title := cond .IsHome site.Title (printf "%s – L’ÉCART" .Title) }}
+{{ $desc := or .Description .Summary site.Params.description | plainify | htmlUnescape | truncate 180 }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:type" content="{{ if eq .Section "articles" }}article{{ else }}website{{ end }}">
+<meta property="og:site_name" content="L’ÉCART">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{ with or .Params.image site.Params.logo }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
+<meta name="twitter:card" content="summary_large_image">
+{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
+{{ if not .Params.image }}{{ with site.Home.OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}{{ end }}
+<link rel="icon" href="{{ site.Params.logo | relURL }}">
+{{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ if .IsHome }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "NGO" "name" "L’ÉCART – Trouble Mental et Prison" "url" site.BaseURL "logo" (site.Params.logo | absURL) "email" site.Params.email "telephone" site.Params.telephone "sameAs" (slice site.Params.linkedin) "address" (dict "@type" "PostalAddress" "streetAddress" "Route de Pampigny 25" "postalCode" "1143" "addressLocality" "Apples" "addressCountry" "CH") | jsonify | safeJS }}
+</script>
+{{ end }}

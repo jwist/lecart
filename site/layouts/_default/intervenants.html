@@ -1,0 +1,24 @@
+{{ define "main" }}
+<section class="page">
+  <header class="page-titre"><h1>{{ .Title }}</h1></header>
+  <div class="contenu large">
+    {{ .Content }}
+    <div class="filtre">
+      <label for="filtre-intervenants">Rechercher un intervenant</label>
+      <input id="filtre-intervenants" type="search" placeholder="Exemple : nom de la personne" autocomplete="off">
+      <p id="filtre-aucun" hidden>Aucun intervenant ne correspond à votre recherche.</p>
+    </div>
+    <div class="intervenants" data-pagefind-body>
+      {{ range hugo.Data.intervenants.intervenants }}
+      <details class="intervenant" id="{{ .slug }}" data-nom="{{ .nom }}">
+        <summary>
+          {{ with .photo }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+          <span><strong>{{ .nom }}</strong>{{ with .fonction }}<br><small>{{ . }}</small>{{ end }}</span>
+        </summary>
+        <div class="intervenant-bio">{{ .bio | markdownify }}</div>
+      </details>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

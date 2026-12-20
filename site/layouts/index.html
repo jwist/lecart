@@ -1,0 +1,34 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero-inner">
+    <h1>L’ÉCART <span>Trouble Mental et Prison</span></h1>
+    <p>{{ site.Params.description }}</p>
+    <p><a class="btn" href="{{ "/association/" | relURL }}">Découvrir l’association</a> <a class="btn btn-clair" href="{{ "/soutenir/" | relURL }}">Nous soutenir</a></p>
+  </div>
+</section>
+<section class="bande" id="actualites" data-pagefind-ignore>
+  <div class="contenu large">
+    <h2>Les Actualités</h2>
+    <div class="actu">
+      <div>
+        <h3>Prochains rendez-vous</h3>
+        {{ partial "agenda.html" (dict "mode" "a-venir" "nombre" 3) }}
+        <p><a href="{{ "/events/" | relURL }}">Tout l’agenda →</a></p>
+      </div>
+      <div>
+        <h3>Derniers articles</h3>
+        <ul class="liste-simple">
+        {{ range first 5 (where site.RegularPages "Section" "articles").ByDate.Reverse }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time></li>
+        {{ end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="page" data-pagefind-body>
+  <div class="contenu">
+    {{ .Content }}
+  </div>
+</div>
+{{ end }}

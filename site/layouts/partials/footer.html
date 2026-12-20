@@ -1,0 +1,26 @@
+<footer class="pied">
+  <div class="pied-inner">
+    <div>
+      <p><strong>{{ index site.Params.adresse 0 }}</strong><br>{{ range after 1 site.Params.adresse }}{{ . }}<br>{{ end }}
+      <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><br>
+      <a href="tel:{{ replace site.Params.telephone " " "" }}">{{ site.Params.telephone }}</a></p>
+      <p><a href="{{ site.Params.linkedin }}" rel="noopener">LinkedIn</a></p>
+    </div>
+    <div>
+      {{ with site.Params.coordination }}
+      <p><strong>{{ .nom }}</strong><br>{{ .role }}<br>
+      <a href="mailto:{{ .email }}">{{ .email }}</a><br>
+      <a href="tel:{{ replace .telephone " " "" }}">{{ .telephone }}</a></p>
+      {{ end }}
+    </div>
+    <div class="pied-actions">
+      <a class="btn" href="{{ "/soutenir/#devenir-membre" | relURL }}">Devenir membre</a>
+      <a class="btn" href="{{ "/coordonnees/#newsletter" | relURL }}">S’abonner à la Newsletter</a>
+      <a class="btn btn-don" href="{{ site.Params.don }}" rel="noopener">Faire un don</a>
+    </div>
+  </div>
+  <div class="pied-bas">
+    <nav aria-label="Informations légales">{{ range site.Menus.footer }}<a href="{{ .URL | relURL }}">{{ .Name }}</a>{{ end }}</nav>
+    <p>© {{ now.Year }} L’ÉCART avec la précieuse collaboration de FP Services</p>
+  </div>
+</footer>

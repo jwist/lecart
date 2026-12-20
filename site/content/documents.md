@@ -1,0 +1,8 @@
+---
+title: Documents
+url: /documents/
+layout: documents
+description: Rapports d’activité, bulletins, articles de presse et documents de L’ÉCART.
+---
+
+Tous les documents publiés par L’ÉCART, classés par type.

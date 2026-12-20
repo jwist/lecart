@@ -1,0 +1,12 @@
+# Build output (scripts/build.sh recreates it)
+site/public/
+site/resources/
+site/.hugo_build.lock
+
+# Local tooling
+node_modules/
+.DS_Store
+.claude/
+
+# Personal test deployment of the form handler (real Apps Script URL)
+site/config/test-google/

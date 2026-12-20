@@ -1,0 +1,22 @@
+{{ define "main" }}
+<article class="article" data-pagefind-body>
+  <header class="page-titre">
+    <p class="meta">{{ range .GetTerms "categories" }}<a class="etiquette" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>
+    <h1>{{ .Title }}</h1>
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+  </header>
+  <div class="contenu">
+    {{/* the featured image, unless the article body already shows it (Elementor often did) */}}
+    {{ with .Params.image }}{{ $stem := replaceRE `(-\d+x\d+)?(-scaled)?\.\w+$` "" (path.Base .) }}
+    {{ if not (strings.Contains $.RawContent $stem) }}<figure class="image-une"><img src="{{ . | relURL }}" alt=""></figure>{{ end }}{{ end }}
+    {{ .Content }}
+  </div>
+  {{ $related := (where site.RegularPages "Section" "articles").Related . | first 3 }}
+  {{ with $related }}
+  <aside class="a-lire" data-pagefind-ignore>
+    <h2>À lire aussi</h2>
+    <div class="grille-articles">{{ range . }}{{ partial "carte-article.html" . }}{{ end }}</div>
+  </aside>
+  {{ end }}
+</article>
+{{ end }}

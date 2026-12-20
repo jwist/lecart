@@ -1,0 +1,10 @@
+<article class="carte-article">
+  <a href="{{ .RelPermalink }}">
+    {{ with .Params.image }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ else }}<div class="sans-image" aria-hidden="true"></div>{{ end }}
+    <div class="carte-article-texte">
+      <h3>{{ .Title }}</h3>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      <span class="lire">Lire la suite</span>
+    </div>
+  </a>
+</article>

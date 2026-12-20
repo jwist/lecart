@@ -1,0 +1,80 @@
+# Decap CMS configuration (prototype).
+# Locally: run `npx decap-server` in the project root, then open /admin/.
+# Online: replace `backend` with the git host (github, gitea/forgejo for Codeberg) and its login.
+backend:
+  name: git-gateway
+local_backend: true
+locale: fr
+site_url: http://localhost:1313
+media_folder: site/static/uploads/cms
+public_folder: /uploads/cms
+
+collections:
+  - name: articles
+    label: Articles
+    label_singular: Article
+    folder: site/content/articles
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} ({{date | date('DD.MM.YYYY')}})"
+    sortable_fields: [date, title]
+    view_filters:
+      - { label: Affaires, field: categories, pattern: affaires }
+      - { label: Témoignages, field: categories, pattern: temoignages }
+      - { label: Bulletins, field: categories, pattern: bulletins }
+    fields:
+      - { label: Titre, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, format: "YYYY-MM-DDTHH:mm:ss" }
+      - label: Catégories
+        name: categories
+        widget: select
+        multiple: true
+        options:
+          - { label: Affaires, value: affaires }
+          - { label: Affaires en cours, value: affaires-en-cours }
+          - { label: Témoignages, value: temoignages }
+          - { label: L’univers de…, value: univers-de }
+          - { label: Bulletins, value: bulletins }
+      - { label: Image, name: image, widget: image, required: false }
+      - { label: Résumé (pour les listes et Google), name: description, widget: text, required: false }
+      - { label: Texte, name: body, widget: markdown, editor_components: [image, cartes, bouton, accordeon] }
+
+  - name: pages
+    label: Pages
+    editor: { preview: true }
+    files:
+      - label: Accueil
+        name: accueil
+        file: site/content/_index.md
+        fields: &champs_page
+          - { label: Titre, name: title, widget: string }
+          - { label: Résumé (pour Google), name: description, widget: text, required: false }
+          - { label: Texte, name: body, widget: markdown, editor_components: [image, cartes, bouton, accordeon] }
+      - { label: Actions concrètes, name: actions-concretes, file: site/content/actions-concretes.md, fields: *champs_page }
+      - { label: Collectif 59, name: collectif-59, file: site/content/collectif-59.md, fields: *champs_page }
+      - { label: Association, name: association, file: site/content/association.md, fields: *champs_page }
+      - { label: Coordonnées, name: coordonnees, file: site/content/coordonnees.md, fields: *champs_page }
+      - { label: Soutenir, name: soutenir, file: site/content/soutenir.md, fields: *champs_page }
+      - { label: ERS Cery, name: ers-cery, file: site/content/ers-cery.md, fields: *champs_page }
+      - { label: Mentions légales, name: mentions-legales, file: site/content/mentions-legales.md, fields: *champs_page }
+      - { label: Conditions générales, name: conditions-generales, file: site/content/conditions-generales.md, fields: *champs_page }
+      - { label: Politique de confidentialité, name: politique-de-confidentialite, file: site/content/politique-de-confidentialite.md, fields: *champs_page }
+      - { label: Politique de cookies, name: politique-de-cookies-ue, file: site/content/politique-de-cookies-ue.md, fields: *champs_page }
+
+  - name: listes
+    label: Listes
+    files:
+      - label: Intervenants (biographies)
+        name: intervenants
+        file: site/data/intervenants.yaml
+        fields:
+          - label: Intervenants
+            name: intervenants
+            widget: list
+            summary: "{{fields.nom}}"
+            fields:
+              - { label: Nom, name: nom, widget: string }
+              - { label: Identifiant (adresse), name: slug, widget: string }
+              - { label: Photo, name: photo, widget: image, required: false }
+              - { label: Canton / fonction, name: fonction, widget: string, required: false }
+              - { label: Biographie, name: bio, widget: markdown }

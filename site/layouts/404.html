@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="page">
+  <header class="page-titre"><h1>Page introuvable</h1></header>
+  <div class="contenu">
+    <p>Cette page n’existe pas ou a été déplacée.</p>
+    <form action="{{ "/recherche/" | relURL }}" method="get" class="filtre">
+      <label for="q404">Rechercher sur le site</label>
+      <input id="q404" type="search" name="q">
+    </form>
+    <p><a class="btn" href="{{ "/" | relURL }}">Retour à l’accueil</a></p>
+  </div>
+</section>
+{{ end }}

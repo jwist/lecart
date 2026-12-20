@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//L'ECART//Migration WordPress//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:L’ÉCART – Agenda
+X-WR-TIMEZONE:Europe/Zurich
+BEGIN:VEVENT
+UID:wp-event-375@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;TZID=Europe/Zurich:20260925T080000
+DTEND;TZID=Europe/Zurich:20260926T170000
+SUMMARY:Forum Critique du Carcéral
+LOCATION:Lausanne
+DESCRIPTION:Réserver la date\n\nForum critique du carcéral (https://grea.
+ ch/agenda/forum-critique-du-carceral/)
+END:VEVENT
+BEGIN:VEVENT
+UID:wp-event-570@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:Les Rencontres du Groupe de Proches
+DESCRIPTION:Prochaine rencontre : 29 septembre 17h30\nLieu : À notre stam 
+ à Yverdon\n\nThème : À bâton rompu avec notre invité
+END:VEVENT
+BEGIN:VEVENT
+UID:wp-event-1692@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261101
+SUMMARY:Mois de la santé mentale
+DESCRIPTION:Mois de la santé mentale 2025 | SantéPsy.ch (https://santepsy
+ .ch/actualite/mois-de-la-sante-mentale-2025/)\n\nVaud (https://www.vd.ch/a
+ ctualites/communiques-de-presse-de-letat-de-vaud/detail/communique/un-mois
+ -pour-cultiver-les-liens-sociaux-et-preserver-la-sante-mentale)\n\nNeuchâ
+ tel (https://www.ne.ch/themes/sante/promotion-de-la-sante-et-prevention/mo
+ is-de-la-sante-mentale)\n\nGenève (https://fondationo2.ch/projet/mois-de-
+ la-sante-mentale/)\n\nFribourg (https://www.fr.ch/dsas/mois-de-la-sante-me
+ ntale-2026)
+END:VEVENT
+BEGIN:VEVENT
+UID:wp-event-575@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Séminaire SOPSY/ Le Graap
+DESCRIPTION:Organisé par SOPSY/ Le Graap\n \n\nDate : 9 octobre\, de 9 h.-
+  17 h 30\n\nLieu : Auditoire Christian Müller\, CHUV – Site de Cery\, P
+ rilly\n\nPolyphonie du récit de soi :\n\nexpériences vécues\, savoirs e
+ t pratiques\n\nPour en savoir plus (https://so-psy.ch/polyphonie-recit-soi
+ /)
+END:VEVENT
+BEGIN:VEVENT
+UID:wp-event-1699@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Invité : Michal Epstein Lavi
+DESCRIPTION:DEUX THÉRAPIES NON VERBALES : LE BRAINSPOTTING ET L’EMDR\n\n
+ Présentée par Michal Epstein Lavi\n\nPsychologue et psychothérapeute FS
+ P\, spécialisée en psychotraumatologie\n\nConférence – Débat\n\nOrga
+ nisé par : l’ANAAP\n\nDate : 14 octobre 2026\, de 19 h 30 à 21 h 30\n\
+ nLieu : Esplanade\, Rue de la Pierre-à-Mazel 10 – Neuchâtel\n\nEn savo
+ ir plus sur la conférence (https://anaap.ch/wp-content/uploads/2026/09/Fl
+ yer-conference_A4.pdf)
+END:VEVENT
+BEGIN:VEVENT
+UID:wp-event-577@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Entre Nous
+DESCRIPTION:Prochaine rencontre : 27 octobre 2026 17h30\n\nLieu : À notre 
+ stam à Yverdon\n\nThème : Entre Nous\n\n \n\n \n\nS’annoncer à Karen 
+ :\n\n+41 79 239 69 87\n\nkaren.hafsettnye@lecart.ch (mailto:%20Karen.Hafse
+ ttNye@lecart.ch)
+END:VEVENT
+BEGIN:VEVENT
+UID:wp-event-1618@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Invitée Mme Cindy Steinmann
+DESCRIPTION:Invitée :\n\nMme Cindy Steinmann\n\nProchaine rencontre :\n24 
+ novembre 2026 17h30\n\nLieu :\nÀ notre stam à Yverdon\n\nThème :\nÀ b
+ âton rompu avec notre invitée\n\nMme Cindy Steinmann\n\nCheffe de servic
+ e adj.\, Directrice de la réinsertion\,\n\nService pénitentiaire – VD\
+ n\nS’annoncer à Karen :\n\n+41 79 239 69 87\n\nkaren.hafsettnye@lecart.
+ ch (mailto:karen.hafsettnye@lecart.ch)
+END:VEVENT
+BEGIN:VEVENT
+UID:programme-2026-12-15@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;TZID=Europe/Zurich:20261215T173000
+DTEND;TZID=Europe/Zurich:20261215T193000
+SUMMARY:Groupe de Proches : Entre nous – Fête de fin d’année
+LOCATION:Yverdon-les-Bains
+DESCRIPTION:Rencontre du Groupe de Proches. Une invitation est envoyée par
+  e-mail aux membres du groupe.
+END:VEVENT
+BEGIN:VEVENT
+UID:programme-2027-01-26@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;TZID=Europe/Zurich:20270126T173000
+DTEND;TZID=Europe/Zurich:20270126T193000
+SUMMARY:Groupe de Proches : Entre nous – Rencontre libre
+LOCATION:Yverdon-les-Bains
+DESCRIPTION:Rencontre du Groupe de Proches. Une invitation est envoyée par
+  e-mail aux membres du groupe.
+END:VEVENT
+BEGIN:VEVENT
+UID:wp-event-3609@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Invité Jean-Pascal Dujardin
+DESCRIPTION:Invité :\n\nJean-Pascal Dujardin\n\nProchaine rencontre :\n23 
+ février 2027\n\nLieu :\nÀ notre stam à Yverdon\n\nThème :\nJean-Pascal
+  Dujardin témoigne de ses 8 ans d’art. 59 et du succès de la démarche
+  auprès de la CEDH.\n\nAffaire Jean-Pascal Dujardin (https://lecart.ch/af
+ faire-jean-pascal-dujardin/)\n\n \n\nS’annoncer à Karen :\n\n+41 79 239
+  69 87\n\nkaren.hafsettnye@lecart.ch (mailto:karen.hafsettnye@lecart.ch)
+END:VEVENT
+BEGIN:VEVENT
+UID:programme-2027-03-30@lecart.ch
+DTSTAMP:20261220T092841Z
+DTSTART;TZID=Europe/Zurich:20270330T173000
+DTEND;TZID=Europe/Zurich:20270330T193000
+SUMMARY:Groupe de Proches : Entre nous – Rencontre libre
+LOCATION:Yverdon-les-Bains
+DESCRIPTION:Rencontre du Groupe de Proches. Une invitation est envoyée par
+  e-mail aux membres du groupe.
+END:VEVENT
+END:VCALENDAR

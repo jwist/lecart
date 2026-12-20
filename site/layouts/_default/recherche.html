@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="page">
+  <header class="page-titre"><h1>{{ .Title }}</h1></header>
+  <div class="contenu">
+    <link href="{{ "pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet">
+    <div id="recherche"></div>
+    <script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
+    <script>
+      window.addEventListener('DOMContentLoaded', function () {
+        var q = new URLSearchParams(location.search).get('q') || '';
+        var ui = new PagefindUI({ element: '#recherche', showSubResults: true, showImages: false, resetStyles: false });
+        if (q) ui.triggerSearch(q);
+      });
+    </script>
+  </div>
+</section>
+{{ end }}
