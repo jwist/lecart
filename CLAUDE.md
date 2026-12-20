@@ -58,6 +58,9 @@ Text in Markdown.
 
 ## Page layout blocks
 
+Every picture in a page gets rounded corners by itself (`main img` in `main.css`); nothing to add in the
+content. Left square on purpose: the sky banners, the newspapers' logos, and pictures at the top of a tile.
+
 Each `##` heading starts a full-width section. At the end of the heading:
 `{.bande}` pale green band, `{.bande-turquoise}`, `{.bande-grise}`, `{.centre}` centred grey title,
 `{#name}` anchor (menu links point at these: do not rename one without updating `hugo.toml`).

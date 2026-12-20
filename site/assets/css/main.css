@@ -38,6 +38,11 @@ h4 { font-size: 1.05rem; font-weight: 500; }
 a { color: var(--vert-fonce); }
 a:hover { color: var(--gris); }
 img, video { max-width: 100%; height: auto; }
+/* Every picture in a page has rounded corners, wherever it comes from. Exceptions: the sky banners
+   (edge to edge), the newspapers' logos, and pictures at the top of a tile, which the tile already rounds. */
+main img { border-radius: var(--rayon); }
+main .bandeau-image, main .bandeau-image img, main .presse-logo img, main .carte > img, main .carte-article img, main a.carte-rencontre img { border-radius: 0; }
+main .accueil .carte > img { border-radius: var(--rayon); }
 :focus-visible { outline: 3px solid var(--turquoise); outline-offset: 2px; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 100; background: #fff; padding: .5rem 1rem; }
@@ -223,9 +228,9 @@ img, video { max-width: 100%; height: auto; }
    (<div class="cartes image-gauche">, Café Prison posters as on lecart.ch); stacked on phones */
 .cartes.image-gauche { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cartes.image-gauche .carte { display: grid; grid-template-columns: 38% 1fr; align-items: start; }
-.cartes.image-gauche .carte img { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; padding: .8rem 0 .8rem .8rem; }
+.cartes.image-gauche .carte img { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; padding: 0; margin: .8rem 0 .8rem .8rem; width: calc(100% - .8rem); border-radius: var(--rayon); }
 @media (max-width: 800px) { .cartes.image-gauche { grid-template-columns: 1fr; } }
-@media (max-width: 480px) { .cartes.image-gauche .carte { grid-template-columns: 1fr; } .cartes.image-gauche .carte img { max-width: 60%; margin: 0 auto; padding: .8rem 0 0; } }
+@media (max-width: 480px) { .cartes.image-gauche .carte { grid-template-columns: 1fr; } .cartes.image-gauche .carte img { max-width: 60%; width: 60%; margin: .8rem auto 0; padding: 0; } }
 .carte-texte { padding: .8rem 1rem; }
 .carte-texte h3 { margin: 0 0 .3em; font-size: 1.05rem; }
 .carte-texte p { margin: 0; font-size: .98rem; }
