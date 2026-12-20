@@ -1,0 +1,17 @@
+{{/* A compact tile: short lines grouped together on a pale background (contact details, bank
+     details, opening hours…).
+       {{% encadre %}}
+       **Name**\
+       Street\
+       Town
+
+       Phone: [+41 …](tel:+41…)
+       {{% /encadre %}}
+     A backslash at the end of a line keeps the next line in the same group; a blank line starts a
+     new group. Option: fond="vert" (default), "turquoise" or "gris". */}}
+<div class="encadre fond-{{ .Get "fond" | default "vert" }}" data-bloc>
+
+{{ .Inner }}
+
+</div>
+<div data-fin-bloc hidden></div>

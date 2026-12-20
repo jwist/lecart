@@ -75,6 +75,7 @@ itself (its Markdown file), with no template to touch.
 | Image bank for the banners | 19 images in `site/assets/ciels/`, listed in `site/data/ciels.yaml` (key, description, credit, part to keep when cropping). Add an image there. | `data/ciels.yaml` |
 | Sections | Each `##` heading starts a full-width section. Add `{.bande}` (pale green), `{.bande-turquoise}` or `{.bande-grise}` at the end of the heading for a tinted band, `{.centre}` for a centred grey title, `{#name}` for an anchor. | `layouts/partials/sections.html` |
 | Two or three columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`. Options: `rapport="1-2"`, `"2-1"`, `"1-1-1"` (three per row, wraps into a grid), `fond="vert"`, `"turquoise"` or `"gris"`. | `layouts/shortcodes/colonnes.html` |
+| Compact tile | `{{% encadre %}}` short lines (end a line with `\` to keep the next one in the same group) `{{% /encadre %}}`, for contact or bank details. Option `fond="turquoise"` or `"gris"`. | `layouts/shortcodes/encadre.html` |
 | Image beside text | `{{% image-texte image="/uploads/…" %}}` text `{{% /image-texte %}}`. Options: `cote="droite"`, `largeur="40"`, `legende`, `alt`, `lien`. | `layouts/shortcodes/image-texte.html` |
 | Cards, buttons, accordions | as before: `cartes`/`carte`, `bouton`, `accordeon` | `layouts/shortcodes/` |
 

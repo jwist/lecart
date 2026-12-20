@@ -140,6 +140,12 @@ img, video { max-width: 100%; height: auto; }
 .colonne { min-width: 0; }
 .colonne > :first-child { margin-top: 0; }
 .colonne > :last-child { margin-bottom: 0; }
+/* compact tile (shortcode encadre): grouped short lines, e.g. contact details */
+.encadre { padding: 1.1rem 1.4rem; border-radius: var(--rayon); border-left: 4px solid var(--vert); margin: .5rem 0 1.5rem; line-height: 1.55; }
+.encadre.fond-vert { background: #e9f5f0; } .encadre.fond-turquoise { background: #ddf6f4; } .encadre.fond-gris { background: #eeeeee; }
+.encadre p { margin: 0 0 .75rem; }
+.encadre > :last-child { margin-bottom: 0; }
+.encadre a[href^="tel:"] { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
 .colonne.fond-vert, .colonne.fond-turquoise, .colonne.fond-gris { padding: 1.6rem 1.8rem; align-self: stretch; }
 .colonne.fond-vert { background: #e9f5f0; }
 .colonne.fond-turquoise { background: #ddf6f4; }
@@ -292,31 +298,32 @@ img, video { max-width: 100%; height: auto; }
 .documents small { color: var(--gris); }
 
 /* footer */
-/* footer, measured on lecart.ch: #efefef, three columns over the full width, grey medium-weight
-   text 17px/26px, pink e-mail links, three 297x50 buttons with 20px corners 40px apart.
+/* footer, laid out like lecart.ch (#efefef, three columns over the full width, grey medium-weight
+   text, pink e-mail links, three 297px-wide buttons) but tighter: text 16px/23px, 36px buttons 10px
+   apart, no minimum height (the original is 17px/26px, 50px buttons 40px apart, 310px tall).
    Text #6b6b6b and buttons #338460 are a shade darker than the original's #7A7A7A / #43AD7D for contrast. */
-.pied { background: #efefef; color: #6b6b6b; font-weight: 500; font-size: 17px; line-height: 26px; }
+.pied { background: #efefef; color: #6b6b6b; font-weight: 500; font-size: 16px; line-height: 23px; }
 .pied a { color: #6b6b6b; text-decoration: none; }
 .pied a[href^="mailto:"] { color: #c23062; }
 .pied a:hover { text-decoration: underline; }
 .pied .tel { font-size: 16px; }
-.pied-inner { display: grid; grid-template-columns: 328fr 445fr 445fr; padding: 10px; min-height: 310px; }
-.pied-col { padding: 30px; }
+.pied-inner { display: grid; grid-template-columns: 328fr 445fr 445fr; padding: 6px 10px; }   /* more compact than lecart.ch (310px) */
+.pied-col { padding: 18px 30px; }
 .pied-col:first-child { padding-left: 20px; }
 .pied-col p { margin: 0; }
-.pied-petit { margin-top: 1.6rem; font-size: 13px; line-height: 1.5; color: #6a6a6a; }
+.pied-petit { margin-top: .9rem; font-size: 13px; line-height: 1.5; color: #6a6a6a; }
 .pied-petit nav { display: flex; flex-wrap: wrap; column-gap: .8rem; }
 .pied-petit nav a { font-size: 13px; white-space: nowrap; }
 .pied-petit p { font-size: 11px; line-height: 1.5; }
-.pied-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 40px; }
-.btn-pied { display: block; width: 297px; max-width: 100%; text-align: center; background: var(--vert-bouton); color: #fff !important; font-size: 16px; line-height: 26px; padding: 12px 24px; border-radius: 20px; text-decoration: none !important; }
+.pied-actions { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; }
+.btn-pied { display: block; width: 297px; max-width: 100%; text-align: center; background: var(--vert-bouton); color: #fff !important; font-size: 16px; line-height: 22px; padding: 7px 24px; border-radius: 18px; text-decoration: none !important; }
 .btn-pied:hover { background: var(--vert-fonce); }
 @media (max-width: 800px) {
   .pied-inner { display: flex; flex-direction: column; }
-  .pied-col { padding: 20px 10px; }
-  .pied-actions { gap: 16px; }
+  .pied-col { padding: 14px 10px; }
+  .pied-actions { gap: 10px; }
   .pied-col:first-child { display: contents; }            /* on phones the small print goes last */
-  .pied-col:first-child > p { padding: 20px 10px; }
+  .pied-col:first-child > p { padding: 14px 10px; }
   .pied-petit { order: 9; margin: 0; padding: 10px 10px 20px; }
 }
 
