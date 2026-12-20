@@ -1,6 +1,7 @@
 {{/* Meeting programme as cards, read from data/programme.yaml (sorted by date).
        {{< programme >}}
-     Each card: the date on a dark green band, then the title in bold and the text.
+     Each card: the date on a dark green band, then the title in bold and the text, and a link
+     to the rencontre's page when data/rencontres.yaml has one on the same day.
      The optional "periode" (e.g. "1er semestre 2027") shows above the cards.
      Past meetings are hidden in the browser (assets/js/agenda.js), so the page stays right
      between two builds; without JavaScript every meeting shows. */}}
@@ -12,11 +13,13 @@
 <div class="cartes programme" data-programme>
 {{- range sort $rencontres "jour" }}
 <div class="carte carte-rencontre" data-date="{{ .jour.Format "2006-01-02" }}">
-{{- $texteDate := .jour | time.Format ":date_long" }}{{ if eq .jour.Day 1 }}{{ $texteDate = replaceRE `^1 ` "1er " $texteDate }}{{ end }}
-<p class="carte-rencontre-date"><time datetime="{{ .jour.Format "2006-01-02" }}">{{ $texteDate }}</time></p>
+{{- $jour := .jour.Format "2006-01-02" }}
+<p class="carte-rencontre-date"><time datetime="{{ $jour }}">{{ partial "date-fr" .jour }}</time></p>
 <div class="carte-texte">
 <h4>{{ .titre }}</h4>
 {{- with .texte }}<p>{{ . }}</p>{{ end }}
+{{- range hugo.Data.rencontres.rencontres }}{{ if eq ((time.AsTime .date).Format "2006-01-02") $jour }}{{ with site.GetPage (printf "/rencontres/%s" .adresse) }}
+<p class="carte-rencontre-lien"><a href="{{ .RelPermalink }}">Pour en savoir plus</a></p>{{ end }}{{ end }}{{ end }}
 </div>
 </div>
 {{- end }}

@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{/* A rencontre or event page, from one entry of data/rencontres.yaml (see the template there). */}}
+{{ $r := .Params.rencontre }}
+<article class="page" data-pagefind-body>
+  {{ partial "titre-page" . }}
+  <section class="section">
+    <div class="contenu large">
+      <div class="rencontre">
+        {{ with $r.image }}<div class="rencontre-image"><img src="{{ . | partial "lien" }}" alt="" loading="lazy"></div>{{ end }}
+        <div class="rencontre-texte">
+          <p class="rencontre-date">{{ partial "rencontre-dates" $r }}{{ with $r.heure }}, {{ . }}{{ end }}</p>
+          <dl class="rencontre-infos">
+            {{ with $r.lieu }}<dt>Lieu :</dt><dd>{{ . | $.RenderString }}</dd>{{ end }}
+            {{ with $r.theme }}<dt>Thème :</dt><dd>{{ . | $.RenderString }}</dd>{{ end }}
+            {{ with $r.organisateur }}<dt>Organisé par :</dt><dd>{{ . | $.RenderString }}</dd>{{ end }}
+          </dl>
+          {{ with $r.texte }}{{ . | $.RenderString (dict "display" "block") }}{{ end }}
+          {{ with $r.liens }}<p class="rencontre-liens">{{ range . }}{{ $externe := or (hasPrefix .url "http") (strings.HasSuffix .url ".pdf") }}<a class="btn" href="{{ .url | partial "lien" }}"{{ if $externe }} target="_blank" rel="noopener"{{ end }}>{{ .titre }}</a> {{ end }}</p>{{ end }}
+          {{ if $r.inscription }}{{ with hugo.Data.rencontres.inscription }}<div class="rencontre-inscription">{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}{{ end }}
+          <p class="rencontre-retour"><a href="{{ "/actions-concretes/#a-l-affiche" | partial "lien" }}">Toutes les rencontres et événements</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</article>
+{{ end }}

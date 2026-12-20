@@ -136,9 +136,12 @@ is ever wanted back.
 ## What changes compared with WordPress
 
 - **Events have no pictures.** Google Calendar stores text only. Event descriptions keep links.
-- **Event pages no longer exist on the site.** The Agenda page (`/events/`) shows Google's own
-  calendar view (month view, list view on phones) under the subscribe buttons; the home page and
-  Actions concrètes show the next 3 events as cards. Old `/event/…` addresses lead to `/events/`.
+- **Two kinds of events.** The Agenda page (`/events/`) shows Google's own calendar view (month
+  view, list view on phones) under the subscribe buttons, and the home page shows the next 3
+  calendar events as cards. The rencontres and events that had a page on the old site (8, from
+  Sept. 2026 to Feb. 2027) are entries of `data/rencontres.yaml`: each keeps its old `/event/…`
+  address, and Actions concrètes shows them as cards, the next ones under "À l'affiche" (where the
+  original had a slider) and the others under "Rencontres et événements passés".
   The calendar view is a Google frame, so it loads only after a click on "Afficher le calendrier"
   (remembered in the browser's local storage, not a cookie); the privacy and cookie pages say so.
 - **The bios are one page** instead of 34 posts; old addresses open the right entry.

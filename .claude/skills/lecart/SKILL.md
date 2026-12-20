@@ -73,6 +73,15 @@ never edit the cards in the page. Past meetings hide themselves, so a new semest
 the new dates and deleting the old ones. This list is separate from the Google Calendar: ask
 whether the same meetings should also go into the calendar (Agenda page).
 
+### Rencontre with its own page ("À l'affiche" on Actions concrètes)
+Copy the template at the top of `site/data/rencontres.yaml` and fill it in: `adresse` (the page
+is `/event/<adresse>/`, check it is free), `date`, `heure`, `titre`, `theme`, `lieu`, `image`,
+optional `texte`, `liens`, `organisateur`, `fin`, and `inscription: true` for "S’annoncer à Karen".
+Ask for the picture (an invitation, a poster or the guest's photo, with their agreement) and do not
+invent the time or the place. The card shows under "À l'affiche" until the day after, then moves
+to "Rencontres et événements passés" by itself. If the semester programme (`programme.yaml`) has
+the same day, its card links to the page automatically. Ask whether it also goes in the calendar.
+
 ### Event in the agenda
 Events live in the public Google Calendar whose ID is `[params.agenda] id` in the settings of the
 build that is published (`site/config/pages/hugo.toml` for the GitHub preview, `site/hugo.toml`

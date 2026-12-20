@@ -35,7 +35,9 @@ Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, 
 
 {{% colonne %}}
 
-{{< agenda nombre="3" >}}
+### À l’affiche {#a-l-affiche}
+
+{{< rencontres >}}
 
 {{% /colonnes %}}
 
@@ -68,6 +70,12 @@ Animatrice du Groupe de Proches
 +41 79 239 69 87
 
 {{% /colonnes %}}
+
+{{% accordeon titre="Rencontres et événements passés" %}}
+
+{{< rencontres passees >}}
+
+{{% /accordeon %}}
 
 - [*Programme des rencontres du Groupe de Proches – 1er semestre 2027*](/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf)
 - [*Programme des rencontre du Groupe de Proches – 2ème semestre 2026*](/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf)

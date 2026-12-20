@@ -13,6 +13,7 @@ timeZone = "Europe/Zurich"
   articles = "/:slug/"
   categories = "/category/:slug/"
   redirections = "/:contentbasename/"
+  rencontres = "/event/:contentbasename/"
 
 [markup.goldmark.renderer]
   unsafe = true   # content keeps a few HTML anchors and wrappers from the migration

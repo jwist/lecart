@@ -1,0 +1,13 @@
+{{/* The day(s) of a rencontre (an entry of data/rencontres.yaml) in French:
+     "23 février 2027", or "Du 1er au 31 octobre 2026" when it has a "fin". */}}
+{{- $d := time.AsTime .date -}}
+{{- $s := partial "date-fr" $d -}}
+{{- with .fin }}
+  {{- $f := time.AsTime . -}}
+  {{- if and (eq $f.Year $d.Year) (eq $f.Month $d.Month) }}
+    {{- $s = printf "Du %s au %s" (cond (eq $d.Day 1) "1er" (string $d.Day)) (partial "date-fr" $f) -}}
+  {{- else }}
+    {{- $s = printf "Du %s au %s" (partial "date-fr" $d) (partial "date-fr" $f) -}}
+  {{- end }}
+{{- end -}}
+{{- return $s -}}

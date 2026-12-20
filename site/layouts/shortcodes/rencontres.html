@@ -1,0 +1,24 @@
+{{/* Cards for the rencontres of data/rencontres.yaml, each linking to its page.
+       {{< rencontres >}}          the next ones, soonest first ("À l'affiche")
+       {{< rencontres passees >}}  the past ones, latest first
+     Which list a rencontre belongs to is set at build time and corrected in the browser
+     (assets/js/agenda.js), so a rencontre moves to the past list the day after it ends. */}}
+{{- $passees := eq (.Get 0) "passees" -}}
+{{- $aujourdhui := now.Format "2006-01-02" -}}
+{{- $liste := slice -}}
+{{- range hugo.Data.rencontres.rencontres }}{{ $liste = $liste | append (merge . (dict "jour" (time.AsTime .date) "dernier" ((time.AsTime (.fin | default .date)).Format "2006-01-02"))) }}{{ end -}}
+<div class="cartes rencontres{{ if not $passees }} rencontres-affiche{{ end }}" data-rencontres="{{ cond $passees "passees" "a-venir" }}">
+{{- range sort $liste "jour" (cond $passees "desc" "asc") }}
+{{- $page := site.GetPage (printf "/rencontres/%s" .adresse) }}
+{{- $finie := lt .dernier $aujourdhui }}
+<a class="carte carte-rencontre" href="{{ $page.RelPermalink }}" data-fin="{{ .dernier }}"{{ if ne $finie $passees }} hidden{{ end }}>
+<p class="carte-rencontre-date">{{ partial "rencontre-dates" . }}</p>
+{{- with .image }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
+<div class="carte-texte">
+<h4>{{ .titre }}</h4>
+<span class="carte-rencontre-plus">Pour en savoir plus</span>
+</div>
+</a>
+{{- end }}
+<p class="rencontres-vide"{{ if where $liste "dernier" (cond $passees "lt" "ge") $aujourdhui }} hidden{{ end }}>{{ if $passees }}Pas encore de rencontre passée.{{ else }}La prochaine rencontre sera bientôt annoncée. Voir le programme ci-dessous.{{ end }}</p>
+</div>

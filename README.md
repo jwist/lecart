@@ -78,6 +78,7 @@ itself (its Markdown file), with no template to touch.
 | Compact tile | `{{% encadre %}}` short lines (end a line with `\` to keep the next one in the same group) `{{% /encadre %}}`, for contact or bank details. Option `fond="turquoise"` or `"gris"`. | `layouts/shortcodes/encadre.html` |
 | Image beside text | `{{% image-texte image="/uploads/…" %}}` text `{{% /image-texte %}}`. Options: `cote="droite"`, `largeur="40"`, `legende`, `alt`, `lien`. | `layouts/shortcodes/image-texte.html` |
 | Meeting programme | `{{< programme >}}` shows the meetings listed in `site/data/programme.yaml` (`date`, `titre`, `texte`) as cards with the date on a dark green band, sorted by date. A meeting disappears the day after it took place, without a rebuild. | `layouts/shortcodes/programme.html` |
+| Rencontres | `{{< rencontres >}}` shows the next rencontres of `site/data/rencontres.yaml` as cards (date band, picture, title, "Pour en savoir plus"), `{{< rencontres passees >}}` the past ones. Each rencontre also gets its page at `/event/<adresse>/` (the old WordPress event addresses are kept). The file starts with a template to copy. | `layouts/shortcodes/rencontres.html`, `layouts/rencontres/single.html` |
 | Cards, buttons, accordions | as before: `cartes`/`carte`, `bouton`, `accordeon` | `layouts/shortcodes/` |
 
 Which page uses which banner (as on lecart.ch, except Contact, whose original image is only

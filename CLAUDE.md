@@ -18,6 +18,7 @@ personal address into it.
 | Images, PDFs, videos | `site/static/uploads/<year>/<month>/`, linked as `/uploads/<year>/<month>/<file>` |
 | Banner images | `site/assets/ciels/`, listed in `site/data/ciels.yaml` |
 | Groupe de Proches meeting programme (cards on Actions concrètes) | `site/data/programme.yaml` |
+| Rencontres and events with their own page (/event/<adresse>/, cards on Actions concrètes) | `site/data/rencontres.yaml` (template at the top), pages from `site/content/rencontres/_content.gotmpl` |
 | Documents page (PDF list) | `site/data/documents.yaml` |
 | Speakers' bios | `site/data/intervenants.yaml` |
 | Menu, contact details, site settings | `site/hugo.toml` |
@@ -72,6 +73,7 @@ Blocks (shortcodes) in the text:
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
 | Accordion | `{{% accordeon titre="…" %}}` text `{{% /accordeon %}}` |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |
+| Rencontres | `{{< rencontres >}}` (next ones, "À l'affiche") and `{{< rencontres passees >}}`: cards from `data/rencontres.yaml` linking to each page; a rencontre moves to the past list by itself |
 | Article list | `{{< liste-articles categorie="temoignages" >}}` |
 | Agenda | `{{< agenda nombre="3" >}}` |
 | Video | `{{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}`, YouTube: `{{< youtube-lien id="…" >}}` |
@@ -84,9 +86,9 @@ The README's "Page layout" section explains the banners and blocks in more detai
 
 - **Agenda**: the browser reads a public Google Calendar through the Calendar API
   (`assets/js/agenda.js`), using `[params.agenda]` in the build's settings (`id`, `apiKey`).
-  So a new event is a calendar entry, not a file in this repository, and it shows on the site
+  So a new event in the calendar is a calendar entry, not a file in this repository (a rencontre with its own page is an entry of `data/rencontres.yaml`), and it shows on the site
   without a rebuild. The Agenda page shows Google's own calendar view (month view, list view on
-  phones) under the subscribe buttons, after one click (it connects to Google: privacy page); the home page and Actions concrètes list the next 3 events.
+  phones) under the subscribe buttons, after one click (it connects to Google: privacy page); the home page lists the next 3 events (Actions concrètes shows the rencontres of `data/rencontres.yaml` instead).
   Event text: title, place (`location`, linked to a map), description (simple
   HTML: bold, italics, links, lists). Events have no pictures.
   The calendar must be public with "See all event details" (with "free/busy only" events show as

@@ -1,0 +1,11 @@
+{{/* One page per rencontre of data/rencontres.yaml, at /event/<adresse>/ ([permalinks] rencontres).
+     The page layout is layouts/rencontres/single.html. The meeting day is not the page's date:
+     Hugo does not publish pages dated in the future. */}}
+{{ range hugo.Data.rencontres.rencontres }}
+  {{ $.AddPage (dict
+      "path" .adresse
+      "title" .titre
+      "kind" "page"
+      "params" (dict "rencontre" . "description" (printf "%s, %s" .titre (partial "rencontre-dates" .)) "image" .image)
+  ) }}
+{{ end }}

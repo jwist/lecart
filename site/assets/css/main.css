@@ -214,6 +214,32 @@ img, video { max-width: 100%; height: auto; }
 .carte-rencontre[hidden] { display: none; }   /* past meeting */
 .carte-rencontre-date { margin: 0; background: var(--vert-bouton); color: #fff; padding: .55rem 1rem; font-family: Poppins, system-ui, sans-serif; font-weight: 600; font-size: 1.05rem; }
 .carte-rencontre .carte-texte h4 { margin: 0 0 .2em; font-size: 1rem; font-family: inherit; color: inherit; }
+.carte-rencontre-lien { margin: .4rem 0 0; font-size: .95rem; }
+/* rencontres (shortcode rencontres, data/rencontres.yaml): cards that link to their page */
+a.carte-rencontre { text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s; }
+a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rgba(0,0,0,.1); }
+a.carte-rencontre img { aspect-ratio: auto; max-height: 340px; object-fit: contain; background: #fff; padding: .6rem .6rem 0; }
+.carte-rencontre-plus { display: inline-block; margin-top: .3rem; color: var(--vert-fonce); font-weight: 600; font-size: .95rem; }
+.rencontres.rencontres-affiche { grid-template-columns: 1fr; margin-top: .5rem; }
+.rencontres { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.rencontres-vide { grid-column: 1 / -1; font-style: italic; margin: 0; }
+/* a rencontre's page */
+.rencontre { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2.5rem; align-items: start; margin: 1rem 0 2rem; }
+.rencontre-image img { width: 100%; border-radius: var(--rayon); }
+.rencontre-date { display: inline-block; margin: 0 0 1rem; background: var(--vert-bouton); color: #fff; padding: .45rem 1rem; border-radius: var(--rayon); font-family: Poppins, system-ui, sans-serif; font-weight: 600; font-size: 1.1rem; }
+.rencontre-infos { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1.2rem; margin: 0 0 1.2rem; }
+.rencontre-infos dt { font-weight: 700; }
+.rencontre-infos dd { margin: 0; }
+.rencontre-infos dd p { margin: 0; }
+.rencontre-texte img { max-width: 100%; height: auto; }
+.rencontre-liens { display: flex; flex-wrap: wrap; gap: .6rem; }
+.rencontre-inscription { margin-top: 1.2rem; }
+.rencontre-retour { margin-top: 2rem; }
+@media (max-width: 700px) {
+  .rencontre { grid-template-columns: 1fr; gap: 1.2rem; }
+  .rencontre-infos { grid-template-columns: 1fr; gap: 0; }
+  .rencontre-infos dd { margin-bottom: .5rem; }
+}
 .programme-vide { grid-column: 1 / -1; font-style: italic; margin: 0; }
 .carte-article a { display: block; height: 100%; text-decoration: none; color: inherit; background: #fff; border-radius: var(--rayon); overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: transform .15s; }
 .carte-article a:hover { transform: translateY(-3px); }

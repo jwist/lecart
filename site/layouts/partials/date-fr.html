@@ -1,0 +1,6 @@
+{{/* A date in French, "26 janvier 2027", with "1er" for the first of the month.
+     Takes a time.Time (or a YYYY-MM-DD string); returns the text. */}}
+{{- $t := time.AsTime . -}}
+{{- $s := $t | time.Format ":date_long" -}}
+{{- if eq $t.Day 1 }}{{ $s = replaceRE `^1 ` "1er " $s }}{{ end -}}
+{{- return $s -}}

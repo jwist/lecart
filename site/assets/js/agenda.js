@@ -157,6 +157,20 @@
     if (vide && !restantes) vide.hidden = false;
   });
 
+  // Rencontres (data/rencontres.yaml): a rencontre moves from "À l'affiche" to the past list
+  // the day after it ends.
+  document.querySelectorAll('[data-rencontres]').forEach(function (liste) {
+    var d = new Date(), aujourdhui = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    var passees = liste.getAttribute('data-rencontres') === 'passees', visibles = 0;
+    liste.querySelectorAll('[data-fin]').forEach(function (c) {
+      var finie = c.getAttribute('data-fin') < aujourdhui;
+      c.hidden = finie !== passees;
+      if (!c.hidden) visibles++;
+    });
+    var vide = liste.querySelector('.rencontres-vide');
+    if (vide) vide.hidden = visibles > 0;
+  });
+
   // Agenda page: Google's calendar view, loaded only once the visitor agrees (it connects to
   // Google, which may set cookies). The choice is kept in localStorage, not in a cookie.
   // Month view on a computer, list view on a phone, where the month grid is too cramped.

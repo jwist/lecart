@@ -1,0 +1,131 @@
+# Rencontres et événements, each with its own page (/event/<adresse>/) and a card on Actions
+# concrètes: the next ones under "À l'affiche", the others in "Rencontres et événements passés".
+# Pages come from content/rencontres/_content.gotmpl, cards from layouts/shortcodes/rencontres.html.
+#
+# Template for a new one (copy, fill in, delete the lines you do not need):
+#
+#  - adresse: invite-prenom-nom-2027        # the page is /event/<adresse>/ (lower case, no accents)
+#    date: 2027-05-25                       # the day (YYYY-MM-DD)
+#    fin: 2027-05-26                        # optional: last day, for an event over several days
+#    heure: 17h30                           # optional
+#    titre: "Invité : Prénom Nom"           # shown on the card and as the page title
+#    theme: "À bâton rompu avec notre invité"
+#    lieu: À notre stam à Yverdon
+#    organisateur: l’ANAAP                  # optional, for events organised by others
+#    image: /uploads/2027/04/affiche.jpg    # the card's picture (also at the top of the page)
+#    texte: |                               # optional, free text in Markdown
+#      **Prénom Nom**\
+#      Fonction, institution
+#    liens:                                 # optional buttons at the bottom of the page
+#      - titre: Pour en savoir plus
+#        url: https://…
+#    inscription: true                      # adds "S’annoncer à Karen" (text below)
+#
+# Order does not matter: they are sorted by date. A rencontre moves from "À l'affiche" to
+# "passés" by itself the day after it took place (fin, or date), without a rebuild.
+# The short semester list (programme.yaml) links a date to its page when both have the same day.
+
+inscription: |
+  S’annoncer à Karen :\
+  [+41 79 239 69 87](tel:+41792396987)\
+  [karen.hafsettnye@lecart.ch](mailto:karen.hafsettnye@lecart.ch)
+
+rencontres:
+  - adresse: invitee-mme-cindy-steinmann     # old WordPress address, kept so old links work
+    date: 2027-02-23
+    titre: "Invité : Jean-Pascal Dujardin"
+    theme: "**Jean-Pascal Dujardin** témoigne de ses 8 ans d’art. 59 et du succès de la démarche auprès de la CEDH."
+    lieu: À notre stam à Yverdon
+    image: /uploads/2026/11/rencontre-dujardin-2027-02.jpg
+    liens:
+      - titre: Affaire Jean-Pascal Dujardin
+        url: /affaire-jean-pascal-dujardin/
+    inscription: true
+
+  - adresse: les-rencontres-du-groupe-de-proches-3
+    date: 2026-11-24
+    heure: 17h30
+    titre: "Invitée : Mme Cindy Steinmann"
+    theme: À bâton rompu avec notre invitée
+    lieu: À notre stam à Yverdon
+    image: /uploads/2026/10/Capture-decran-2026-10-06-a-14.34.51.png
+    texte: |
+      **Mme Cindy Steinmann**\
+      Cheffe de service adj., Directrice de la réinsertion,\
+      Service pénitentiaire – VD
+    inscription: true
+
+  - adresse: les-rencontres-du-groupe-de-proches-2
+    date: 2026-10-27
+    heure: 17h30
+    titre: Entre Nous
+    theme: "*Entre Nous*"
+    lieu: À notre stam à Yverdon
+    image: /uploads/2026/09/Rencontre.png
+    inscription: true
+
+  - adresse: deux-therapies-non-verbales-le-brainspotting-et-lemdr
+    date: 2026-10-14
+    heure: de 19 h 30 à 21 h 30
+    titre: "Invité : Michal Epstein Lavi"
+    theme: "Deux thérapies non verbales : le brainspotting et l’EMDR"
+    lieu: Esplanade, Rue de la Pierre-à-Mazel 10 – Neuchâtel
+    organisateur: l’ANAAP
+    image: /uploads/2026/10/image002-1.png
+    texte: |
+      ![EMDR et brainspotting](/uploads/2026/10/image.png)
+
+      Conférence – débat présentée par **Michal Epstein Lavi**,
+      *psychologue et psychothérapeute FSP, spécialisée en psychotraumatologie*.
+    liens:
+      - titre: En savoir plus sur la conférence
+        url: https://anaap.ch/wp-content/uploads/2026/09/Flyer-conference_A4.pdf
+
+  - adresse: seminaire
+    date: 2026-10-09
+    heure: de 9 h à 17 h 30
+    titre: Séminaire SOPSY / Le Graap
+    theme: "Polyphonie du récit de soi : expériences vécues, savoirs et pratiques"
+    lieu: Auditoire Christian Müller, CHUV – Site de Cery, Prilly
+    organisateur: SOPSY / Le Graap
+    image: /uploads/2026/09/Seminaire.png
+    liens:
+      - titre: Pour en savoir plus
+        url: https://so-psy.ch/polyphonie-recit-soi/
+
+  - adresse: mois-de-la-sante-mentale-dans-le-canton-de-fribourg
+    date: 2026-10-01
+    fin: 2026-10-31
+    titre: Mois de la santé mentale
+    image: /uploads/2026/10/image002.png
+    texte: |
+      ![Oser être soi. Une estime de soi positive pour une meilleure santé mentale](/uploads/2026/10/image003.png)
+
+      Les activités du mois de la santé mentale dans les cantons romands :
+      [Vaud](https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/un-mois-pour-cultiver-les-liens-sociaux-et-preserver-la-sante-mentale),
+      [Neuchâtel](https://www.ne.ch/themes/sante/promotion-de-la-sante-et-prevention/mois-de-la-sante-mentale),
+      [Genève](https://fondationo2.ch/projet/mois-de-la-sante-mentale/),
+      [Fribourg](https://www.fr.ch/dsas/mois-de-la-sante-mentale-2026).
+    liens:
+      - titre: Mois de la santé mentale | SantéPsy.ch
+        url: https://santepsy.ch/actualite/mois-de-la-sante-mentale-2025/
+
+  - adresse: les-rencontres-du-groupe-de-proches
+    date: 2026-09-29
+    heure: 17h30
+    titre: Les Rencontres du Groupe de Proches
+    theme: À bâton rompu avec notre invité
+    lieu: À notre stam à Yverdon
+    image: /uploads/2026/09/Nader-P.png
+
+  - adresse: forum-critique-du-carceral
+    date: 2026-09-25
+    fin: 2026-09-26
+    heure: de 8 h à 17 h
+    titre: Forum Critique du Carcéral
+    theme: Réserver la date
+    lieu: Lausanne
+    image: /uploads/2026/08/Forum-09.26.jpg
+    liens:
+      - titre: Forum critique du carcéral (GREA)
+        url: https://grea.ch/agenda/forum-critique-du-carceral/
