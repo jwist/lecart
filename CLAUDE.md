@@ -72,7 +72,11 @@ Blocks (shortcodes) in the text:
 | Cards | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
 | Discreet link (white outlined pill, centred; document icon for a PDF, arrow for a page) | `{{< lien-discret lien="/uploads/…pdf" >}}Label (PDF){{< /lien-discret >}}` |
+| Press article in a compact list (logo left, title, date, summary, links) | `{{< presse logo="…png" journal="Le Temps" titre="« … »" date="…" lien="https://…" pdf="/uploads/….pdf" >}}Summary{{< /presse >}}` |
+| Quotation in a pale green band | `{{< citation source="rappelait …" suite="…" >}}« … »{{< /citation >}}` |
+| Several discreet links in one centred row | `<div class="liens-discrets">`, a blank line, one `lien-discret` per line, a blank line, `</div>` |
 | Cards with the picture on the left, two per row | `<div class="cartes image-gauche">` around the `{{< carte image="…" … >}}` |
+| An image on its own, centred, 80% wide, rounded corners | `![description](/uploads/….png)` then `{.image-centree}` on the next line |
 | Photos sliding by themselves (3 at a time, one step every 5 s, CSS only; still for people who reduce motion) | `{{< defile >}}` then one `![description](/uploads/….jpg)` per line, then `{{< /defile >}}` |
 | Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival (also when the id is on a `<span class="ancre">` just before it) |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |

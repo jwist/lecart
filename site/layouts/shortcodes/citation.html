@@ -1,0 +1,6 @@
+{{- /* A quotation in a pale green band, centred, across the whole width:
+         {{< citation source="rappelait …" suite="Avec vous, …" >}}« The words »{{< /citation >}} */ -}}
+<figure class="citation-bande">
+<blockquote>{{ .Inner | .Page.RenderString }}</blockquote>
+{{- if or (.Get "source") (.Get "suite") }}<figcaption>{{ with .Get "source" }}{{ . }}{{ end }}{{ with .Get "suite" }}<strong>{{ . }}</strong>{{ end }}</figcaption>{{ end }}
+</figure>

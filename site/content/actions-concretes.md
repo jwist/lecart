@@ -317,7 +317,8 @@ Les pétitionnaires ont développé leurs arguments devant la Commission des pé
 
 {{% colonne %}}
 
-![](/uploads/2026/09/Merci.png)
+![Merci à tous](/uploads/2026/09/Merci.png)
+{.image-centree}
 
 ### Depuis le 16 avril 2026, notre pétition est inscrite à l’ordre du jour du Grand Conseil.
 
@@ -329,12 +330,15 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 {{% /colonnes %}}
 
-- [*Pétition*](/uploads/2026/11/z3-Petition-Le-trouble-mental-nest-pas-un-crime.pdf) « Le trouble mental n’est pas un crime »
+<div class="liens-discrets">
 
-- [*Le clip*](/actions-concretes/#petition) du réalisateur Michel Finazzi lors de la récolte de signatures
-- [*Lettre*](/uploads/2026/04/aa-Lettre-ouverte-au-President-coul.pdf) au Président du Grand Conseil
-- [*Rapport*](/uploads/2026/04/Rapport-de-la-Commission-des-petitions-septembre-2025.pdf) de la Commission des pétitions – septembre 2025
-- Dans les médias : le prof. Bruno Gravier à [*l’interview (« Tribu », RTS,*](https://www.rts.ch/audio-podcast/2024/audio/prison-et-internement-en-suisse-28466262.html) 13 avril 2025)
+{{< lien-discret lien="/uploads/2026/11/z3-Petition-Le-trouble-mental-nest-pas-un-crime.pdf" >}}Pétition « Le trouble mental n’est pas un crime »{{< /lien-discret >}}
+{{< lien-discret lien="/actions-concretes/#petition" >}}Le clip de Michel Finazzi{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/04/aa-Lettre-ouverte-au-President-coul.pdf" >}}Lettre au Président du Grand Conseil{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/04/Rapport-de-la-Commission-des-petitions-septembre-2025.pdf" >}}Rapport de la Commission des pétitions, septembre 2025{{< /lien-discret >}}
+{{< lien-discret lien="https://www.rts.ch/audio-podcast/2024/audio/prison-et-internement-en-suisse-28466262.html" >}}Le prof. Bruno Gravier dans « Tribu », RTS, 13 avril 2025{{< /lien-discret >}}
+
+</div>
 
 ## Festival de Film avril 2025 {#festival-04-25}
 
@@ -362,13 +366,17 @@ Face à cette aporie et **tant que cette disposition subsistera, la confusion en
 
 {{% /colonnes %}}
 
-{{% colonnes fond="vert" %}}
+{{< citation source="rappelait l’ancien conseiller d’État vaudois Pierre‑Yves Maillard." suite="Avec vous, nous allons y parvenir." >}}« Si la loi n’est pas juste, il faut changer la loi »,{{< /citation >}}
 
-**« Si la loi n’est pas juste, il faut changer la loi »,**
+{{% colonnes %}}
 
-**rappelait l’ancien conseiller d’État vaudois Pierre‑Yves Maillard.**
+### Dans la presse
 
-**Avec vous, nous allons y parvenir.**
+{{< presse logo="/uploads/2026/09/Le-Temps.png" journal="Le Temps" titre="« La prison renforce l’image du fou dangereux »" date="Vendredi 28 mars 2025 · Fati Mansour" lien="https://www.letemps.ch/suisse/vaud/madeleine-pont-pionniere-du-soutien-aux-malades-psychiques-l-incarceration-contribue-a-renforcer-cette-image-du-fou-dangereux" pdf="/uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf" >}}VAUD Un festival inédit, intitulé Santé mentale et prison, aura lieu en avril à Lausanne avec projections de films et débats. L’occasion de revenir sur cette thématique très sensible avec Madeleine Pont, la fondatrice du Groupe romand d’accueil et d’action psychiatrique.{{< /presse >}}
+
+{{< presse logo="/uploads/2026/09/le-courrier.png" journal="Le Courrier" titre="« La prison, jusqu’à quand ? »" date="1er avril 2025 · Sophie Dupont" lien="https://lecourrier.ch/2025/03/31/en-prison-jusqua-quand/" pdf="/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf" >}}De nombreuses personnes atteintes de maladies psychiques exécutent une mesure thérapeutique en prison, sans date de sortie, faute de solution adaptée. A Lausanne, un festival veut sensibiliser le public à ce phénomène.{{< /presse >}}
+
+{{< presse logo="/uploads/2026/09/24h.png" journal="24 heures" titre="« Pour les détenus, il faut des cliniques psychiatriques de jour »" date="3 avril 2025 · Romaric Haddou" pdf="/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf" >}}Santé mentale en prison à Lausanne du 4 au 7 avril, un festival de films rouvre le débat sur la prise en charge des troubles mentaux en milieu pénitentiaire.{{< /presse >}}
 
 {{% colonne %}}
 
@@ -377,38 +385,6 @@ Face à cette aporie et **tant que cette disposition subsistera, la confusion en
 Y aura-t-il une deuxième édition ? en tous cas une suite, nous l’espérons bien, sous quelle forme ? l’avenir nous le dira.
 
 Mais une chose est sûre, L’ÉCART continuera de porter des événements capables de fédérer les incroyables énergies générées par le Festival de film Santé mentale et Prison.
-
-{{% /colonnes %}}
-
-{{% colonnes %}}
-
-![](/uploads/2026/09/Le-Temps.png)
-
-***Vendredi 28 mars 2025, Fati Mansour***
-
-[« La prison renforce l’image du fou dangereux »](https://www.letemps.ch/suisse/vaud/madeleine-pont-pionniere-du-soutien-aux-malades-psychiques-l-incarceration-contribue-a-renforcer-cette-image-du-fou-dangereux?utm_medium=partage-social&utm_source=mail) | [Article en pdf](/uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf)
-
-VAUD  Un festival inédit, intitulé Santé mentale et prison, aura lieu en avril à Lausanne avec projections de films et débats. L’occasion de revenir sur cette thématique très sensible avec Madeleine Pont, la fondatrice du Groupe romand d’accueil et d’action psychiatrique.
-
-![](/uploads/2026/09/le-courrier.png)
-
-***Article du Courrier du 1<sup>er</sup> avril 2025, Sophie Dupont***
-
-[« La prison, jusqu’à quand ? » |](https://lecourrier.ch/2025/03/31/en-prison-jusqua-quand/?cmid=10f5f5e8-4841-40b0-aebe-dc2f4860d017) [Article en pdf](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)
-
-De nombreuses personnes atteintes de maladies psychiques exécutent une mesure thérapeutique en prison, sans date de sortie, faute de solution adaptée. A Lausanne, un festival veut sensibiliser le public à ce phénomène.
-
-![](/uploads/2026/09/24h.png)
-
-***Article de 24 Heures du 3 avril 2025,*** *Romaric Haddou*
-
-[*« Pour les détenus, il faut des cliniques psychiatriques de jour »*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf) | [*Article en pdf*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf)
-
-**« Il faut des cliniques psychiatriques de jour pour les détenus »**
-
-Santé mentale en prison à Lausanne du 4 au 7 avril, un festival de films rouvre le débat sur la prise en charge des troubles mentaux en milieu pénitentiaire.
-
-{{% colonne %}}
 
 ### Concrètement,
 

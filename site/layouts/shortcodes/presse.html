@@ -1,0 +1,19 @@
+{{- /* One press article in a compact list: the paper's logo in a fixed box on the left, then the
+       title, the date and author, a short summary (the inner text) and small links.
+         {{< presse logo="/uploads/….png" journal="Le Temps" titre="« … »" date="28 mars 2025 · Fati Mansour"
+                    lien="https://…" pdf="/uploads/….pdf" >}}Summary.{{< /presse >}}
+       lien (read online) and pdf are both optional. */ -}}
+{{- $doc := `<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>` -}}
+{{- $fleche := `<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>` -}}
+<div class="presse-article">
+<div class="presse-logo">{{ with .Get "logo" }}<img src="{{ . | partial "lien" }}" alt="{{ $.Get "journal" }}" loading="lazy">{{ end }}</div>
+<div class="presse-texte">
+<p class="presse-titre">{{ .Get "titre" | partial "exposant" }}</p>
+{{- with .Get "date" }}<p class="presse-meta">{{ . | partial "exposant" }}</p>{{ end }}
+{{- with .Inner }}<div class="presse-resume">{{ . | $.Page.RenderString (dict "display" "block") }}</div>{{ end }}
+<p class="presse-liens lien-discret">
+{{- with .Get "lien" }}<a href="{{ . | partial "lien" }}" target="_blank" rel="noopener"><span>Lire en ligne</span>{{ $fleche | safeHTML }}</a>{{ end -}}
+{{- with .Get "pdf" }}<a href="{{ . | partial "lien" }}" target="_blank" rel="noopener">{{ $doc | safeHTML }}<span>PDF</span></a>{{ end -}}
+</p>
+</div>
+</div>

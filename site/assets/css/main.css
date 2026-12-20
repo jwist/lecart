@@ -244,6 +244,29 @@ img, video { max-width: 100%; height: auto; }
 .programme-suite[hidden] { display: none; }
 /* a lone link as a small outlined pill with a document icon (shortcode lien-discret) */
 .lien-discret { text-align: center; margin: 1.2rem 0; }
+/* several of them in a centred row that wraps: <div class="liens-discrets"> around them */
+.liens-discrets { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; margin: 1.5rem 0; }
+.liens-discrets .lien-discret { margin: 0; }
+.lien-discret svg { flex-shrink: 0; }
+/* press articles in a compact list (shortcode presse): logo in a fixed box, then title, date, summary, links */
+.presse-article { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--bord); }
+.presse-article:last-of-type { border-bottom: 0; }
+.presse-logo { height: 2.6rem; display: flex; align-items: center; }
+.presse-logo img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 0; }
+.presse-texte p { margin: 0; }
+.presse-titre { font-weight: 600; color: var(--gris); line-height: 1.35; }
+.presse-meta { font-size: .9rem; font-style: italic; color: #5f6b66; margin-top: .15rem !important; }
+.presse-resume { font-size: .95rem; margin-top: .4rem; }
+.presse-resume p { margin: 0 0 .3rem; }
+.presse-liens { text-align: left; display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem !important; }
+.presse-liens a { font-size: .85rem; padding: .25rem .8rem; }
+@media (max-width: 480px) { .presse-article { grid-template-columns: 1fr; gap: .5rem; } .presse-logo { height: 2rem; max-width: 9rem; } }
+/* a quotation in a pale green band (shortcode citation) */
+.citation-bande { margin: 2rem 0; padding: 1.4rem 1.6rem; background: #e9f5f0; border-radius: var(--rayon); text-align: center; }
+.citation-bande blockquote { margin: 0; border: 0; padding: 0; font-family: Poppins, sans-serif; font-size: 1.35rem; font-weight: 500; color: var(--vert-fonce); line-height: 1.4; }
+.citation-bande blockquote p { margin: 0; }
+.citation-bande figcaption { margin-top: .5rem; color: var(--gris); }
+.citation-bande figcaption strong { display: block; margin-top: .3rem; }
 .lien-discret a { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem 1rem; border: 1px solid var(--vert-bouton); border-radius: 999px; background: #fff; color: var(--vert-fonce); text-decoration: none; font-size: .95rem; transition: background .15s, color .15s; }
 .lien-discret a:hover, .lien-discret a:focus-visible { background: #fff; color: var(--gris); border-color: var(--vert-fonce); box-shadow: 0 0 0 1px var(--vert-fonce); }   /* stays white on hover: only the border thickens */
 /* calendar icon on the band, top left: downloads the meeting as an .ics file */
@@ -308,6 +331,9 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .carrousel-piste img { flex: 0 0 100%; scroll-snap-align: center; max-height: 460px; object-fit: contain; background: var(--fond-clair); border-radius: var(--rayon); }
 .carrousel-nav { display: flex; justify-content: center; gap: .5rem; margin-top: .5rem; }
 .carrousel-nav button { background: #fff; border: 2px solid var(--vert-fonce); color: var(--vert-fonce); border-radius: 999px; width: 2.4rem; height: 2.4rem; font-size: 1.2rem; cursor: pointer; }
+/* an image on its own, centred, at 80% of its column, with rounded corners: {.image-centree} on the line under it */
+.image-centree { text-align: center; }
+.image-centree img { width: 80%; height: auto; border-radius: var(--rayon); }
 /* A strip of photos that slides by itself (shortcode defile): the keyframes come with the shortcode,
    one step per photo; the track holds the photos twice, so one step is 1/(2n) of its width */
 .defile { overflow: hidden; margin: 1.5rem 0; border-radius: var(--rayon); --vus: 3; }
