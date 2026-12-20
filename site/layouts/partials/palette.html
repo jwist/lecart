@@ -1,0 +1,26 @@
+{{/* Palette switch for comparing the candidate palettes (assets/css/palettes.css). Remove with that file once a palette is chosen. */}}
+<script>
+(function () {
+  var cle = "lecart-palette", choix = localStorage.getItem(cle) || "";
+  if (choix) document.documentElement.dataset.palette = choix;
+  document.addEventListener("DOMContentLoaded", function () {
+    var boite = document.createElement("div");
+    boite.className = "palette-switch";
+    boite.setAttribute("role", "group");
+    boite.setAttribute("aria-label", "Palette de couleurs (essai)");
+    [["", "Actuelle"], ["a", "Option A"], ["b", "Option B"]].forEach(function (o) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = o[1];
+      b.setAttribute("aria-pressed", String(o[0] === choix));
+      b.addEventListener("click", function () {
+        choix = o[0];
+        if (choix) { document.documentElement.dataset.palette = choix; localStorage.setItem(cle, choix); }
+        else { delete document.documentElement.dataset.palette; localStorage.removeItem(cle); }
+        boite.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      });
+      boite.appendChild(b);
+    });
+    document.body.appendChild(boite);
+  });
+})();
+</script>

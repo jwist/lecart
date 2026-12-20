@@ -1,0 +1,56 @@
+/* Two candidate palettes, to compare on the live preview (December 2026).
+   With no data-palette on <html>, the site keeps its current colours.
+   The switch at the bottom right of every page (layouts/partials/palette.html) sets
+   data-palette="a" or "b" and remembers the choice in the browser.
+   Once the association has chosen, fold the chosen block into main.css and delete this file. */
+
+/* Shared by A and B: one green family, one grey family, the navy menu and pink links go. */
+html[data-palette] {
+  --vert: #43AD7D;            /* brand green */
+  --vert-fonce: #2e7d59;      /* action green: buttons, links, green titles (one instead of three) */
+  --vert-titre: #2e7d59;
+  --vert-bouton: #2e7d59;
+  --gris: #26343a;            /* headings and menu */
+  --texte: #3f4449;
+  --texte-2: #5d6369;         /* footer, captions */
+  --fond-clair: #eef7f2;      /* the one pale green */
+  --fond-gris: #f2f4f3;
+  --bord: #dfe6e2;
+}
+html[data-palette="a"] { --turquoise: #1BC1B2; --turquoise-titre: #0f766d; --fond-accent: #e3f6f4; }
+html[data-palette="b"] { --turquoise: #c0703a; --turquoise-titre: #9a5220; --fond-accent: #fbf1e8; }
+
+html[data-palette] .menu a,
+html[data-palette] .menu-bouton { color: var(--gris); }
+html[data-palette] .menu-bouton { border-color: var(--gris); }
+html[data-palette] .icone-recherche svg { fill: var(--gris); }
+html[data-palette] .menu > ul > li > a:hover,
+html[data-palette] .menu > ul > li.actif > a { color: var(--vert-fonce); border-bottom-color: var(--vert); }
+html[data-palette] .sous-menu { background: var(--fond-gris); }
+html[data-palette] .sous-menu a:hover { color: var(--vert-fonce); background: var(--fond-clair); }
+
+html[data-palette] .bande,
+html[data-palette] .encadre.fond-vert,
+html[data-palette] .colonne.fond-vert,
+html[data-palette] .bloc-pourquoi,
+html[data-palette] .bloc-actualites,
+html[data-palette] .accordeon.alterne { background: var(--fond-clair); }
+html[data-palette] .bande-turquoise,
+html[data-palette] .encadre.fond-turquoise,
+html[data-palette] .colonne.fond-turquoise { background: var(--fond-accent); }
+html[data-palette] .encadre.fond-gris,
+html[data-palette] .colonne.fond-gris { background: var(--fond-gris); }
+
+html[data-palette] .bloc-pourquoi .contenu > h2,
+html[data-palette] .accueil .carte-texte h3 a { color: var(--gris); }
+
+html[data-palette] .page-legale .contenu { color: var(--texte-2); }
+html[data-palette] .page-legale .contenu a,
+html[data-palette] .pied a[href^="mailto:"] { color: var(--vert-fonce); }
+html[data-palette] .pied { background: var(--fond-gris); color: var(--texte-2); }
+html[data-palette] .pied a { color: var(--texte-2); }
+
+/* the switch */
+.palette-switch { position: fixed; right: 12px; bottom: 12px; z-index: 999; display: flex; gap: 2px; padding: 3px; background: #fff; border: 1px solid #ccc; border-radius: 999px; box-shadow: 0 2px 8px rgba(0,0,0,.18); font: 600 13px system-ui, sans-serif; }
+.palette-switch button { border: 0; background: none; padding: .35em .8em; border-radius: 999px; cursor: pointer; color: #333; font: inherit; }
+.palette-switch button[aria-pressed="true"] { background: #26343a; color: #fff; }
