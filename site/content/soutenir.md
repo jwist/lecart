@@ -37,23 +37,21 @@ Un seul formulaire : cochez ce que vous souhaitez. Vous pouvez parrainer ou sout
 
 ### **Coordonnées bancaires**
 
-Banque Raiffeisen du Mont-Tendre
+{{% encadre %}}
 
-Rte de Bière 3
-
+**Banque Raiffeisen du Mont-Tendre**\
+Rte de Bière 3\
 1143 Apples
 
-L’ÉCART – Trouble Mental et Prison
-
-Rte de Pampigny 25
-
+**L’ÉCART – Trouble Mental et Prison**\
+Rte de Pampigny 25\
 1143 Apples
 
-IBAN CH85 8080 8005 5800 3774 3
-
-Clearing : 80808
-
+IBAN CH85 8080 8005 5800 3774 3\
+Clearing : 80808\
 Code BIC/Swift : RAIFCH22XXX
+
+{{% /encadre %}}
 
 *[Bulletin de versement version imprimable](/uploads/2026/08/No3-BV-L_ECART_avec_Twint.pdf)*
 

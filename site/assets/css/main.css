@@ -257,6 +257,7 @@ img, video { max-width: 100%; height: auto; }
 
 /* forms */
 .formulaire { background: var(--fond-clair); border-radius: var(--rayon); padding: 1.2rem; margin: 1.5rem 0; }
+:is(h2, h3) + .formulaire { margin-top: .5rem; }   /* right under its title, like the tile (encadre) next to it */
 .formulaire .champs { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1rem; margin-bottom: 1rem; }
 .formulaire label { display: block; font-weight: 600; }
 .formulaire .large { grid-column: 1 / -1; }
