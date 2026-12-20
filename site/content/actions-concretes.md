@@ -219,24 +219,36 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% accordeon titre="Les Médias, nos choix" %}}
 
-- *[#prison-info](https://www.bj.admin.ch/bj/fr/home/sicherheit/smv/prison-info.html), revue de l’exécution des peines et mesures de l’Office fédéral de la justice pose Cinq questions à Madeleine Pont. La présidente de L’ÉCART répond à Patricia Meylan [en p. 35 de #prison-info, 02/12/2025](/uploads/2026/03/prison-info-2025-02-f-2.pdf)*
-- *[Article de 24 Heures du 28 nov. 2025](https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595) : « Trouble mental et prison : la Haute Cour recadre les autorités pénitentiaires »*
-- *[Article de 24 Heures](https://www.24heures.ch/vaud-conditions-de-detention-a-la-croisee-jugees-illicites-214926520013) du 5 janvier 2026, Dominique Botti – « La Croisée déclarée illégale… »*
-- **« Les portes du pénitencier »**, « [Va*carme*](https://www.rts.ch/audio-podcast/2026/audio/vacarme-les-portes-du-penitencier-29137273.html)* »* RTS-La Première, 2->6 février 2026, série de cinq émissions
-- « Les [*Echos de Vacarme*](https://www.rts.ch/audio-podcast/2026/audio/les-echos-de-vacarme-les-portes-du-penitencier-29142598.html)* »*, RTS-La Première, 9 février 2026, réactions d’auditeurs et interventions de Hans Wolff et Julie de Dardel
+<div class="liens-discrets liens-notes">
 
-- **Rébellion à Bellechasse** (FR) le 2 février 2026 « Révolte sans précédent lundi soir à la prison de Bellechasse », [*RTS Forum*](https://www.rts.ch/play/tv/forum/video/des-dizaines-de-detenus-se-revoltent-contre-leurs-conditions-de-detention-dans-la-prison-de-bellechasse-fr?urn=urn:rts:video:1a35c5d3-5bbb-3294-8512-1b54816098b8)
-- « Des détenus se barricadent pour dénoncer leurs conditions de détention », [24 Heures, Téo Nania, 5 février](https://www.24heures.ch/bellechasse-des-dizaines-de-detenus-se-revoltent-a-la-prison-965311097215)
-- « **Le Cahier des doléances des détenus de Bellechasse** » – l*’[AFDDDF](https://associationaf3df.wixsite.com/af3df),* Aide fribourgeoise de défense des droits des détenus et leurs familles
-- « **Soutien militant aux détenus** », un courrier des lecteurs à lire dans *[La Liberté](https://www.laliberte.ch/articles/opinions/courrier-des-lecteurs/soutien-militant-aux-detenus-1299328)* du 13 février 2026
+{{< lien-discret lien="/uploads/2026/03/prison-info-2025-02-f-2.pdf" note="#prison-info, revue de l’exécution des peines et mesures de l’Office fédéral de la justice, 02/12/2025, p. 35 : la présidente de L’ÉCART répond à Patricia Meylan" >}}Cinq questions à Madeleine Pont{{< /lien-discret >}}
+{{< lien-discret lien="https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595" note="24 Heures, 28 nov. 2025" >}}« Trouble mental et prison : la Haute Cour recadre les autorités pénitentiaires »{{< /lien-discret >}}
+{{< lien-discret lien="https://www.24heures.ch/vaud-conditions-de-detention-a-la-croisee-jugees-illicites-214926520013" note="24 Heures, 5 janvier 2026, Dominique Botti" >}}« La Croisée déclarée illégale… »{{< /lien-discret >}}
+{{< lien-discret lien="https://www.rts.ch/audio-podcast/2026/audio/vacarme-les-portes-du-penitencier-29137273.html" note="Vacarme, RTS-La Première, 2 au 6 février 2026, série de cinq émissions" >}}« Les portes du pénitencier »{{< /lien-discret >}}
+{{< lien-discret lien="https://www.rts.ch/audio-podcast/2026/audio/les-echos-de-vacarme-les-portes-du-penitencier-29142598.html" note="RTS-La Première, 9 février 2026, réactions d’auditeurs et interventions de Hans Wolff et Julie de Dardel" >}}Les Echos de Vacarme{{< /lien-discret >}}
 
-- « **La future zone d’attente carcérale franchit une étape importante »** : [communication du Conseil d’État vaudois](https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/la-future-zone-dattente-carcerale-franchit-une-etape-importante) à propos des futures 60 places de détention provisoire à Orbe, BIC 5 février 2026
-- « **Les prisons suisses à l’étroit face à la surpopulation carcérale** » : [ATS](https://www.swissinfo.ch/fre/les-prisons-suisses-%C3%A0-l%27%C3%A9troit-face-%C3%A0-la-surpopulation-carc%C3%A9rale/90946273) fait le point sur la surpopulation carcérale, un problème récurrent lourd de conséquences pour les conditions de vie des prisonniers et le respect des droits humains.
-- « **Les prisons de la plaine de l’Orbe dans un tourbillon de transformations** » [*24 Heures*](https://www.24heures.ch/orbe-le-guide-des-chantiers-carceraux-vaudois-jusquen-2032-819678731844) Philippe Maspoli, Fabien Lapierre, 19 mars 2026
-- Article Le Temps du 28 mars 2025, Fati Mansour – [*La prison renforce l’image du fou dangereux.pdf*](/uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf)
-- Article Le Courrier du 1<sup>er</sup> avril 2025, Sophie Dupont – [*En Prison jusqu’à quand ? .pdf*](/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf)
-- Article de 24 Heures du 3 avril 2025, Romaric Haddou – [*« Pour les détenus, il faut des cliniques psychiatriques de jour ».pdf*](/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf)
-- **#prison-info 2/ 2024, pp.4-29** [*La revue de l’exécution des peines et mesures*](https://www.bj.admin.ch/dam/fr/sd-web/86gsMrwYsYHn/2024-02.pdf)
+</div>
+
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="https://www.rts.ch/play/tv/forum/video/des-dizaines-de-detenus-se-revoltent-contre-leurs-conditions-de-detention-dans-la-prison-de-bellechasse-fr?urn=urn:rts:video:1a35c5d3-5bbb-3294-8512-1b54816098b8" note="Rébellion à Bellechasse (FR), 2 février 2026, RTS Forum" >}}« Révolte sans précédent lundi soir à la prison de Bellechasse »{{< /lien-discret >}}
+{{< lien-discret lien="https://www.24heures.ch/bellechasse-des-dizaines-de-detenus-se-revoltent-a-la-prison-965311097215" note="24 Heures, Téo Nania, 5 février" >}}« Des détenus se barricadent pour dénoncer leurs conditions de détention »{{< /lien-discret >}}
+{{< lien-discret lien="https://associationaf3df.wixsite.com/af3df" note="AFDDDF, Aide fribourgeoise de défense des droits des détenus et leurs familles" >}}« Le Cahier des doléances des détenus de Bellechasse »{{< /lien-discret >}}
+{{< lien-discret lien="https://www.laliberte.ch/articles/opinions/courrier-des-lecteurs/soutien-militant-aux-detenus-1299328" note="Courrier des lecteurs, La Liberté, 13 février 2026" >}}« Soutien militant aux détenus »{{< /lien-discret >}}
+
+</div>
+
+<div class="liens-discrets liens-notes">
+
+{{< lien-discret lien="https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/la-future-zone-dattente-carcerale-franchit-une-etape-importante" note="Communication du Conseil d’État vaudois à propos des futures 60 places de détention provisoire à Orbe, BIC 5 février 2026" >}}« La future zone d’attente carcérale franchit une étape importante »{{< /lien-discret >}}
+{{< lien-discret lien="https://www.swissinfo.ch/fre/les-prisons-suisses-%C3%A0-l%27%C3%A9troit-face-%C3%A0-la-surpopulation-carc%C3%A9rale/90946273" note="ATS : le point sur la surpopulation carcérale, un problème récurrent lourd de conséquences pour les conditions de vie des prisonniers et le respect des droits humains" >}}« Les prisons suisses à l’étroit face à la surpopulation carcérale »{{< /lien-discret >}}
+{{< lien-discret lien="https://www.24heures.ch/orbe-le-guide-des-chantiers-carceraux-vaudois-jusquen-2032-819678731844" note="24 Heures, Philippe Maspoli, Fabien Lapierre, 19 mars 2026" >}}« Les prisons de la plaine de l’Orbe dans un tourbillon de transformations »{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf" note="Le Temps, 28 mars 2025, Fati Mansour" >}}« La prison renforce l’image du fou dangereux »{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/z16-Article-Le-Courrier-30-juin-2021-copie.pdf" note="Le Courrier, 1er avril 2025, Sophie Dupont" >}}« En prison, jusqu’à quand ? »{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf" note="24 Heures, 3 avril 2025, Romaric Haddou" >}}« Pour les détenus, il faut des cliniques psychiatriques de jour »{{< /lien-discret >}}
+{{< lien-discret lien="https://www.bj.admin.ch/dam/fr/sd-web/86gsMrwYsYHn/2024-02.pdf" note="#prison-info 2/2024, pp. 4-29" >}}La revue de l’exécution des peines et mesures{{< /lien-discret >}}
+
+</div>
 
 {{% /accordeon %}}
 
