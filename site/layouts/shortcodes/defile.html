@@ -1,0 +1,28 @@
+{{- /* A strip of photos that slides by itself, one step every 5 seconds, in a loop, in CSS only
+       (the moving gallery of the Pétition section on lecart.ch). Three photos show at a time
+       (two on a phone); it pauses under the mouse, and stands still for people who asked their
+       device to reduce motion (they can scroll it by hand). Write the photos as Markdown images:
+         {{< defile >}}
+         ![description](/uploads/….jpg)
+         …
+         {{< /defile >}}
+       The photos are written twice in the page so that the loop has no gap; the copy is hidden
+       from screen readers. */ -}}
+{{- $imgs := findRESubmatch `!\[([^\]]*)\]\(([^)\s]+)\)` .Inner -}}
+{{- $n := len $imgs -}}
+{{- $nom := printf "defile-%d-%d" .Ordinal $n -}}
+{{- $pas := div 100.0 (mul 2 $n) -}}
+<style>
+@keyframes {{ $nom }} {
+{{- range $i := seq 0 (sub $n 1) }}
+  {{ printf "%.3f" (div (mul $i 100.0) $n) }}%, {{ printf "%.3f" (div (mul (add $i 0.88) 100.0) $n) }}% { transform: translateX(-{{ printf "%.4f" (mul $i $pas) }}%); }
+{{- end }}
+  100% { transform: translateX(-50%); }
+}
+</style>
+<div class="defile" role="region" aria-roledescription="carrousel" aria-label="Galerie de photos">
+<div class="defile-piste" style="--n: {{ $n }}; animation-name: {{ $nom }}; animation-duration: {{ mul $n 5 }}s">
+{{- range $imgs }}<img src="{{ index . 2 | partial "lien" }}" alt="{{ index . 1 }}" loading="lazy">{{ end -}}
+{{- range $imgs }}<img src="{{ index . 2 | partial "lien" }}" alt="" aria-hidden="true" loading="lazy">{{ end -}}
+</div>
+</div>

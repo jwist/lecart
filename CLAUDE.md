@@ -73,6 +73,7 @@ Blocks (shortcodes) in the text:
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
 | Discreet link (white outlined pill, centred; document icon for a PDF, arrow for a page) | `{{< lien-discret lien="/uploads/…pdf" >}}Label (PDF){{< /lien-discret >}}` |
 | Cards with the picture on the left, two per row | `<div class="cartes image-gauche">` around the `{{< carte image="…" … >}}` |
+| Photos sliding by themselves (3 at a time, one step every 5 s, CSS only; still for people who reduce motion) | `{{< defile >}}` then one `![description](/uploads/….jpg)` per line, then `{{< /defile >}}` |
 | Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival (also when the id is on a `<span class="ancre">` just before it) |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |
 | Rencontres | `{{< rencontres >}}` (next ones, "À l'affiche") and `{{< rencontres passees >}}`: cards from `data/rencontres.yaml` linking to each page; a rencontre moves to the past list by itself |

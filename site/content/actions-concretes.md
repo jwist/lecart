@@ -274,13 +274,13 @@ Tambour battant – au sens littéral du terme – la pétition « Le trouble me
 
 {{% colonne %}}
 
-{{% carrousel %}}
+{{< defile >}}
 ![petition-image-1](/uploads/2026/09/petition-image-1.webp)
 ![petition-image-2](/uploads/2026/09/petition-image-2.webp)
 ![ampp-petition-benevoles](/uploads/2026/09/ampp-petition-benevoles.jpg)
 ![petition-graap-ammp-no3](/uploads/2026/09/petition-graap-ammp-no3-1536x1152.jpeg)
 ![3-photo-petitionnaires-1-edited](/uploads/2026/09/3-photo-petitionnaires-1-edited.jpg)
-{{% /carrousel %}}
+{{< /defile >}}
 
 {{% /colonnes %}}
 

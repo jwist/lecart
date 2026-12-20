@@ -308,6 +308,14 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .carrousel-piste img { flex: 0 0 100%; scroll-snap-align: center; max-height: 460px; object-fit: contain; background: var(--fond-clair); border-radius: var(--rayon); }
 .carrousel-nav { display: flex; justify-content: center; gap: .5rem; margin-top: .5rem; }
 .carrousel-nav button { background: #fff; border: 2px solid var(--vert-fonce); color: var(--vert-fonce); border-radius: 999px; width: 2.4rem; height: 2.4rem; font-size: 1.2rem; cursor: pointer; }
+/* A strip of photos that slides by itself (shortcode defile): the keyframes come with the shortcode,
+   one step per photo; the track holds the photos twice, so one step is 1/(2n) of its width */
+.defile { overflow: hidden; margin: 1.5rem 0; border-radius: var(--rayon); --vus: 3; }
+.defile-piste { display: flex; width: calc(200% * var(--n) / var(--vus)); animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+.defile-piste img { flex: 0 0 calc(100% / (2 * var(--n))); min-width: 0; box-sizing: border-box; aspect-ratio: 4/3; object-fit: cover; padding: 0 .25rem; display: block; border-radius: calc(var(--rayon) + .25rem); }
+@media (max-width: 480px) { .defile { --vus: 2; } }
+.defile:hover .defile-piste, .defile:focus-within .defile-piste { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .defile { overflow-x: auto; } .defile-piste { animation: none !important; } }
 .video { display: block; max-width: 100%; max-height: 75vh; margin: 1rem auto; border-radius: var(--rayon); background: #000; }
 /* video with a quote beside it and a caption (shortcode video, citation="…" legende="…") */
 .video-citation { margin: .4rem 0 1.4rem; }
