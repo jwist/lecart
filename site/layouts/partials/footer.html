@@ -20,7 +20,7 @@
     </div>
   </div>
   <div class="pied-bas">
-    <nav aria-label="Informations légales">{{ range site.Menus.footer }}<a href="{{ .URL | partial "lien" }}">{{ .Name }}</a>{{ end }}</nav>
+    <nav aria-label="Informations légales">{{ range site.Menus.footer }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}</nav>
     <p>© {{ now.Year }} L’ÉCART avec la précieuse collaboration de FP Services</p>
   </div>
 </footer>

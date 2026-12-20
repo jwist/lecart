@@ -11,7 +11,11 @@ from urllib.parse import urlparse, unquote
 
 from bs4 import BeautifulSoup
 
-PUB = Path(__file__).resolve().parent.parent / "site" / "public"
+# Optional: --dir <built site> --base <sub-folder>, e.g. a Pages build with --base /lecart/
+_args = sys.argv[1:]
+PUB = Path(_args[_args.index("--dir") + 1]).resolve() if "--dir" in _args else Path(__file__).resolve().parent.parent / "site" / "public"
+BASE = _args[_args.index("--base") + 1] if "--base" in _args else "/"
+PREVIEW = BASE != "/"   # the GitHub Pages preview: noindex, real form handler, own host
 results = []
 
 
@@ -29,7 +33,9 @@ real = {f: s for f, s in pages.items() if f not in redirects}
 
 
 def url_to_file(path):
-    p = PUB / unquote(path).lstrip("/")
+    if not path.startswith(BASE):          # a link that lost (or never had) the sub-folder
+        return PUB / "__missing_base__"
+    p = PUB / unquote(path[len(BASE):]).lstrip("/")
     if p.is_dir() or path.endswith("/"):
         p = p / "index.html"
     return p
@@ -45,14 +51,14 @@ check("redirects: 34 speakers, 8 events, /politique-de-cookies/, /accueil/", len
 # 2. internal links, anchors and assets
 broken, bad_anchor, ext_hosts = [], [], defaultdict(set)
 for f, s in real.items():
-    page = "/" + str(f.relative_to(PUB)).replace("index.html", "")
+    page = BASE + str(f.relative_to(PUB)).replace("index.html", "")
     for tag, attr in (("a", "href"), ("img", "src"), ("link", "href"), ("script", "src"), ("video", "src"), ("video", "poster"), ("form", "action")):
         for e in s.find_all(tag):
             u = e.get(attr)
             if not u or u.startswith(("mailto:", "tel:", "javascript:", "data:", "webcal:")):
                 continue
             pu = urlparse(u)
-            if pu.scheme in ("http", "https") and pu.netloc not in ("localhost:8090",):
+            if pu.scheme in ("http", "https") and pu.netloc not in ("localhost:8090", "jwist.github.io"):
                 ext_hosts[pu.netloc].add(f"{tag}[{attr}]")
                 continue
             path = pu.path or page
@@ -105,7 +111,11 @@ sm = ET.parse(PUB / "sitemap.xml").getroot()
 locs = [e.text for e in sm.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
 check("sitemap lists pages but not redirects or the search page",
       len(locs) > 40 and not any(x.endswith(("/marc-boivin/", "/recherche/")) for x in locs), f"{len(locs)} URLs")
-check("robots.txt points crawlers at the sitemap", (PUB / "robots.txt").exists() and "Sitemap" in (PUB / "robots.txt").read_text(), (PUB / "robots.txt").read_text().strip().replace("\n", " | "))
+_robots = (PUB / "robots.txt").read_text() if (PUB / "robots.txt").exists() else ""
+if PREVIEW:
+    check("robots.txt keeps search engines out of the preview", "Disallow: /\n" in _robots + "\n", _robots.strip().replace("\n", " | "))
+else:
+    check("robots.txt points crawlers at the sitemap", "Sitemap" in _robots, _robots.strip().replace("\n", " | "))
 rss = ET.parse(PUB / "index.xml").getroot()
 check("RSS feed is valid XML with items", len(rss.findall(".//item")) > 0, f"{len(rss.findall('.//item'))} items")
 
@@ -116,7 +126,7 @@ check("every <img> has an alt attribute", not noalt, "\n      ".join(noalt[:20])
 # 8. third-party hosts the pages load or link to
 loads = {h: k for h, k in ext_hosts.items() if any(not x.startswith("a[") for x in k)}
 check("third-party resources loaded by pages (expected: Infomaniak newsletter only; forms/calendar go to the mock here)",
-      set(loads) <= {"newsletter.infomaniak.com", "127.0.0.1:8788"}, ", ".join(f"{h} ({','.join(sorted(k))})" for h, k in loads.items()))
+      set(loads) <= {"newsletter.infomaniak.com", "127.0.0.1:8788"} | ({"script.google.com"} if PREVIEW else set()), ", ".join(f"{h} ({','.join(sorted(k))})" for h, k in loads.items()))
 
 # 9. colour contrast of the text colours used on white / on green
 def lum(hexc):

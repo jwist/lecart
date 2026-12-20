@@ -5,12 +5,13 @@
     <nav id="menu-principal" class="menu" aria-label="Menu principal">
       <ul>
       {{ $current := . }}
+      {{- /* .URL of a menu entry already includes the baseURL sub-folder: use it as is */}}
       {{ range site.Menus.main }}
         <li class="{{ if .HasChildren }}a-sous-menu{{ end }}{{ if or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }} actif{{ end }}">
-          <a href="{{ .URL | partial "lien" }}">{{ .Name }}</a>
+          <a href="{{ .URL }}">{{ .Name }}</a>
           {{ if .HasChildren }}
           <ul class="sous-menu">
-            {{ range .Children }}<li><a href="{{ .URL | partial "lien" }}">{{ .Name }}</a></li>{{ end }}
+            {{ range .Children }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
           </ul>
           {{ end }}
         </li>
