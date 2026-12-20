@@ -125,8 +125,8 @@ check("every <img> has an alt attribute", not noalt, "\n      ".join(noalt[:20])
 
 # 8. third-party hosts the pages load or link to
 loads = {h: k for h, k in ext_hosts.items() if any(not x.startswith("a[") for x in k)}
-check("third-party resources loaded by pages (expected: Infomaniak newsletter only; forms/calendar go to the mock here)",
-      set(loads) <= {"newsletter.infomaniak.com", "127.0.0.1:8788"} | ({"script.google.com"} if PREVIEW else set()), ", ".join(f"{h} ({','.join(sorted(k))})" for h, k in loads.items()))
+check("third-party resources loaded by pages (expected: Infomaniak newsletter, Google's calendar view on the Agenda page; forms/calendar data go to the mock here)",
+      set(loads) <= {"newsletter.infomaniak.com", "127.0.0.1:8788", "calendar.google.com"} | ({"script.google.com"} if PREVIEW else set()), ", ".join(f"{h} ({','.join(sorted(k))})" for h, k in loads.items()))
 
 # 9. colour contrast of the text colours used on white / on green
 def lum(hexc):

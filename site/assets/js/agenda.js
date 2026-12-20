@@ -144,4 +144,11 @@
   }
 
   document.querySelectorAll('[data-agenda]').forEach(load);
+
+  // Agenda page: Google's month view is too cramped on a phone, so show its list view there.
+  if (window.matchMedia('(max-width: 700px)').matches) {
+    document.querySelectorAll('iframe[data-agenda-google]').forEach(function (f) {
+      f.src = f.src.replace('mode=MONTH', 'mode=AGENDA');
+    });
+  }
 })();

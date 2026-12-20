@@ -136,8 +136,11 @@ is ever wanted back.
 ## What changes compared with WordPress
 
 - **Events have no pictures.** Google Calendar stores text only. Event descriptions keep links.
-- **Event pages no longer exist on the site.** Each event is a card on `/events/`; old
-  `/event/…` addresses lead there.
+- **Event pages no longer exist on the site.** The Agenda page (`/events/`) shows Google's own
+  calendar view (month view, list view on phones) under the subscribe buttons; the home page and
+  Actions concrètes show the next 3 events as cards. Old `/event/…` addresses lead to `/events/`.
+  The calendar view is a Google frame: visitors of that page contact Google, which the privacy
+  and cookie pages should mention.
 - **The bios are one page** instead of 34 posts; old addresses open the right entry.
 - **Same layout blocks, fewer of them.** The pages use the original's banners, bands, columns and
   image-beside-text blocks; Elementor's finer spacing and animations are not copied.

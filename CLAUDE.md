@@ -82,7 +82,9 @@ The README's "Page layout" section explains the banners and blocks in more detai
 - **Agenda**: the browser reads a public Google Calendar through the Calendar API
   (`assets/js/agenda.js`), using `[params.agenda]` in the build's settings (`id`, `apiKey`).
   So a new event is a calendar entry, not a file in this repository, and it shows on the site
-  without a rebuild. Event text: title, place (`location`, linked to a map), description (simple
+  without a rebuild. The Agenda page shows Google's own calendar view (month view, list view on
+  phones) under the subscribe buttons; the home page and Actions concrètes list the next 3 events.
+  Event text: title, place (`location`, linked to a map), description (simple
   HTML: bold, italics, links, lists). Events have no pictures.
   The calendar must be public with "See all event details" (with "free/busy only" events show as
   "(sans titre)"). Test calendar "Lecart": ID and key in `site/config/pages/hugo.toml`.

@@ -114,7 +114,9 @@ uv run --quiet --no-project --with beautifulsoup4 python -I tests/check_site.py
 ```
 
 All 15 checks must pass (the "third-party resources" and "broken links" checks fail if a running
-`hugo server` rewrote `site/public/` with its live-reload script: build again). Then preview:
+`hugo server` rewrote `site/public/` with its live-reload script: build again). The reverse also happens:
+after `scripts/build.sh` runs next to a `hugo server`, the server may serve the other build's settings
+(for example the stand-in calendar's address): restart the server. Then preview:
 `node mock/server.mjs` and `cd site && hugo server --environment poc` (both in the background), open
 the page in the built-in browser, look at it at desktop width and with the phone preset, and reset
 the size afterwards. Stop the servers you started when done.
