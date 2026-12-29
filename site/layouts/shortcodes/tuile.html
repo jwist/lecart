@@ -1,0 +1,16 @@
+{{- /* A tile that leads to a section or a page, with the look of the article tiles (partials/carte-article.html).
+  Inside <div class="grille-articles par-trois">, one per line:
+  {{< tuile titre="…" texte="…" image="/uploads/…" lien="/page/#section" >}}
+  The picture is shown 3:2: give a copy already cut to that shape, without a border or cut words.
+  bouton="Label" bouton-lien="/page/"  a second link, at the bottom of the tile */ -}}
+<article class="carte-article{{ with .Get "bouton-lien" }} deux-liens{{ end }}">
+<a href="{{ .Get "lien" | partial "lien" }}">
+<img src="{{ .Get "image" | partial "lien" }}" alt="" loading="lazy">
+<div class="carte-article-texte">
+<h3>{{ .Get "titre" }}</h3>
+{{- with .Get "texte" }}<p>{{ . }}</p>{{ end }}
+<span class="lire">Lire</span>
+</div>
+</a>
+{{- with .Get "bouton-lien" }}{{ partial "lien-discret.html" (dict "lien" . "texte" ($.Get "bouton")) }}{{ end }}
+</article>

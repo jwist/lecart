@@ -46,17 +46,17 @@ L’ÉCART mène également un travail de **sensibilisation publique**. Elle met
 
 ## Des Actions concrètes {#actions-concretes}
 
-<div class="cartes">
+<div class="grille-articles par-trois">
 
-{{< carte titre="Le Groupe de Proches" texte="plus présent que jamais, joue son rôle d’accueil, d’alerte, de soutien et de mobilisation. Il est le cœur de l’action de L’ÉCART. Karen Hafsett Nye en est l’animatrice." image="/uploads/2026/11/image009.png" lien="/actions-concretes/#groupe-de-proches" >}}
+{{< tuile titre="Le Groupe de Proches" texte="plus présent que jamais, joue son rôle d’accueil, d’alerte, de soutien et de mobilisation. Il est le cœur de l’action de L’ÉCART. Karen Hafsett Nye en est l’animatrice." image="/uploads/2026/12/tuile-groupe-de-proches.jpg" lien="/actions-concretes/#groupe-de-proches" >}}
 
-{{< carte titre="Café Prison" texte="Café Prison, le prochain en Valais ?" image="/uploads/2026/08/Affiche-Cafe-Prison-13-l.webp" lien="/actions-concretes/#cafe-prison-ac" >}}
+{{< tuile titre="Café Prison" texte="Café Prison, le prochain en Valais ?" image="/uploads/2026/12/tuile-cafe-prison.jpg" lien="/actions-concretes/#cafe-prison-ac" >}}
 
-{{< carte titre="La Pétition" texte="«Le trouble mental n’est pas un crime» a été déposée au Grand Conseil en avril 2025. Elle est à l’ordre du jour du Grand Conseil vaudois." image="/uploads/2026/08/Petition.png" lien="/actions-concretes/#petition" >}}
+{{< tuile titre="La Pétition" texte="«Le trouble mental n’est pas un crime» a été déposée au Grand Conseil en avril 2025. Elle est à l’ordre du jour du Grand Conseil vaudois." image="/uploads/2026/12/tuile-petition.jpg" lien="/actions-concretes/#petition" >}}
 
-{{< carte titre="Festival de Films Santé Mentale et Prison Avril 2025" texte="Publication du premier résumé des huit tables rondes" image="/uploads/2026/08/Festival-Film.png" lien="/actions-concretes/#festival-04-25" >}}
+{{< tuile titre="Festival de Films Santé Mentale et Prison Avril 2025" texte="Publication du premier résumé des huit tables rondes" image="/uploads/2026/12/tuile-festival-film.jpg" lien="/actions-concretes/#festival-04-25" >}}
 
-{{< carte titre="Communication" texte="Notre impératif : agir sur les mentalités." image="/uploads/2026/11/image012.png" lien="/actions-concretes/#bulletins-acc" bouton="Les Newsletters de L’ÉCART" bouton-lien="/actions-concretes/#newsletters" >}}
+{{< tuile titre="Communication" texte="Notre impératif : agir sur les mentalités." image="/uploads/2026/12/tuile-communication.png" lien="/actions-concretes/#bulletins-acc" bouton="Les Newsletters de L’ÉCART" bouton-lien="/actions-concretes/#newsletters" >}}
 
 </div>
 
