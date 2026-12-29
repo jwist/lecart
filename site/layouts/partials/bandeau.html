@@ -5,18 +5,7 @@
        bandeau: { image: arc-en-ciel, position: center top }  the same, with the part to keep
        bandeau: /uploads/2026/08/Collectif-59.jpg             any uploaded image
      Optional: sous_titre (a line under the title; the home page uses its description). */}}
-{{ $b := .Params.bandeau }}
-{{ $cle := $b }}{{ $position := "" }}
-{{ if reflect.IsMap $b }}{{ $cle = $b.image }}{{ $position = $b.position }}{{ end }}
-{{ $entree := dict }}
-{{ with where (hugo.Data.ciels.images | default slice) "cle" $cle }}{{ $entree = index . 0 }}{{ end }}
-{{ $chemin := "" }}
-{{ if and $entree (hasPrefix $entree.fichier "/uploads/") }}{{ $chemin = strings.TrimPrefix "/" $entree.fichier }}
-{{ else if $entree }}{{ $chemin = printf "ciels/%s" (path.Base $entree.fichier) }}
-{{ else }}{{ $chemin = strings.TrimPrefix "/" $cle }}{{ end }}
-{{ $img := resources.Get $chemin }}
-{{ if not $img }}{{ errorf "%s: bandeau %q is neither a key of data/ciels.yaml nor an image in static/uploads" .File.Path $cle }}{{ end }}
-{{ $position = $position | default $entree.position | default "center" }}
+{{ $image := partial "bandeau-image" . }}{{ $img := $image.img }}{{ $position := $image.position }}
 {{ $srcset := slice }}{{ $defaut := "" }}
 {{ range $l := slice 700 1200 2000 }}
   {{ if or (le $l $img.Width) (eq $l 700) }}

@@ -1,7 +1,11 @@
-# Wording rules of L’ÉCART
+# L’ÉCART: notes for every agent
 
-Any person or agent (Claude or another) who edits or proofreads the texts of L’ÉCART reads this
-file first. These forms were chosen by the association when it reviewed the proofreading of
+Any person or agent (Claude or another) who works on the site or the texts of L’ÉCART reads this
+file first. Two parts: the wording rules, then the sections of the site.
+
+# Wording rules
+
+These forms were chosen by the association when it reviewed the proofreading of
 December 2026. Never "correct" them. They apply to this site (`site/`) and to the old WordPress
 site (lecart.ch) alike, in any later review.
 
@@ -25,3 +29,102 @@ site (lecart.ch) alike, in any later review.
   "reconnait". Never "correct" a modern spelling back to the traditional one. When you write or
   fix a word, use the modern spelling. Do not convert existing traditional spellings across the
   site without asking (that is a separate decision).
+
+# Sections of the site
+
+The names to use when talking about the site: "change X" means the section called X here. Paths
+are relative to `site/`. How to write each block is in `CLAUDE.md`, "Page layout blocks".
+
+**These notes are being filled in with the association.** Where "Changes" says "to be defined",
+ask; do not guess how often a section changes. Add what they decide here.
+
+## Home page (`content/_index.md`)
+
+The home page hardly changes. **Only "Les Actualités" is updated regularly. Everything else changes
+only to correct a mistake**: for any other change to this page, check that it is really wanted.
+
+| Section | Anchor | Where its content is | Changes |
+|---|---|---|---|
+| Banner and introduction | (top) | `content/_index.md` | corrections only |
+| Pourquoi L’ÉCART ? | `#pourquoi` | `content/_index.md` | corrections only |
+| Du Graap à L’ÉCART (ends with a link section) | `#graap` | `content/_index.md` | corrections only |
+| **Les Actualités** (three subsections, see below) | `#actualites` | `data/actualites.yaml` | **regularly** |
+| Des Actions concrètes (five cards) | `#actions-concretes` | `content/_index.md` | corrections only |
+| Le Collectif 59 (one card) | `#collectif-59` | `content/_index.md` | corrections only |
+| Des Partenaires | `#partenaires` | `content/_index.md` | corrections only |
+
+### Les Actualités: the three subsections
+
+All three are edited in `data/actualites.yaml` (how to write an entry is explained at its top; template
+`layouts/partials/accueil-actualites.html`). The titles were chosen by the association: keep them.
+
+| Subsection | What goes in it | How it is updated |
+|---|---|---|
+| À découvrir sur le site | what is new on the site: one page or article in the spotlight, with its picture, and a few links | by hand (`decouvrir`). A new article does **not** appear on the home page by itself: ask whether to announce it here |
+| La presse, nos choix | press articles about L’ÉCART and its actions, chosen by the association, newest first, about five | by hand (`presse`). Add the new one at the top and take the oldest off the end |
+| Activités de L’ÉCART | the group’s own activities: meetings, general assembly, bulletins | the next two meetings of the Groupe de Proches come by themselves from `data/programme.yaml`; the rest by hand (`activites`). What has a `date` disappears by itself the day after |
+
+"La presse, nos choix" (home page) and the accordion "Les Médias, nos choix" (Actions concrètes) are
+two lists: a press article added to one is not added to the other. Ask whether it goes in both.
+
+## Agenda: hidden for now
+
+The association does not publish the agenda for the moment (December 2026) and does not need the
+calendar. The switch is one line, `draft: true`, in `content/events.md`. It hides the Agenda page
+(/events/), its menu entry and the button "Tout l’agenda" on the home page, all together. Do not
+remove it, add events to the Google Calendar, or link to /events/ unless the association asks to
+bring the agenda back.
+
+Not part of the agenda, still published: the programme and the rencontres of the Groupe de Proches.
+
+## Link section ("section de liens")
+
+One or more links shown as white buttons with an ochre outline, in one column on the left, all the
+same width, icon before the title (sheet = PDF, arrow = page), optional grey line under the title
+(author, date). Every list of links on the site has this look. A new one uses the same block; never
+make another style for one page.
+
+**To change the links of one section**, edit its list in the content: `<div class="liens-discrets">`
+with one `lien-discret` per line.
+
+**To change the look of all link sections at once**, edit only these:
+
+| What | Where |
+|---|---|
+| Colours (text and icon, outline) | `--ocre` and `--ocre-clair`, at the top of `assets/css/main.css` |
+| Button (size, border, spacing) and what happens under the mouse | `.lien-discret a` in `assets/css/main.css` |
+| List (one column, width, space between buttons) | `.liens-discrets` in `assets/css/main.css` |
+| Compact version, used by Les Actualités | `.liens-discrets.compacte` in `assets/css/main.css` |
+| Icons, their place, the grey line | `layouts/partials/lien-discret.html` |
+| Small "Lire en ligne" / "PDF" buttons of the press articles | `.presse-liens` in `assets/css/main.css`, icons in `layouts/shortcodes/presse.html` |
+
+**Where the link sections are**:
+
+| Page | Under |
+|---|---|
+| Home | Du Graap à L’ÉCART; Les Actualités (compact, three lists); one link in the Communication card |
+| Actions concrètes | accordions Les Newsletters, Les Publications, Les Médias (nos choix, three lists); ERS (one link); Café Prison (one link); Pétition; Festival: "Pour en savoir plus" and "Documentation" |
+| Association | L’Organisation; accordions "Madeleine Pont et le Graap à l’honneur", "Action Maladie Psychique et Prison" (four lists), "Rapports d’activités" |
+| Collectif 59 | Deux victoires coup sur coup |
+| Articles | Affaire Christian, Affaire Joseph 2, Affaire Raphaël, L’univers imaginaire de Raphaël |
+
+To list them again: `grep -rn "lien-discret\|liens-discrets" site/content` (those of Les Actualités are in
+`data/actualites.yaml`).
+
+## Other pages
+
+How often these change is **to be defined** with the association.
+
+| Page | Sections (anchor) | Where the content is |
+|---|---|---|
+| Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; À l’affiche and past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
+| | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications, Médias | in the page |
+| | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival de Film (`#festival-04-25`) | in the page |
+| Collectif 59, `content/collectif-59.md` | Une mission essentielle, Code pénal (`#code-penal`), Deux victoires (`#deux-victoires`), Assurances sociales (`#assurances`), Documentation (`#documentation`), Adresses utiles (`#adresses-utiles`) | in the page |
+| | Les Affaires (`#affaires`), L’Univers de… (`#univers-de`), Témoignages (`#temoignages`) | lists of articles, filled by their category |
+| Association, `content/association.md` | L’Organisation, Le Comité (`#comite`), La Coordinatrice, L’Équipe (`#equipe`), Les Archives (`#archives`), Les racines de L’ÉCART (one accordion per year) | in the page |
+| Soutenir, `content/soutenir.md` | Devenir membre (`#devenir-membre`, form), Pour vos versements (`#don`) | in the page |
+| Contact, `content/coordonnees.md` | Les Coordonnées, Newsletter (`#newsletter`), Formulaire de contact | in the page; footer details in `hugo.toml` |
+| L’ERS de Cery, `content/ers-cery.md` | one long text | in the page |
+| Documents, `content/documents.md` | list of PDFs by group | `data/documents.yaml` |
+| Intervenants, `content/intervenants.md` | speakers’ bios | `data/intervenants.yaml` |

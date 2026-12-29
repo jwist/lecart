@@ -1,0 +1,16 @@
+{{- /* The banner picture of a page (front matter "bandeau", see bandeau.html; an
+       article without one gives its "image"): returns a dict with
+       img (the image resource) and position (the part to keep). */ -}}
+{{- $b := .Params.bandeau | default .Params.image -}}
+{{- $cle := $b -}}{{- $position := "" -}}
+{{- if reflect.IsMap $b -}}{{- $cle = $b.image -}}{{- $position = $b.position -}}{{- end -}}
+{{- $entree := dict -}}
+{{- with where (hugo.Data.ciels.images | default slice) "cle" $cle -}}{{- $entree = index . 0 -}}{{- end -}}
+{{- $chemin := "" -}}
+{{- if and $entree (hasPrefix $entree.fichier "/uploads/") -}}{{- $chemin = strings.TrimPrefix "/" $entree.fichier -}}
+{{- else if $entree -}}{{- $chemin = printf "ciels/%s" (path.Base $entree.fichier) -}}
+{{- else -}}{{- $chemin = strings.TrimPrefix "/" $cle -}}{{- end -}}
+{{- $img := resources.Get $chemin -}}
+{{- if not $img -}}{{- errorf "%s: bandeau %q is neither a key of data/ciels.yaml nor an image in static/uploads" .File.Path $cle -}}{{- end -}}
+{{- $position = $position | default $entree.position | default "center" -}}
+{{- return dict "img" $img "position" $position -}}

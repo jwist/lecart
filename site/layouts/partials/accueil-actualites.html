@@ -1,19 +1,80 @@
-{{/* Home page news: next events (Google Calendar) and latest articles. */}}
+{{/* Home page news, from data/actualites.yaml: what is new on the site (one page in the spotlight,
+     with its banner), the press, and the activities (the next meetings of data/programme.yaml
+     plus the links of the data file). Past dates are hidden here and in the browser
+     (assets/js/agenda.js), so the list stays right between two builds. */}}
+{{ $d := hugo.Data.actualites }}
 <section class="accueil-bloc bloc-actualites" id="actualites" data-pagefind-ignore>
   <div class="contenu large">
     <h2>Les Actualités</h2>
+    <div class="actu-site">
+      <h3>À découvrir sur le site</h3>
+      <p class="actu-sous">Nouvelles pages et nouveaux textes</p>
+      <div class="actu-haut">
+        {{ with $d.decouvrir.une }}
+        {{ $une := . }}
+        {{ $pages := where site.RegularPages "Params.url" .page }}
+        {{ if not $pages }}{{ errorf "data/actualites.yaml: no page has the address %q" .page }}{{ else }}
+        {{ with index $pages 0 }}
+        {{ $image := partial "bandeau-image" . }}{{ $v := $image.img.Resize "700x webp q72" }}
+        <a class="actu-une" href="{{ .RelPermalink }}">
+          <span class="actu-une-image"><img src="{{ $v.RelPermalink }}" width="{{ $v.Width }}" height="{{ $v.Height }}" alt="" loading="lazy" style="object-position: {{ $image.position | safeCSS }}"></span>
+          <span class="actu-une-texte">
+            {{ with $une.etiquette }}<span class="actu-etiquette">{{ . }}</span>{{ end }}
+            <strong>{{ partial "exposant" ($une.titre | default .Title) }}</strong>
+            <span>{{ partial "exposant" ($une.texte | default .Description) }}</span>
+          </span>
+        </a>
+        {{ end }}{{ end }}{{ end }}
+        <div class="liens-discrets compacte">
+        {{ range $d.decouvrir.liens }}
+          {{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" .note) }}
+        {{ end }}
+        </div>
+      </div>
+    </div>
     <div class="actu">
       <div>
-        <h3>Prochains rendez-vous</h3>
-        {{ partial "agenda.html" (dict "mode" "a-venir" "nombre" 3) }}
-        <p class="lien-discret"><a href="{{ "/events/" | partial "lien" }}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="lien-texte">Tout l’agenda</span></a></p>
+        <h3>La presse, nos choix</h3>
+        <p class="actu-sous">Ce que les médias disent de nos actions</p>
+        <div class="liens-discrets compacte">
+        {{ range $d.presse }}
+          {{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" .note) }}
+        {{ end }}
+        </div>
       </div>
       <div>
-        <h3>Derniers articles</h3>
-        <div class="liens-discrets compacte">
-        {{ range first 5 (where site.RegularPages "Section" "articles").ByDate.Reverse }}
-          <p class="lien-discret"><a href="{{ .RelPermalink }}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span class="lien-texte">{{ partial "exposant" .Title }}<time class="lien-note" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time></span></a></p>
+        <h3>Activités de L’ÉCART</h3>
+        <p class="actu-sous">Rencontres, assemblée générale et bulletins</p>
+        {{ $dates := slice }}{{ $prises := slice }}{{ $sans := slice }}
+        {{ range $d.activites.liens }}
+          {{ if .date }}
+            {{ $jour := (time.AsTime .date).Format "2006-01-02" }}
+            {{ $prises = $prises | append $jour }}
+            {{ $dates = $dates | append (dict "jour" $jour "titre" .titre "note" .note "lien" .lien "auto" false) }}
+          {{ else }}{{ $sans = $sans | append . }}{{ end }}
         {{ end }}
+        {{ range hugo.Data.programme.rencontres }}
+          {{ $jour := (time.AsTime .date).Format "2006-01-02" }}
+          {{ if not (in $prises $jour) }}
+            {{ $lien := "/actions-concretes/#groupe-de-proches" }}
+            {{ range hugo.Data.rencontres.rencontres }}{{ if eq ((time.AsTime .date).Format "2006-01-02") $jour }}{{ $lien = printf "/event/%s/" .adresse }}{{ end }}{{ end }}
+            {{ $dates = $dates | append (dict "jour" $jour "titre" .titre "note" "Groupe de Proches" "lien" $lien "auto" true) }}
+          {{ end }}
+        {{ end }}
+        {{ $nombre := int ($d.activites.prochaines | default 2) }}{{ $vues := 0 }}{{ $ajd := now.Format "2006-01-02" }}
+        <div class="liens-discrets compacte" data-activites="{{ $nombre }}">
+        {{ range sort $dates "jour" }}
+          {{ $cache := lt .jour $ajd }}
+          {{ if and .auto (not $cache) }}{{ $vues = add $vues 1 }}{{ $cache = gt $vues $nombre }}{{ end }}
+          {{ $date := replaceRE `^1 ` "1er " ((time.AsTime .jour) | time.Format ":date_medium") }}
+          <div data-date="{{ .jour }}"{{ if .auto }} data-rencontre{{ end }}{{ if $cache }} hidden{{ end }}>
+          {{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" (cond (eq (.note | default "") "") $date (printf "%s, %s" .note $date))) }}
+          </div>
+        {{ end }}
+        {{ range $sans }}
+          {{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" .note) }}
+        {{ end }}
+        {{ with site.GetPage "/events" }}{{ partial "lien-discret.html" (dict "page" . "texte" "Tout l’agenda") }}{{ end }}
         </div>
       </div>
     </div>

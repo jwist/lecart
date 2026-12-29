@@ -19,6 +19,7 @@ personal address into it.
 | Banner images | `site/assets/ciels/`, listed in `site/data/ciels.yaml` |
 | Groupe de Proches meeting programme (cards on Actions concrètes) | `site/data/programme.yaml` |
 | Rencontres and events with their own page (/event/<adresse>/, cards on Actions concrètes) | `site/data/rencontres.yaml` (template at the top), pages from `site/content/rencontres/_content.gotmpl` |
+| "Les Actualités" on the home page (new on the site, press, activities) | `site/data/actualites.yaml` |
 | Documents page (PDF list) | `site/data/documents.yaml` |
 | Speakers' bios | `site/data/intervenants.yaml` |
 | Menu, contact details, site settings | `site/hugo.toml` |
@@ -50,7 +51,8 @@ Text in Markdown.
 
 - Categories in use: `affaires`, `affaire-en-cours`, `temoignages`, `univers-de`, `bulletins`,
   `non-classe`. Each has a page at `/category/<name>/`; Collectif 59 lists `affaires`,
-  `univers-de` and `temoignages`. The home page shows the latest articles of any category.
+  `univers-de` and `temoignages`. The home page does not list articles by itself: they are announced in
+  `data/actualites.yaml`.
 - `url` is the page address. Old articles keep their WordPress address; a new one uses its slug:
   lower case, no accents, words joined by hyphens, and not already used by another page
   (`grep -rh '^url:' site/content`).
@@ -95,11 +97,11 @@ The README's "Page layout" section explains the banners and blocks in more detai
 
 ## Agenda and forms (Google)
 
-- **Agenda**: the browser reads a public Google Calendar through the Calendar API
+- **Agenda: hidden for now** (`draft: true` in `site/content/events.md`, see `AGENTS.md`). When it is shown, the browser reads a public Google Calendar through the Calendar API
   (`assets/js/agenda.js`), using `[params.agenda]` in the build's settings (`id`, `apiKey`).
   So a new event in the calendar is a calendar entry, not a file in this repository (a rencontre with its own page is an entry of `data/rencontres.yaml`), and it shows on the site
   without a rebuild. The Agenda page shows Google's own calendar view (month view, list view on
-  phones) under the subscribe buttons, after one click (it connects to Google: privacy page); the home page lists the next 3 events (Actions concrètes shows the rencontres of `data/rencontres.yaml` instead).
+  phones) under the subscribe buttons, after one click (it connects to Google: privacy page); the home page links to it (Actions concrètes shows the rencontres of `data/rencontres.yaml` instead).
   Event text: title, place (`location`, linked to a map), description (simple
   HTML: bold, italics, links, lists). Events have no pictures.
   The calendar must be public with "See all event details" (with "free/busy only" events show as
@@ -142,9 +144,10 @@ Publishing = commit to `main` and push. GitHub Actions (`.github/workflows/pages
 - People in the articles are patients, detainees and their relatives: never add a surname, case
   number, address or medical detail that the person asking did not explicitly give for publication.
 
-## Wording the association chose (never "correct" these)
+## Wording the association chose, and the sections of the site
 
-The association's own wording rules (co-Fondatrice, ordinals such as 4ème, endings in superscript)
-are in `AGENTS.md`, for every agent. Read and apply them in every edit and review:
+`AGENTS.md` holds, for every agent, the association's own wording rules (co-Fondatrice, ordinals such
+as 4ème, endings in superscript: never "correct" these) and the sections of the site (their names,
+where each one is edited, how often it changes). Read and apply it in every edit and review:
 
 @AGENTS.md

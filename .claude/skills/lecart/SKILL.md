@@ -49,7 +49,8 @@ Also ask, every time it applies:
 2. Pictures and PDFs into `site/static/uploads/<this year>/<this month>/`, file names without
    spaces or accents. Shrink big photos: `sips -Z 2000 photo.jpg` (keep JPEG for photos).
 3. The first picture goes both in `image:` (lists, sharing) and at the top of the text.
-4. It shows by itself on the home page and on its category page; nothing else to edit.
+4. It shows by itself on its category page. On the home page it shows only if it is announced in
+   `site/data/actualites.yaml` ("À découvrir sur le site"): ask whether to put it there.
 
 ### A Word or PDF document to publish as an article or page
 - Word: `pandoc input.docx -t gfm --wrap=none --extract-media=<scratch dir>`, then move the images
@@ -65,6 +66,12 @@ Also ask, every time it applies:
    `## <date>` entry at the top, same shape as the others (subtitle in italics, `bouton` to the PDF).
 3. Add it to `data/documents.yaml` (group "Bulletins du Groupe de Proches").
 4. Ask whether it also needs an article (category `bulletins`), as past bulletins had.
+5. On the home page, replace the bulletin in `site/data/actualites.yaml` (`activites`) by this one.
+
+### Les Actualités on the home page
+Three subsections in `site/data/actualites.yaml` (its top explains the entries, `AGENTS.md` says what
+goes where): what is new on the site, press articles, activities. When adding a press article, ask
+whether it also goes in the accordion "Les Médias, nos choix" on `actions-concretes.md`.
 
 ### Groupe de Proches: the three kinds of meeting information
 Actions concrètes, section "Groupe de Proches", shows meetings in three places. Pick the right
@@ -74,7 +81,7 @@ one from the request; when in doubt, ask.
 |---|---|---|
 | "le programme du semestre", "ajoute le 25 mai", a printed programme | `site/data/programme.yaml` | short cards: date band, title, one line |
 | "une rencontre avec un invité", "mets l'invitation en ligne", a poster or a guest's photo | `site/data/rencontres.yaml` | a card under "À l'affiche" with picture, and its own page `/event/<adresse>/` |
-| "ajoute au calendrier", a date people should subscribe to | Google Calendar (recipe below) | the Agenda page and the home page |
+| "ajoute au calendrier", a date people should subscribe to | Google Calendar (recipe below; **hidden for now**) | the Agenda page and the home page |
 
 The same meeting may go in two or three of them: ask once ("aussi dans le programme et/ou le
 calendrier ?"). Keep the wording identical in each (names with the same spelling and hyphens,
@@ -118,6 +125,9 @@ other spelling, saying so.
   so never add `dates` to `site/content/rencontres/_content.gotmpl`.
 
 ### Event in the agenda
+**The agenda is hidden for now** (see "Agenda" in `AGENTS.md`): say so, and suggest the programme or a
+rencontre instead. The steps below are for when the association brings it back.
+
 Events live in the public Google Calendar whose ID is `[params.agenda] id` in the settings of the
 build that is published (`site/config/pages/hugo.toml` for the GitHub preview, `site/hugo.toml`
 for lecart.ch). Nothing in the repository changes, and nothing needs publishing.
