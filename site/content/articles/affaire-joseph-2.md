@@ -148,7 +148,7 @@ Cette absence de perspective, vécue comme une profonde injustice, mine l’esti
 
 **Pour aller plus loin**
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/03/Breve-Bio-chrono-Joseph2.pdf" >}}Brève biographie chronologique de Joseph{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/03/Aff.-Joseph-Oppo-ordo-penale-31oct2025.pdf" >}}Opposition de Me Gruber à l’ordonnance pénale – 31 oct. 2025{{< /lien-discret >}}

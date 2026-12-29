@@ -89,7 +89,7 @@ Septembre 2026, [*Catherine Favre*](/association/#bio-catherine-favre)
 
 RTS – 36.9  – 18 octobre 2023 :
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="https://www.rts.ch/emissions/36-9/2023/video/soigner-en-prison-26947206.html#14400350" note="RTS – 36.9 – 18 octobre 2023" >}}Soigner en prison{{< /lien-discret >}}
 {{< lien-discret lien="/lunivers-imaginaire-de-raphael/" >}}L’Univers imaginaire de Raphaël{{< /lien-discret >}}

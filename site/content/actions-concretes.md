@@ -184,7 +184,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% accordeon titre="Les Newsletters de L'ÉCART" %}}
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="https://newsletter.infomaniak.com/v3/campaigns/2007956/preview?signature=20343167810852452317524abca58c323c64b25a11fe8e07193a5083014363ef" >}}11 déc. 2026 – Le site web de L’ÉCART est EN LIGNE{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/11/18-dec2025-LECART-Une-deuxieme-victoire-et-lhistoire-de-Marc-handicap-mental-condamne-a-la-prison.pdf" >}}18 déc. 2025 – L’histoire de Marc, handicapé mental condamné à la prison{{< /lien-discret >}}
@@ -198,7 +198,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% accordeon titre="Les Publications de L'ÉCART" %}}
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf" >}}Commentaire et résumé de L’ÉCART concernant l’arrêt du TF du 7.10.2025{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf" note="de Catherine Favre, mars 2026" >}}Derrière les murs du pénitencier{{< /lien-discret >}}
@@ -219,7 +219,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% accordeon titre="Les Médias, nos choix" %}}
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/03/prison-info-2025-02-f-2.pdf" note="#prison-info, revue de l’exécution des peines et mesures de l’Office fédéral de la justice, 02/12/2025, p. 35 : la présidente de L’ÉCART répond à Patricia Meylan" >}}Cinq questions à Madeleine Pont{{< /lien-discret >}}
 {{< lien-discret lien="https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595" note="24 Heures, 28 nov. 2025" >}}« Trouble mental et prison : la Haute Cour recadre les autorités pénitentiaires »{{< /lien-discret >}}
@@ -229,7 +229,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 </div>
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="https://www.rts.ch/play/tv/forum/video/des-dizaines-de-detenus-se-revoltent-contre-leurs-conditions-de-detention-dans-la-prison-de-bellechasse-fr?urn=urn:rts:video:1a35c5d3-5bbb-3294-8512-1b54816098b8" note="Rébellion à Bellechasse (FR), 2 février 2026, RTS Forum" >}}« Révolte sans précédent lundi soir à la prison de Bellechasse »{{< /lien-discret >}}
 {{< lien-discret lien="https://www.24heures.ch/bellechasse-des-dizaines-de-detenus-se-revoltent-a-la-prison-965311097215" note="24 Heures, Téo Nania, 5 février" >}}« Des détenus se barricadent pour dénoncer leurs conditions de détention »{{< /lien-discret >}}
@@ -238,7 +238,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 </div>
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/la-future-zone-dattente-carcerale-franchit-une-etape-importante" note="Communication du Conseil d’État vaudois à propos des futures 60 places de détention provisoire à Orbe, BIC 5 février 2026" >}}« La future zone d’attente carcérale franchit une étape importante »{{< /lien-discret >}}
 {{< lien-discret lien="https://www.swissinfo.ch/fre/les-prisons-suisses-%C3%A0-l%27%C3%A9troit-face-%C3%A0-la-surpopulation-carc%C3%A9rale/90946273" note="ATS : le point sur la surpopulation carcérale, un problème récurrent lourd de conséquences pour les conditions de vie des prisonniers et le respect des droits humains" >}}« Les prisons suisses à l’étroit face à la surpopulation carcérale »{{< /lien-discret >}}
@@ -446,7 +446,7 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 
 ### Documentation en lien avec le Festival
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/larticle-59-un-veritable-contresens/" note="Interview de la Prof. Cristina Ferreira – p. Catherine Favre" >}}L’article 59, un véritable contresens{{< /lien-discret >}}
 {{< lien-discret lien="/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/" note="Interview du Dr. D. Marcot – p. Catherine Favre – 2025" >}}Un établissement psychiatrique médico-légal à la place de la prison{{< /lien-discret >}}

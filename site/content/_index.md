@@ -36,7 +36,7 @@ Née de l’initiative de familles confrontées à l’incarcération faute de s
 
 L’ÉCART mène également un travail de **sensibilisation publique**. Elle met en lumière l’inadéquation des soins psychiatriques en prison, les discriminations subies. Elle revendique la création d’une institution adaptée, permettant l’exécution de toutes les mesures thérapeutiques hors du cadre carcéral. L’ÉCART affirme une conviction : **le trouble mental n’est pas un crime.**
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/10/Visibiliser-linvisible.pdf" >}}Visibiliser l’invisible – La mobilisation du GRAAP face à l’article 59 CPS{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2025/04/Bref-historique-dAMPP-16.48.27.pdf" >}}Bref historique de l’Action Maladie Psychique et Prison du Graap{{< /lien-discret >}}

@@ -19,7 +19,7 @@ Ses actions reposent sur la mobilisation active des proches, dont l’engagement
 
 Son fonctionnement repose sur un principe central : **l’équivalence** entre toutes les personnes engagées dans notre mission. Les orientations et décisions, du Comité aux actions de terrain, sont prises selon un **mode de décision basé sur l’absence d’objection majeure**, qui favorise la participation et le sens des responsabilités.
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2025/10/StatutsEcart-v2-signes-copie.docx.pdf" >}}Les Statuts – Version imprimable en pdf{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/09/No1-Rapport-dactivite-2025-.pdf" >}}Rapport d’Activité de L’ÉCART 2025{{< /lien-discret >}}
@@ -336,7 +336,7 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 **13<sup>ème</sup> Café Prison – juin 2024 : « Soigner ou punir, il faut choisir ! »** **L’interview du prof. Bruno Gravier**, fondateur et médecin-chef du Service de médecine et de psychiatrie pénitentiaires du canton de Vaud (SMPP) de 1991 à 2019 :
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/11/z30-Entretien-de-CF-avec-Prof.-B.Gravier-13.pdf" >}}Les dérives sécuritaires de l’article 59 (1/3){{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/11/z31-Entretien-de-CF-avec-Prof.-B.Gravier-23.pdf" >}}« J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique » (2/3){{< /lien-discret >}}
@@ -348,7 +348,7 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 ***Quatre émissions de la RTS***
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="https://www.rts.ch/play/tv/36-9/video/la-psychiatrie-en-milieu-carceral?urn=urn:rts:video:3721584" note="36.9 du 18 janvier 2012" >}}La psychiatrie en milieu carcéral{{< /lien-discret >}}
 {{< lien-discret lien="https://www.rts.ch/play/tv/mise-au-point/video/larticle-59--un-article-controverse?urn=urn:rts:video:13167287" note="Mise au Point du 12 juin 2022" >}}Mal interné{{< /lien-discret >}}
@@ -359,7 +359,7 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 ***Trois articles de journaux***
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="https://www.24heures.ch/prisons-des-elues-vaudoises-reagissent-a-la-condamnation-de-la-suisse-par-la-cedh-746701932641" note="24 Heures, article du 13 mars 2024" >}}La Suisse condamnée par la CEDH — Manque de soins en prison : des élues vaudoises réagissent{{< /lien-discret >}}
 {{< lien-discret lien="https://epaper.24heures.ch/read/124/124/2024-03-25/2" note="24 Heures, article du 25 mars 2024" >}}Soins en prison – Derrière les barreaux, des détenus prisonniers de leur santé{{< /lien-discret >}}

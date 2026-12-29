@@ -95,7 +95,7 @@ Une bataille de gagnée. La suivante : obtenir la suppression de l’ajout à l�
 
 {{% /colonnes %}}
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf" >}}Commentaire et résumé-Arrêt_TF_7.10.2025 de C. Favre{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf" >}}Entre logique thérapeutique et logique carcérale, une impasse structurelle{{< /lien-discret >}}

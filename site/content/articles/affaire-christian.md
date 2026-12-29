@@ -47,7 +47,7 @@ Le placement en foyer, la libération conditionnelle, la sortie, la levée de la
 
 Ce récit n’est pas seulement celui de Christian. Il est celui de nombreuses personnes dont la maladie psychique a croisé la justice pénale, et qui se retrouvent enfermées dans des lieux qui ne soignent pas. C’est pour elles que le Collectif 59 poursuit son engagement.
 
-<div class="liens-discrets liens-notes">
+<div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/10/Breve-biographie-de-Christian.pdf" >}}Brève biographie chronologique de Christian\*{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/11/z14-Regard-de-la-maman-sur-le-parcours-de-Christian.pdf" >}}Témoignage de la maman{{< /lien-discret >}}
