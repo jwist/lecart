@@ -50,7 +50,7 @@ only to correct a mistake**: for any other change to this page, check that it is
 | Du Graap à L’ÉCART (ends with a link section) | `#graap` | `content/_index.md` | corrections only |
 | **Les Actualités** (three subsections, see below) | `#actualites` | `data/actualites.yaml` | **regularly** |
 | Des Actions concrètes (five tiles, `tuile`: see "Tiles that lead to an article") | `#actions-concretes` | `content/_index.md` | corrections only |
-| Le Collectif 59 (one card) | `#collectif-59` | `content/_index.md` | corrections only |
+| Le Collectif 59 (one tile, the same) | `#collectif-59` | `content/_index.md` | corrections only |
 | Des Partenaires | `#partenaires` | `content/_index.md` | corrections only |
 
 "Pourquoi L’ÉCART ?" and "Du Graap à L’ÉCART" are one column of slightly larger text, 85 to 95 characters a line
@@ -254,7 +254,7 @@ the same height on the whole row. One template: `layouts/partials/carte-article.
   follows that one. Look for the date in the text or its PDF; ask if it is not there.
 - **Témoignages: one row of four**, the four most recent; the others open with the triangle « Voir plus »
   (`liste-articles … lignes="1"`), the same button as under the programme of the meetings.
-- **The same tile for a section or a page** (home page, "Des Actions concrètes", December 2026): `{{< tuile titre="…"
+- **The same tile for a section or a page** (home page, "Des Actions concrètes" and "Le Collectif 59", December 2026): `{{< tuile titre="…"
   texte="…" image="…" lien="/page/#section" >}}` inside `<div class="grille-articles par-trois">`, three per row. The
   picture is a copy already cut to 3:2, without a border and without half a line of words (`/uploads/2026/12/tuile-*`).
   `bouton="…" bouton-lien="…"` adds one more link under « Lire » (Communication: the newsletters).

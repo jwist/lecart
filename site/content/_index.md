@@ -62,9 +62,9 @@ L’ÉCART mène également un travail de **sensibilisation publique**. Elle met
 
 ## Le Collectif 59 {#collectif-59}
 
-<div class="cartes">
+<div class="grille-articles par-trois">
 
-{{< carte titre="Le Collectif 59" texte="Rendre visible l'invisible" image="/uploads/2026/08/le-courrier.png" lien="/collectif-59/" >}}
+{{< tuile titre="Le Collectif 59" texte="Rendre visible l’invisible" image="/uploads/2026/12/tuile-collectif-59.jpg" lien="/collectif-59/" >}}
 
 </div>
 

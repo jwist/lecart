@@ -49,7 +49,6 @@ img, video { max-width: 100%; height: auto; }
    (edge to edge), the newspapers' logos, and pictures at the top of a tile, which the tile already rounds. */
 main img { border-radius: var(--rayon); }
 main .bandeau-image, main .bandeau-image img, main .presse-logo img, main .carte > img, main .carte-article img, main .carte-rencontre img { border-radius: 0; }
-main .accueil .carte > img { border-radius: var(--rayon); }
 :focus-visible { outline: 3px solid var(--turquoise); outline-offset: 2px; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 100; background: #fff; padding: .5rem 1rem; }
@@ -222,19 +221,8 @@ a.etiquette:hover { color: #fff; }
 .bloc-graap h2 { margin-bottom: .2rem; }
 .bloc-partenaires p:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
 .bloc-partenaires p:last-child img { width: auto; height: auto; max-width: 150px; max-height: 80px; display: block; }   /* sizes as on lecart.ch */
-/* action cards: picture on the left, text on the right, two per row */
-.accueil .cartes { grid-template-columns: 1fr 1fr; gap: 2rem 3rem; }
-.accueil .carte { display: grid; grid-template-columns: 170px 1fr; gap: 1.4rem; align-items: start; border: 0; background: none; border-radius: 0; }
-.accueil .carte img { aspect-ratio: auto; width: 100%; height: auto; max-height: 230px; object-fit: contain; object-position: left top; }
-.accueil .carte-texte { padding: .3rem 0 0; }
-.accueil .carte-texte h3 { font-size: 1.1rem; }
-.accueil .carte-texte h3 a { color: #1d2327; text-decoration: none; }
-.accueil .carte-texte h3 a:hover { color: var(--vert-fonce); text-decoration: underline; }
-.accueil .carte-texte p { font-size: .95rem; }
 @media (max-width: 800px) {
   .bloc-pourquoi .contenu > :is(p, blockquote), .bloc-graap .contenu > p { font-size: 1.125rem; }
-  .accueil .cartes { grid-template-columns: 1fr; }
-  .accueil .carte { grid-template-columns: 120px 1fr; gap: 1rem; }
 }
 /* "Les Actualités": what is new on the site across the top, press and activities below */
 .actu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
@@ -394,7 +382,7 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 .carte-article h3 { margin: 0 0 .4em; color: var(--gris); }
 .carte-article p { margin: 0 0 .6em; font-size: .95rem; }
 .carte-article .lire { margin-top: auto; color: var(--ocre); font-weight: 600; }   /* at the bottom, at the same height on every tile of a row */
-/* three tiles per row: "Des Actions concrètes" on the home page (shortcode tuile) */
+/* three tiles per row: "Des Actions concrètes" and "Le Collectif 59" on the home page (shortcode tuile) */
 .grille-articles.par-trois { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 900px) { .grille-articles.par-trois { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .grille-articles.par-trois { grid-template-columns: 1fr; } }
