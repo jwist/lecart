@@ -1,5 +1,5 @@
 {{/* Home page news, from data/actualites.yaml: what is new on the site (one page in the spotlight,
-     with its banner), the press, and the activities (the next meetings of data/programme.yaml
+     with its banner), the five most recent press articles of data/presse.yaml, and the activities (the next meetings of data/programme.yaml
      plus the links of the data file). Past dates are hidden here and in the browser
      (assets/js/agenda.js), so the list stays right between two builds. */}}
 {{ $d := hugo.Data.actualites }}
@@ -35,12 +35,13 @@
     <div class="actu">
       <div>
         <h3>La presse, nos choix</h3>
-        <p class="actu-sous">Ce que les médias disent de nos actions</p>
+        <p class="actu-sous">Les cinq articles les plus récents</p>
         <div class="liens-discrets compacte">
-        {{ range $d.presse }}
-          {{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" .note) }}
+        {{ range first 5 (sort hugo.Data.presse.articles "date" "desc") }}
+          {{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" (.court | default .note)) }}
         {{ end }}
         </div>
+        <p class="actu-suite"><a href="{{ "/actions-concretes/#presse" | partial "lien" }}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M5 8h14l-7 9z"/></svg>Toute la presse</a></p>
       </div>
       <div>
         <h3>Activités de L’ÉCART</h3>

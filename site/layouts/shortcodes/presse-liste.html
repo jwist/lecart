@@ -1,0 +1,12 @@
+{{- /* All the press articles of data/presse.yaml, newest first, under a title for each year. */ -}}
+<div class="presse-liste">
+{{- $annee := "" }}
+{{- range sort hugo.Data.presse.articles "date" "desc" }}
+{{- $a := (time.AsTime .date).Format "2006" }}
+{{- if ne $a $annee }}{{ if $annee }}</div>{{ end }}
+<h3>{{ $a }}</h3>
+<div class="liens-discrets">{{ $annee = $a }}{{ end }}
+{{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" .note) }}
+{{- end }}
+</div>
+</div>

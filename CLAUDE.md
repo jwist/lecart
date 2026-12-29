@@ -19,7 +19,7 @@ personal address into it.
 | Banner images | `site/assets/ciels/`, listed in `site/data/ciels.yaml` |
 | Groupe de Proches meeting programme (cards on Actions concrètes) | `site/data/programme.yaml` |
 | Rencontres and events with their own page (/event/<adresse>/, cards on Actions concrètes) | `site/data/rencontres.yaml` (template at the top), pages from `site/content/rencontres/_content.gotmpl` |
-| Bulletins of the Groupe de Proches (accordion on Actions concrètes, `{{< bulletins >}}`) | `site/data/bulletins.yaml`, then `scripts/vignettes.sh` for the picture of the first page |
+| Bulletins of the Groupe de Proches (accordion on Actions concrètes, `{{< bulletins >}}`) | `site/data/bulletins.yaml` (picture optional) |
 | "Les Actualités" on the home page (new on the site, press, activities) | `site/data/actualites.yaml` |
 | Documents page (PDF list) | `site/data/documents.yaml` |
 | Speakers' bios | `site/data/intervenants.yaml` |

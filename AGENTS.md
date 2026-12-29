@@ -61,7 +61,7 @@ All three are edited in `data/actualites.yaml` (how to write an entry is explain
 | Subsection | What goes in it | How it is updated |
 |---|---|---|
 | À découvrir sur le site | what is new on the site: one page or article in the spotlight, with its picture, and a few links | by hand (`decouvrir`), **only with the association’s agreement**: see the rule below |
-| La presse, nos choix | press articles about L’ÉCART and its actions, chosen by the association, newest first, about five | by hand (`presse`). Add the new one at the top and take the oldest off the end |
+| La presse, nos choix | the five most recent press articles chosen by the association, then the button "Toute la presse" to the full list | by itself, from `data/presse.yaml` |
 | Activités de L’ÉCART | the group’s own activities: meetings, general assembly, bulletins | the next two meetings of the Groupe de Proches come by themselves from `data/programme.yaml`; the rest by hand (`activites`). What has a `date` disappears by itself the day after |
 
 **Rule for "À découvrir sur le site"** (association, December 2026): each time a page or a text is
@@ -69,8 +69,9 @@ added to the site, propose to announce it there, and say whether as the spotligh
 what it would replace. Add it only after a yes: not everything new goes there, and nothing is added
 automatically.
 
-"La presse, nos choix" (home page) and the accordion "Les Médias, nos choix" (Actions concrètes) are
-two lists: a press article added to one is not added to the other. Ask whether it goes in both.
+"La presse, nos choix" is one list, `data/presse.yaml`, shown in two places: the five most recent on
+the home page, all of them by year in the accordion of the same name on Actions concrètes (`#presse`).
+Add an article once, with its date; nothing is taken off.
 
 ## Agenda: hidden for now
 
@@ -112,7 +113,7 @@ with one `lien-discret` per line.
 | Page | Under |
 |---|---|
 | Home | Du Graap à L’ÉCART; Les Actualités (compact, three lists); one link in the Communication card |
-| Actions concrètes | introduction (one link, Texte fondateur); the card of the next guest ("Pour en savoir plus"); accordions Les Newsletters, Les Publications, Les Médias (nos choix, three lists); ERS (one link); Café Prison (one link); Pétition; Festival: "Pour en savoir plus" and "Documentation" |
+| Actions concrètes | introduction (one link, Texte fondateur); the card of the next guest ("Pour en savoir plus"); accordions Les Newsletters, Les Publications, La presse, nos choix (one list per year); ERS (one link); Café Prison (one link); Pétition; Festival: "Pour en savoir plus" and "Documentation" |
 | Association | L’Organisation; accordions "Madeleine Pont et le Graap à l’honneur", "Action Maladie Psychique et Prison" (four lists), "Rapports d’activités" |
 | Collectif 59 | Deux victoires coup sur coup |
 | Articles | Affaire Christian, Affaire Joseph 2, Affaire Raphaël, L’univers imaginaire de Raphaël |
@@ -133,7 +134,7 @@ How often these change is **to be defined** with the association.
 | Page | Sections (anchor) | Where the content is |
 |---|---|---|
 | Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; the next guest (large card on the right, without a heading: the association removed "À l’affiche") and the past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
-| | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications, Médias | in the page; bulletins in `data/bulletins.yaml` (a picture of each PDF’s first page, made by `scripts/vignettes.sh`) |
+| | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications, La presse (`#presse`, from `data/presse.yaml`) | in the page; bulletins in `data/bulletins.yaml` (one column, a picture, the whole box opens the PDF, no button) |
 | | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival de Film (`#festival-04-25`) | in the page |
 | Collectif 59, `content/collectif-59.md` | Une mission essentielle, Code pénal (`#code-penal`), Deux victoires (`#deux-victoires`), Assurances sociales (`#assurances`), Documentation (`#documentation`), Adresses utiles (`#adresses-utiles`) | in the page |
 | | Les Affaires (`#affaires`), L’Univers de… (`#univers-de`), Témoignages (`#temoignages`) | lists of articles, filled by their category |

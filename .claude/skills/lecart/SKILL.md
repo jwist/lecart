@@ -63,18 +63,18 @@ Also ask, every time it applies:
 
 ### Bulletin du Groupe de Proches
 1. The PDF into uploads.
-2. Add an entry to `site/data/bulletins.yaml` (`date`, `titre`, `pdf`), then run
-   `scripts/vignettes.sh`: it makes the picture of the PDF's first page, beside the PDF (`.jpg`).
-   The accordion on Actions concrètes shows it by itself, newest first. Commit the picture too, and
-   look at it: nothing private must be readable at the top of the page.
+2. Add an entry to `site/data/bulletins.yaml` (`date`, `titre`, `pdf`, and `image`: the
+   guest or the place; without it the logo of the Rencontres shows). The accordion on Actions
+   concrètes shows it by itself, newest first.
 3. Add it to `data/documents.yaml` (group "Bulletins du Groupe de Proches").
 4. Ask whether it also needs an article (category `bulletins`), as past bulletins had.
 5. On the home page, replace the bulletin in `site/data/actualites.yaml` (`activites`) by this one.
 
 ### Les Actualités on the home page
 Three subsections in `site/data/actualites.yaml` (its top explains the entries, `AGENTS.md` says what
-goes where): what is new on the site, press articles, activities. When adding a press article, ask
-whether it also goes in the accordion "Les Médias, nos choix" on `actions-concretes.md`.
+goes where): what is new on the site, press articles, activities. A press article goes in
+`site/data/presse.yaml` (once, with its date): the home page shows the five most recent, the accordion
+"La presse, nos choix" on Actions concrètes shows them all.
 
 ### Groupe de Proches: the three kinds of meeting information
 Actions concrètes, section "Groupe de Proches", shows meetings in three places. Pick the right

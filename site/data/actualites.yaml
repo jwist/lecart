@@ -23,23 +23,7 @@ decouvrir:
       note: "Nouvelle page : tous les PDF, classés par type"
       lien: /documents/
 
-# 2. "La presse, nos choix": newest first, about five
-presse:
-  - titre: Cinq questions à Madeleine Pont
-    note: "#prison-info, 2 déc. 2025"
-    lien: /uploads/2026/03/prison-info-2025-02-f-2.pdf
-  - titre: « La Haute Cour recadre les autorités pénitentiaires »
-    note: 24 Heures, 28 nov. 2025
-    lien: https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595
-  - titre: « Pour les détenus, il faut des cliniques psychiatriques de jour »
-    note: 24 Heures, 3 avril 2025
-    lien: /uploads/2026/12/Article-24-Heures-du-3-avril-2025-Pour-les-detenus-il-faut-des-cliniques-psychiatriques-de-jour.pdf
-  - titre: « En prison, jusqu’à quand ? »
-    note: Le Courrier, 1er avril 2025
-    lien: https://lecourrier.ch/2025/03/31/en-prison-jusqua-quand/
-  - titre: « La prison renforce l’image du fou dangereux »
-    note: Le Temps, 28 mars 2025
-    lien: /uploads/2026/11/Article-du-Temps-La-prison-renforce-limage-du-fou-dangereux.pdf
+# 2. "La presse, nos choix": nothing here, the five most recent articles of data/presse.yaml
 
 # 3. "Activités de L’ÉCART"
 activites:
