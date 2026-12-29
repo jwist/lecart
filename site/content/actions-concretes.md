@@ -358,7 +358,9 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 
 {{% /colonnes %}}
 
-### Pour en savoir plus sur le Festival :
+{{% colonnes %}}
+
+### Pour en savoir plus sur le Festival :
 
 <div class="liens-discrets">
 
@@ -368,6 +370,8 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 {{< lien-discret lien="/uploads/2026/11/z6-Themes-des-8-debats.pdf" >}}Thèmes des 8 débats{{< /lien-discret >}}
 
 </div>
+
+{{% colonne %}}
 
 ### Documentation en lien avec le Festival
 
@@ -379,3 +383,5 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 {{< lien-discret lien="/un-regard-different-sur-le-forcene-de-bienne/" note="art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025" >}}Un regard différent sur « le Forcené de Bienne »{{< /lien-discret >}}
 
 </div>
+
+{{% /colonnes %}}
