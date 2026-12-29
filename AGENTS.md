@@ -158,7 +158,7 @@ To list them again: `grep -rn "lien-discret\|liens-discrets" site/content` (thos
 
 Chosen by the association in December 2026, first used on L’ERS de Cery (`content/ers-cery.md`, the
 example to copy). **Every new article to read online uses it**: `layout: magazine` in the front matter,
-except the publications of L’ÉCART and the affaires, which have their own top (next section).
+except the publications of L’ÉCART, the affaires and the bulletins, which have their own top (next section).
 The testimonies and L’univers de… published before keep their look; move one only when the association asks.
 
 Order: small ochre line, title, subtitle, author with place and date, picture, then one column of text.
@@ -179,21 +179,21 @@ Few passages put forward, or none stands out: ask the association which ones.
 Line length: 75 characters on a small window, up to 85 on a large one, never more (`.magazine-colonne`).
 The look is in `assets/css/main.css`, "long articles"; the template is `layouts/_default/magazine.html`.
 
-## Publications and affaires
+## Publications, affaires and bulletins
 
-One format for every text of « Les Publications de L’ÉCART » (Actions concrètes) and « Les Affaires »
-(Collectif 59), after the PDF « Double peine pour Marc » (`content/articles/double-peine-pour-marc.md`, the
-example to copy). The text looks the same in both; **the top tells the reader which section they are in**.
+One format for every text of « Les Publications de L’ÉCART » (Actions concrètes), « Les Affaires »
+(Collectif 59) and « Les Bulletins du Groupe de Proches » (Actions concrètes), after the PDF « Double peine pour Marc » (`content/articles/double-peine-pour-marc.md`, the
+example to copy). The text looks the same in all three; **the top tells the reader which section they are in**.
 
-| | Publications | Affaires |
-|---|---|---|
-| Front matter | `layout: publication`, `rubrique: publications` | `layout: publication`, `rubrique: affaires` |
-| Banner | beige, « Les publications de L’ÉCART » (`assets/publications-lecart.jpg`) | green, « Les Affaires, Collectif 59 » (`assets/affaires-lecart.svg`) |
-| Path above the title | Actions concrètes › Publications | Collectif 59 › Les Affaires |
-| Picture under the title | none | `image:`, with `legende:` if there is a caption |
+| | Publications | Affaires | Bulletins |
+|---|---|---|---|
+| Front matter | `layout: publication`, `rubrique: publications` | `layout: publication`, `rubrique: affaires` | `layout: publication`, `rubrique: bulletins` |
+| Banner | beige, « Les publications de L’ÉCART » (`assets/publications-lecart.jpg`) | green, « Les Affaires, Collectif 59 » (`assets/affaires-lecart.svg`) | blue, « Les Bulletins du Groupe de Proches » (`assets/bulletins-lecart.png`, the association’s own drawing) |
+| Path above the title | Actions concrètes › Publications | Collectif 59 › Les Affaires | Groupe de Proches › Bulletins |
+| Picture under the title | none | `image:`, with `legende:` if there is a caption | the same: the guest or the place. Without `image:`, nothing on the page and the logo « Les Rencontres » on the tile; `image_en_page: false` keeps a picture too small for the page on the tile only |
 
 Under the title, all optional: `sous_titre:`, `auteur:` (Markdown, with the link to the person’s bio),
-`genre:` (Article, Interview, Commentaire, Brochure, Résumé, Intervention; Affaire en cours) and `pdf:`, which
+`genre:` (Article, Interview, Commentaire, Brochure, Résumé, Intervention; Affaire en cours; Bulletin) and `pdf:`, which
 shows « Télécharger le PDF ». **When there is an original PDF, always give it.**
 
 In the text:
@@ -207,16 +207,28 @@ In the text:
 | Note (« * Pseudonyme », thanks) | `{.note}` |
 | Two drawings side by side, caption under them | `{.images-cote}`, `{.legende}` |
 | Paragraph that starts with a letter a., b. (law articles) | `{.lettre}` |
-| Box at the end (Pour aller plus loin, Bibliographie) | `{.encadre-article}` after the `##` title |
+| Box at the end (Pour aller plus loin, Bibliographie, Notes, Prochaine rencontre) | `{.encadre-article}` after the `##` title |
 
 To add a publication: 1. the PDF in `static/uploads/<year>/<month>/`; 2. the article, with the text of the PDF
 word for word (title, author and date go in the front matter, not in the text); 3. a line in the accordion
 « Les Publications » (`#publications`) of `content/actions-concretes.md`, which leads **to the page, not to the
 PDF**; 4. the PDF in `data/documents.yaml`. An affaire appears by itself in Les Affaires (category `affaires`).
+
+To add a bulletin (copy `content/articles/bulletin-26-mai-invite-justice-restaurative.md`): 1. the PDF in
+`static/uploads/<year>/<month>/`; 2. the article, category `bulletins`, `date_texte:` = day of the meeting,
+title = the subject (« Entre nous », « Visite à Curabilis »: never the date), `sous_titre: "Rencontre du 26 mai
+2026 à …"`, author and date of the signature, `pdf:`; the text of the PDF word for word, the box « Prochaine
+rencontre » included; 3. an entry in `data/bulletins.yaml` with `page:` and `pdf:`; 4. the PDF in
+`data/documents.yaml`. The list on Actions concrètes shows the four newest; its triangle « Tous les bulletins »
+leads to /category/bulletins/, which fills itself.
+
+**Compare each page with its PDF, word by word, before publishing**: the bulletin of 26 May carried for months
+a passage of the February one, pasted by mistake.
+
 Before a PDF becomes a page, look for personal details (exact date of birth, diagnosis of a relative): a page
 is found by search engines much more easily. Ask before keeping them.
 
-The look is in `assets/css/main.css`, "publications and affaires"; the template is
+The look is in `assets/css/main.css`, "publications and affaires" and "bulletins of the Groupe de Proches"; the template is
 `layouts/_default/publication.html`.
 
 ## Tiles that lead to an article
@@ -250,7 +262,7 @@ How often these change is **to be defined** with the association.
 | Page | Sections (anchor) | Where the content is |
 |---|---|---|
 | Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; the next guest (large card on the right, without a heading: the association removed "À l’affiche") and the past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
-| | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications (`#publications`, each line leads to a page: see "Publications and affaires"), La presse (`#presse`, from `data/presse.yaml`) | in the page; bulletins in `data/bulletins.yaml` (one column, a picture, the whole box opens the PDF, no button) |
+| | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications (`#publications`, each line leads to a page: see "Publications, affaires and bulletins"), La presse (`#presse`, from `data/presse.yaml`) | in the page; bulletins in `data/bulletins.yaml` (the four newest in one column, a picture, the whole box opens the page of the bulletin, which offers the PDF; the triangle leads to all of them) |
 | | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival de Film (`#festival-04-25`) | in the page |
 | Collectif 59, `content/collectif-59.md` | Une mission essentielle, Code pénal (`#code-penal`), Deux victoires (`#deux-victoires`), Assurances sociales (`#assurances`), Documentation (`#documentation`), Adresses utiles (`#adresses-utiles`) | in the page |
 | | Les Affaires (`#affaires`), L’Univers de… (`#univers-de`), Témoignages (`#temoignages`) | lists of articles, filled by their category (see "Tiles that lead to an article") |

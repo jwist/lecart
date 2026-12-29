@@ -1,12 +1,13 @@
-{{- /* The bulletins of the Groupe de Proches, from data/bulletins.yaml, newest first, in one column (as
-       on lecart.ch): picture, date and subject. The whole box opens the PDF. */ -}}
+{{- /* The bulletins of the Groupe de Proches, from data/bulletins.yaml, the four newest, in one column
+       (as on lecart.ch): picture, date and subject. The whole box opens the page of the bulletin, which offers the
+       PDF (without `page:`, the box opens the PDF). The triangle leads to all of them, /category/bulletins/. */ -}}
 <div class="bulletins">
-{{- range sort hugo.Data.bulletins.bulletins "date" "desc" }}
+{{- range first 4 (sort hugo.Data.bulletins.bulletins "date" "desc") }}
 {{- $image := .image | default "/uploads/2026/09/Rencontre.png" }}
 {{- $r := resources.Get (strings.TrimPrefix "/" $image) }}
 {{- if not $r }}{{ errorf "data/bulletins.yaml: no picture %q in static/uploads" $image }}{{ else }}
 {{- $v := $r.Fill (printf "360x300 webp q80 %s" (.cadrage | default "center")) }}
-<a class="bulletin" href="{{ .pdf | partial "lien" }}" target="_blank" rel="noopener" title="Ouvrir le bulletin (PDF)">
+{{ with .page }}<a class="bulletin" href="{{ . | partial "lien" }}">{{ else }}<a class="bulletin" href="{{ .pdf | partial "lien" }}" target="_blank" rel="noopener" title="Ouvrir le bulletin (PDF)">{{ end }}
 <img src="{{ $v.RelPermalink }}" width="144" height="120" alt="" loading="lazy">
 <div class="bulletin-texte">
 <h3>{{ partial "exposant" (partial "rencontre-dates" .) }}</h3>
@@ -15,3 +16,4 @@
 </a>
 {{- end }}{{ end }}
 </div>
+<p class="bulletins-tous"><a href="{{ partial "lien" "/category/bulletins/" }}"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M5 8h14l-7 9z"/></svg>Tous les bulletins</a></p>

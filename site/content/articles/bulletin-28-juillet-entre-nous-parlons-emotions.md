@@ -1,25 +1,22 @@
 ---
-title: Bulletin- 28 juillet – ENTRE NOUS – Parlons Émotions
+title: "Entre nous : Parlons Émotions"
 date: '2026-09-12T06:01:40'
 lastmod: '2026-09-12T06:37:59'
 url: /bulletin-28-juillet-entre-nous-parlons-emotions/
 categories:
 - bulletins
-image: /uploads/2026/09/Capture-decran-2026-09-12-a-05.54.31.png
 description: "Bulletin de la rencontre du 28 juillet 2026 à Vevey : un programme autour des émotions, le Parcours de valeurs, présenté par Astrid."
+date_texte: 2026-07-28
+layout: publication
+rubrique: bulletins
+genre: Bulletin
+sous_titre: "Rencontre du 28 juillet 2026. Parcours de valeurs : un programme autour des émotions, présenté par Astrid"
+auteur: "[Jacqueline Couthon](/association/#bio-jacqueline-couthon), 2 août 2026"
+pdf: /uploads/2026/10/No7-Bulletin-28-juillet-ENTRE-NOUS-Parlons-Emotions-copie.docx.pdf
 ---
 
-## ENTRE NOUS - Rencontre du 28 juillet 2026
-Parcours de valeurs
-
-## Un programme autour des émotions
-présenté par Astrid
-
-Karen étant en vacances, les huit personnes présentes ont été accueillies par Astrid.
-
-Nous nous sommes retrouvées une nouvelle fois à l’étage de
-
-la librairie « Clef de Sol » à Vevey.
+Karen étant en vacances, les huit personnes présentes ont été accueillies par Astrid. Nous nous sommes retrouvées une nouvelle fois à l’étage de la librairie « Clef de Sol » à Vevey.
+{.chapo}
 
 ## Tour de table
 
@@ -27,23 +24,23 @@ Ce tour de table a permis de faire le point sur plusieurs situations en cours, m
 
 Au fil des échanges, un constat commun s’est dégagé : malgré la complexité des parcours et le manque de lisibilité de certaines démarches, les proches continuent de s’appuyer sur la patience, l’espoir et leurs propres forces de résilience pour accompagner au mieux les personnes concernées. Ce tour de table reflète ainsi la diversité des situations, mais aussi la force des liens et de l’engagement des familles.
 
-## Accès aux structures d’accueil : des avancées porteuses d’espoir
+### Accès aux structures d’accueil : des avancées porteuses d’espoir
 
 Certaines situations progressent de manière encourageante. Un jeune adulte est en voie d’intégrer un foyer, ouvrant une étape importante pour sa reconstruction. Un autre, récemment libéré, a rejoint le domicile familial dans le cadre d’une libération conditionnelle. Malgré une préparation à la sortie très limitée, la transition se déroule plutôt sereinement.
 
-## Changements d’établissement : démarches en suspens
+### Changements d’établissement : démarches en suspens
 
 Plusieurs demandes de transfert restent en attente, parfois depuis de longs mois. Dans deux situations, les personnes pourraient travailler, mais l’absence de places en atelier — liée notamment à des fermetures — bloque toute possibilité d’activité. Une expertise complémentaire a été sollicitée dans un dossier en raison d’un vice de procédure, prolongeant l’incertitude.
 
-## Sorties et conduites : une attente prolongée
+### Sorties et conduites : une attente prolongée
 
 Pour une personne ayant déjà bénéficié de sorties accompagnées, l’accès à une nouvelle conduite demeure en suspens depuis plus d’un an. Cette temporalité très longue freine la dynamique de progression et pèse sur les proches.
 
-## Charge émotionnelle des familles : entre flou institutionnel et résilience
+### Charge émotionnelle des familles : entre flou institutionnel et résilience
 
 Une proche, venue pour la première fois, accompagne deux jeunes adultes sous mesure thérapeutique. Malgré sa connaissance du milieu professionnel, elle souligne le manque de lisibilité des démarches pour les familles. Elle évoque l’importance de s’accrocher à l’espoir et identifie le rire comme son principal facteur de résilience.
 
-## Reconstruction personnelle : effets positifs des activités adaptées
+### Reconstruction personnelle : effets positifs des activités adaptées
 
 Une autre famille observe une amélioration notable chez leur proche, qui a pu s’investir dans une activité en lien avec les animaux. Cette expérience a eu un impact très positif sur son équilibre. Sa sortie vers un foyer est enfin en vue, grâce aussi aux interventions efficaces de l’avocate de L’ÉCART.
 
@@ -64,12 +61,10 @@ Elle nous en présente le programme : il s’agit de 6 séances hebdomadaires en
 
 Il y a encore peu de recul concernant la santé mentale, mais la réflexion sans jugement ni idéologie autour de valeurs très simples, liées à l’humain, peut donner des clés à chacun quelle que soit sa culture, pour mieux comprendre, exprimer et canaliser ce qu’il ressent et apaiser ses tensions intérieures.
 
-Astrid applique des extraits de ce *Parcours de valeurs* lors de visites, et trouve que depuis lors, elle entre plus facilement en discussion avec son fils. En savoir plus sur [son expérience](https://docs.google.com/document/d/1-t-hPiBnHJBJIYm8M3ICkJIvsbaN-CqA/edit#bookmark=id.yvb6cqrvgoch).
+Astrid applique des extraits de ce *Parcours de valeurs* lors de visites, et trouve que depuis lors, elle entre plus facilement en discussion avec son fils. En savoir plus sur son expérience.
 
 Pour nous donner une idée plus concrète de ce programme, elle nous a proposé de faire un exercice qui nous a permis de parler de nous-mêmes et de nos émotions.
 
 Pour découvrir le contenu des cours évoqués, il est possible de consulter le parcours proposé en milieu carcéral à l’adresse suivante : <https://humanvalues.global/parcours-de-valeurs-dans-les-milieux-carcerals/>
 
 Merci à Astrid, pour son accueil toujours aussi généreux et pour cette présentation.
-
-*Jacqueline Couthon, le 2 août 2026*

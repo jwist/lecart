@@ -1,44 +1,53 @@
 # Bulletins of the Groupe de Proches, shown on Actions concrètes in the accordion "Les Bulletins du
-# Groupe de Proches" (layouts/shortcodes/bulletins.html), newest first whatever the order here.
+# Groupe de Proches" (layouts/shortcodes/bulletins.html): the four newest, whatever the order here.
 #  - date: 2026-08-25        # day of the meeting
 #    titre: "*Entre Nous*"   # subject, in quotes; *…* for italics, <sup>…</sup> for superscript
-#    pdf: /uploads/…pdf      # opens when the box is clicked
+#    page: /bulletin-…/      # its page, opens when the box is clicked
+#    pdf: /uploads/…pdf      # the original, offered on the page
 #    image: /uploads/….jpg   # the guest or the place; without it, the logo "Les Rencontres du Groupe de Proches"
 #    cadrage: left           # side of the picture to keep: center (default), left, right, top, bottom
 bulletins:
   - date: 2026-08-25
     titre: "*Entre Nous*"
+    page: /bulletin-25-aout-entre-nous/
     pdf: /uploads/2026/10/Bulletin_No8_25-aout-26_Entre-Nous.pdf
 
   - date: 2026-07-28
     titre: "*Entre Nous* — Parlons Émotions avec Astrid"
+    page: /bulletin-28-juillet-entre-nous-parlons-emotions/
     pdf: /uploads/2026/10/No7-Bulletin-28-juillet-ENTRE-NOUS-Parlons-Emotions-copie.docx.pdf
 
   - date: 2026-06-30
     titre: "*1<sup>re</sup> Assemblée générale de L’ÉCART* – 15 ans du Groupe de Proches"
+    page: /bulletin-30-juin-15-ans-des-groupes-de-proches/
     pdf: /uploads/2026/10/No6a-Bulletin-30-juin-15-ans-des-Groupes-de-Proches-copie.docx.pdf
     image: /uploads/2026/09/Capture-decran-2026-09-12-a-07.26.26.png
     cadrage: left
 
   - date: 2026-05-26
     titre: "*Invité* : Jean-Marc Knobel — La justice restaurative et l’art. 59 CPS"
+    page: /bulletin-26-mai-invite-justice-restaurative/
     pdf: /uploads/2026/10/No5-Bulletin-26-mai-Invite-Justice-restaurative-JMKV2.pdf
     image: /uploads/2026/11/Jean-Marc-Knobel-.jpg
 
   - date: 2026-04-28
     titre: "*Visite :* Curabilis, Établissement d’exécution des mesures thérapeutiques, GE"
+    page: /bulletin-28-avril-visite-a-curabilis/
     pdf: /uploads/2026/10/No4-Bulletin-28-avril-visite-a-Curabilis-copie.docx.pdf
     image: /uploads/2026/09/Curabilis.png
 
   - date: 2026-03-31
     titre: "*Entre nous*"
+    page: /bulletin-24-fevrier-2026-invitee-me-k-gruber/
     pdf: /uploads/2026/09/No3-Bulletin-31-mars-ENTRE-NOUS-copie.pdf
 
   - date: 2026-02-24
     titre: "*Invitée* : Me Kathrin Gruber — Questions-réponses"
+    page: /affaire-joseph/
     pdf: /uploads/2026/10/No2-Bulletin-24-fev.-Invite-KG-copie.docx.pdf
     image: /uploads/2026/09/Kathrin-Gruber.jpg
 
   - date: 2026-01-27
     titre: "*Entre nous*"
+    page: /bulletin-27-janv-entre-nous/
     pdf: /uploads/2026/10/No1-Bulletin-27-janv.-Entre-nous-copie.docx.pdf

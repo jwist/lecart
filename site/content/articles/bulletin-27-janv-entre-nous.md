@@ -1,16 +1,19 @@
 ---
-title: Bulletin 27 janv. Entre nous
+title: "Entre nous"
 date: '2026-09-01T06:02:51'
 lastmod: '2026-09-12T06:23:27'
 url: /bulletin-27-janv-entre-nous/
 categories:
 - bulletins
-image: /uploads/2026/09/Capture-decran-2026-09-12-a-05.54.31.png
 description: "Bulletin de la rencontre du 27 janvier 2026, la première du Groupe de Proches sous l’égide de L’ÉCART."
+date_texte: 2026-01-27
+layout: publication
+rubrique: bulletins
+genre: Bulletin
+sous_titre: "Rencontre du 27 janvier 2026, au stam"
+auteur: "[Jacqueline Couthon](/association/#bio-jacqueline-couthon), janvier 2026"
+pdf: /uploads/2026/10/No1-Bulletin-27-janv.-Entre-nous-copie.docx.pdf
 ---
-
-## ENTRE NOUS - Rencontre du 27 janvier 2026 
-Stam
 
 ## Mot de bienvenue
 
@@ -28,11 +31,11 @@ L’avocate de L’ÉCART a déposé quatre recours à la Cour européenne des d
 
 Les victoires obtenues auprès du TF à la fin de l’année 2025 montrent que **les choses bougent** et donnent aussi de l’espoir à nos proches en prison ; cependant, si les choses changent au niveau politique et au niveau de la jurisprudence, les répercussions sur les trajectoires des personnes actuellement en détention pourraient encore prendre du temps.
 
-## Visite en prison
+### Visite en prison
 
 Une intervenante psychosociale qui accompagne un patient-détenu depuis deux ans nous annonce qu’il est en foyer depuis juillet et qu’il va bien. Elle partage son expérience de visites en prison où elle est petit à petit acceptée dans les réseaux et **reconnue comme personne ressource**. Ce n’est pas le même ressenti pour une proche qui a l’impression d’être considérée comme une menace lors des visites à son fils à Curabilis. Elle ne peut pas prendre avec elle la liste des choses dont elle aimerait parler et ne peut rien noter non plus. Contrairement à la représentante de L’ÉCART, elle ne peut prendre avec elle, ni papier, ni crayon, ni aucun document.
 
-## Justice restaurative
+### Justice restaurative
 
 Nous peinons à comprendre pourquoi les Offices d’exécution des peines exigent toujours d’une manière uniforme que les auteurs d’agressions ne prennent jamais contact avec « leur » victime. Sans tenir compte des circonstances particulières. C’est une vraie question : quel est le sens de cette interdiction dans le cas où les victimes voudraient comprendre le pourquoi du comment de l’agression ?
 
@@ -40,13 +43,17 @@ Du coup, une proche reprend l’idée d’une **démarche de justice réparatric
 
 ## Informations utiles
 
-***Divers***
+### Divers
 
-- La Cité des Métiers de Genève propose de nombreuses ressources pour l’orientation professionnelle, ainsi que des recrutements directs pour des places d’apprentissage. *(site de la Cité des Métiers)*
+- La Cité des Métiers de Genève propose de nombreuses ressources pour l’orientation professionnelle, ainsi que des recrutements directs pour des places d’apprentissage.
 
-**📌** ***Thèmes/ intervenants proposés pour les prochaines invitations***
+### Thèmes / intervenants proposés pour les prochaines invitations
 
 - Aborder la question des finances avec un·e spécialiste : comment éviter les poursuites lorsque la majorité des dettes sont des dettes d’impôts, d’assurances maladie, de frais de justice ?  Se mettre en faillite personnelle ?
 - Intervention possible de Julie de Dardel, juriste ayant réalisé une étude sur les causes de la surpopulation carcérale dans le canton de Genève et qui pourrait aborder aussi la problématique qui nous touche, l’art. 59 du CPS.
 
-*Jacqueline Couthon, janvier 2026*
+## Prochaine rencontre {.encadre-article}
+
+**Le mardi 24 février de 17h30 à 19h30**\
+Salle à l’étage de la librairie « Clef de Sol », Rue du Conseil 25, 1800 Vevey.\
+Invitée : **Me Kathrin Gruber**, avocate de L’ÉCART

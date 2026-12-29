@@ -47,7 +47,7 @@ Also ask, every time it applies:
 ### New article (news, testimony, affaire, univers de…, bulletin)
 1. `site/content/articles/<slug>.md` with the front matter from `CLAUDE.md` (`url: /<slug>/`),
    in the magazine format (`layout: magazine`, see "Online articles" in `AGENTS.md`). A publication of L’ÉCART or an affaire
-   uses `layout: publication` ("Publications and affaires" in `AGENTS.md`). Ask who the author is.
+   uses `layout: publication` ("Publications, affaires and bulletins" in `AGENTS.md`). Ask who the author is.
 2. Pictures and PDFs into `site/static/uploads/<this year>/<this month>/`, file names without
    spaces or accents. Shrink big photos: `sips -Z 2000 photo.jpg` (keep JPEG for photos).
 3. The first picture goes in `image:` only: the magazine format shows it under the title.
@@ -66,13 +66,9 @@ Also ask, every time it applies:
 - If the PDF itself should be downloadable, also do the "Document" recipe and link it with a button.
 
 ### Bulletin du Groupe de Proches
-1. The PDF into uploads.
-2. Add an entry to `site/data/bulletins.yaml` (`date`, `titre`, `pdf`, and `image`: the
-   guest or the place; without it the logo of the Rencontres shows). The accordion on Actions
-   concrètes shows it by itself, newest first.
-3. Add it to `data/documents.yaml` (group "Bulletins du Groupe de Proches").
-4. Ask whether it also needs an article (category `bulletins`), as past bulletins had.
-5. Ask whether it replaces the bulletin shown on the home page (`site/data/actualites.yaml`, `activites`).
+A page in the blue format, with its PDF to download: follow "To add a bulletin" in `AGENTS.md`, "Publications,
+affaires and bulletins". Then compare the page with the PDF word by word, and check that nothing in it
+identifies a detainee or a relative.
 
 ### Les Actualités on the home page
 Three subsections in `site/data/actualites.yaml` (its top explains the entries, `AGENTS.md` says what

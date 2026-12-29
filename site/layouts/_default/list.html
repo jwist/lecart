@@ -1,6 +1,8 @@
 {{ define "main" }}
 <section class="page">
-  {{ partial "titre-page" . }}
+  {{ if .Params.rubrique | eq "bulletins" }}<div class="publication-banniere bulletins-haut">{{ with resources.Get "bulletins-lecart.png" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">{{ end }}</div>
+  <header class="publication-tete"><p class="publication-chemin"><a class="chemin" href="{{ partial "lien" "/actions-concretes/#groupe-de-proches" }}">Groupe de Proches</a></p><h1>{{ .Title }}</h1></header>
+  {{ else }}{{ partial "titre-page" . }}{{ end }}
   <div class="contenu large">
     {{ .Content }}
     <div class="grille-articles">

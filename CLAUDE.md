@@ -19,7 +19,7 @@ personal address into it.
 | Banner images | `site/assets/ciels/`, listed in `site/data/ciels.yaml` |
 | Groupe de Proches meeting programme (cards on Actions concrètes) | `site/data/programme.yaml` |
 | Rencontres and events with their own page (/event/<adresse>/, cards on Actions concrètes) | `site/data/rencontres.yaml` (template at the top), pages from `site/content/rencontres/_content.gotmpl` |
-| Bulletins of the Groupe de Proches (accordion on Actions concrètes, `{{< bulletins >}}`) | `site/data/bulletins.yaml` (picture optional) |
+| Bulletins of the Groupe de Proches (accordion on Actions concrètes, `{{< bulletins >}}`) | `site/data/bulletins.yaml` (picture optional), each with its page in `site/content/articles/` |
 | "Les Actualités" on the home page (new on the site, press, activities) | `site/data/actualites.yaml` |
 | Documents page (PDF list) | `site/data/documents.yaml` |
 | Speakers' bios | `site/data/intervenants.yaml` |
@@ -35,7 +35,7 @@ personal address into it.
 ## Content format
 
 An article (a new one uses the "magazine" format, `layout: magazine`: see "Online articles" in `AGENTS.md`; a publication of
-L’ÉCART or an affaire uses `layout: publication`: see "Publications and affaires" there):
+L’ÉCART, an affaire or a bulletin uses `layout: publication`: see "Publications, affaires and bulletins" there):
 
 ```markdown
 ---

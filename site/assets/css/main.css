@@ -647,7 +647,7 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .publication .magazine-texte h3 { margin: 1.8em 0 .5em; text-wrap: balance; }
 .publication .magazine-texte p.question { font-weight: 600; color: var(--vert-fonce); margin: 1.8em 0 .5em; }
 .publication .magazine-texte section.encadre-article h2 { text-align: left; }
-.publication .magazine-texte section.encadre-article ul { margin: 0; padding-left: 1.2rem; }
+.publication .magazine-texte section.encadre-article :is(ul, ol) { margin: 0; padding-left: 1.4rem; overflow-wrap: anywhere; }
 .publication .magazine-texte p.note { font-style: italic; font-size: 1rem; color: var(--gris); }
 .publication .magazine-texte h4 { font-size: 1.1rem; font-weight: 600; margin: 1.6em 0 .4em; }
 .publication .magazine-texte p.lettre { padding-left: 2.2rem; text-indent: -1.1rem; margin-bottom: .6em; }   /* a., b., c. in an article of law */
@@ -667,3 +667,15 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .publication-image { margin: 0 auto 2rem; text-align: center; }
 .publication-image img { display: inline-block; max-width: min(100%, clamp(36.5rem, 28.4rem + 13vw, 41.5rem)); max-height: 30rem; width: auto; height: auto; }
 .publication-image figcaption { font-style: italic; font-size: 1rem; margin-top: .5rem; }
+
+/* bulletins of the Groupe de Proches: the same page, in blue; the list on Actions concrètes ends with a
+   triangle that leads to all of them (/category/bulletins/, same banner) */
+.publication-banniere.bulletins-haut { background: #e4eef6; }
+.bulletins-haut ~ .publication-tete .publication-genre { background: #e4eef6; color: #1d3f63; }
+.bulletins-haut ~ .publication-image img { max-height: 19rem; }
+.page > .publication-banniere { margin-top: 2.6rem; width: calc(100% - 2.5rem); }
+.page > .publication-tete h1 { color: var(--vert-titre); }
+.carte-article .carte-date { margin: 0 0 .2rem; font: 500 .9rem "Poppins", sans-serif; color: #1d3f63; }
+.bulletins-tous { margin: 1.2rem 0 .2rem; max-width: 46rem; text-align: center; }
+main p.bulletins-tous a:not([class]) { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: 999px; background: #fff; color: var(--vert-fonce); font-size: .95rem; font-style: normal; text-decoration: none; }
+main p.bulletins-tous a:not([class]):is(:hover, :focus-visible) { background: var(--vert-bouton); color: #fff; }
