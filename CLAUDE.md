@@ -89,6 +89,7 @@ Blocks (shortcodes) in the text:
 | A list of links (always one column on the left, same-width ochre buttons; `note="Interview de … – 2025"` adds author and date in grey inside) | `<div class="liens-discrets">`, a blank line, one `lien-discret` per line, a blank line, `</div>` |
 | Cards with the picture on the left, two per row | `<div class="cartes image-gauche">` around the `{{< carte image="…" … >}}` |
 | An image on its own, centred, 80% wide, rounded corners | `![description](/uploads/….png)` then `{.image-centree}` on the next line |
+| A row of small posters under a text (six across, three on a phone) | one `![description](/uploads/….jpg)` per line, then `{.vignettes}` on the next line |
 | Photos sliding by themselves (3 at a time, one step every 5 s, CSS only; still for people who reduce motion) | `{{< defile >}}` then one `![description](/uploads/….jpg)` per line, then `{{< /defile >}}` |
 | Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival; to put one forward, `image="/uploads/…"` (small picture on the left, green frame) and `sous_titre="…"` (also when the id is on a `<span class="ancre">` just before it) |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |

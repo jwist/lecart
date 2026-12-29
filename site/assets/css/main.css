@@ -226,10 +226,8 @@ a.etiquette:hover { color: #fff; }
 .une-colonne .section > .contenu > * { max-width: var(--lecture); box-sizing: border-box; }
 @media (min-width: 560px) { .une-colonne .contenu :is(h2, h3, h4) { text-wrap: balance; } }   /* a title is never wider than the text: it goes on two even lines */
 .page.une-colonne .section.centre > .contenu > h2:first-child { text-align: left; }
-.une-colonne .colonnes, .une-colonne .colonnes.rapport-1-2-2, .une-colonne .cartes.image-gauche { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
+.une-colonne .colonnes, .une-colonne .colonnes.rapport-1-2-2 { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
 .une-colonne :is(.contenu, .colonne) > ul { padding-left: 1.4rem; }
-.une-colonne .cartes.image-gauche { gap: 1.2rem; }
-.une-colonne .cartes.image-gauche .carte { grid-template-columns: 11rem 1fr; gap: .6rem; }
 .une-colonne .programme { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .une-colonne .affiche img { max-width: 11rem; }
 /* a poster set into the text, as in a book: on the left, the text runs beside it and then under it; on a phone it stays above */
@@ -243,7 +241,7 @@ a.etiquette:hover { color: #fff; }
 .une-colonne .video-citation figcaption { grid-column: 1; }   /* under the video, not across the quote beside it */
 .une-colonne .image-centree img { max-width: 22rem; }
 .une-colonne .colonne .liens-discrets { max-width: none; }   /* as wide as the lists outside the columns */
-@media (max-width: 480px) { .une-colonne .cartes.image-gauche .carte, .une-colonne .programme { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .une-colonne .programme { grid-template-columns: minmax(0, 1fr); } }
 
 .accueil-bloc { padding: 1.2rem 0; }
 .accueil-bloc h2 { color: var(--vert-titre); font-size: var(--t-section); margin: 1.2rem 0 .8rem; }
@@ -491,6 +489,10 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 /* an image on its own, centred, at 80% of its column, with rounded corners: {.image-centree} on the line under it */
 .image-centree { text-align: center; }
 .image-centree img { width: 80%; height: auto; border-radius: var(--rayon); }
+/* a row of small posters under a text, before the next section: {.vignettes} on the line under the images */
+.vignettes { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .8rem; margin: 2rem 0 0; }
+.vignettes img { display: block; width: 100%; aspect-ratio: 5 / 7; object-fit: cover; object-position: top; border: 1px solid var(--bord); border-radius: 6px; }
+@media (max-width: 560px) { .vignettes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 /* A strip of photos that slides by itself (shortcode defile): the keyframes come with the shortcode,
    one step per photo; the track holds the photos twice, so one step is 1/(2n) of its width */
 .defile { overflow: hidden; margin: 1.5rem 0; border-radius: var(--rayon); --vus: 3; }

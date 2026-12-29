@@ -16,7 +16,7 @@ Ces actions témoignent de la volonté de L’ÉCART de reconnaître et **mettre
 
 En 2011, lors du 22e Congrès du Graap, **des proches de patients‑détenus ont pris la parole publiquement pour la première fois,** révélant l’existence d’un groupe de personnes engagé face à une réalité longtemps passée sous silence.
 
-Leurs interventions à ce congrès ont mis en évidence une **injustice profonde** : l’incarcération de personnes souffrant de troubles mentaux faute de structures réellement adaptées.
+Leurs interventions à ce congrès ont mis en évidence une **injustice profonde** : l’incarcération de personnes souffrant de troubles mentaux faute de structures réellement adaptées.
 
 De cette solidarité émergent des initiatives concrètes et nous sommes ravies de vous les présenter dans cette page.
 
@@ -82,13 +82,13 @@ Pour plus d’information, contactez Karen notre animatrice. Un accueil individu
 
 {{% colonnes %}}
 
-### Notre impératif : agir sur les mentalités
+### Notre impératif : agir sur les mentalités
 
-*« S’il est en prison, c’est qu’il l’a bien mérité »*. Il suffit parfois de quelques mots pour révéler l’ampleur du problème. Car lorsque l’on parcourt les courriers des lecteurs, dès qu’il est question de troubles mentaux et de prison, on lit trop souvent des jugements à l’emporte-pièce : une sanction exemplaire ! la détention à vie ! voire retour de la peine de mort.
+*« S’il est en prison, c’est qu’il l’a bien mérité »*. Il suffit parfois de quelques mots pour révéler l’ampleur du problème. Car lorsque l’on parcourt les courriers des lecteurs, dès qu’il est question de troubles mentaux et de prison, on lit trop souvent des jugements à l’emporte-pièce : une sanction exemplaire ! la détention à vie ! voire retour de la peine de mort.
 
 Dans ces prises de position, l’état de santé de l’auteur disparaît. Le projet thérapeutique n’existe pas. Pire : investir dans une thérapie est un luxe indécent. Dans l’imaginaire collectif, le « fou dangereux » reste présumé violent à vie. **Cette présomption de violence**, profondément ancrée dans les mentalités, persiste.
 
-C’est précisément là que se situe **notre impératif :** veiller au grain, déconstruire les représentations, ouvrir des espaces de compréhension.
+C’est précisément là que se situe **notre impératif :** veiller au grain, déconstruire les représentations, ouvrir des espaces de compréhension.
 
 La presse — écrite, audiovisuelle ou numérique — constitue un véritable troisième pouvoir : elle façonne nos imaginaires, influence nos jugements et transforme durablement les perceptions sociales.
 
@@ -106,7 +106,7 @@ L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses New
 
 #### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal.
 
-**Lire** [*24 Heures*](https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595) **:** « *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/victoire-au-tribunal-federal/) de L’ÉCART
+**Lire** [*24 Heures*](https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595) **:** « *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/victoire-au-tribunal-federal/) de L’ÉCART
 
 {{% /encadre %}}
 
@@ -122,7 +122,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 #### À la Une, de L’ÉCART
 
-**Rébellion** à Bellechasse ; émission RTS « **Vacarme** » ; **rapport** accablant de la Commission des visiteurs vaudoise… *[Petit tour d’horizon avec L’ÉCART.](/derriere-les-murs-du-penitencier/)*
+**Rébellion** à Bellechasse ; émission RTS « **Vacarme** » ; **rapport** accablant de la Commission des visiteurs vaudoise… *[Petit tour d’horizon avec L’ÉCART.](/derriere-les-murs-du-penitencier/)*
 
 {{% /encadre %}}
 
@@ -190,33 +190,49 @@ Agir pour un ERS à Cery, c’est défendre une prise en charge juste, humaine e
 
 ## Café Prison {#cafe-prison-ac}
 
-<div class="cartes image-gauche">
+### Des Cafés Prison, pourquoi ?
 
-{{< carte image="/uploads/2026/08/affiche_1ercafeprison.jpg" titre="Des Cafés Prison, pourquoi ?" texte="« Des patients psychiques en prison. À quoi bon ? » Dès le premier Café Prison, le 8 février 2012, la question est posée sans détour. L’objectif est d’instaurer un dialogue ouvert entre proches, public et professionnels, afin de rendre visible une réalité méconnue : l’incarcération de personnes atteintes de graves troubles mentaux sous main de justice." >}}
+« Des patients psychiques en prison. À quoi bon ? » Dès le premier Café Prison, le 8 février 2012, la question est posée sans détour. L’objectif est d’instaurer un dialogue ouvert entre proches, public et professionnels, afin de rendre visible une réalité méconnue : l’incarcération de personnes atteintes de graves troubles mentaux sous main de justice.
 
-{{< carte image="/uploads/2026/09/Capture-decran-2026-09-12-a-06.15.10-1086x1536.png" titre="Comprendre une réalité méconnue" texte="Ces Cafés contribuent à mieux faire connaître la problématique de la détention de patients psychiques en prison et à dépasser les préjugés. Ils rappellent que, pour les familles, la situation représente une véritable double peine : à la souffrance liée à la maladie s’ajoutent les stéréotypes blessants, comme « S’il est en prison, c’est qu’il l’a mérité », qui assimilent la maladie à une faute." >}}
+### Comprendre une réalité méconnue
 
-{{< carte image="/uploads/2026/08/Affiche-Graap-10e-Cafe-prison.jpg" titre="Briser les stéréotypes" texte="Les treize Cafés Prison organisés depuis 2012, avec des intervenants de tout premier plan, ont permis d’ouvrir le débat et de démystifier la maladie psychique en contexte pénal. Ils ont mis en lumière les paradoxes d’une loi qui autorise l’exécution de mesures thérapeutiques dans un lieu aussi délétère que la prison." >}}
+Ces Cafés contribuent à mieux faire connaître la problématique de la détention de patients psychiques en prison et à dépasser les préjugés. Ils rappellent que, pour les familles, la situation représente une véritable double peine : à la souffrance liée à la maladie s’ajoutent les stéréotypes blessants, comme « S’il est en prison, c’est qu’il l’a mérité », qui assimilent la maladie à une faute.
 
-{{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-11-2022-.jpg" titre="Une démarche structurée et respectueuse" texte="Pour garantir un espace d’échange sûr et équitable, la Charte des Cafés Prison a été élaborée en 2015, accompagnée de règles de l’animation toujours en vigueur. Le but demeure inchangé : offrir une écoute respectueuse de l’expérience de toutes les parties concernées par cette question de société majeure." lien="/uploads/2026/09/3-Charte_Cafe-Prison_validee-07-09-2015.pdf" >}}
+### Briser les stéréotypes
 
-{{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-12-2023.001-copie.jpeg" titre="Un engagement qui se poursuit" texte="De 2012 à 2024, treize Cafés Prison ont été organisés. Sous l’égide de L’ÉCART, cette dynamique se poursuit. Une 14e édition, décentralisée en Valais, est d’ores et déjà prévue pour cet automne. Tous les cantons sont concernés par le manque de lieux thérapeutiques sécurisés et par les difficultés liées à l’exécution de mesures thérapeutiques en prison. Peut-être qu’une solution s’ébauche en Valais ?" >}}
+Les treize Cafés Prison organisés depuis 2012, avec des intervenants de tout premier plan, ont permis d’ouvrir le débat et de démystifier la maladie psychique en contexte pénal. Ils ont mis en lumière les paradoxes d’une loi qui autorise l’exécution de mesures thérapeutiques dans un lieu aussi délétère que la prison.
 
-{{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-13-l.webp" titre="L’esprit des Cafés Prison" texte="Si la localisation évolue, l’esprit fondateur demeure : faire de chaque rencontre une plateforme d’échanges entre proches de patients-détenus, professionnel·le·s de la justice, de la santé, des prisons et du social. Car c’est ensemble, dans la confrontation des expériences et la circulation des savoirs, que nous pourrons faire réellement bouger les lignes." >}}
+### Une démarche structurée et respectueuse
 
-</div>
+Pour garantir un espace d’échange sûr et équitable, la [Charte des Cafés Prison](/uploads/2026/09/3-Charte_Cafe-Prison_validee-07-09-2015.pdf) a été élaborée en 2015, accompagnée de règles de l’animation toujours en vigueur. Le but demeure inchangé : offrir une écoute respectueuse de l’expérience de toutes les parties concernées par cette question de société majeure.
+
+### Un engagement qui se poursuit
+
+De 2012 à 2024, treize Cafés Prison ont été organisés. Sous l’égide de L’ÉCART, cette dynamique se poursuit. Une 14e édition, décentralisée en Valais, est d’ores et déjà prévue pour cet automne. Tous les cantons sont concernés par le manque de lieux thérapeutiques sécurisés et par les difficultés liées à l’exécution de mesures thérapeutiques en prison. Peut-être qu’une solution s’ébauche en Valais ?
+
+### L’esprit des Cafés Prison
+
+Si la localisation évolue, l’esprit fondateur demeure : faire de chaque rencontre une plateforme d’échanges entre proches de patients-détenus, professionnel·le·s de la justice, de la santé, des prisons et du social. Car c’est ensemble, dans la confrontation des expériences et la circulation des savoirs, que nous pourrons faire réellement bouger les lignes.
 
 {{< lien-discret lien="/uploads/2026/11/z2-Liste-des-13-Cafes-Prison-Theme-et-intervenants-.pdf" >}}Liste des 13 Cafés Prison : thèmes et intervenants (PDF){{< /lien-discret >}}
 
-## Pétition : Le trouble mental n’est pas un crime {#petition}
+![Affiche du premier Café Prison, 8 février 2012](/uploads/2026/08/affiche_1ercafeprison.jpg)
+![Affiche du neuvième Café Prison, 23 avril 2018](/uploads/2026/09/Capture-decran-2026-09-12-a-06.15.10-1086x1536.png)
+![Affiche du dixième Café Prison](/uploads/2026/08/Affiche-Graap-10e-Cafe-prison.jpg)
+![Affiche du onzième Café Prison, 2022](/uploads/2026/08/Affiche-Cafe-Prison-11-2022-.jpg)
+![Affiche du douzième Café Prison, 2023](/uploads/2026/08/Affiche-Cafe-Prison-12-2023.001-copie.jpeg)
+![Affiche du treizième Café Prison](/uploads/2026/08/Affiche-Cafe-Prison-13-l.webp)
+{.vignettes}
+
+## Pétition : Le trouble mental n’est pas un crime {#petition}
 
 {{% colonnes %}}
 
 ### Le 1<sup>er</sup> avril 2025
 
-Tambour battant – au sens littéral du terme – la pétition « Le trouble mental n’est pas un crime » a été remise au président du Grand Conseil vaudois. Plus de 3000 signatures ont été récoltées pour demander des lieux de soins spécialisés et sécurisés hors de la prison. Au vu du tabou qui entoure l’objet de cette pétition, la folie et la prison,
+Tambour battant – au sens littéral du terme – la pétition « Le trouble mental n’est pas un crime » a été remise au président du Grand Conseil vaudois. Plus de 3000 signatures ont été récoltées pour demander des lieux de soins spécialisés et sécurisés hors de la prison. Au vu du tabou qui entoure l’objet de cette pétition, la folie et la prison,
 
-**3074 signatures, c’est énorme !**
+**3074 signatures, c’est énorme !**
 
 {{% colonne %}}
 
@@ -234,7 +250,7 @@ Tambour battant – au sens littéral du terme – la pétition « Le trouble me
 
 ### Le 12 juin 2025
 
-Les pétitionnaires ont développé leurs arguments devant la Commission des pétitions du Grand Conseil. À savoir :
+Les pétitionnaires ont développé leurs arguments devant la Commission des pétitions du Grand Conseil. À savoir :
 
 - Une personne atteinte gravement dans sa santé mentale ne doit pas croupir en prison en raison de ses troubles mentaux. Cette pratique relève d’une violation des Règles Nelson Mandela et de la Convention européenne des droits de l’homme. Convention ratifiée par la Suisse en novembre 1974.
 - Dès lors, il est demandé au Grand Conseil vaudois la création d’unités fermées spécialisées en santé mentale, garantes de la sécurité de l’individu et de la société.
@@ -251,15 +267,15 @@ Les pétitionnaires ont développé leurs arguments devant la Commission des pé
 
 #### La Commission des pétitions remettait son Rapport au Grand Conseil vaudois
 
-**Extrait des délibérations** :
+**Extrait des délibérations** :
 
-« L’ensemble de la commission s’exprime en faveur de la pétition :
+« L’ensemble de la commission s’exprime en faveur de la pétition :
 
-- Il s’agit de soutenir les patients détenus, ainsi que le SPEN et les personnes qui s’engagent dans le domaine de la psychiatrie – agents de détention, médecins, infirmières et infirmiers. Le service ainsi que l’AMPP (note de la réd. : Action Maladie Psychique et Prison) ont poussé un cri d’alarme. Le problème est reconnu, puisque des projets sont en cours, avec la volonté de répondre au mieux aux difficultés des patients incarcérés.
+- Il s’agit de soutenir les patients détenus, ainsi que le SPEN et les personnes qui s’engagent dans le domaine de la psychiatrie – agents de détention, médecins, infirmières et infirmiers. Le service ainsi que l’AMPP (note de la réd. : Action Maladie Psychique et Prison) ont poussé un cri d’alarme. Le problème est reconnu, puisque des projets sont en cours, avec la volonté de répondre au mieux aux difficultés des patients incarcérés.
 
 - Les personnes en attente de jugement n’ont pas accès à des soins et accompagnements. Or, cette attente peut durer. Il faut donc des réponses pour les personnes concernées.
 
-- Finalement, la problématique concerne la sécurité et le fonctionnement de l’ensemble de la société. »
+- Finalement, la problématique concerne la sécurité et le fonctionnement de l’ensemble de la société. »
 
 {{% colonne %}}
 
@@ -290,7 +306,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 {{% encadre %}}
 
-### Que retenons-nous de ces 4 jours ?
+### Que retenons-nous de ces 4 jours ?
 
 {{% colonnes rapport="1-2-2" %}}
 
@@ -311,7 +327,7 @@ Une nécessité s’est imposée : créer des lieux spécifiques de soins en s
 
 #### Au plan juridique
 
-Tout au long de ces quatre jours, et comme l’a précisé la Prof. Patricia Meylan, la loi autorise cette contradiction : Art. 59, al. 3 : « Il (ndr : le traitement) peut aussi être effectué dans un établissement pénitentiaire au sens de l’art. 76, al. 2. »
+Tout au long de ces quatre jours, et comme l’a précisé la Prof. Patricia Meylan, la loi autorise cette contradiction : Art. 59, al. 3 : « Il (ndr : le traitement) peut aussi être effectué dans un établissement pénitentiaire au sens de l’art. 76, al. 2. »
 
 Cependant, comme dit plus haut, on ne peut pas soigner en punissant, pas plus qu’on ne peut monter et descendre les escaliers en même temps, la contradiction est totale.
 
@@ -345,15 +361,15 @@ Face à cette aporie et **tant que cette disposition subsistera, la confusion en
 
 {{% colonne %}}
 
-### Et maintenant ?
+### Et maintenant ?
 
-Y aura-t-il une deuxième édition ? En tout cas une suite, nous l’espérons bien, sous quelle forme ? L’avenir nous le dira.
+Y aura-t-il une deuxième édition ? En tout cas une suite, nous l’espérons bien, sous quelle forme ? L’avenir nous le dira.
 
 Mais une chose est sûre, L’ÉCART continuera de porter des événements capables de fédérer les incroyables énergies générées par le Festival de film Santé mentale et Prison.
 
 ### Concrètement,
 
-nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
+nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
 
 Essentiel pour documenter la problématique de la santé mentale en prison, cet important travail de retranscription réalisé par Elix Kordo, a été rendu possible grâce à la générosité de Patricia Meylan, Dr jur., spécialisée en droit pénal à l’Université de Fribourg. C’est en mémoire de l’engagement de Madame Wilma Baer pour les personnes atteintes d’un handicap, que Madame Meylan a généreusement couvert les frais de rédaction de ces actes. Qu’elle voie dans ces quelques lignes la manifestation de notre entière gratitude. Grâce à elle et à Elix, nous conserverons une trace concrète de ces quatre jours d’échanges exceptionnels.
 
