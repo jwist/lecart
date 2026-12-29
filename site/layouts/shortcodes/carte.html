@@ -4,5 +4,7 @@
 <div class="carte-texte">
 {{- with .Get "titre" }}<h3>{{ if $lien }}<a href="{{ $lien | partial "lien" }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</h3>{{ end }}
 {{- with .Get "texte" }}<p>{{ . }}</p>{{ end }}
+{{- /* bouton="Label" bouton-lien="/page/": a link button under the text */ -}}
+{{- with .Get "bouton-lien" }}{{ partial "lien-discret.html" (dict "lien" . "texte" ($.Get "bouton")) }}{{ end }}
 </div>
 </div>

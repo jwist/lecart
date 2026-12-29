@@ -182,7 +182,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% /accordeon %}}
 
-{{% accordeon titre="Les Newsletters de L'ÉCART" %}}
+{{% accordeon titre="Les Newsletters de L'ÉCART" id="newsletters" %}}
 
 <div class="liens-discrets">
 

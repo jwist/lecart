@@ -72,7 +72,7 @@ Blocks (shortcodes) in the text:
 | Columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`; options `rapport="1-2"`, `"2-1"`, `"1-1-1"` (three per row); `fond="vert"`, `"turquoise"`, `"gris"` on `colonnes` (first column) or on each `colonne` |
 | Compact tile (contact or bank details, or one item of a list such as the press items on Actions concrètes) | `{{% encadre %}}` lines ending in `\` stay together, a blank line starts a group `{{% /encadre %}}`; option `fond="turquoise"` or `"gris"` (default pale green) |
 | Image beside text | `{{% image-texte image="/uploads/…" cote="droite" largeur="40" legende="…" alt="…" %}}` text `{{% /image-texte %}}` |
-| Cards | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
+| Cards (`bouton="Label" bouton-lien="/page/"` adds a link button under the text) | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
 | Discreet link (white button with an ochre outline, on the left; document icon for a PDF, arrow for a page) | `{{< lien-discret lien="/uploads/…pdf" >}}Label (PDF){{< /lien-discret >}}` |
 | Press article in a compact list (logo left, title, date, summary, links) | `{{< presse logo="…png" journal="Le Temps" titre="« … »" date="…" lien="https://…" pdf="/uploads/….pdf" >}}Summary{{< /presse >}}` |

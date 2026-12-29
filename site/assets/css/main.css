@@ -274,6 +274,7 @@ main .accueil .carte > img { border-radius: var(--rayon); }
 .lien-discret { margin: 1.2rem 0; }
 .lien-discret svg { flex-shrink: 0; }
 .lien-note { display: block; font-size: .82rem; color: #5f6b66; margin-top: .15rem; }   /* author, date: note="…" */
+.carte-texte .lien-discret { margin: .7rem 0 0; }   /* at the bottom of a card */
 /* a list of them: one column on the left, all the same width (<div class="liens-discrets"> around them) */
 .liens-discrets { display: grid; grid-template-columns: minmax(0, 1fr); gap: .45rem; max-width: 40rem; margin: 1.5rem 0; }
 .liens-discrets .lien-discret { margin: 0; display: flex; }

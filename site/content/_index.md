@@ -56,7 +56,7 @@ L’ÉCART mène également un travail de **sensibilisation publique**. Elle met
 
 {{< carte titre="Festival de Films Santé Mentale et Prison Avril 2025" texte="Publication du premier résumé des huit tables rondes" image="/uploads/2026/08/Festival-Film.png" lien="/actions-concretes/#festival-04-25" >}}
 
-{{< carte titre="Communication" texte="Notre impératif : agir sur les mentalités. Les Newsletters de L'ÉCART" image="/uploads/2026/11/image012.png" lien="/actions-concretes/#bulletins-acc" >}}
+{{< carte titre="Communication" texte="Notre impératif : agir sur les mentalités." image="/uploads/2026/11/image012.png" lien="/actions-concretes/#bulletins-acc" bouton="Les Newsletters de L’ÉCART" bouton-lien="/actions-concretes/#newsletters" >}}
 
 </div>
 
