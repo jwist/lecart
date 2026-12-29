@@ -69,9 +69,12 @@ added to the site, propose to announce it there, and say whether as the spotligh
 what it would replace. Add it only after a yes: not everything new goes there, and nothing is added
 automatically.
 
-"La presse, nos choix" is one list, `data/presse.yaml`, shown in two places: the five most recent on
-the home page, all of them by year in the accordion of the same name on Actions concrètes (`#presse`).
-Add an article once, with its date; nothing is taken off.
+**Rule for "La presse, nos choix"** (association, December 2026): the home page always shows the five
+most recent articles; the accordion of the same name on Actions concrètes (`#presse`) shows them all, by
+year. Both read one list, `data/presse.yaml`. So whoever updates the accordion adds the article to that
+file, with its date, and the home page follows by itself. Never write an article directly in
+`content/actions-concretes.md` or in `data/actualites.yaml`: the other place would miss it. After adding
+one, look at both pages. Nothing is taken off the list.
 
 ## Agenda: hidden for now
 
