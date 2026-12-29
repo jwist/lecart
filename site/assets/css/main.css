@@ -19,7 +19,8 @@
   --vert-titre: #399a6d;
   --vert-bouton: #338460;  /* the original's button green #43AD7D, darkened until white text reaches 4.5:1 */  /* the site's green, a shade darker so large headings reach 3:1 */
   --bord: #dfe6e2;
-  --ocre: #9a5220;        /* link buttons (6:1 on white) */
+  --ocre: #9a5220;        /* every link: in the text and link buttons (6:1 on white) */
+  --ocre-fonce: #6f3a14;  /* a link in the text under the mouse */
   --ocre-clair: #d9a57f;  /* their outline */
   --rayon: 10px;
   --largeur: 760px;
@@ -37,13 +38,14 @@ h4 { font-size: 1.05rem; font-weight: 500; }
 /* subsection titles in the page text, turquoise as on lecart.ch (#1BC1B2 darkened to reach 4.5:1) */
 .page .contenu h3:not(.carte h3) { color: var(--turquoise-titre); font-weight: 600; font-size: 1.25rem; }
 .page .contenu h4 { font-size: 1.15rem; }
-a { color: var(--vert-fonce); }
-a:hover { color: var(--gris); }
+/* links in the text, on every page; menus, buttons and cards set their own colour */
+a { color: var(--ocre); }
+a:hover { color: var(--ocre-fonce); }
 img, video { max-width: 100%; height: auto; }
 /* Every picture in a page has rounded corners, wherever it comes from. Exceptions: the sky banners
    (edge to edge), the newspapers' logos, and pictures at the top of a tile, which the tile already rounds. */
 main img { border-radius: var(--rayon); }
-main .bandeau-image, main .bandeau-image img, main .presse-logo img, main .carte > img, main .carte-article img, main a.carte-rencontre img { border-radius: 0; }
+main .bandeau-image, main .bandeau-image img, main .presse-logo img, main .carte > img, main .carte-article img, main .carte-rencontre img { border-radius: 0; }
 main .accueil .carte > img { border-radius: var(--rayon); }
 :focus-visible { outline: 3px solid var(--turquoise); outline-offset: 2px; }
 .skip { position: absolute; left: -9999px; }
@@ -118,6 +120,7 @@ main .accueil .carte > img { border-radius: var(--rayon); }
 .contenu blockquote { border-left: 4px solid var(--vert); margin: 1.5em 0; padding: .2em 1.2em; font-style: italic; }
 .ancre { display: block; position: relative; }
 .etiquette { display: inline-block; background: var(--vert-fonce); color: #fff; border-radius: 999px; padding: .1em .8em; font-size: .85rem; text-decoration: none; margin: 0 .2em; }
+a.etiquette:hover { color: #fff; }
 .image-une img { border-radius: var(--rayon); display: block; margin: 0 auto; max-height: 480px; width: auto; }
 
 /* legal pages, measured on lecart.ch/mentions-legales: 1100px column, title right under the menu,
@@ -131,8 +134,6 @@ main .accueil .carte > img { border-radius: var(--rayon); }
 .page-legale .contenu h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 600; }
 .page-legale .contenu h3 { font-size: clamp(1.4rem, 2.6vw, 1.75rem); font-weight: 500; }
 .page-legale .contenu strong { color: #4f5459; }
-.page-legale .contenu a { color: #cc3366; text-decoration: none; }   /* the original's link pink (4.9:1 on white) */
-.page-legale .contenu a:hover { text-decoration: underline; }
 @media (min-width: 900px) { .page-legale .contenu { padding-left: 2.5rem; padding-right: 0; } }   /* the original's column sits 20px right of centre */
 
 /* home: laid out like lecart.ch (photo hero, then one band per heading) */
@@ -181,7 +182,7 @@ main .accueil .carte > img { border-radius: var(--rayon); }
 .affiche img { width: 100%; height: auto; border-radius: var(--rayon); display: block; }
 @media (max-width: 800px) { .affiche img { max-width: 11rem !important; margin: 0 auto; } }
 .colonne .encadre { margin: 0 0 .9rem; }   /* tiles in a column sit closer together */
-.encadre a[href^="tel:"] { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
+.encadre a[href^="tel:"] { text-decoration: none; border-bottom: 1px dotted currentColor; }
 .colonne.fond-vert, .colonne.fond-turquoise, .colonne.fond-gris { padding: 1.6rem 1.8rem; align-self: stretch; }
 .colonne.fond-vert { background: #e9f5f0; }
 .colonne.fond-turquoise { background: #ddf6f4; }
@@ -329,9 +330,14 @@ main .actu-une-image img { position: absolute; inset: 0; width: 100%; height: 10
 /* rencontres (shortcode rencontres, data/rencontres.yaml): cards that link to their page */
 a.carte-rencontre { text-decoration: none; color: inherit; transition: transform .15s, box-shadow .15s; }
 a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rgba(0,0,0,.1); }
-a.carte-rencontre img { aspect-ratio: auto; max-height: 340px; object-fit: contain; background: #fff; padding: .6rem .6rem 0; }
-.carte-rencontre-plus { display: inline-block; margin-top: .3rem; color: var(--vert-fonce); font-weight: 600; font-size: .95rem; }
+.carte-rencontre img { aspect-ratio: auto; max-height: 340px; object-fit: contain; background: #fff; padding: .6rem .6rem 0; }
+.carte-rencontre-plus { display: inline-block; margin-top: .3rem; color: var(--ocre); font-weight: 600; font-size: .95rem; }
 .rencontres.rencontres-affiche { grid-template-columns: 1fr; margin-top: .5rem; }
+.rencontres-affiche .carte-rencontre-date, .rencontres-affiche .carte-texte { text-align: center; }
+.rencontres-affiche .carte-texte { padding: .9rem 1rem 1.2rem; }
+.rencontres-affiche .carte-texte h3 { margin: 0; font-size: 1.35rem; font-weight: 600; }
+.rencontres-affiche .carte-texte h3 a { color: var(--turquoise-titre); text-decoration: none; }
+.rencontres-affiche .carte-texte h3 a:hover { text-decoration: underline; }
 .rencontres { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 .rencontres-vide { grid-column: 1 / -1; font-style: italic; margin: 0; }
 /* a rencontre's page */
@@ -358,7 +364,7 @@ a.carte-rencontre img { aspect-ratio: auto; max-height: 340px; object-fit: conta
 .carte-article-texte { padding: 1rem; }
 .carte-article h3 { margin: 0 0 .4em; color: var(--gris); }
 .carte-article p { margin: 0 0 .6em; font-size: .95rem; }
-.carte-article .lire { color: var(--vert-fonce); font-weight: 600; }
+.carte-article .lire { color: var(--ocre); font-weight: 600; }
 .a-lire { max-width: var(--large); margin: 0 auto; padding: 0 1rem 3rem; }
 
 /* accordion */
@@ -368,6 +374,16 @@ a.carte-rencontre img { aspect-ratio: auto; max-height: 340px; object-fit: conta
 .accordeon summary::after { content: "+"; position: absolute; right: 1.1rem; top: .7rem; font-size: 1.4rem; color: var(--vert-fonce); }
 .accordeon[open] summary::after { content: "–"; }
 .accordeon-corps { padding: 0 1.1rem 1rem; }
+/* bulletins (data/bulletins.yaml): first page of the PDF, date and subject, link button on the right */
+.bulletins { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr)); gap: 1rem; padding-top: .3rem; }
+.bulletin { display: flex; align-items: center; gap: 1.1rem; padding: .7rem; border: 1px solid var(--bord); border-radius: var(--rayon); background: #fff; }
+.bulletin-apercu { flex: none; width: 124px; aspect-ratio: 4 / 5; overflow: hidden; border: 1px solid var(--bord); border-radius: 6px; }
+.bulletin-apercu img { display: block; width: 122%; max-width: none; margin: -7% 0 0 -11%; border-radius: 0; }   /* the page's white margins stay out of the frame */
+.bulletin-texte { flex: 1; min-width: 0; }
+.bulletin-texte h3 { margin: 0 0 .3rem; }
+.bulletin-texte p { margin: 0; line-height: 1.45; }
+.bulletin .lien-discret { flex: none; margin: 0; }
+@media (max-width: 480px) { .bulletin { flex-wrap: wrap; } .bulletin-apercu { width: 96px; } .bulletin-texte { flex-basis: calc(100% - 96px - 1.1rem); } .bulletin .lien-discret { margin-left: calc(96px + 1.1rem); } }
 .accordeon.alterne { background: #f1f8f4; }   /* every other one in a run (assets/js/menu.js) */
 /* a lone link in a box shaped like a closed accordion (shortcode boite-lien) */
 sup { line-height: 0; }   /* superscripts (4ème, 1er) do not make their line taller */
@@ -468,12 +484,12 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 
 /* footer */
 /* footer, laid out like lecart.ch (#efefef, three columns over the full width, grey medium-weight
-   text, pink e-mail links, three 297px-wide buttons) but tighter: text 16px/23px, 36px buttons 10px
+   text, ochre e-mail links, three 297px-wide buttons) but tighter: text 16px/23px, 36px buttons 10px
    apart, no minimum height (the original is 17px/26px, 50px buttons 40px apart, 310px tall).
    Text #6b6b6b and buttons #338460 are a shade darker than the original's #7A7A7A / #43AD7D for contrast. */
 .pied { background: #efefef; color: #6b6b6b; font-weight: 500; font-size: 16px; line-height: 23px; }
 .pied a { color: #6b6b6b; text-decoration: none; }
-.pied a[href^="mailto:"] { color: #c23062; }
+.pied a[href^="mailto:"] { color: var(--ocre); }
 .pied a:hover { text-decoration: underline; }
 .pied .tel { font-size: 16px; }
 .pied-inner { display: grid; grid-template-columns: 328fr 445fr 445fr; padding: 6px 10px; }   /* more compact than lecart.ch (310px) */

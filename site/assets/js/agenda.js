@@ -185,7 +185,7 @@
     });
   });
 
-  // Rencontres (data/rencontres.yaml): a rencontre moves from "À l'affiche" to the past list
+  // Rencontres (data/rencontres.yaml): a rencontre moves from the next ones to the past list
   // the day after it ends.
   document.querySelectorAll('[data-rencontres]').forEach(function (liste) {
     var d = new Date(), aujourdhui = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');

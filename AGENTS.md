@@ -89,6 +89,10 @@ same width, icon before the title (sheet = PDF, arrow = page), optional grey lin
 (author, date). Every list of links on the site has this look. A new one uses the same block; never
 make another style for one page.
 
+Links inside a sentence or a list of text are underlined, in the same ochre, on every page (titles,
+menus, green buttons and cards keep their own colours). One place for them all: `a` and `a:hover`, near
+the top of `assets/css/main.css`.
+
 **To change the links of one section**, edit its list in the content: `<div class="liens-discrets">`
 with one `lien-discret` per line.
 
@@ -96,7 +100,7 @@ with one `lien-discret` per line.
 
 | What | Where |
 |---|---|
-| Colours (text and icon, outline) | `--ocre` and `--ocre-clair`, at the top of `assets/css/main.css` |
+| Colours (text and icon, outline) | `--ocre` (also the links in the text) and `--ocre-clair`, at the top of `assets/css/main.css` |
 | Button (size, border, spacing) and what happens under the mouse | `.lien-discret a` in `assets/css/main.css` |
 | List (one column, width, space between buttons) | `.liens-discrets` in `assets/css/main.css` |
 | Compact version, used by Les Actualités | `.liens-discrets.compacte` in `assets/css/main.css` |
@@ -108,7 +112,7 @@ with one `lien-discret` per line.
 | Page | Under |
 |---|---|
 | Home | Du Graap à L’ÉCART; Les Actualités (compact, three lists); one link in the Communication card |
-| Actions concrètes | accordions Les Newsletters, Les Publications, Les Médias (nos choix, three lists); ERS (one link); Café Prison (one link); Pétition; Festival: "Pour en savoir plus" and "Documentation" |
+| Actions concrètes | introduction (one link, Texte fondateur); the card of the next guest ("Pour en savoir plus"); accordions Les Newsletters, Les Publications, Les Médias (nos choix, three lists); ERS (one link); Café Prison (one link); Pétition; Festival: "Pour en savoir plus" and "Documentation" |
 | Association | L’Organisation; accordions "Madeleine Pont et le Graap à l’honneur", "Action Maladie Psychique et Prison" (four lists), "Rapports d’activités" |
 | Collectif 59 | Deux victoires coup sur coup |
 | Articles | Affaire Christian, Affaire Joseph 2, Affaire Raphaël, L’univers imaginaire de Raphaël |
@@ -128,8 +132,8 @@ How often these change is **to be defined** with the association.
 
 | Page | Sections (anchor) | Where the content is |
 |---|---|---|
-| Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; À l’affiche and past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
-| | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications, Médias | in the page |
+| Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; the next guest (large card on the right, without a heading: the association removed "À l’affiche") and the past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
+| | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications, Médias | in the page; bulletins in `data/bulletins.yaml` (a picture of each PDF’s first page, made by `scripts/vignettes.sh`) |
 | | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival de Film (`#festival-04-25`) | in the page |
 | Collectif 59, `content/collectif-59.md` | Une mission essentielle, Code pénal (`#code-penal`), Deux victoires (`#deux-victoires`), Assurances sociales (`#assurances`), Documentation (`#documentation`), Adresses utiles (`#adresses-utiles`) | in the page |
 | | Les Affaires (`#affaires`), L’Univers de… (`#univers-de`), Témoignages (`#temoignages`) | lists of articles, filled by their category |

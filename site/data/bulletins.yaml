@@ -1,0 +1,37 @@
+# Bulletins of the Groupe de Proches, shown on Actions concrètes in the accordion "Les Bulletins du
+# Groupe de Proches" (layouts/shortcodes/bulletins.html), newest first whatever the order here.
+#  - date: 2026-08-25        # day of the meeting
+#    titre: "*Entre Nous*"   # subject, in quotes; *…* for italics, <sup>…</sup> for superscript
+#    pdf: /uploads/…pdf      # then run scripts/vignettes.sh: it makes the picture of the first page
+bulletins:
+  - date: 2026-08-25
+    titre: "*Entre Nous*"
+    pdf: /uploads/2026/10/Bulletin_No8_25-aout-26_Entre-Nous.pdf
+
+  - date: 2026-07-28
+    titre: "*Entre Nous* — Parlons Émotions avec Astrid"
+    pdf: /uploads/2026/10/No7-Bulletin-28-juillet-ENTRE-NOUS-Parlons-Emotions-copie.docx.pdf
+
+  - date: 2026-06-30
+    titre: "*1<sup>re</sup> Assemblée générale de L’ÉCART* – 15 ans du Groupe de Proches"
+    pdf: /uploads/2026/10/No6a-Bulletin-30-juin-15-ans-des-Groupes-de-Proches-copie.docx.pdf
+
+  - date: 2026-05-26
+    titre: "*Invité* : Jean-Marc Knobel — La justice restaurative et l’art. 59 CPS"
+    pdf: /uploads/2026/10/No5-Bulletin-26-mai-Invite-Justice-restaurative-JMKV2.pdf
+
+  - date: 2026-04-28
+    titre: "*Visite :* Curabilis, Établissement d’exécution des mesures thérapeutiques, GE"
+    pdf: /uploads/2026/10/No4-Bulletin-28-avril-visite-a-Curabilis-copie.docx.pdf
+
+  - date: 2026-03-31
+    titre: "*Entre nous*"
+    pdf: /uploads/2026/09/No3-Bulletin-31-mars-ENTRE-NOUS-copie.pdf
+
+  - date: 2026-02-24
+    titre: "*Invitée* : Me Kathrin Gruber — Questions-réponses"
+    pdf: /uploads/2026/10/No2-Bulletin-24-fev.-Invite-KG-copie.docx.pdf
+
+  - date: 2026-01-27
+    titre: "*Entre nous*"
+    pdf: /uploads/2026/10/No1-Bulletin-27-janv.-Entre-nous-copie.docx.pdf

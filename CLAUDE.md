@@ -19,6 +19,7 @@ personal address into it.
 | Banner images | `site/assets/ciels/`, listed in `site/data/ciels.yaml` |
 | Groupe de Proches meeting programme (cards on Actions concrètes) | `site/data/programme.yaml` |
 | Rencontres and events with their own page (/event/<adresse>/, cards on Actions concrètes) | `site/data/rencontres.yaml` (template at the top), pages from `site/content/rencontres/_content.gotmpl` |
+| Bulletins of the Groupe de Proches (accordion on Actions concrètes, `{{< bulletins >}}`) | `site/data/bulletins.yaml`, then `scripts/vignettes.sh` for the picture of the first page |
 | "Les Actualités" on the home page (new on the site, press, activities) | `site/data/actualites.yaml` |
 | Documents page (PDF list) | `site/data/documents.yaml` |
 | Speakers' bios | `site/data/intervenants.yaml` |
@@ -85,7 +86,7 @@ Blocks (shortcodes) in the text:
 | Photos sliding by themselves (3 at a time, one step every 5 s, CSS only; still for people who reduce motion) | `{{< defile >}}` then one `![description](/uploads/….jpg)` per line, then `{{< /defile >}}` |
 | Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival (also when the id is on a `<span class="ancre">` just before it) |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |
-| Rencontres | `{{< rencontres >}}` (next ones, "À l'affiche") and `{{< rencontres passees >}}`: cards from `data/rencontres.yaml` linking to each page; a rencontre moves to the past list by itself |
+| Rencontres | `{{< rencontres >}}` (next ones, large cards with a centred title and a link button) and `{{< rencontres passees >}}`: cards from `data/rencontres.yaml` linking to each page; a rencontre moves to the past list by itself |
 | Link in a box (looks like a closed accordion, "+" on the right; accordions and these boxes that follow one another alternate white and pale green by themselves) | `{{< boite-lien lien="/uploads/…pdf" >}}Title{{< /boite-lien >}}` |
 | Article list | `{{< liste-articles categorie="temoignages" >}}` |
 | Agenda | `{{< agenda nombre="3" >}}` |

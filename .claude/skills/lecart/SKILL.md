@@ -63,8 +63,10 @@ Also ask, every time it applies:
 
 ### Bulletin du Groupe de Proches
 1. The PDF into uploads.
-2. On `actions-concretes.md`, in the accordion "Les Bulletins du Groupe de Proches", add a new
-   `## <date>` entry at the top, same shape as the others (subtitle in italics, `bouton` to the PDF).
+2. Add an entry to `site/data/bulletins.yaml` (`date`, `titre`, `pdf`), then run
+   `scripts/vignettes.sh`: it makes the picture of the PDF's first page, beside the PDF (`.jpg`).
+   The accordion on Actions concrètes shows it by itself, newest first. Commit the picture too, and
+   look at it: nothing private must be readable at the top of the page.
 3. Add it to `data/documents.yaml` (group "Bulletins du Groupe de Proches").
 4. Ask whether it also needs an article (category `bulletins`), as past bulletins had.
 5. On the home page, replace the bulletin in `site/data/actualites.yaml` (`activites`) by this one.
@@ -81,7 +83,7 @@ one from the request; when in doubt, ask.
 | Request sounds like | Where | What it shows |
 |---|---|---|
 | "le programme du semestre", "ajoute le 25 mai", a printed programme | `site/data/programme.yaml` | short cards: date band, title, one line |
-| "une rencontre avec un invité", "mets l'invitation en ligne", a poster or a guest's photo | `site/data/rencontres.yaml` | a card under "À l'affiche" with picture, and its own page `/event/<adresse>/` |
+| "une rencontre avec un invité", "mets l'invitation en ligne", a poster or a guest's photo | `site/data/rencontres.yaml` | a large card beside the text of the section, with picture, and its own page `/event/<adresse>/` |
 | "ajoute au calendrier", a date people should subscribe to | Google Calendar (recipe below; **hidden for now**) | the Agenda page and the home page |
 
 The same meeting may go in two or three of them: ask once ("aussi dans le programme et/ou le
@@ -113,7 +115,7 @@ other spelling, saying so.
   invent the time or the place: leave `heure` out if nobody gave it.
 - Pictures go to `site/static/uploads/<year>/<month>/`; convert a big PNG photo to JPEG
   (`sips -s format jpeg -s formatOptions 82 in.png --out out.jpg`).
-- It shows under "À l'affiche" until the day after (`fin`, or `date`), then moves by itself to the
+- It shows as a large card (no heading above it) until the day after (`fin`, or `date`), then moves by itself to the
   accordion "Rencontres et événements passés". A programme card on the same day links to the page.
 - Change a rencontre: edit its entry. Remove one: ask first (its address may be in e-mails
   already sent); keep old entries, they make the history.

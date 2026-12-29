@@ -45,10 +45,10 @@ html[data-palette] .bloc-pourquoi .contenu > h2,
 html[data-palette] .accueil .carte-texte h3 a { color: var(--gris); }
 
 html[data-palette] .page-legale .contenu { color: var(--texte-2); }
-html[data-palette] .page-legale .contenu a,
-html[data-palette] .pied a[href^="mailto:"] { color: var(--vert-fonce); }
 html[data-palette] .pied { background: var(--fond-gris); color: var(--texte-2); }
 html[data-palette] .pied a { color: var(--texte-2); }
+html[data-palette] .pied a[href^="mailto:"] { color: var(--ocre); }
+html[data-palette] .pied-reseaux a { color: #fff; }
 
 /* the switch */
 .palette-switch { position: fixed; right: 12px; bottom: 12px; z-index: 999; display: flex; gap: 2px; padding: 3px; background: #fff; border: 1px solid #ccc; border-radius: 999px; box-shadow: 0 2px 8px rgba(0,0,0,.18); font: 600 13px system-ui, sans-serif; }

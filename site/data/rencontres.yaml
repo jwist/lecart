@@ -1,5 +1,5 @@
 # Rencontres et événements, each with its own page (/event/<adresse>/) and a card on Actions
-# concrètes: the next ones under "À l'affiche", the others in "Rencontres et événements passés".
+# concrètes: the next ones as large cards, the others in "Rencontres et événements passés".
 # Pages come from content/rencontres/_content.gotmpl, cards from layouts/shortcodes/rencontres.html.
 #
 # Template for a new one (copy, fill in, delete the lines you do not need):
@@ -21,7 +21,7 @@
 #        url: https://…
 #    inscription: true                      # adds "S’annoncer à Karen" (text below)
 #
-# Order does not matter: they are sorted by date. A rencontre moves from "À l'affiche" to
+# Order does not matter: they are sorted by date. A rencontre moves from the next ones to
 # "passés" by itself the day after it took place (fin, or date), without a rebuild.
 # The short semester list (programme.yaml) links a date to its page when both have the same day.
 

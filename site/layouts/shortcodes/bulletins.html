@@ -1,0 +1,19 @@
+{{- /* The bulletins of the Groupe de Proches, from data/bulletins.yaml, newest first: one box each
+       with the first page of the PDF, the date, the subject and a link button (as on lecart.ch).
+       The picture is the PDF's name with .jpg, made by scripts/vignettes.sh. */ -}}
+<div class="bulletins">
+{{- range sort hugo.Data.bulletins.bulletins "date" "desc" }}
+{{- $date := partial "rencontre-dates" . }}
+{{- $image := replaceRE `\.pdf$` ".jpg" .pdf }}
+<div class="bulletin">
+{{- if fileExists (printf "static%s" $image) }}
+<a class="bulletin-apercu" href="{{ .pdf | partial "lien" }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="{{ $image | partial "lien" }}" alt="" loading="lazy"></a>
+{{- else }}{{ warnf "bulletins.yaml: no picture for %s (run scripts/vignettes.sh)" .pdf }}{{ end }}
+<div class="bulletin-texte">
+<h3>{{ partial "exposant" $date }}</h3>
+<p>{{ .titre | $.Page.RenderString }}</p>
+</div>
+{{ partial "lien-discret.html" (dict "lien" .pdf "texte" "PDF" "label" (printf "PDF du bulletin du %s" (plainify $date))) }}
+</div>
+{{- end }}
+</div>

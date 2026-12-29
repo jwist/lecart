@@ -19,7 +19,7 @@ Leurs interventions à ce congrès ont mis en évidence une **injustice profonde
 
 De cette solidarité émergent des initiatives concrètes et nous sommes ravies de vous les présenter dans cette page.
 
-[*Texte fondateur*](/uploads/2026/09/No1-Texte-fondateur.-copie-2.pdf)
+{{< lien-discret lien="/uploads/2026/09/No1-Texte-fondateur.-copie-2.pdf" >}}Texte fondateur{{< /lien-discret >}}
 
 ## Groupe de Proches - Trouble Mental et Prison {#groupe-de-proches}
 
@@ -35,7 +35,7 @@ Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, 
 
 {{% colonne %}}
 
-### À l’affiche {#a-l-affiche}
+<span id="a-l-affiche" class="ancre"></span>
 
 {{< rencontres >}}
 
@@ -74,7 +74,6 @@ Pour plus d’information, contactez Karen notre animatrice. Un accueil individu
 {{% /colonnes %}}
 
 {{< boite-lien lien="/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf" >}}Programme des rencontres du Groupe de Proches – 1<sup>er</sup> semestre 2027{{< /boite-lien >}}
-{{< boite-lien lien="/uploads/2026/09/No1-PROGRAMME-juin-dec.2026-.pdf" >}}Programme des rencontres du Groupe de Proches – 2<sup>ème</sup> semestre 2026{{< /boite-lien >}}
 {{< boite-lien lien="/actions-concretes/#bulletins-acc" >}}Bulletins mensuels du Groupe de Proches – 2026{{< /boite-lien >}}
 {{< boite-lien lien="/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /boite-lien >}}
 
@@ -132,53 +131,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% accordeon titre="Les Bulletins du Groupe de Proches" %}}
 
-## 25 août 2026
-
-*Entre Nous*
-
-{{< bouton lien="/uploads/2026/10/Bulletin_No8_25-aout-26_Entre-Nous.pdf" >}}PDF{{< /bouton >}}
-
-## 28 juillet 2026
-
-*Entre Nous* — Parlons Émotions avec Astrid
-
-{{< bouton lien="/uploads/2026/10/No7-Bulletin-28-juillet-ENTRE-NOUS-Parlons-Emotions-copie.docx.pdf" >}}PDF{{< /bouton >}}
-
-## 30 juin 2026
-
-*1re Assemblée générale de L’ÉCART* – 15 ans du Groupe de Proches
-
-{{< bouton lien="/uploads/2026/10/No6a-Bulletin-30-juin-15-ans-des-Groupes-de-Proches-copie.docx.pdf" >}}PDF{{< /bouton >}}
-
-## 26 mai 2026
-
-*Invité* : Jean-Marc Knobel — La justice restaurative et l’art. 59 CPS
-
-{{< bouton lien="/uploads/2026/10/No5-Bulletin-26-mai-Invite-Justice-restaurative-JMKV2.pdf" >}}PDF{{< /bouton >}}
-
-## 28 avril 2026
-
-*Visite :* Curabilis, Établissement d’exécution des mesures thérapeutiques, GE
-
-{{< bouton lien="/uploads/2026/10/No4-Bulletin-28-avril-visite-a-Curabilis-copie.docx.pdf" >}}PDF{{< /bouton >}}
-
-## 31 mars 2026
-
-*Entre nous*
-
-{{< bouton lien="/uploads/2026/09/No3-Bulletin-31-mars-ENTRE-NOUS-copie.pdf" >}}PDF{{< /bouton >}}
-
-## 24 février 2026
-
-*Invitée* : Me Kathrin Gruber — Questions-réponses
-
-{{< bouton lien="/uploads/2026/10/No2-Bulletin-24-fev.-Invite-KG-copie.docx.pdf" >}}PDF{{< /bouton >}}
-
-## 27 janvier 2026
-
-*Entre nous*
-
-{{< bouton lien="/uploads/2026/10/No1-Bulletin-27-janv.-Entre-nous-copie.docx.pdf" >}}PDF{{< /bouton >}}
+{{< bulletins >}}
 
 {{% /accordeon %}}
 
@@ -187,8 +140,8 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 <div class="liens-discrets">
 
 {{< lien-discret lien="https://newsletter.infomaniak.com/v3/campaigns/2007956/preview?signature=20343167810852452317524abca58c323c64b25a11fe8e07193a5083014363ef" >}}11 déc. 2026 – Le site web de L’ÉCART est EN LIGNE{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/18-dec2025-LECART-Une-deuxieme-victoire-et-lhistoire-de-Marc-handicap-mental-condamne-a-la-prison.pdf" >}}18 déc. 2025 – L’histoire de Marc, handicapé mental condamné à la prison{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/LECART-Premiere-VICTOIRE-au-Tribunal-federal.pdf" >}}28 nov. 2025 – L’ÉCART : Première VICTOIRE au Tribunal fédéral{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/12/LECART-18-decembre-2025-V3.pdf" >}}18 déc. 2025 – Handicap mental, abus carcéraux et nouvelles victoires au Tribunal fédéral{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/12/LECART-Victoire-Tribunal-federal-28-nov2025.pdf" >}}28 nov. 2025 – L’ÉCART : Première VICTOIRE au Tribunal fédéral{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/11/3-3-nov.-2025-–-Premiere-Newsletter-de-LECART.pdf" >}}3 nov. 2025 – Première Newsletter de L’ÉCART{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/11/Action-Maladie-psychique-et-Prison-du-Graap-Association-devient-Association-romande-LECART-Trouble-Mental-et-Prison.pdf" >}}23 juil. 2025 – L’Action Maladie Psychique et Prison du Graap devient : L’ÉCART – Trouble Mental et Prison{{< /lien-discret >}}
 

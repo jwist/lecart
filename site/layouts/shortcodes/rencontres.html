@@ -1,5 +1,6 @@
 {{/* Cards for the rencontres of data/rencontres.yaml, each linking to its page.
-       {{< rencontres >}}          the next ones, soonest first ("À l'affiche")
+       {{< rencontres >}}          the next ones, soonest first: large cards, the title centred as
+                                   a subsection and a link button (as on lecart.ch)
        {{< rencontres passees >}}  the past ones, latest first
      Which list a rencontre belongs to is set at build time and corrected in the browser
      (assets/js/agenda.js), so a rencontre moves to the past list the day after it ends. */}}
@@ -11,7 +12,17 @@
 {{- range sort $liste "jour" (cond $passees "desc" "asc") }}
 {{- $page := site.GetPage (printf "/rencontres/%s" .adresse) }}
 {{- $finie := lt .dernier $aujourdhui }}
-<a class="carte carte-rencontre" href="{{ $page.RelPermalink }}" data-fin="{{ .dernier }}"{{ if ne $finie $passees }} hidden{{ end }}>
+{{- if not $passees }}
+<div class="carte carte-rencontre" data-fin="{{ .dernier }}"{{ if $finie }} hidden{{ end }}>
+<p class="carte-rencontre-date">{{ partial "exposant" (partial "rencontre-dates" .) }}</p>
+{{- with .image }}<a href="{{ $page.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . | partial "lien" }}" alt="" loading="lazy"></a>{{ end }}
+<div class="carte-texte">
+<h3><a href="{{ $page.RelPermalink }}">{{ partial "exposant" .titre }}</a></h3>
+{{ partial "lien-discret.html" (dict "page" $page "texte" "Pour en savoir plus") }}
+</div>
+</div>
+{{- else }}
+<a class="carte carte-rencontre" href="{{ $page.RelPermalink }}" data-fin="{{ .dernier }}"{{ if not $finie }} hidden{{ end }}>
 <p class="carte-rencontre-date">{{ partial "exposant" (partial "rencontre-dates" .) }}</p>
 {{- with .image }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
 <div class="carte-texte">
@@ -19,6 +30,7 @@
 <span class="carte-rencontre-plus">Pour en savoir plus</span>
 </div>
 </a>
+{{- end }}
 {{- end }}
 <p class="rencontres-vide"{{ if where $liste "dernier" (cond $passees "lt" "ge") $aujourdhui }} hidden{{ end }}>{{ if $passees }}Pas encore de rencontre passée.{{ else }}La prochaine rencontre sera bientôt annoncée. Voir le programme ci-dessous.{{ end }}</p>
 </div>
