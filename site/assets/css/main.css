@@ -41,6 +41,9 @@ h4 { font-size: 1.05rem; font-weight: 500; }
 /* links in the text, on every page; menus, buttons and cards set their own colour */
 a { color: var(--ocre); }
 a:hover { color: var(--ocre-fonce); }
+/* a link inside the text is also in italics; the links that are buttons, or a list of files, stay upright */
+main :is(p, li, td, label) a:not([class]) { font-style: italic; }
+main :is(.lien-discret, .actu-suite, .rencontre-retour, .carte-rencontre-lien, .documents) a:not([class]) { font-style: normal; }
 img, video { max-width: 100%; height: auto; }
 /* Every picture in a page has rounded corners, wherever it comes from. Exceptions: the sky banners
    (edge to edge), the newspapers' logos, and pictures at the top of a tile, which the tile already rounds. */
@@ -214,7 +217,6 @@ a.etiquette:hover { color: #fff; }
 .bloc-pourquoi .contenu > blockquote { grid-column: 2; grid-row: 2 / span 2; border: 0; margin: 1em 0 0; padding: 0; font-style: normal; }
 .bloc-pourquoi .contenu > p:last-child { grid-column: 1 / -1; text-align: center; font-size: .9rem; margin-top: 1.5rem; }
 .bloc-graap h2 { text-align: center; margin-bottom: .2rem; }
-.bloc-graap li a { font-style: italic; }
 .bloc-partenaires p:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
 .bloc-partenaires p:last-child img { width: auto; height: auto; max-width: 150px; max-height: 80px; display: block; }   /* sizes as on lecart.ch */
 /* action cards: picture on the left, text on the right, two per row */

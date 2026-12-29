@@ -100,9 +100,10 @@ same width, icon before the title (sheet = PDF, arrow = page), optional grey lin
 (author, date). Every list of links on the site has this look. A new one uses the same block; never
 make another style for one page.
 
-Links inside a sentence or a list of text are underlined, in the same ochre, on every page (titles,
-menus, green buttons and cards keep their own colours). One place for them all: `a` and `a:hover`, near
-the top of `assets/css/main.css`.
+Links inside a sentence or a list of text are underlined, in the same ochre and **in italics**, on every
+page, by themselves: write a plain Markdown link, without asterisks (titles, menus, buttons, cards and the
+list of the Documents page stay upright). One place for them all: `a` and the rules just under it, near the
+top of `assets/css/main.css`.
 
 **To change the links of one section**, edit its list in the content: `<div class="liens-discrets">`
 with one `lien-discret` per line.
