@@ -142,15 +142,15 @@ a.etiquette:hover { color: #fff; }
 /* home: laid out like lecart.ch (photo hero, then one band per heading) */
 /* page banner (partials/bandeau.html), measured on lecart.ch: 448px high at 1280x900, 10px from
    the page edges (the home banner touches them), darkened 27%, white 42px title 18% of the width
-   from the top and 8% from the left */
-.bandeau { position: relative; overflow: hidden; display: flex; flex-direction: column; min-height: clamp(280px, 50vh, 560px); margin: 0 10px; padding: clamp(4.5rem, 18vw, 14.4rem) 28% 3rem 8%; color: #fff; background: #26343a; }
-.bandeau-accueil { margin: 0; }
+   from the top */
+.bandeau { position: relative; overflow: hidden; display: flex; flex-direction: column; min-height: clamp(280px, 50vh, 560px); margin: 0 10px; padding: clamp(4.5rem, 18vw, 14.4rem) 28% 3rem max(1rem, calc((100% - var(--large)) / 2 + 1rem - 10px)); color: #fff; background: #26343a; }   /* left: the title on the same edge as the titles of the sections (.contenu.large), 10px being the margin */
+.bandeau-accueil { margin: 0; padding-left: max(1rem, calc((100% - var(--large)) / 2 + 1rem)); }
 .bandeau-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .bandeau::after { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .27); }
 .bandeau-texte { position: relative; z-index: 1; }
 .bandeau h1 { color: #fff; font-size: clamp(2rem, 4vw, 2.625rem); line-height: 1.05; margin: 0; text-shadow: 0 1px 8px rgba(0,0,0,.3); }
 .bandeau p { font-size: 1rem; max-width: 27rem; margin: .9rem 0 0; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
-@media (max-width: 700px) { .bandeau { margin: 0; padding: 7rem 1.25rem 2rem; min-height: 260px; } }
+@media (max-width: 700px) { .bandeau { margin: 0; padding: 7rem 1rem 2rem; min-height: 260px; } }
 
 /* sections: one per "##" heading (partials/sections.html). The heading's classes pick the look:
    {.bande} pale green band, {.bande-turquoise} pale turquoise band, {.bande-grise} light grey band,
@@ -216,7 +216,7 @@ a.etiquette:hover { color: #fff; }
 .bloc-pourquoi .contenu > *, .bloc-graap .contenu > * { max-width: clamp(43.5rem, 38.4rem + 9vw, 47.5rem); box-sizing: border-box; }
 .bloc-pourquoi .contenu > :is(p, blockquote), .bloc-graap .contenu > p { font-size: 1.1875rem; }
 .bloc-pourquoi .contenu > h2 { color: #1d2327; }
-.bloc-pourquoi .contenu > blockquote { margin: 1.6em 0; font-style: normal; }
+.bloc-pourquoi .contenu > blockquote { margin: 1.6em 0; padding: 0; border: 0; font-style: normal; }   /* no green bar: the bold and the « » are enough */
 .bloc-pourquoi blockquote > :first-child { margin-top: 0; }
 .bloc-pourquoi blockquote > :last-child { margin-bottom: 0; }
 .bloc-graap h2 { margin-bottom: .2rem; }
