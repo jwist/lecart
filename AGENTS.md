@@ -146,7 +146,8 @@ Order: small ochre line, title, subtitle, author with place and date, picture, t
 | First paragraph | larger, by itself |
 | Sections | `##` headings, a thin line above each |
 | A quote that stands out (large green text, green bar) | `> ` before the paragraph |
-| A passage or a list put forward (green bar, normal text) | `{.en-avant}` on the line after the paragraph or the list; in a list, one bar per item |
+| A passage put forward (green bar, normal text) | `{.en-avant}` on the line after the paragraph |
+| One item of a list, more important than the others (it keeps its bullet, with the green bar) | the same line, indented by two spaces, after that item only; a blank line between the items |
 | Box at the end (dates, sources) | `{.encadre-article}` after the `##` heading; a table without headings reads as a list |
 
 Few passages put forward, or none stands out: ask the association which ones.

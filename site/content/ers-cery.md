@@ -3,7 +3,7 @@ title: ERS Cery
 layout: magazine
 surtitre: Un établissement de réinsertion sécurisé
 sous_titre: Un établissement thérapeutique pour exécuter des mesures pénales et civiles
-auteur: Catherine Favre, Lausanne, octobre 2025
+auteur: Lausanne, octobre 2025   # no name for now: the association is checking who wrote it
 bandeau: spirale-bleue
 date: '2026-09-01T09:32:56'
 lastmod: '2026-12-02T10:58:11'
@@ -18,7 +18,7 @@ Pourtant l’ERS répond à un besoin identifié depuis les années 2000 :
 - offrir aux détenus souffrant de troubles mentaux une alternative à la prison dans un cadre médical sécurisé, mais non carcéral. Ce type de structure offre un suivi psychiatrique adapté, élément fondamental pour la réussite de la réinsertion.
 
 - Mais aussi, pour **répondre aux exigences du Code pénal suisse art. 59 al. 2 et 3** qui précise que l’exécution d’une mesure thérapeutique doit s’effectuer « *dans un* ***établissement psychiatrique approprié*** *ou dans un établissement d’exécution des mesures. <…> Le traitement s’effectue dans un établissement fermé tant qu’il y a lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles infractions. »* Ce n’est que depuis le 1<sup>er</sup> janvier 2007, que l’alinéa 3 du CPS autorise explicitement l’exécution d’une mesure thérapeutique dans une prison, pour autant que le traitement soit assuré par du personnel qualifié.
-{.en-avant}
+  {.en-avant}
 
 ## Un projet né en 2007
 
@@ -30,7 +30,7 @@ En **2010** le projet d’ERS à Cery est confirmé par le Conseil d’État pou
 
 Pourtant, les autorités vaudoises vont encore hésiter sur le lieu, car elles doivent trancher entre deux projets, **deux philosophies** : une structure médicalisée dans l’espace pénitentiaire de la Plaine de l’Orbe, ou un espace carcéral dans l’enceinte de l’hôpital psychiatrique de Cery.
 
-En **2013**, le Grand Conseil accorde un **crédit de 106,6 millions de francs** pour la **construction du nouveau complexe psychiatrique de Cery**, qui comprendra **l’ERS**, une unité de 20 lits dans l’ancien bâtiment de la psychiatrie de l’âge avancé rénové et hautement sécurisé.
+> En **2013**, le Grand Conseil accorde un **crédit de 106,6 millions de francs** pour la **construction du nouveau complexe psychiatrique de Cery**, qui comprendra **l’ERS**, une unité de 20 lits dans l’ancien bâtiment de la psychiatrie de l’âge avancé rénové et hautement sécurisé.
 
 Le projet architectural du nouvel hôpital de psychiatrie générale est visionnaire et le chantier est colossal. Les travaux débutent en 2016 et la première pierre est posée l’année suivante.
 
