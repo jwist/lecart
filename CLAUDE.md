@@ -34,7 +34,8 @@ personal address into it.
 
 ## Content format
 
-An article (a new one uses the "magazine" format, `layout: magazine`: see "Online articles" in `AGENTS.md`):
+An article (a new one uses the "magazine" format, `layout: magazine`: see "Online articles" in `AGENTS.md`; a publication of
+L’ÉCART or an affaire uses `layout: publication`: see "Publications and affaires" there):
 
 ```markdown
 ---

@@ -46,7 +46,8 @@ Also ask, every time it applies:
 
 ### New article (news, testimony, affaire, univers de…, bulletin)
 1. `site/content/articles/<slug>.md` with the front matter from `CLAUDE.md` (`url: /<slug>/`),
-   in the magazine format (`layout: magazine`, see "Online articles" in `AGENTS.md`). Ask who the author is.
+   in the magazine format (`layout: magazine`, see "Online articles" in `AGENTS.md`). A publication of L’ÉCART or an affaire
+   uses `layout: publication` ("Publications and affaires" in `AGENTS.md`). Ask who the author is.
 2. Pictures and PDFs into `site/static/uploads/<this year>/<this month>/`, file names without
    spaces or accents. Shrink big photos: `sips -Z 2000 photo.jpg` (keep JPEG for photos).
 3. The first picture goes in `image:` only: the magazine format shows it under the title.

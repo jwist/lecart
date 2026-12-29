@@ -7,17 +7,18 @@ categories:
 - affaires
 image: /uploads/2026/10/christian-graap-1.png
 description: "« Libérez Christian ! » : en juin 2021, ses parents, sa curatrice et l’animatrice du Groupe de Proches dénoncent l’enfermement d’un patient-détenu privé des soins dont il a besoin."
+layout: publication
+rubrique: affaires
 ---
 
-![](/uploads/2026/10/christian-graap-1.png)
-
-« *Libérez Christian ! La maladie psychique n’est pas un crime, mais un trouble qui se soigne.* »
+> « *Libérez Christian ! La maladie psychique n’est pas un crime, mais un trouble qui se soigne.* »
 
 Ce cri, lancé en juin 2021 par les parents de Christian\*, sa curatrice et l’animatrice du Groupe de Proches, a révélé une injustice que vivent de nombreuses familles : en prison, un patient-détenu ne peut recevoir les soins spécialisés dont il a besoin. Leur lettre ouverte dénonçait une situation intenable : Christian avait purgé sa peine, mais restait enfermé dans un lieu inadapté, alors que son rétablissement exigeait un accompagnement psychiatrique dans une institution spécialisée.
 
 Une peine de prison qui sanctionnait certes une infraction. Mais sincèrement, une bagarre entre ex-bons copains sans lésion corporelle grave aurait-elle vraiment conduit Christian à la prison s’il n’avait pas été en plein délire psychotique au moment des faits ?
 
 \* Pseudonyme
+{.note}
 
 ## Le parcours de Christian : récit d’une vie bouleversée
 
@@ -29,13 +30,13 @@ En 2016, une rupture sentimentale le fragilise profondément. Il interrompt sa m
 
 En mai 2020, en plein Covid, Christian traverse une grave décompensation et agresse un ami d’enfance. Arrêté quelques jours plus tard, il passe par une succession de lieux de détention : la zone carcérale de la Blécherette, la prison de la Croisée, puis des séjours répétés en cellule forte et à l’UHPP de Curabilis. L’automne est marqué par une première expertise psychiatrique. C’est une période de grande instabilité, où la maladie prend toute la place et où la prison devient, faute d’alternative, le seul cadre proposé.
 
-![](/uploads/2026/09/Capture-decran-2026-09-12-a-04.22.38-218x300.png)
+**51 jours de détention 23 heures sur 24h, dans la cellule dessinée ci-dessous**
 
-![](/uploads/2026/09/Capture-decran-2026-09-12-a-04.22.23-207x300.png)
+![Plan d’une cellule, avec ses dimensions](/uploads/2026/09/Capture-decran-2026-09-12-a-04.22.38-218x300.png) ![Plan d’une autre cellule, avec ses dimensions](/uploads/2026/09/Capture-decran-2026-09-12-a-04.22.23-207x300.png)
+{.images-cote}
 
 **Dimensions officielles des cellules jouxtant celle de Christian**
-
-**51 jours de détention 23 heures sur 24h, dans la cellule dessinée ci-dessous**
+{.legende}
 
 ## 2021 : condamnation et exécution de la mesure
 
@@ -46,6 +47,8 @@ En avril 2021, Christian est condamné à douze mois de prison et à une mesure 
 Le placement en foyer, la libération conditionnelle, la sortie, la levée de la mesure pénale, une page tournée …
 
 Ce récit n’est pas seulement celui de Christian. Il est celui de nombreuses personnes dont la maladie psychique a croisé la justice pénale, et qui se retrouvent enfermées dans des lieux qui ne soignent pas. C’est pour elles que le Collectif 59 poursuit son engagement.
+
+## Pour aller plus loin {.encadre-article}
 
 <div class="liens-discrets">
 

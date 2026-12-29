@@ -7,19 +7,18 @@ categories:
 - non-classe
 image: /uploads/2026/08/imageAffaires.png
 description: "Résumé des débats et dialogues croisés du Festival Film–Santé mentale et Prison, par Elix Kordo (janvier 2026)."
+layout: publication
+rubrique: publications
+genre: Résumé
+sous_titre: "Festival de Film-Santé Mentale et Prison – Débats et dialogues croisés"
+auteur: "[Elix Kordo](/association/#bio-elix-kordo), janvier 2026"
 ---
 
-## Festival de Film-Santé Mentale et Prison
+La retranscription des débats et dialogues croisés du *Festival de film-Santé Mentale et Prison* a pu être réalisée grâce à la générosité de Madame Patricia Meylan. Alors que nous étions à la recherche d’un financement, *Mme Meylan* a spontanément proposé son soutien à L’ÉCART « *En mémoire de l’engagement de Madame Wilma Baer pour les personnes atteintes d’un handicap.* » *Par ce don, Madame Patricia Meylan a généreusement couvert les frais de rédaction des actes du festival.*
+{.chapo}
 
-– Résumé –
-
-Débats et dialogues croisés
-
-[*Elix Kordo, janvier 2026*](/association/#bio-elix-kordo)
-
-**La retranscription des débats et dialogues croisés du *Festival de film-Santé Mentale et Prison* a pu être réalisée grâce à la générosité de Madame Patricia Meylan. Alors que nous étions à la recherche d’un financement, *Mme Meylan* a spontanément proposé son soutien à L’ÉCART** « ***En mémoire de l’engagement de Madame Wilma Baer pour les personnes atteintes d’un handicap.*** » ***Par ce don, Madame Patricia Meylan a généreusement couvert les frais de rédaction des actes du festival.***
-
-**Nous lui adressons toute notre reconnaissance ainsi qu’à *Monsieur Elix Kordo* pour ce gros travail de retranscription et de résumé.**
+Nous lui adressons toute notre reconnaissance ainsi qu’à *Monsieur Elix Kordo* pour ce gros travail de retranscription et de résumé.
+{.chapo}
 
 Nous transmettons ici le résumé du dernier débat.
 
@@ -27,29 +26,22 @@ Les sept autres résumés vont suivre.
 
 ## 4<sup>ème</sup> débat - 7 avril 2025
 
-### **La prison,**
-
-### **un lieu approprié pour exécuter une mesure ?**
+### La prison, un lieu approprié pour exécuter une mesure ?
 
 *En guise de film pour clore ce festival, comment ne pas évoquer* [*Un Triomphe*](https://association.graap.ch/festival-graap/un-triomphe/) *d’Emmanuel Courcol et Irène Muscari, où des détenus montent* *En attendant Godot et prouvent que l’art, la confiance et la relation humaine permettent de renaître à la vie… même derrière les barreaux.*
 
 *Mais le débat a porté sur une réalité suisse.* *La prison est-elle un lieu approprié pour exécuter une mesure thérapeutique ? C’est autour de cette question que s’est articulée la discussion qui a clôturé quatre jours d’échanges autour de l’article 59 du Code pénal suisse (CPS) et de la détention des personnes atteintes de troubles mentaux. La problématique de la mesure thérapeutique ayant été décortiquée sous divers angles durant le festival, l’objectif de ce dernier débat était d’interroger la cohérence du système actuel et de dresser des perspectives et des pistes d’amélioration. Une manière de refermer le festival non pas sur un constat, mais sur un horizon.*
 
-**Les intervenant·e·s**
+### Les intervenant·e·s
 
 Les échanges ont réuni :
 
-M. [Raphaël Brossard](/liste-des-breves-biographies-des-intervenants/#raphael-brossard), Chef du service pénitentiaire vaudois ;
-
-Dre [Corinne Devaud Cornaz](/liste-des-breves-biographies-des-intervenants/#dre-corinne-devaud-cornaz), Médecin adjoint, Réseau fribourgeois de santé mentale ;
-
-Me [Jessica Jaccoud](/liste-des-breves-biographies-des-intervenants/#me-jessica-jaccoud), avocate et Conseillère nationale ;
-
-Dr [Patricia Meylan](/liste-des-breves-biographies-des-intervenants/#dr-patricia-meylan), Professeure de droit pénal ;
-
-Pr [Kerstin von Plessen](/liste-des-breves-biographies-des-intervenants/#prof-kerstin-von-plessen), Cheffe du Département de psychiatrie du CHUV ;
-
-Pr [Hans Wolff](/liste-des-breves-biographies-des-intervenants/#prof-hans-wolff), Médecin-chef du Service de médecine pénitentiaire GE et membre du Comité européen pour la prévention de la torture.
+- M. [Raphaël Brossard](/liste-des-breves-biographies-des-intervenants/#raphael-brossard), Chef du service pénitentiaire vaudois ;
+- Dre [Corinne Devaud Cornaz](/liste-des-breves-biographies-des-intervenants/#dre-corinne-devaud-cornaz), Médecin adjoint, Réseau fribourgeois de santé mentale ;
+- Me [Jessica Jaccoud](/liste-des-breves-biographies-des-intervenants/#me-jessica-jaccoud), avocate et Conseillère nationale ;
+- Dr [Patricia Meylan](/liste-des-breves-biographies-des-intervenants/#dr-patricia-meylan), Professeure de droit pénal ;
+- Pr [Kerstin von Plessen](/liste-des-breves-biographies-des-intervenants/#prof-kerstin-von-plessen), Cheffe du Département de psychiatrie du CHUV ;
+- Pr [Hans Wolff](/liste-des-breves-biographies-des-intervenants/#prof-hans-wolff), Médecin-chef du Service de médecine pénitentiaire GE et membre du Comité européen pour la prévention de la torture.
 
 ## La prison, par défaut
 

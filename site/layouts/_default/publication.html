@@ -1,0 +1,28 @@
+{{/* layout: publication. The common format of the texts of L’ÉCART, with two tops so that the reader
+     knows the section: rubrique "publications" (Actions concrètes) or "affaires" (Collectif 59).
+     Front matter: rubrique, genre, sous_titre, auteur (Markdown), pdf; for affaires also image, legende.
+     How to write one: AGENTS.md, "Publications and affaires". */}}
+{{ define "main" }}
+<article class="magazine publication" data-pagefind-body>
+  {{ $affaire := eq .Params.rubrique "affaires" }}
+  <div class="publication-banniere{{ if $affaire }} affaires{{ end }}">
+    {{ if $affaire }}{{ with resources.Get "affaires-lecart.svg" }}<img src="{{ .RelPermalink }}" width="1218" height="330" alt="Les Affaires, Collectif 59">{{ end }}
+    {{ else }}{{ with resources.Get "publications-lecart.jpg" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Les publications de L’ÉCART">{{ end }}{{ end }}
+  </div>
+  <header class="publication-tete">
+    <p class="publication-chemin">{{ if $affaire }}<a class="chemin" href="{{ partial "lien" "/collectif-59/" }}">Collectif 59</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/collectif-59/#affaires" }}">Les Affaires</a>{{ else }}<a class="chemin" href="{{ partial "lien" "/actions-concretes/" }}">Actions concrètes</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/actions-concretes/#publications" }}">Publications</a>{{ end }}</p>
+    <h1>{{ partial "exposant" .Title | replaceRE `(\p{L}+-\p{L}+)` `<span class="insecable">$1</span>` | safeHTML }}</h1>
+    {{ with .Params.sous_titre }}<p class="magazine-sous-titre">{{ partial "exposant" . }}</p>{{ end }}
+    {{ with .Params.auteur }}<p class="magazine-auteur">{{ . | markdownify }}</p>{{ end }}
+    {{ if or .Params.genre .Params.pdf }}<div class="publication-pdf">{{ with .Params.genre }}<p class="publication-genre">{{ . }}</p>{{ end }}{{ with .Params.pdf }}{{ partial "lien-discret.html" (dict "lien" . "texte" "Télécharger le PDF") }}{{ end }}</div>{{ end }}
+  </header>
+  {{ if $affaire }}{{ with .Params.image }}<figure class="publication-image"><img src="{{ . | partial "lien" }}" alt="">{{ with $.Params.legende }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
+  <div class="magazine-colonne magazine-texte">
+    {{/* no lone "?" or "»" at the start of a line */}}
+    {{ $html := .Content | replaceRE ` ([?!;:»])` "&nbsp;$1" | replaceRE `« ` "«&nbsp;" }}
+    {{ range partial "sections" $html }}
+    <section{{ with .classes }} class="{{ . }}"{{ end }}>{{ .html | safeHTML }}</section>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

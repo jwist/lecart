@@ -44,8 +44,8 @@ def url_to_file(path):
 ids = {f: {e["id"] for e in s.select("[id]")} for f, s in real.items()}
 
 # 1. counts
-arts = [f for f, s in real.items() if s.select_one("article.article")]
-check("25 articles built", len(arts) == 25, f"{len(arts)}")
+arts = [f for f, s in real.items() if s.select_one("article.article, article.publication")]
+check("32 articles built", len(arts) == 32, f"{len(arts)}")
 check("redirects: 34 speakers, /politique-de-cookies/, /accueil/", len(redirects) == 36, f"{len(redirects)} redirect pages")
 # the old event addresses are real pages again, one per entry of data/rencontres.yaml
 evts = sorted(f.parent.name for f in real if f.parent.parent.name == "event")

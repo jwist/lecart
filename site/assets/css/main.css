@@ -630,3 +630,40 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
   .magazine-texte section.encadre-article { padding: 1.1rem 1rem; }
   .magazine-texte td:first-child { width: 4.8rem; padding-right: .7rem; }
 }
+
+/* publications and affaires (layout: publication) */
+.publication-banniere { max-width: 60rem; margin: 0 auto 2.6rem; background: #f7f2ee; border-radius: var(--rayon); }
+.publication-banniere img { display: block; width: 100%; max-width: 46rem; margin: 0 auto; border-radius: 0; }
+.publication-tete { max-width: 54rem; margin: 0 auto; text-align: center; padding-bottom: 1.8rem; }
+.publication-tete .insecable { white-space: nowrap; }
+.publication-tete h1 { text-wrap: balance; }
+.publication-tete .magazine-sous-titre { color: var(--vert-titre); }
+.publication-pdf { display: flex; justify-content: center; margin-top: 1.1rem; }
+.publication-pdf .lien-discret { margin: 0; }
+.publication .magazine-texte > section:first-child > p.chapo { font-size: 1.25rem; line-height: 1.55; font-weight: 600; }
+.publication .magazine-texte p.chapo em { font-style: normal; } /* no bold italic in the font */
+.publication .magazine-texte > section:first-child > p:first-child:not(.chapo) { font-size: inherit; line-height: inherit; }
+.publication .magazine-texte h2 { text-align: center; color: var(--vert-titre); border-top: 0; padding-top: .6rem; margin: 2.2rem 0 .8em; }
+.publication .magazine-texte h3 { margin: 1.8em 0 .5em; text-wrap: balance; }
+.publication .magazine-texte p.question { font-weight: 600; color: var(--vert-fonce); margin: 1.8em 0 .5em; }
+.publication .magazine-texte section.encadre-article h2 { text-align: left; }
+.publication .magazine-texte section.encadre-article ul { margin: 0; padding-left: 1.2rem; }
+.publication .magazine-texte p.note { font-style: italic; font-size: 1rem; color: var(--gris); }
+.publication .magazine-texte h4 { font-size: 1.1rem; font-weight: 600; margin: 1.6em 0 .4em; }
+.publication .magazine-texte p.lettre { padding-left: 2.2rem; text-indent: -1.1rem; margin-bottom: .6em; }   /* a., b., c. in an article of law */
+.publication .magazine-texte p.images-cote { display: flex; justify-content: center; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.publication .magazine-texte p.legende { text-align: center; font-size: 1rem; }
+@media (max-width: 700px) {
+  .publication-banniere { margin-bottom: 1.6rem; }
+  .publication .magazine-texte > section:first-child > p.chapo { font-size: 1.12rem; }
+}
+
+.publication-banniere.affaires { background: #eaf4ee; }
+.publication-chemin { font: 500 .95rem "Poppins", sans-serif; color: var(--gris); margin: 0 0 .7rem; }
+.publication-chemin a.chemin { color: var(--ocre); text-decoration: none; }
+.publication-chemin a.chemin:hover { text-decoration: underline; }
+.publication-genre { margin: 0; padding: .15rem .8rem; border-radius: 999px; background: #eaf4ee; color: var(--vert-fonce); font: 600 .9rem/1.6 "Poppins", sans-serif; }
+.publication-pdf { margin-top: 1rem; gap: .8rem; flex-wrap: wrap; align-items: center; }
+.publication-image { margin: 0 auto 2rem; text-align: center; }
+.publication-image img { display: inline-block; max-width: min(100%, clamp(36.5rem, 28.4rem + 13vw, 41.5rem)); max-height: 30rem; width: auto; height: auto; }
+.publication-image figcaption { font-style: italic; font-size: 1rem; margin-top: .5rem; }

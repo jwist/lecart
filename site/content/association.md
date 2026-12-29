@@ -137,7 +137,7 @@ En 2016, j’ai repris du bénévolat lorsque Madeleine Pont m’a relancée pou
 
 </div>
 
-{{% accordeon titre="Le Parcours de Catherine Favre" %}}
+{{% accordeon titre="Le Parcours de Catherine Favre" id="bio-catherine-favre" %}}
 
 Quarante ans de journalisme au compteur et toujours la même envie d’écrire, de communiquer, de transmettre ; toujours le même émerveillement face à la richesse des rencontres avec des personnes de tout horizon dont on ne croiserait pas forcément la route autrement.
 
@@ -181,7 +181,7 @@ Depuis juin 2025, je suis la **coordinatrice de L’ÉCART – Trouble Mental et
 
 </div>
 
-{{% accordeon titre="Le Parcours de Claudia Andrade" %}}
+{{% accordeon titre="Le Parcours de Claudia Andrade" id="bio-claudia-andrade" %}}
 
 Claudia Andrade, étudiante en master de Droit, Sécurité et Criminologie.
 
@@ -199,7 +199,7 @@ Elle travaille aujourd’hui, en parallèle de ses études, dans un établisseme
 
 </div>
 
-{{% accordeon titre="Le Parcours de Jacqueline Couthon" %}}
+{{% accordeon titre="Le Parcours de Jacqueline Couthon" id="bio-jacqueline-couthon" %}}
 
 Licenciée en Sciences Naturelles, Jacqueline Couthon a été responsable d’un laboratoire d’analyses médicales au Bénin et spécialiste en management de la qualité au Centre de Recherche Nestlé à Lausanne, tout en pratiquant les massages appris aux USA.
 
@@ -253,7 +253,7 @@ Accompagner les personnes mourantes ainsi que les familles en deuil est un aspec
 
 </div>
 
-{{% accordeon titre="Le Parcours d’Elix Kordo" %}}
+{{% accordeon titre="Le Parcours d’Elix Kordo" id="bio-elix-kordo" %}}
 
 Diplômé·e d’un Master en sciences sociales de la santé, Elix Kordo se passionne pour les problématiques complexes. Le sujet des mesures thérapeutiques regroupant ses domaines d’intérêt, à la croisée de la détention, la santé psychique et les politiques publiques, c’est tout naturellement qu’iel en a fait son sujet de mémoire de fin d’études, consacré à l’analyse des enjeux encadrant la construction des mesures thérapeutiques en problème public dans l’espace romand. Aujourd’hui chercheur·euse en sciences sociales, Elix met au service de L’ÉCART sa capacité à saisir la complexité des débats et à la restituer avec clarté et fidélité en assurant l’écriture des résumés des échanges du festival.
 

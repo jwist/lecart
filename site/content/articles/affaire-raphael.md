@@ -7,11 +7,10 @@ categories:
 - affaires
 image: /uploads/2026/09/Capture-decran-2026-09-12-a-04.27.54.png
 description: "Tout patient a droit à l’équivalence des soins, même en prison : le parcours de Raphaël révèle les incohérences des mesures thérapeutiques de l’article 59."
+layout: publication
+rubrique: affaires
+legende: "« Autoportrait », un dessin illustrant la vie en prison de Raphaël"
 ---
-
-![](/uploads/2026/09/Capture-decran-2026-09-12-a-04.27.54-801x1024.png)
-
-*« Autoportrait », un dessin illustrant la vie en prison de Raphaël*
 
 ## Tout patient a droit à l’équivalence des soins, même en prison
 
@@ -85,9 +84,7 @@ Actuellement (septembre 2026), un nouveau recours est dans l’attente d’une d
 
 Septembre 2026, [*Catherine Favre*](/association/#bio-catherine-favre)
 
-**Pour aller plus loin :**
-
-RTS – 36.9  – 18 octobre 2023 :
+## Pour aller plus loin {.encadre-article}
 
 <div class="liens-discrets">
 

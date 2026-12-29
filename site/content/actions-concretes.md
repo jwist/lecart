@@ -75,7 +75,7 @@ Pour plus d’information, contactez Karen notre animatrice. Un accueil individu
 
 {{< boite-lien lien="/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf" >}}Programme des rencontres du Groupe de Proches – 1<sup>er</sup> semestre 2027{{< /boite-lien >}}
 {{< boite-lien lien="/actions-concretes/#bulletins-acc" >}}Bulletins mensuels du Groupe de Proches – 2026{{< /boite-lien >}}
-{{< boite-lien lien="/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /boite-lien >}}
+{{< boite-lien lien="/une-eloge-poetique-aux-proches/" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /boite-lien >}}
 
 ## Communication {#communication}
 
@@ -105,7 +105,7 @@ L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses New
 
 #### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal.
 
-**Lire** [*24 Heures*](https://epaper.24heures.ch/read/124/124/2025-11-28/7) **:** « *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf) de L’ÉCART
+**Lire** [*24 Heures*](https://epaper.24heures.ch/read/124/124/2025-11-28/7) **:** « *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/victoire-au-tribunal-federal/) de L’ÉCART
 
 {{% /encadre %}}
 
@@ -121,7 +121,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 #### À la Une, de L’ÉCART
 
-**Rébellion** à Bellechasse ; émission RTS « **Vacarme** » ; **rapport** accablant de la Commission des visiteurs vaudoise… *[Petit tour d’horizon avec L’ÉCART.](/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf)*
+**Rébellion** à Bellechasse ; émission RTS « **Vacarme** » ; **rapport** accablant de la Commission des visiteurs vaudoise… *[Petit tour d’horizon avec L’ÉCART.](/derriere-les-murs-du-penitencier/)*
 
 {{% /encadre %}}
 
@@ -149,19 +149,19 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% /accordeon %}}
 
-{{% accordeon titre="Les Publications de L’ÉCART" %}}
+{{% accordeon titre="Les Publications de L’ÉCART" id="publications" %}}
 
 <div class="liens-discrets">
 
-{{< lien-discret lien="/uploads/2026/12/Double_peine_pour_Marc.pdf" note="de Catherine Favre, décembre 2025" >}}Double peine pour Marc, condamné à la prison en raison de son handicap mental{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf" >}}Commentaire et résumé de L’ÉCART concernant l’arrêt du TF du 7.10.2025{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf" note="de Catherine Favre, mars 2026" >}}Derrière les murs du pénitencier{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/03/Brochure-Les-mesures-du-CPS-mars2026.pdf" >}}Brochure Les mesures du Code pénal suisse, mars 2026{{< /lien-discret >}}
+{{< lien-discret lien="/double-peine-pour-marc/" note="de Catherine Favre, décembre 2025" >}}Double peine pour Marc, condamné à la prison en raison de son handicap mental{{< /lien-discret >}}
+{{< lien-discret lien="/victoire-au-tribunal-federal/" >}}Commentaire et résumé de L’ÉCART concernant l’arrêt du TF du 7.10.2025{{< /lien-discret >}}
+{{< lien-discret lien="/derriere-les-murs-du-penitencier/" note="de Catherine Favre, mars 2026" >}}Derrière les murs du pénitencier{{< /lien-discret >}}
+{{< lien-discret lien="/les-mesures-du-code-penal-suisse/" >}}Brochure Les mesures du Code pénal suisse, mars 2026{{< /lien-discret >}}
 {{< lien-discret lien="/resume-4eme-debat/" >}}Festival 2025 – Résumé du 4<sup>ème</sup> débat : La prison, un lieu approprié pour exécuter une mesure ?{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf" >}}Logique carcérale – logique thérapeutique – juillet 2026{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/10/Entre-logique-therapeutique-et-logique-securitaire-Claudia-Andrade-V6oct-2026.pdf" >}}Entre thérapie et sécurité, une tension – Claudia Andrade{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/10/Visibiliser-linvisible.pdf" >}}Visibiliser l’invisible – Elix Kordo, janvier 2025{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /lien-discret >}}
+{{< lien-discret lien="/entre-logique-therapeutique-et-logique-carcerale/" >}}Logique carcérale – logique thérapeutique – juillet 2026{{< /lien-discret >}}
+{{< lien-discret lien="/entre-logique-therapeutique-et-logique-securitaire/" >}}Entre thérapie et sécurité, une tension – Claudia Andrade{{< /lien-discret >}}
+{{< lien-discret lien="/visibiliser-linvisible/" >}}Visibiliser l’invisible – Elix Kordo, janvier 2025{{< /lien-discret >}}
+{{< lien-discret lien="/une-eloge-poetique-aux-proches/" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /lien-discret >}}
 {{< lien-discret lien="/larticle-59-un-veritable-contresens/" note="Interview de la Prof. Cristina Ferreira – p. Catherine Favre" >}}L’article 59, un véritable contresens{{< /lien-discret >}}
 {{< lien-discret lien="/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/" note="Interview du Dr. D. Marcot – p. Catherine Favre – 2025" >}}Un établissement psychiatrique médico-légal à la place de la prison{{< /lien-discret >}}
 {{< lien-discret lien="/les-derives-securitaires-de-larticle-59/" note="Interview du Prof. Bruno Gravier – p. Catherine Favre – 2024" >}}Les dérives sécuritaires de l’article 59 du Code pénal suisse{{< /lien-discret >}}
