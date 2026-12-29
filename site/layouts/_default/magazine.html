@@ -1,12 +1,13 @@
 {{ define "main" }}
 {{/* The format of the long articles ("magazine"): title first, then the picture, then one narrow
-     column of text (about 75 characters a line). A page or an article asks for it in its front matter:
+     column of text (75 to 85 characters a line, with the width of the window). A page or an article asks for it in its front matter:
        layout: magazine
        bandeau: spirale-bleue        the picture (see data/ciels.yaml), or image: for an article
        surtitre: …                   optional, small line above the title
        sous_titre: …                 optional, under the title
        auteur: Prénom Nom, lieu, mois et année     optional
      In the text: the first paragraph is shown larger; "> " makes a quote stand out;
+     "{.en-avant}" on the line after a paragraph or a list puts it forward with a green bar;
      a heading marked {.encadre-article} puts its section in a pale green box (a table of dates and
      sources reads as a list there). The look is in main.css, "long articles". */}}
 <article class="magazine" data-pagefind-body>

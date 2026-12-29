@@ -153,6 +153,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 <div class="liens-discrets">
 
+{{< lien-discret lien="/uploads/2026/12/Double_peine_pour_Marc.pdf" note="de Catherine Favre, décembre 2025" >}}Double peine pour Marc, condamné à la prison en raison de son handicap mental{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf" >}}Commentaire et résumé de L’ÉCART concernant l’arrêt du TF du 7.10.2025{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf" note="de Catherine Favre, mars 2026" >}}Derrière les murs du pénitencier{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/03/Brochure-Les-mesures-du-CPS-mars2026.pdf" >}}Brochure Les mesures du Code pénal suisse, mars 2026{{< /lien-discret >}}

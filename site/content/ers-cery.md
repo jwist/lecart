@@ -18,6 +18,7 @@ Pourtant l’ERS répond à un besoin identifié depuis les années 2000 :
 - offrir aux détenus souffrant de troubles mentaux une alternative à la prison dans un cadre médical sécurisé, mais non carcéral. Ce type de structure offre un suivi psychiatrique adapté, élément fondamental pour la réussite de la réinsertion.
 
 - Mais aussi, pour **répondre aux exigences du Code pénal suisse art. 59 al. 2 et 3** qui précise que l’exécution d’une mesure thérapeutique doit s’effectuer « *dans un* ***établissement psychiatrique approprié*** *ou dans un établissement d’exécution des mesures. <…> Le traitement s’effectue dans un établissement fermé tant qu’il y a lieu de craindre que l’auteur ne s’enfuie ou ne commette de nouvelles infractions. »* Ce n’est que depuis le 1<sup>er</sup> janvier 2007, que l’alinéa 3 du CPS autorise explicitement l’exécution d’une mesure thérapeutique dans une prison, pour autant que le traitement soit assuré par du personnel qualifié.
+{.en-avant}
 
 ## Un projet né en 2007
 
@@ -31,7 +32,7 @@ Pourtant, les autorités vaudoises vont encore hésiter sur le lieu, car elles d
 
 En **2013**, le Grand Conseil accorde un **crédit de 106,6 millions de francs** pour la **construction du nouveau complexe psychiatrique de Cery**, qui comprendra **l’ERS**, une unité de 20 lits dans l’ancien bâtiment de la psychiatrie de l’âge avancé rénové et hautement sécurisé.
 
-Le projet architectural du nouvel hôpital de psychiatrie générale est visionnaire et le chantier est colossal. Le**s** travaux débutent en 2016 et la première pierre est posée l’année suivante.
+Le projet architectural du nouvel hôpital de psychiatrie générale est visionnaire et le chantier est colossal. Les travaux débutent en 2016 et la première pierre est posée l’année suivante.
 
 ## Des bâtiments neufs… sans l’ERS
 
@@ -40,6 +41,7 @@ Le projet architectural du nouvel hôpital de psychiatrie générale est visionn
 En 2021 deux nouvelles unités sont mises en service : l’Unité Psychiatrique de Crise pour personnes avec Handicap Mental et l’Unité de Soins Psychiatriques Fermée pour Mineurs.
 
 **Mais de l’ERS, toujours rien**.
+{.en-avant}
 
 Alors que le nouvel hôpital psychiatrique est inauguré en grande pompe en septembre 2023, l’établissement censé accueillir les patients sous mesure thérapeutique reste un **projet sur papier**.
 
@@ -73,7 +75,7 @@ On peut également s’interroger sur **la capacité de la psychiatrie contempor
 
 ## Une question de volonté politique ?
 
-« On ne peut plus se contenter d’emprisonner des personnes malades », rappelait déjà en 2013 le rapport du Conseil d’État.
+> « On ne peut plus se contenter d’emprisonner des personnes malades », rappelait déjà en 2013 le rapport du Conseil d’État.
 
 Pour les partisans du projet, l’ERS n’est pas un luxe mais une urgence humanitaire et sécuritaire. Lors du Festival de Film – Santé Mentale et Prison en avril 2025, les personnalités romandes invitées, confrontées quotidiennement aux questions de droits humains, de justice, de santé mentale et de détention l’ont exprimé clairement : les prisons romandes ne sont pas pensées, ni équipées pour soigner et encore moins pour exécuter des mesures thérapeutiques selon l’art. 59 du CPS. La création de lieux spécifiques pour les soins en santé mentale est reconnue comme évidente.
 
@@ -90,6 +92,7 @@ Les bases existent : **des crédits votés**, un site identifié, une architec
 Si la mise en service est aujourd’hui envisagée pour 2028, c’est aussi l’occasion de repenser le dispositif à la lumière des besoins contemporains, d’intégrer les avancées en psychiatrie, en sécurité et en droits humains, et de construire un établissement réellement à la hauteur des enjeux.
 
 L’ÉCART continuera de porter ce dossier avec détermination, aux côtés des professionnels, des familles et des personnes concernées. Parce qu’un lieu de soins sécurisé n’est pas un luxe : c’est une condition essentielle pour garantir des traitements efficaces, protéger les droits fondamentaux et offrir une véritable chance de réinsertion.
+{.en-avant}
 
 Et avec l’engagement de toutes et tous, cet établissement verra le jour.
 

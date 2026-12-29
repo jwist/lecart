@@ -45,10 +45,11 @@ Also ask, every time it applies:
 ## Recipes
 
 ### New article (news, testimony, affaire, univers de…, bulletin)
-1. `site/content/articles/<slug>.md` with the front matter from `CLAUDE.md` (`url: /<slug>/`).
+1. `site/content/articles/<slug>.md` with the front matter from `CLAUDE.md` (`url: /<slug>/`),
+   in the magazine format (`layout: magazine`, see "Online articles" in `AGENTS.md`). Ask who the author is.
 2. Pictures and PDFs into `site/static/uploads/<this year>/<this month>/`, file names without
    spaces or accents. Shrink big photos: `sips -Z 2000 photo.jpg` (keep JPEG for photos).
-3. The first picture goes both in `image:` (lists, sharing) and at the top of the text.
+3. The first picture goes in `image:` only: the magazine format shows it under the title.
 4. It shows by itself on its category page. On the home page it shows only if it is announced in
    `site/data/actualites.yaml` ("À découvrir sur le site"): propose it every time (spotlight or link,
    and what it replaces), and add it only after a yes.

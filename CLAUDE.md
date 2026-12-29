@@ -34,10 +34,12 @@ personal address into it.
 
 ## Content format
 
-An article:
+An article (a new one uses the "magazine" format, `layout: magazine`: see "Online articles" in `AGENTS.md`):
 
 ```markdown
 ---
+layout: magazine
+auteur: Prénom Nom, lieu, mois et année
 title: Témoignage de la maman de Christian
 date: '2026-12-20T10:00:00'
 url: /temoignage-de-la-maman-de-christian/

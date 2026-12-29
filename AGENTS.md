@@ -78,7 +78,7 @@ pages that exist elsewhere on the site (a meeting, the Groupe de Proches section
 create a page or a full list of the activities, and do not add a button like "Toute la presse" there.
 
 **The full press list is not a choice.** The accordion "La presse, nos choix" on Actions concrètes
-(`#presse`) shows every article, by year, from `data/presse.yaml`. A new article is added once, in that
+(`#presse`) shows every article, by year (each year folds with a triangle, the latest one is open), from `data/presse.yaml`. A new article is added once, in that
 file, with its date; nothing is taken off. Then ask whether it goes in the showcase: if the home page has
 a choice (`choix`), the new article does not appear there by itself. Never write an article directly in
 `content/actions-concretes.md`.
@@ -130,6 +130,29 @@ with one `lien-discret` per line.
 
 To list them again: `grep -rn "lien-discret\|liens-discrets" site/content` (those of Les Actualités are in
 `data/actualites.yaml`).
+
+## Online articles: the "magazine" format
+
+Chosen by the association in December 2026, first used on L’ERS de Cery (`content/ers-cery.md`, the
+example to copy). **Every new article to read online uses it**: `layout: magazine` in the front matter.
+The articles published before keep their look; move one to this format only when the association asks.
+
+Order: small ochre line, title, subtitle, author with place and date, picture, then one column of text.
+
+| What | How |
+|---|---|
+| Small line above the title, subtitle, author | `surtitre:`, `sous_titre:`, `auteur:` (Prénom Nom, lieu, mois et année) in the front matter, all optional. The author is never written again at the end of the text; ask who it is |
+| Picture | `bandeau:` (key of `data/ciels.yaml`) or `image:` |
+| First paragraph | larger, by itself |
+| Sections | `##` headings, a thin line above each |
+| A quote that stands out (large green text, green bar) | `> ` before the paragraph |
+| A passage or a list put forward (green bar, normal text) | `{.en-avant}` on the line after the paragraph or the list; in a list, one bar per item |
+| Box at the end (dates, sources) | `{.encadre-article}` after the `##` heading; a table without headings reads as a list |
+
+Few passages put forward, or none stands out: ask the association which ones.
+
+Line length: 75 characters on a small window, up to 85 on a large one, never more (`.magazine-colonne`).
+The look is in `assets/css/main.css`, "long articles"; the template is `layouts/_default/magazine.html`.
 
 ## Footer (every page)
 
