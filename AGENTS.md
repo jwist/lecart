@@ -65,13 +65,34 @@ about what goes in or how many. Each time, ask the association’s staff which s
 forward, in each of the three subsections. Suggest something (what is new, and what it would replace),
 and change the showcase only after their answer.
 
-**Without a choice, fall back on the most recent items.**
+**For now, nothing is chosen** (association, 29 December 2026): each subsection keeps its title and its small
+line, with three dots under them. That is `montrer: false` in `data/actualites.yaml`, one for each
+subsection. When they have chosen for one of them, fill it in and set `montrer: true` there; the others
+keep their dots. What the file holds under `montrer: false` is the former content, not a choice.
+
+**Once a subsection is shown again, without a choice, fall back on the most recent items.**
 
 | Subsection | What it is for | Without a choice | To show a choice |
 |---|---|---|---|
-| À découvrir sur le site | what is new on the site: one page or article in the spotlight, with its picture, and a few links | what is there stays; suggest the newest pages and texts | `decouvrir` (`une`, `liens`) |
+| À découvrir sur le site | what is new on the site: pages and texts | what is there stays; suggest the newest pages and texts | `decouvrir`, `liens` |
 | La presse, nos choix | press articles, then the button "Toute la presse" to the full list | the five most recent of `data/presse.yaml`, by itself | `presse`, `choix`: the `lien` of each article wanted, in order. Empty the list to go back to the most recent |
 | Activités de L’ÉCART | the group’s own activities: meetings, general assembly, bulletins | the next two meetings, by themselves from `data/programme.yaml`, and the latest bulletin | `activites`: `prochaines` (how many meetings, 0 for none) and `liens`. What has a `date` disappears by itself the day after |
+
+**Two kinds of links** (chosen by the association in December 2026), both as wide as one column, to mix
+freely in the three subsections:
+
+| Kind | What it shows | How |
+|---|---|---|
+| Simple | arrow, or sheet for a PDF; title; a small grey line (newspaper, author, date) | `titre`, `note`, `lien` |
+| With a picture | picture on the left; title; a text of **four lines at most** (about 150 characters); the same small grey line. **Exactly as tall as three simple links**, gaps included | the same, plus `image` and `texte` |
+
+`image` is a key of `data/ciels.yaml` or an upload. Take a photo or a drawing: a poster with words is cut.
+For the press, an entry of `choix` is the `lien` alone, or `lien` + `image` + `texte`. For a meeting of the
+programme, write a link with the same `date` in `activites`: it takes the place of the automatic one.
+On a wide window "À découvrir" fills two columns, left then right, with the press and the activities below;
+on a phone everything is in one column and the text is never cut. The template is
+`layouts/partials/lien-actu.html`; the look is in `assets/css/main.css`, "its two kinds of links". Never
+add a third kind for one item.
 
 **"Activités de L’ÉCART" has no page of its own**, and that is on purpose: it is only a set of links to
 pages that exist elsewhere on the site (a meeting, the Groupe de Proches section, a bulletin…). Do not
@@ -117,6 +138,7 @@ with one `lien-discret` per line.
 | List (one column, width, space between buttons) | `.liens-discrets` in `assets/css/main.css` |
 | Compact version, used by Les Actualités | `.liens-discrets.compacte` in `assets/css/main.css` |
 | Icons, their place, the grey line | `layouts/partials/lien-discret.html` |
+| Link with a picture, only in Les Actualités | `.lien-image` in `assets/css/main.css`, `layouts/partials/lien-actu.html` |
 | Small "Lire en ligne" / "PDF" buttons of the press articles | `.presse-liens` in `assets/css/main.css`, icons in `layouts/shortcodes/presse.html` |
 
 **Where the link sections are**:

@@ -1,0 +1,13 @@
+{{- /* One link of "Les Actualités" (data/actualites.yaml), in one of its two forms:
+       - simple: the white button with its icon (lien-discret.html);
+       - with a picture, when the entry has an "image": picture on the left, title, up to four lines
+         of text, grey line; as tall as three simple links.
+       titre, lien, note; image: a key of data/ciels.yaml, an upload, or { image, position }; texte. */ -}}
+{{- if .image -}}
+{{- $image := partial "bandeau-image" (dict "Params" (dict "bandeau" .image) "File" (dict "Path" "data/actualites.yaml")) -}}
+{{- $v := $image.img -}}{{- if gt $v.Width 600 -}}{{- $v = $v.Resize "600x webp q75" -}}{{- end -}}
+{{- $externe := or (hasPrefix .lien "http") (strings.HasSuffix .lien ".pdf") -}}
+<a class="lien-image" href="{{ partial "lien" .lien }}"{{ if $externe }} target="_blank" rel="noopener"{{ end }}><span class="lien-image-photo"><img src="{{ $v.RelPermalink }}" width="{{ $v.Width }}" height="{{ $v.Height }}" alt="" loading="lazy" style="object-position: {{ $image.position | safeCSS }}"></span><span class="lien-image-texte"><strong>{{ partial "exposant" .titre }}</strong>{{ with .texte }}<span class="lien-image-corps">{{ partial "exposant" . }}</span>{{ end }}{{ with .note }}<span class="lien-note">{{ partial "exposant" . }}</span>{{ end }}</span></a>
+{{- else -}}
+{{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" .note) }}
+{{- end -}}

@@ -234,25 +234,37 @@ a.etiquette:hover { color: #fff; }
   .accueil .carte { grid-template-columns: 120px 1fr; gap: 1rem; }
 }
 /* "Les Actualités": what is new on the site across the top, press and activities below */
-.actu, .actu-haut { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
-.actu-haut { grid-template-columns: 1.25fr 1fr; align-items: start; }
+.actu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
 .actu { margin-top: 1.8rem; }
 .bloc-actualites h3 { margin: 1rem 0 .2rem; }
 .bloc-actualites .liens-discrets { margin-bottom: 0; }
 .actu-sous { margin: 0 0 .8rem; font-size: .9rem; color: #5f6b66; }
+/* a subsection waiting for the association's choice: three dots; all three waiting: side by side */
+.actu-attente { margin: 0; font-size: 2rem; line-height: 1; letter-spacing: .1em; color: var(--ocre); }
+.actu-toutes-en-attente { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem 2rem; }
+.actu-toutes-en-attente .actu { display: contents; }
 .actu-suite { margin: .7rem 0 0; text-align: center; }
 .actu-suite a { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .9rem; border: 1px solid var(--ocre-clair); border-radius: 999px; background: #fff; font-size: .95rem; text-decoration: none; }
 .actu-suite a:hover, .actu-suite a:focus-visible { color: var(--ocre); border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }
-.actu-une { display: grid; grid-template-columns: 42% 1fr; background: #fff; border: 1px solid var(--ocre-clair); border-radius: var(--rayon); overflow: hidden; color: #33403b; text-decoration: none; }
-.actu-une:hover, .actu-une:focus-visible { color: #33403b; border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }
-.actu-une-image { position: relative; min-height: 118px; }
-main .actu-une-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
-.actu-une-texte { padding: .7rem .9rem .8rem; font-size: .9rem; line-height: 1.4; }
-.actu-une-texte > * { display: block; }
-.actu-une strong { color: var(--ocre); font-size: 1.05rem; margin: .1rem 0; }
-.actu-etiquette { font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--vert-fonce); }
-@media (max-width: 800px) { .actu, .actu-haut { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; } .actu-haut { gap: .35rem; } .actu-une { max-width: 40rem; } }
-@media (max-width: 480px) { .actu-une { grid-template-columns: 1fr; } }
+/* its two kinds of links (layouts/partials/lien-actu.html): the rows are the height of a simple link,
+   and a link with a picture takes three of them, gaps included */
+.bloc-actualites .liens-discrets { max-width: none; grid-auto-rows: minmax(3.1rem, auto); }
+.bloc-actualites .lien-discret, .bloc-actualites .lien-discret a { height: 100%; box-sizing: border-box; }
+.bloc-actualites .liens-discrets.actu-haut { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
+.bloc-actualites .liens-discrets > .lien-image, .bloc-actualites .avec-image { grid-row: span 3; }
+.lien-image { display: grid; grid-template-columns: 38% 1fr; height: 100%; box-sizing: border-box; background: #fff; border: 1px solid var(--ocre-clair); border-radius: var(--rayon); overflow: hidden; color: #33403b; text-decoration: none; }
+.lien-image:hover, .lien-image:focus-visible { color: #33403b; border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }
+.lien-image-photo { position: relative; }
+main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+.lien-image-texte { display: flex; flex-direction: column; justify-content: center; padding: .5rem .9rem; line-height: 1.35; }
+.lien-image strong { color: var(--ocre); font-size: 1rem; font-weight: 600; line-height: 1.3; }
+.lien-image-corps { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; flex-shrink: 0; margin: .1rem 0 .15rem; font-size: .88rem; }
+.lien-image .lien-note { margin: 0; font-size: .78rem; }
+@media (max-width: 800px) {
+  .actu, .actu-toutes-en-attente { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .bloc-actualites .liens-discrets.actu-haut { grid-template-columns: minmax(0, 1fr); }
+  .lien-image-corps { display: block; }   /* the text is never cut on a phone: the tile grows */
+}
 .liste-simple { padding-left: 1.1em; }
 .liste-simple li { margin: .4em 0; }
 .liste-simple time { color: var(--gris); font-size: .9em; white-space: nowrap; }

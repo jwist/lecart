@@ -3,21 +3,28 @@
 # the most recent items.
 # Every list shows in the order written here, except the activities, sorted by date.
 #
-# A link:
-#   titre: the text of the button
-#   note:  the small grey line under it (newspaper and date, author…), optional
-#   lien:  /page/, /uploads/….pdf or https://…
+# montrer: false hides what a subsection holds and shows three dots under its titles, until the
+# association has chosen what to put there. Then change it to: montrer: true
+#
+# Two kinds of links, the same width, to mix freely in the three subsections:
+# 1. Simple: an arrow (or a sheet for a PDF), the title, a small grey line.
+#      titre: the text of the button
+#      note:  the small grey line under it (newspaper and date, author…), optional
+#      lien:  /page/, /uploads/….pdf or https://…
+# 2. With a picture, as tall as three simple links: the same three, plus
+#      image: a key of data/ciels.yaml, or /uploads/….jpg (a photo or a drawing: a poster with text is cut);
+#             to choose the part that shows: image: { image: /uploads/….jpg, position: center top }
+#      texte: four lines at most, about 150 characters
 
 # 1. "À découvrir sur le site": new pages and texts of the site
 decouvrir:
-  # The one in the spotlight, with a picture. Only "page" is needed (its address on this site):
-  # the picture is the page's banner (or the article's image), the title and text are its own unless written here.
-  une:
-    page: /ers-cery/
-    etiquette: Nouvelle page
-    titre: L’ERS de Cery
-    texte: L’établissement prévu à Prilly n’a toujours pas vu le jour, alors que les besoins ne cessent d’augmenter.
+  montrer: false   # no choice yet
   liens:
+    - titre: L’ERS de Cery
+      texte: L’établissement prévu à Prilly n’a toujours pas vu le jour, alors que les besoins ne cessent d’augmenter.
+      note: Nouvelle page
+      lien: /ers-cery/
+      image: spirale-bleue
     - titre: Un établissement psychiatrique médico-légal à la place de la prison
       note: Interview, 24 nov. 2026
       lien: /un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/
@@ -27,14 +34,20 @@ decouvrir:
 
 # 2. "La presse, nos choix"
 presse:
+  montrer: false   # no choice yet
   # The articles to put forward: the "lien" of each, copied from data/presse.yaml, in the order wanted.
   # Empty ([]): the five most recent articles, by themselves. Example:
   #   choix:
   #     - /uploads/2026/03/prison-info-2025-02-f-2.pdf
+  # With a picture (the title and the grey line still come from data/presse.yaml):
+  #     - lien: /uploads/2026/03/prison-info-2025-02-f-2.pdf
+  #       image: /uploads/….jpg
+  #       texte: …
   choix: []
 
 # 3. "Activités de L’ÉCART"
 activites:
+  montrer: false   # no choice yet
   # The next meetings of the Groupe de Proches come by themselves from data/programme.yaml.
   prochaines: 2     # how many of them to show
   # Anything else. With a "date" (YYYY-MM-DD) the link takes its place among the meetings, shows its
