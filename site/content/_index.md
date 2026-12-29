@@ -48,7 +48,7 @@ L’ÉCART mène également un travail de **sensibilisation publique**. Elle met
 
 <div class="cartes">
 
-{{< carte titre="Le Groupe de Proches" texte="plus présent que jamais, joue son rôle d’accueil, d’alerte, de soutien et de mobilisation. Il est le cœur de l'action de L'ÉCART. Karen Hafsett Nye en est l’animatrice." image="/uploads/2026/11/image009.png" lien="/actions-concretes/#groupe-de-proches" >}}
+{{< carte titre="Le Groupe de Proches" texte="plus présent que jamais, joue son rôle d’accueil, d’alerte, de soutien et de mobilisation. Il est le cœur de l’action de L’ÉCART. Karen Hafsett Nye en est l’animatrice." image="/uploads/2026/11/image009.png" lien="/actions-concretes/#groupe-de-proches" >}}
 
 {{< carte titre="Café Prison" texte="Café Prison, le prochain en Valais ?" image="/uploads/2026/08/Affiche-Cafe-Prison-13-l.webp" lien="/actions-concretes/#cafe-prison-ac" >}}
 

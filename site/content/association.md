@@ -353,7 +353,7 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 {{< lien-discret lien="https://www.rts.ch/play/tv/36-9/video/la-psychiatrie-en-milieu-carceral?urn=urn:rts:video:3721584" note="36.9 du 18 janvier 2012" >}}La psychiatrie en milieu carcéral{{< /lien-discret >}}
 {{< lien-discret lien="https://www.rts.ch/play/tv/mise-au-point/video/larticle-59--un-article-controverse?urn=urn:rts:video:13167287" note="Mise au Point du 12 juin 2022" >}}Mal interné{{< /lien-discret >}}
 {{< lien-discret lien="https://www.rts.ch/emissions/36-9/2023/video/soigner-en-prison-26947206.html#14400350" note="36.9 du 18 octobre 2023" >}}Soigner en prison{{< /lien-discret >}}
-{{< lien-discret lien="https://www.rts.ch/audio-podcast/2024/audio/detenus-psychiques-le-piege-de-l-article-59-28485432.html" note="Hautes Fréquences du 28 avril 2024" >}}Détenus psychiques : Le piège de lʹarticle 59{{< /lien-discret >}}
+{{< lien-discret lien="https://www.rts.ch/audio-podcast/2024/audio/detenus-psychiques-le-piege-de-l-article-59-28485432.html" note="Hautes Fréquences du 28 avril 2024" >}}Détenus psychiques : Le piège de l’article 59{{< /lien-discret >}}
 
 </div>
 
@@ -446,7 +446,7 @@ Annulation de l’Assemblée Générale prévue le 23 juin ; Election du comité
 
 **Juillet**
 
-Pic-nic du groupe Facebook « Même pas seul(e) » (176 membres actuellement)
+Piquenique du groupe Facebook « Même pas seul(e) » (176 membres actuellement)
 
 À la suite du départ de Madeleine Pont et de Nelly Perey, Dominique Hafner présidente de l’Association, et Colette Brunner vice-présidente, ont rejoint le Conseil de Fondation du Graap-F
 
@@ -679,7 +679,7 @@ Le centre de la Rive à Montreux a signé un contrat de prestation avec la commu
 **Février**
 Le Comité approuve la proposition de la directrice d’implanter le mode sociocratique de gouvernance au sein du GRAAP. Celui-ci est présenté à l’Assemblée générale.
 
-La Berge à Nyon signe un contrat avec la Fondation Baud. C’est un contrat de prestation atelier avec 4 travailleurs AI pour l’entretien extérieur et intérieur et à la livraison de linge aux particuliers de la région morgienne.
+La Berge à Nyon signe un contrat avec la Fondation Baud. C’est un contrat de prestation atelier avec 4 travailleurs AI pour l’entretien extérieur et intérieur et la livraison de linge aux particuliers de la région morgienne.
 
 **Octobre**
 Une délégation de 3 membres du GRAAP a participé au XIVe colloque de l’AQRP (Association québécoise pour la réadaptation psychosociale) « Rétablissement et citoyenneté dans l’espace francophone ». 2 membres sont intervenus lors d’une conférence (Les mouvements d’usagers, un exemple suisse) et d’un atelier (Affirmer sa citoyenneté dans le cadre de la démocratie suisse).

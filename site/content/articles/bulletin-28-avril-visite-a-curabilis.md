@@ -99,7 +99,7 @@ Cette visite a été riche, dense, parfois bouleversante. Elle a permis de mettr
 - où l’on protège, mais où l’on contraint ;
 - où l’on espère, mais où l’on attend longtemps.
 
-Pour L’ÉCART, une conviction se renforce : tant qu’il n’y aura pas des institutions de soins offrant des espaces fermés, tant que l’art. 59 al. 3 permettra d’exécuter une mesure thérapeutique en prison, la tension entre soin et contrainte restera insoluble.
+Pour L’ÉCART, une conviction se renforce : tant qu’il n’y aura pas d’institutions de soins offrant des espaces fermés, tant que l’art. 59 al. 3 permettra d’exécuter une mesure thérapeutique en prison, la tension entre soin et contrainte restera insoluble.
 
 *Jacqueline Couthon, 5 mai 2026*
 

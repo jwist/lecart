@@ -73,7 +73,7 @@ Mais depuis 2007, un ajout à l’alinéa 3 autorise l’exécution de mesures t
 
 Nous tenons à souligner la très précieuse collaboration de L’ÉCART avec [**Me Kathrin Gruber**](/liste-des-breves-biographies-des-intervenants/#me-kathrin-gruber).
 
-Elle donne énormément de son temps à notre cause et aux traitements de nos dossiers emblématiques.
+Elle donne énormément de son temps à notre cause et au traitement de nos dossiers emblématiques.
 
 *Sortie de fin d’année 2025 et fête du succès des deux arrêts fédéraux*
 
@@ -99,7 +99,7 @@ Une bataille de gagnée. La suivante : obtenir la suppression de l’ajout à l�
 
 {{< lien-discret lien="/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf" >}}Commentaire et résumé-Arrêt_TF_7.10.2025 de C. Favre{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf" >}}Entre logique thérapeutique et logique carcérale, une impasse structurelle{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/Article-24HEURES-28.11.2025-Trouble-mental-et-prison.pdf" >}}24Heures-28.11.2025 de Flavienne Wahli di Matteo{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/Article-24HEURES-28.11.2025-Trouble-mental-et-prison.pdf" >}}24Heures-28.11.2025 de Flavienne Wahli Di Matteo{{< /lien-discret >}}
 {{< lien-discret lien="https://jusletter.weblaw.ch/juslissues/2024/1215/la-sante-des-prisonn_76ee465358.html__ONCE&login=false" >}}La santé en prison – Arrêt de la Cour européenne des droits de l’homme, 21 octobre 2024{{< /lien-discret >}}
 
 </div>
@@ -108,7 +108,7 @@ Une bataille de gagnée. La suivante : obtenir la suppression de l’ajout à l�
 
 À travers quelques situations emblématiques, portées par le courage et la détermination de proches et de leur patient-détenu, le Collectif 59 met en lumière les dérives de l’art. 59 al. 3 CPS.
 
-Ces Affaires, que nous pouvons présenter publiquement, sont la voix de celles et ceux qui vivent l’injustice d’une mesure exécutée en prison. Elles incarnent notre volonté de rendre la justice plus humaine. Aux côtés des patients-détenus et de leurs proches, L’ÉCART cherche des réponses concrètes : maintenant, ensemble, que fait-on, où va-t-on, avec qui ? En constituant un réseau autour de chaque Affaire, L’ÉCART coordonne les ressources disponibles et apporte soutien, conseils et expertise — sociale, psychiatrique et judiciaire — en collaboration avec son avocate, Me Kathrin Gruber. En un premier temps, Christian\*, accompagné de ses proches s’est engagé activement pour témoigner publiquement de son parcours carcéral. Puis d’autres patients-détenus avec leurs proches sortent aussi courageusement de l’ombre.
+Ces Affaires, que nous pouvons présenter publiquement, sont la voix de celles et ceux qui vivent l’injustice d’une mesure exécutée en prison. Elles incarnent notre volonté de rendre la justice plus humaine. Aux côtés des patients-détenus et de leurs proches, L’ÉCART cherche des réponses concrètes : maintenant, ensemble, que fait-on, où va-t-on, avec qui ? En constituant un réseau autour de chaque Affaire, L’ÉCART coordonne les ressources disponibles et apporte soutien, conseils et expertise — sociale, psychiatrique et judiciaire — en collaboration avec son avocate, Me Kathrin Gruber. En un premier temps, Christian\*, accompagné de ses proches, s’est engagé activement pour témoigner publiquement de son parcours carcéral. Puis d’autres patients-détenus avec leurs proches sortent aussi courageusement de l’ombre.
 
 Vous retrouverez dans cette rubrique le récit de certaines de ces « Affaires ».
 
@@ -124,7 +124,7 @@ Vous retrouverez dans cette rubrique le récit de certaines de ces « Affaires �
 
 Ils dessinent, écrivent et témoignent de leur expérience de vie à travers de multiples formes d’expression. **Certains s’évadent dans des univers artistiques imaginaires**, d’autres racontent leur journée sous mesure thérapeutique en prison (art. 59 al.3 CPS). Une mesure qui les maintient en détention pour une durée indéterminée.
 
-Ils racontent leur quotidien, leurs réalisations, leurs projets, mais aussi leurs rêves et leurs espoirs. Dans un système judiciaire implacable, créer et s’exprimer constituent non seulement une fenêtre ouverte, mais aussi une manière de **redonner du sens à leur quotidien, de redevenir acteur de sa vie.**
+Ils racontent leur quotidien, leurs réalisations, leurs projets, mais aussi leurs rêves et leurs espoirs. Dans un système judiciaire implacable, créer et s’exprimer constituent non seulement une fenêtre ouverte, mais aussi une manière de **redonner du sens à leur quotidien, de redevenir acteurs de leur vie.**
 
 L’ÉCART encourage la production de ces patients détenus. **Cette rubrique leur est dédiée.**
 

@@ -34,7 +34,7 @@ De ce fait, les personnes sous article 59.3 CP sont quasiment systématiquement 
 
 Des exemples à suivre en Suisse alémanique ?
 
-En Suisse alémanique, sept sites proposent un service hospitalier de psychiatrie forensique (Etoine, UPD de Berne ; Clinique de médecine légale, UPK de Bâle, qui dispose aussi d’un service forensique pour mineurs) ; Clinique de psychiatrie médico-légale à Aarau ; Centre de psychiatrie légale de Thurgovie ; Centre de psychiatrie légale des Grisons, à Coire ; Service de psychiatrie légale de Saint-Gall ; Unité de psychiatrie légale, PUK Zurich à Rheinau).
+En Suisse alémanique, sept sites proposent un service hospitalier de psychiatrie forensique (Etoine, UPD de Berne ; Clinique de médecine légale, UPK de Bâle, qui dispose aussi d’un service forensique pour mineurs ; Clinique de psychiatrie médico-légale à Aarau ; Centre de psychiatrie légale de Thurgovie ; Centre de psychiatrie légale des Grisons, à Coire ; Service de psychiatrie légale de Saint-Gall ; Unité de psychiatrie légale, PUK Zurich à Rheinau).
 
 En revanche, il n’existe pas d’établissement psychiatrique approprié en Suisse romande (à l’exception de la prison aménagée de Curabilis). Aucune institution psychiatrique publique ne veut assumer la prise en charge de ces patients.
 
@@ -58,7 +58,7 @@ S’inspirer de la nouvelle science psychiatrique
 
 Pour toutes ces raisons, nous proposons une prise en charge psychiatrique s’inscrivant contre l’assimilation des malades mentaux dangereux à des délinquants. Un des fondements de la nouvelle science psychiatrique (appelée alors « aliénisme ») était de proposer un « enfermement protecteur », d’une nature radicalement différente de « l’enfermement punitif ».
 
-Comme l’institution psychiatrique du 21<sup>ème</sup> siècle se veut non coercitive, sans fermeture, et proposant surtout des prises en charge de crise, force est de constater qu’un certain nombre de malades sévèrement et chroniquement atteints risque d’échapper à ce cadre basé sur la capacité du patient à coopérer volontairement et se retrouvent sans prise en charge adaptée dans des structures ouvertes. Leurs cas nécessitent de longs séjours, des cadres bienveillants, apaisés et contenants et un travail institutionnel de longue haleine, dont on peut espérer comme conséquence heureuse, une réintégration responsable dans la société.
+Comme l’institution psychiatrique du 21<sup>ème</sup> siècle se veut non coercitive, sans fermeture, et proposant surtout des prises en charge de crise, force est de constater qu’un certain nombre de malades sévèrement et chroniquement atteints risquent d’échapper à ce cadre basé sur la capacité du patient à coopérer volontairement et se retrouvent sans prise en charge adaptée dans des structures ouvertes. Leurs cas nécessitent de longs séjours, des cadres bienveillants, apaisés et contenants et un travail institutionnel de longue haleine, dont on peut espérer comme conséquence heureuse, une réintégration responsable dans la société.
 
 Plus d’efficacité avec des économies à long terme
 
@@ -129,7 +129,7 @@ L’importance d’approches complémentaires
 
 Chaque patient sera au bénéfice d’un plan de soin, s’intégrant dans son plan d’exécution de la sanction. Quelques ateliers de productions, avec rémunération, pourraient avoir leur place, pour des patients qui en seraient (devenus) capables. On peut concevoir des activités de sous-traitance, et un magasin pour vendre au public des productions du Centre.
 
-La prise en charge adéquate des troubles mentaux graves sera au premier plan, mais des approches complémentaires s’adressant aux diverses problématiques de violences, de développement de l’empathie, des aptitudes sociales compléteront l’offre de soin et faisant appel à des professionnels d’horizons divers.
+La prise en charge adéquate des troubles mentaux graves sera au premier plan, mais des approches complémentaires s’adressant aux diverses problématiques de violences, de développement de l’empathie, des aptitudes sociales compléteront l’offre de soin et feront appel à des professionnels d’horizons divers.
 
 Intervention de pairs-aidants et collaboration avec les proches
 
@@ -159,7 +159,7 @@ L’architecture du centre devra favoriser le bien-être et le sentiment de séc
 
 Des évaluations scientifiques rigoureuses
 
-Des évaluations scientifiques et des études, tant médicales, forensiques que criminologiques, devront pouvoir être régulièrement réalisées, pour permettre à la fois une vision la plus objective possible et régulière de l’adéquation des moyens et des buts. Un regard tiers ne peut qu’améliorer continument les pratiques, à soutenir l’innovation thérapeutique et à favoriser l’échange scientifique et la reconnaissance du travail accompli. La prévention du passage à l’acte sera un point important du travail scientifique que permettra l’existence du centre.
+Des évaluations scientifiques et des études, tant médicales, forensiques que criminologiques, devront pouvoir être régulièrement réalisées, pour permettre à la fois une vision la plus objective possible et régulière de l’adéquation des moyens et des buts. Un regard tiers ne peut qu’améliorer continument les pratiques, soutenir l’innovation thérapeutique et favoriser l’échange scientifique et la reconnaissance du travail accompli. La prévention du passage à l’acte sera un point important du travail scientifique que permettra l’existence du centre.
 
 ## Les plus-values en 9 points
 

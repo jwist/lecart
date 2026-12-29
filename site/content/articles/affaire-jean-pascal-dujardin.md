@@ -114,6 +114,6 @@ Découvrir : Le Travail personnel d’application – Attestation Fédérale de 
 
 🟢  À partir du dossier et d’entretiens avec Jean-Pascal Dujardin, Claudia Andrade, en stage à L’ÉCART en mars dernier, a rédigé un remarquable article [*Entre thérapie et sécurité une tension*](/uploads/2026/10/Entre-logique-therapeutique-et-logique-securitaire-Claudia-Andrade-V6oct-2026.pdf)*– Regards d’une étudiante en criminologie sur l’incarcération d’un jeune de 18 ans condamné à une mesure thérapeutique (art. 59).*
 
-🟢**Newsletters** N°2 (28 novembre 2025) : « [*Enfin une victoire au Tribunal fédéral*](https://association.graap.ch/premiere-victoire-au-tribunal-federal/)».
+🟢**Newsletter** N°2 (28 novembre 2025) : « [*Enfin une victoire au Tribunal fédéral*](https://association.graap.ch/premiere-victoire-au-tribunal-federal/)».
 
 🟢 [*Arrêt de la Cour européenne des droits de l’homme du 20 février 2024*](https://www.isdh.ch/fr/infoportal/les-droits-humains-en-un-coup-doeil/tous-les-jugements-cour-edh-concernant-la-suisse/cedh-i-l-contre-la-suisse-2024) concluant à la violation des articles 4 et 5 de la CEDH dans une affaire relevant de l’article 59 du Code pénal suisse.

@@ -23,7 +23,7 @@ Depuis peu, il bénéficie d’autorisations de conduite accompagnée. Ces petit
 
 Dans le texte à découvrir ici, il raconte la sortie organisée à l’occasion de l’anniversaire de sa mère.
 
-Arrivé au restaurant les pieds enchaînés dans un véhicule portant en gros caractères le nom de la prison, surveillé durant tout le repas par deux gardiens et deux policiers, rien n’a altéré sa joie de serrer sa mère dans ses bras. D’origine alémanique, Karl a écrit son texte dans un français appris en prison. Par souci de lisibilité, nous avons quelque peu remanié son texte tout en restant fidèle à son propos. Et qu’importe la syntaxe, écrire, mettre des mots sur ce qu’il vit au quotidien, est peut-être l’une des dernières choses qui le maintient debout et en vie.
+Arrivé au restaurant les pieds enchaînés dans un véhicule portant en gros caractères le nom de la prison, surveillé durant tout le repas par deux gardiens et deux policiers, rien n’a altéré sa joie de serrer sa mère dans ses bras. D’origine alémanique, Karl a écrit son texte dans un français appris en prison. Par souci de lisibilité, nous avons quelque peu remanié son texte tout en restant fidèle à son propos. Et qu’importe la syntaxe, écrire, mettre des mots sur ce qu’il vit au quotidien, est peut-être l’une des dernières choses qui le maintiennent debout et en vie.
 
 *\*Nom d’emprunt*
 

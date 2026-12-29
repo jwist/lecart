@@ -47,7 +47,7 @@ D’autres parents se sentent démunis, surpris d’apprendre encore et toujours
   - « Lueurs au creux de l’ombre » (entretiens avec un aumônier dans les prisons)
 
 - **Émission Vacarme**, du 26 au 30 janv. 2026
-  - L’excellente série de 5 reportages qui nous apporte un regard différent de ce qui se passe derrière les murs des Établissements pénitentiaires de la plaine de lʹOrbe. Cette série se termine avec l’émission *Les Échos de Vacarme* et la participation du Prof. Hans Wolff ainsi que Julie de Dardel. Pour écouter :
+  - L’excellente série de 5 reportages qui nous apporte un regard différent de ce qui se passe derrière les murs des Établissements pénitentiaires de la plaine de l’Orbe. Cette série se termine avec l’émission *Les Échos de Vacarme* et la participation du Prof. Hans Wolff ainsi que Julie de Dardel. Pour écouter :
 
 - <https://www.rts.ch/audio-podcast/2026/audio/prison-1-5-en-colonie-fermee-29132766.html>
 - <https://www.rts.ch/audio-podcast/2026/audio/prison-2-5-la-cle-des-champs-29132770.html>

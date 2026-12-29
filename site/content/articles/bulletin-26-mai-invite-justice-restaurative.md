@@ -13,7 +13,7 @@ description: "Bulletin de la rencontre du 26 mai 2026 : la justice restaurative 
 avec
 Jean-Marc Knobel
 
-Son expérience de plus de 30 années de travail social a permis à Jean-Marc Knobel d’acquérir les compétences relationnelles nécessaires à l’exercice de la médiation, qu’il pratique depuis bientôt 20 ans, particulièrement dans le domaine pénal mineurs et majeurs. Il est également impliqué dans le développement de la justice restaurative en Suisse romande par le biais de l’Association pour la Justice Restaurative en Suisse (AJURES) qu’il a contribué à fonder.
+Son expérience de plus de 30 années de travail social a permis à Jean-Marc Knobel d’acquérir les compétences relationnelles nécessaires à l’exercice de la médiation, qu’il pratique depuis bientôt 20 ans, particulièrement dans le domaine pénal des mineurs et des majeurs. Il est également impliqué dans le développement de la justice restaurative en Suisse romande par le biais de l’Association pour la Justice Restaurative en Suisse (AJURES) qu’il a contribué à fonder.
 
 ## Accueil
 
@@ -49,7 +49,7 @@ J.-M. Knobel nous présente le livre de Mathieu Menegaux « Impardonnable », pa
 
 ## Quelques notes concernant la discussion
 
-Que faire lorsque les auteurs de délits se sentent victimes d’une certaine justice, celle liée à l’art. 59 par exemple, et qu’ils en éprouvent une grande colère. Comment alors restaurer leur confiance en la justice ?
+Que faire lorsque les auteurs de délits se sentent victimes d’une certaine justice, celle liée à l’art. 59 par exemple, et qu’ils en éprouvent une grande colère ? Comment alors restaurer leur confiance en la justice ?
 
 Pour Jean-Marc Knobel, la réponse de la société n’est pas adéquate dans le sens où il y a banalisation de l’enfermement. Il est difficile d’avoir la bonne réponse, mais la sanction peut être donnée sans rabaisser et humilier.
 

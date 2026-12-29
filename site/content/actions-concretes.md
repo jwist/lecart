@@ -135,7 +135,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% /accordeon %}}
 
-{{% accordeon titre="Les Newsletters de L'ÉCART" id="newsletters" %}}
+{{% accordeon titre="Les Newsletters de L’ÉCART" id="newsletters" %}}
 
 <div class="liens-discrets">
 
@@ -149,7 +149,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% /accordeon %}}
 
-{{% accordeon titre="Les Publications de L'ÉCART" %}}
+{{% accordeon titre="Les Publications de L’ÉCART" %}}
 
 <div class="liens-discrets">
 
@@ -158,7 +158,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 {{< lien-discret lien="/uploads/2026/10/Derriere_les_murs_C_Favre_V15-octobre.pdf" note="de Catherine Favre, mars 2026" >}}Derrière les murs du pénitencier{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/03/Brochure-Les-mesures-du-CPS-mars2026.pdf" >}}Brochure Les mesures du Code pénal suisse, mars 2026{{< /lien-discret >}}
 {{< lien-discret lien="/resume-4eme-debat/" >}}Festival 2025 – Résumé du 4<sup>ème</sup> débat : La prison, un lieu approprié pour exécuter une mesure ?{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf" >}}Logique carcérale – logique thérapeutique- juillet 2026{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/No3-_Logique-carcerale-logique-therapeutique_.corr-du-25-sept.pdf" >}}Logique carcérale – logique thérapeutique – juillet 2026{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/10/Entre-logique-therapeutique-et-logique-securitaire-Claudia-Andrade-V6oct-2026.pdf" >}}Entre thérapie et sécurité, une tension – Claudia Andrade{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/10/Visibiliser-linvisible.pdf" >}}Visibiliser l’invisible – Elix Kordo, janvier 2025{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/11/Un-eloge-poetique-PD.Scheder.pdf" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /lien-discret >}}
@@ -197,7 +197,7 @@ Agir pour un ERS à Cery, c’est défendre une prise en charge juste, humaine e
 
 {{< carte image="/uploads/2026/08/Affiche-Graap-10e-Cafe-prison.jpg" titre="Briser les stéréotypes" texte="Les treize Cafés Prison organisés depuis 2012, avec des intervenants de tout premier plan, ont permis d’ouvrir le débat et de démystifier la maladie psychique en contexte pénal. Ils ont mis en lumière les paradoxes d’une loi qui autorise l’exécution de mesures thérapeutiques dans un lieu aussi délétère que la prison." >}}
 
-{{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-11-2022-.jpg" titre="Une démarche structurée et respectueuse" texte="Pour garantir un espace d'échange sûr et équitable, la Charte des Cafés Prison a été élaborée en 2015, accompagnée de règles de l'animation toujours en vigueur. Le but demeure inchangé : offrir une écoute respectueuse de l'expérience de toutes les parties concernées par cette question de société majeure." lien="/uploads/2026/09/3-Charte_Cafe-Prison_validee-07-09-2015.pdf" >}}
+{{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-11-2022-.jpg" titre="Une démarche structurée et respectueuse" texte="Pour garantir un espace d’échange sûr et équitable, la Charte des Cafés Prison a été élaborée en 2015, accompagnée de règles de l’animation toujours en vigueur. Le but demeure inchangé : offrir une écoute respectueuse de l’expérience de toutes les parties concernées par cette question de société majeure." lien="/uploads/2026/09/3-Charte_Cafe-Prison_validee-07-09-2015.pdf" >}}
 
 {{< carte image="/uploads/2026/08/Affiche-Cafe-Prison-12-2023.001-copie.jpeg" titre="Un engagement qui se poursuit" texte="De 2012 à 2024, treize Cafés Prison ont été organisés. Sous l’égide de L’ÉCART, cette dynamique se poursuit. Une 14e édition, décentralisée en Valais, est d’ores et déjà prévue pour cet automne. Tous les cantons sont concernés par le manque de lieux thérapeutiques sécurisés et par les difficultés liées à l’exécution de mesures thérapeutiques en prison. Peut-être qu’une solution s’ébauche en Valais ?" >}}
 
@@ -346,7 +346,7 @@ Face à cette aporie et **tant que cette disposition subsistera, la confusion en
 
 ### Et maintenant ?
 
-Y aura-t-il une deuxième édition ? en tous cas une suite, nous l’espérons bien, sous quelle forme ? l’avenir nous le dira.
+Y aura-t-il une deuxième édition ? En tout cas une suite, nous l’espérons bien, sous quelle forme ? L’avenir nous le dira.
 
 Mais une chose est sûre, L’ÉCART continuera de porter des événements capables de fédérer les incroyables énergies générées par le Festival de film Santé mentale et Prison.
 

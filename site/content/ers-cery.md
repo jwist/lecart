@@ -106,6 +106,6 @@ Et avec l’engagement de toutes et tous, cet établissement verra le jour.
 | **2016** | Début du chantier |
 | **2021** | Ouverture des unités UPCHM et USPFM. |
 | **2023** | Inauguration du nouvel hôpital psychiatrique sans l’ERS |
-| **Avril 2025** | L’ERS est inclus dans la Planification hospitalière 2025-2028 du Canton de Vaud  [Calendrier de construction et de mise en service de l’Etablissement de réhabilitation sécurisé (ERS), État de Vaud](https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/a8c78dcf-256c-4708-be5e-ade81af48b18) |
+| **Avril 2025** | L’ERS est inclus dans la Planification hospitalière 2025-2028 du Canton de Vaud  [Calendrier de construction et de mise en service de l’Établissement de réhabilitation sécurisé (ERS), État de Vaud](https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/a8c78dcf-256c-4708-be5e-ade81af48b18) |
 | **Avril 2025** | Intervention au [*Festival de Film Santé mentale et Prison*](/actions-concretes/#festival-04-25) de la Prof. Kerstin von Plessen qui a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**. |
 | **Mai 2025** | Réponse du Conseil d’État à la question sur l’horizon temporel pour la réalisation de l’ERS à Cery : discussions encore en cours  [Rapport de la Commission Thématique de la santé publique](https://share.google/Anq2RmvPmP3Q5UiwM) |

@@ -15,7 +15,7 @@ description: "Entretien avec le psychiatre Bruno Gravier, médecin-chef du Servi
 
 **Propos recueillis par [Catherine Favre](/association/#comite)**
 
-**« Vous faites partie de la punition ! » Ces mots, un détenu sous article 59, les a balancés un jour à la tête du psychiatre Bruno Gravier, fondateur et médecin chef du Service de médecine et de psychiatrie pénitentiaires du canton de Vaud (SMPP) de 1991 à 2019. C’est dire toute la complexité des prises en charge thérapeutiques en milieu carcéral.**
+**« Vous faites partie de la punition ! » Ces mots, un détenu sous article 59, les a balancés un jour à la tête du psychiatre Bruno Gravier, fondateur et médecin-chef du Service de médecine et de psychiatrie pénitentiaires du canton de Vaud (SMPP) de 1991 à 2019. C’est dire toute la complexité des prises en charge thérapeutiques en milieu carcéral.**
 
 L’Action Maladie Psychique et Prison est heureuse d’accueillir le professeur Bruno Gravier au débat d’ouverture du Festival, « Tous ensemble, c’est plus sûr » (vendredi 4 avril 2025 à 11h30). À la suite de la projection du film « Peter K., seul contre l’État » et d’un dialogue croisé avec le public, Bruno Gravier et cinq autres experts de tout horizon partageront leurs expériences, leurs connaissances et leurs points de vue sur les réponses à apporter aux patients atteints de graves troubles mentaux sous main de justice.
 
@@ -41,7 +41,7 @@ Une chose est sûre, après 30 ans de médecine pénitentiaire contre vent et ma
 
 Ce n’est pas ce que je veux dire. Le problème, c’est la façon dont le législateur a introduit la notion de  « traitement institutionnel ». Les juges font de leur mieux pour essayer de juger avec les outils à disposition en gardant à l’esprit la sécurité de la société. Ils s’aident des expertises psychiatriques pour essayer de cerner le fonctionnement psychique de la personne mais n’ont pas beaucoup de repères pour comprendre ce que l’on peut attendre d’une thérapie dans ce domaine particulier.
 
-»Il n’y a pas une méconnaissance, mais une absence de définition du terme de  « thérapie » par le législateur. Celle-ci devient une sorte d’auberge espagnole où chacun y met ses propres représentations, ses déductions, ses attentes et son idée de ce que le soin psychiatrique peut apporter.
+»Il n’y a pas une méconnaissance, mais une absence de définition du terme de  « thérapie » par le législateur. Celle-ci devient une sorte d’auberge espagnole où chacun met ses propres représentations, ses déductions, ses attentes et son idée de ce que le soin psychiatrique peut apporter.
 
 »Alors, effectivement, dans le cadre d’affaires au fort retentissement médiatique ou émotionnel, la tentation est grande d’utiliser cette disposition du code pour garder la personne très longtemps sous main de justice en privilégiant sa dimension sécuritaire, le temps qu’un hypothétique traitement fasse son œuvre.
 
@@ -106,7 +106,7 @@ Oui, l’expert est auxiliaire de justice à partir du moment où il accepte un 
 
 ***… Pourtant, il arrive que les experts se prononcent sur la proportionnalité de la sanction ?***
 
-Cette prérogative ne nous appartient pas. Certains s’y risquent à tort. L’expertise a pour but de déterminer la responsabilité de la personne, dans quelle mesure sa pathologie a altéré sa capacité à savoir que son acte enfreignait un interdit ou l’a empêché de le respecter ? L’autre volet consiste à apprécier la dangerosité, le risque de récidive. C’est cet aspect qui a pris tout le devant de la scène. C’est à partir de l’évaluation du risque de récidive que le juge va devoir prononcer ou pas une mesure.
+Cette prérogative ne nous appartient pas. Certains s’y risquent à tort. L’expertise a pour but de déterminer la responsabilité de la personne, dans quelle mesure sa pathologie a altéré sa capacité à savoir que son acte enfreignait un interdit ou l’a empêchée de le respecter ? L’autre volet consiste à apprécier la dangerosité, le risque de récidive. C’est cet aspect qui a pris tout le devant de la scène. C’est à partir de l’évaluation du risque de récidive que le juge va devoir prononcer ou pas une mesure.
 
 **« Des études montrent que les détenus souffrant de troubles psychiatriques sont les plus mal traités en prison. »**
 
@@ -162,7 +162,7 @@ Il y a un conflit de priorités, c’est clair. Mais là aussi, il y a quelquefo
 
 *… **« articulation » ? Vous jouez sur les mots ?***
 
-Ce n’est pas jouer sur les mots… C’est important d’avoir l’indépendance médicale et l’indépendance face aux autorités pénitentiaires et judiciaires. J’étais médecin chef d’un service du CHUV et pas médecin chef des prisons.
+Ce n’est pas jouer sur les mots… C’est important d’avoir l’indépendance médicale et l’indépendance face aux autorités pénitentiaires et judiciaires. J’étais médecin-chef d’un service du CHUV et pas médecin-chef des prisons.
 
 »Je n’aurais jamais accepté ce poste s’il avait été rattaché à la direction pénitentiaire comme c’est le cas par exemple en Suisse alémanique. Ce qui garantit une horizontalité, c’est-à-dire une articulation. Ce n’est pas le directeur de la prison qui va dicter les soins que je vais faire. C’est moi qui garde la décision en tant que médecin.
 
@@ -217,7 +217,7 @@ Oui, effectivement, mais des pistes existent. Lors de la mise en œuvre du nouve
 
 ***Alors, comment faire bouger les choses ?***
 
-Je crois à un travail de fond pour faire évoluer le système vers plus d’attention aux droits humains et aux nécessités psychiques des personnes qui tombent sous le coup de la loi. A cet égard, je salue tout particulièrement le travail du Graap (ndlr actuellement L’ÉCART) ses actions peuvent faire bouger les choses et changer la jurisprudence.
+Je crois à un travail de fond pour faire évoluer le système vers plus d’attention aux droits humains et aux nécessités psychiques des personnes qui tombent sous le coup de la loi. A cet égard, je salue tout particulièrement le travail du Graap (ndlr : actuellement L’ÉCART) : ses actions peuvent faire bouger les choses et changer la jurisprudence.
 
 »Tout ce qui va dans le sens d’une amélioration du sort des délinquants n’est jamais populaire et se heurte à une hostilité importante.
 

@@ -192,7 +192,7 @@ Face à ce senior courtois, on oublie presque que nous avons affaire à un crimi
 
 Il a choisi ses conditions de détention. Pourquoi vouloir s’infliger un tel traitement ? La raison est simple : en changeant de prison, Peter Hans Kneubühl aurait l’impression d’accepter sa peine. Et donc sa culpabilité. Il veut donc rester au pénitencier qui héberge les détentions provisoires. Peter K. veut que son cas soit réexaminé.
 
-Un lourd secret de famille (inceste de sa sœur) a plongé Peter Kneubühl dans un conflit intérieur profond et qu’il a dû se sentir coupable, puisqu’il n’a pas trouvé la force d’outrepasser le silence de ses parents. C’est ce qui a déclenché les troubles de l’homme, selon la psychiatre.
+Un lourd secret de famille (inceste de sa sœur) a plongé Peter Kneubühl dans un conflit intérieur profond et il a dû se sentir coupable, puisqu’il n’a pas trouvé la force d’outrepasser le silence de ses parents. C’est ce qui a déclenché les troubles de l’homme, selon la psychiatre.
 
 Le directeur de la prison régionale de Thoune a su gagner sa confiance.
 
@@ -236,7 +236,7 @@ Comme le relève le titre de l’interview du Blick en 2022 : « *Peter K. est p
 
 Cela lui vaut-il la détention dans une vraie prison à vie ?
 
-Je crois à un travail de fond pour faire évoluer le système vers plus d’attention aux droits humains et aux nécessités psychiques des personnes qui tombent sous le coup de la loi. A cet égard, je salue tout particulièrement le travail du Graap (ndlr actuellement L’ÉCART) ses actions peuvent faire bouger les choses et changer la jurisprudence.
+Je crois à un travail de fond pour faire évoluer le système vers plus d’attention aux droits humains et aux nécessités psychiques des personnes qui tombent sous le coup de la loi. A cet égard, je salue tout particulièrement le travail du Graap (ndlr : actuellement L’ÉCART) : ses actions peuvent faire bouger les choses et changer la jurisprudence.
 
 »Tout ce qui va dans le sens d’une amélioration du sort des délinquants n’est jamais populaire et se heurte à une hostilité importante.
 

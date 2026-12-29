@@ -14,7 +14,7 @@ Stam
 
 ## Mot de bienvenue
 
-Karen, l’animatrice du Groupe, souhaite la bienvenue aux six participant·e-s à cette première rencontre du groupe sous l’égide de L’ÉCART et se réjouit que ce Groupe perdure sous l’égide de L’ÉCART. En effet, les proches avaient exprimé le souhait que ce groupe puisse continuer d’assurer les rencontres mensuelles ; ils s’étaient même engagés pour en assurer occasionnellement l’animation. Et chacun de rapporter que, oui, le Groupe est un lieu « *où l’on peut dire les choses en confiance, sans retenue, sans se sentir jugée »,* « *une bouée de sauvetage* », « *je ne sais pas comment j’aurais fait sans ce soutien* » entre autres réflexions.
+Karen, l’animatrice du Groupe, souhaite la bienvenue aux six participant·e·s à cette première rencontre du groupe sous l’égide de L’ÉCART et se réjouit que ce Groupe perdure sous l’égide de L’ÉCART. En effet, les proches avaient exprimé le souhait que ce groupe puisse continuer d’assurer les rencontres mensuelles ; ils s’étaient même engagés pour en assurer occasionnellement l’animation. Et chacun de rapporter que, oui, le Groupe est un lieu « *où l’on peut dire les choses en confiance, sans retenue, sans se sentir jugée »,* « *une bouée de sauvetage* », « *je ne sais pas comment j’aurais fait sans ce soutien* » entre autres réflexions.
 
 La proposition d’un nouveau point de rencontre à Yverdon constitue une excellente nouvelle. L’ÉCART s’adressant à des personnes de toute la Suisse romande, il est proposé d’alterner en principe nos rencontres : un mois à Yverdon, le mois suivant dans une autre ville romande.
 
@@ -30,7 +30,7 @@ Les victoires obtenues auprès du TF à la fin de l’année 2025 montrent que *
 
 ## Visite en prison
 
-Une intervenante psychosociale qui accompagne un patient-détenu depuis deux ans nous annonce qu’il est en foyer depuis juillet et qu’il va bien. Elle partage son expérience de visites en prison où elle est petit à petit acceptée dans les réseaux et **reconnue comme personne ressource**. Ce n’est pas le même ressenti pour une proche qui a l’impression d’être considérée comme une menace lors des visites à son fils à Curabilis. Elle ne peut pas prendre avec elle la liste des choses dont elle aimerait parler et ne peut rien noter non plus. Contrairement à la représentante de L’ÉCART, elle ne peut prendre avec elle, ni papier, ni crayon, ni quelconque document.
+Une intervenante psychosociale qui accompagne un patient-détenu depuis deux ans nous annonce qu’il est en foyer depuis juillet et qu’il va bien. Elle partage son expérience de visites en prison où elle est petit à petit acceptée dans les réseaux et **reconnue comme personne ressource**. Ce n’est pas le même ressenti pour une proche qui a l’impression d’être considérée comme une menace lors des visites à son fils à Curabilis. Elle ne peut pas prendre avec elle la liste des choses dont elle aimerait parler et ne peut rien noter non plus. Contrairement à la représentante de L’ÉCART, elle ne peut prendre avec elle, ni papier, ni crayon, ni aucun document.
 
 ## Justice restaurative
 
