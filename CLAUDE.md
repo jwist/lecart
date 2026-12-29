@@ -62,6 +62,7 @@ Text in Markdown.
   lower case, no accents, words joined by hyphens, and not already used by another page
   (`grep -rh '^url:' site/content`).
 - A page has `title`, `description` and usually `bandeau` (the banner key from `data/ciels.yaml`).
+  `une_colonne: true` puts the whole page in one reading column (Actions concrètes; see `AGENTS.md`).
 
 ## Page layout blocks
 

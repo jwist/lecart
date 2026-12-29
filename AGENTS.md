@@ -53,7 +53,7 @@ only to correct a mistake**: for any other change to this page, check that it is
 | Le Collectif 59 (one tile, the same) | `#collectif-59` | `content/_index.md` | corrections only |
 | Des Partenaires | `#partenaires` | `content/_index.md` | corrections only |
 
-"Pourquoi L’ÉCART ?" and "Du Graap à L’ÉCART" are one column of slightly larger text, 85 to 95 characters a line
+"Pourquoi L’ÉCART ?" and "Du Graap à L’ÉCART" are one column, 85 to 95 characters a line
 depending on the window (association, December 2026): never two columns or the full width again. The width is
 in `assets/css/main.css`, "the two reading sections". **Every title of the home page is on the left**, on the same
 edge, with its text under it: none is centred. The title in the banner photo sits on that same edge (`.bandeau`). The
@@ -265,13 +265,41 @@ Address, coordinator, three buttons, LinkedIn and Instagram icons, legal links. 
 two social links are in `hugo.toml`, `[params]`; the layout is `layouts/partials/footer.html`. The
 address also appears on the Contact page (`content/coordonnees.md`): change both.
 
+## Text sizes: one scale for every page
+
+Asked by the association in December 2026: the same kind of text has the same size on every page. The eight sizes are
+at the top of `assets/css/main.css` ("THE TYPE SCALE"), with their phone version; **change a size there, never write
+a size in rem or px in a rule for the text of a page**.
+
+| Size | For | Large window |
+|---|---|---|
+| `--t-page` | title of a page | 42px |
+| `--t-section` | title of a section (`##` of a page) | 40px |
+| `--t-partie` | title of a part in a long text (`##` of an article, legal pages, Documents) | 24px |
+| `--t-sous-titre` | subsection (`###`); introduction, subtitle and quotes of an article | 21px |
+| `--t-texte` | running text; smallest titles (`####`) | 19px |
+| `--t-encadre` | what is in a box, a card, an accordion, a form or a table | 17px |
+| `--t-petit` | links in boxes, text of the tiles, captions, dates | 15px |
+| `--t-note` | grey line in a link (author, date) | 14px |
+
+The menu at the top and the footer keep their own sizes, the same on every page.
+
+## Pages in one reading column
+
+Asked by the association in December 2026 for Actions concrètes, after the home page: `une_colonne: true` in the
+front matter. Titles on the left, 85 to 95 characters a line in the text, everything (boxes, lists, accordions,
+photos) at that same width, never two columns. The blocks `colonnes` and `cartes image-gauche` stay in the
+content but follow one another, **in the order of the file**: write them in the order they should be read (title,
+text, then its picture or video). The look is in `assets/css/main.css`, "one reading column"; the width is
+`--lecture`, shared with the home page.
+
 ## Other pages
 
 How often these change is **to be defined** with the association.
 
 | Page | Sections (anchor) | Where the content is |
 |---|---|---|
-| Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; the next guest (large card on the right, without a heading: the association removed "À l’affiche") and the past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
+| Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; the next guest (large card under the text, without a heading: the association removed "À l’affiche") and the past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
 | | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications (`#publications`, each line leads to a page: see "Publications, affaires and bulletins"), La presse (`#presse`, from `data/presse.yaml`) | in the page; bulletins in `data/bulletins.yaml` (the four newest in one column, a picture, the whole box opens the page of the bulletin, which offers the PDF; the triangle leads to all of them) |
 | | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival de Film (`#festival-04-25`) | in the page |
 | Collectif 59, `content/collectif-59.md` | Une mission essentielle, Code pénal (`#code-penal`), Deux victoires (`#deux-victoires`), Assurances sociales (`#assurances`), Documentation (`#documentation`), Adresses utiles (`#adresses-utiles`) | in the page |

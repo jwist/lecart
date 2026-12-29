@@ -5,6 +5,7 @@ date: '2026-08-28T08:56:04'
 lastmod: '2026-12-19T16:57:46'
 description: "Transformer la souffrance individuelle en projets communs : Rencontres du Groupe de Proches, Cafés Prison, pétition et Festival Film–Santé mentale et Prison."
 url: /actions-concretes/
+une_colonne: true
 ---
 
 ## Transformer la souffrance individuelle en projets communs {.bande .centre}
@@ -41,12 +42,6 @@ Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, 
 
 {{% /colonnes %}}
 
-{{% accordeon titre="Rencontres et événements passés" id="rencontres-passees" %}}
-
-{{< rencontres passees >}}
-
-{{% /accordeon %}}
-
 {{% colonnes fond="vert" %}}
 
 ### Programme des rencontres du Groupe de Proches
@@ -72,6 +67,12 @@ Pour plus d’information, contactez Karen notre animatrice. Un accueil individu
 +41 79 239 69 87
 
 {{% /colonnes %}}
+
+{{% accordeon titre="Rencontres et événements passés" id="rencontres-passees" %}}
+
+{{< rencontres passees >}}
+
+{{% /accordeon %}}
 
 {{< boite-lien lien="/uploads/2026/11/Programme_GdP_1er-sem-2027.pdf" >}}Programme des rencontres du Groupe de Proches – 1<sup>er</sup> semestre 2027{{< /boite-lien >}}
 {{< boite-lien lien="/actions-concretes/#bulletins-acc" >}}Bulletins mensuels du Groupe de Proches – 2026{{< /boite-lien >}}
@@ -231,16 +232,16 @@ Tambour battant – au sens littéral du terme – la pétition « Le trouble me
 
 {{% colonnes %}}
 
-{{< youtube-lien id="PHvynKE59nc" poster="/uploads/2026/10/Capture-decran-2026-10-01-a-06.58.59.png" >}}
-
-{{% colonne %}}
-
 ### Le 12 juin 2025
 
 Les pétitionnaires ont développé leurs arguments devant la Commission des pétitions du Grand Conseil. À savoir :
 
 - Une personne atteinte gravement dans sa santé mentale ne doit pas croupir en prison en raison de ses troubles mentaux. Cette pratique relève d’une violation des Règles Nelson Mandela et de la Convention européenne des droits de l’homme. Convention ratifiée par la Suisse en novembre 1974.
 - Dès lors, il est demandé au Grand Conseil vaudois la création d’unités fermées spécialisées en santé mentale, garantes de la sécurité de l’individu et de la société.
+
+{{% colonne %}}
+
+{{< youtube-lien id="PHvynKE59nc" poster="/uploads/2026/10/Capture-decran-2026-10-01-a-06.58.59.png" >}}
 
 {{% /colonnes %}}
 
@@ -262,9 +263,6 @@ Les pétitionnaires ont développé leurs arguments devant la Commission des pé
 
 {{% colonne %}}
 
-![Merci à tous](/uploads/2026/09/Merci.png)
-{.image-centree}
-
 ### Depuis le 16 avril 2026, notre pétition est inscrite à l’ordre du jour du Grand Conseil.
 
 Mais d’ores et déjà, elle peut être qualifiée de succès. Ce travail de terrain nous a permis d’aller au-devant d’un large public, dans plusieurs cantons romands, pour sensibiliser la population et expliquer la situation souvent dramatique des personnes atteintes dans leur santé mentale sous main de justice.
@@ -272,6 +270,9 @@ Mais d’ores et déjà, elle peut être qualifiée de succès. Ce travail de te
 Un grand merci aux 3074 pétitionnaires, en particulier aux proches de patients détenus, qui ont osé braver les préjugés pour témoigner et récolter des signatures dans les rues et sur les marchés. Et ce n’est pas facile de briser les tabous liés à la santé mentale et à la prison.
 
 L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouvoir plus de justice. Un lieu où chacun peut reprendre le pouvoir d’agir, pour soi, mais pour les autres aussi.
+
+![Merci à tous](/uploads/2026/09/Merci.png)
+{.image-centree}
 
 {{% /colonnes %}}
 
