@@ -209,16 +209,17 @@ a.etiquette:hover { color: #fff; }
 
 .accueil-bloc { padding: 1.2rem 0; }
 .accueil-bloc h2 { color: var(--vert-titre); font-size: clamp(1.8rem, 3.4vw, 2.5rem); margin: 1.2rem 0 .8rem; }
-.accueil-bloc h2 + h3 { color: var(--vert-titre); font-weight: 400; font-size: clamp(1.4rem, 2.6vw, 1.9rem); text-align: center; margin-top: 0; }
+.accueil-bloc h2 + h3 { color: var(--vert-titre); font-weight: 400; font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin-top: 0; }
 .bloc-pourquoi, .bloc-actualites { background: #eef7f2; }
-/* the two reading sections: one column, slightly larger text, 85 characters a line on a small window, 95 from 1600px wide */
-.bloc-pourquoi .contenu, .bloc-graap .contenu { max-width: clamp(45.5rem, 40.4rem + 9vw, 49.5rem); }
+/* the two reading sections: one column, slightly larger text, 85 characters a line on a small window, 95 from 1600px wide;
+   on the left, under the title, on the same edge as every other section of the page */
+.bloc-pourquoi .contenu > *, .bloc-graap .contenu > * { max-width: clamp(43.5rem, 38.4rem + 9vw, 47.5rem); box-sizing: border-box; }
 .bloc-pourquoi .contenu > :is(p, blockquote), .bloc-graap .contenu > p { font-size: 1.1875rem; }
-.bloc-pourquoi .contenu > h2 { color: #1d2327; text-align: center; }
+.bloc-pourquoi .contenu > h2 { color: #1d2327; }
 .bloc-pourquoi .contenu > blockquote { margin: 1.6em 0; font-style: normal; }
 .bloc-pourquoi blockquote > :first-child { margin-top: 0; }
 .bloc-pourquoi blockquote > :last-child { margin-bottom: 0; }
-.bloc-graap h2 { text-align: center; margin-bottom: .2rem; }
+.bloc-graap h2 { margin-bottom: .2rem; }
 .bloc-partenaires p:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
 .bloc-partenaires p:last-child img { width: auto; height: auto; max-width: 150px; max-height: 80px; display: block; }   /* sizes as on lecart.ch */
 /* action cards: picture on the left, text on the right, two per row */

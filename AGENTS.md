@@ -55,7 +55,8 @@ only to correct a mistake**: for any other change to this page, check that it is
 
 "Pourquoi L’ÉCART ?" and "Du Graap à L’ÉCART" are one column of slightly larger text, 85 to 95 characters a line
 depending on the window (association, December 2026): never two columns or the full width again. The width is
-in `assets/css/main.css`, "the two reading sections".
+in `assets/css/main.css`, "the two reading sections". **Every title of the home page is on the left**, on the same
+edge, with its text under it: none is centred.
 
 ### Les Actualités: the three subsections
 
