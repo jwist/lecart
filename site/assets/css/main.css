@@ -322,6 +322,15 @@ main .actu-une-image img { position: absolute; inset: 0; width: 100%; height: 10
 .citation-bande blockquote p { margin: 0; }
 .citation-bande figcaption { margin-top: .5rem; color: var(--gris); }
 .citation-bande figcaption strong { display: block; margin-top: .3rem; }
+/* the small version, at the bottom of a column (which then takes the full height of its row) */
+.colonnes:has(> .colonne > .citation-petite) { align-items: stretch; }
+.colonne:has(> .citation-petite) { display: flex; flex-direction: column; }
+.contenu .citation-petite { margin: auto 0 0; padding: .1rem 0 .1rem 1rem; border-left: 4px solid var(--vert); }
+.contenu .citation-petite blockquote { margin: 0; border: 0; padding: 0; font: italic 500 1.1rem/1.4 "Poppins", sans-serif; color: var(--vert-fonce); text-wrap: balance; }
+.citation-petite blockquote p { margin: 0; }
+.citation-petite figcaption { margin-top: .3rem; font-size: .95rem; line-height: 1.45; color: var(--gris); }
+.citation-petite figcaption strong { display: block; margin-top: .15rem; }
+@media (max-width: 800px) { .contenu .citation-petite { margin-top: 1rem; } }
 .lien-discret a { display: inline-flex; align-items: center; gap: .7rem; padding: .5rem .9rem; border: 1px solid var(--ocre-clair); border-radius: var(--rayon); background: #fff; color: var(--ocre); text-decoration: none; font-size: .95rem; line-height: 1.35; }
 .lien-discret a:hover, .lien-discret a:focus-visible { background: #fff; color: var(--ocre); border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }   /* stays white on hover: only the border thickens */
 /* calendar icon on the band, top left: downloads the meeting as an .ics file */
@@ -377,6 +386,21 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 .accordeon summary::after { content: "+"; position: absolute; right: 1.1rem; top: .7rem; font-size: 1.4rem; color: var(--vert-fonce); }
 .accordeon[open] summary::after { content: "–"; }
 .accordeon-corps { padding: 0 1.1rem 1rem; }
+/* an accordion put forward: green frame, small picture on the left (accordeon image="…") */
+.accordeon-image { border: 2px solid var(--vert); margin: 1.6rem 0 1.8rem; }
+.accordeon-image summary { display: flex; align-items: center; gap: 1.5rem; padding: 1rem 3.5rem 1rem 1.2rem; border-radius: 8px; }
+.accordeon-image summary:hover { background: var(--fond-clair); }
+.accordeon-image summary img { flex: none; width: auto; height: 150px; border-radius: 6px; box-shadow: 0 1px 6px rgba(0, 0, 0, .2); }
+.accordeon-image summary::after { top: 50%; right: 1.4rem; transform: translateY(-50%); font-size: 1.9rem; }
+.accordeon-titre strong { display: block; font-size: 1.35rem; font-weight: 600; line-height: 1.3; color: var(--vert-fonce); }
+.accordeon-titre span { display: block; margin-top: .35rem; font-weight: 400; }
+.accordeon-image .accordeon-corps { padding: .4rem 1.2rem 1.2rem; }
+@media (max-width: 700px) {
+  .accordeon-image summary { gap: .9rem; padding: .8rem 2.6rem .8rem .8rem; }
+  .accordeon-image summary img { height: 110px; }
+  .accordeon-image summary::after { right: .9rem; }
+  .accordeon-titre strong { font-size: 1.1rem; }
+}
 /* press list: one fold per year inside the accordion, with a triangle on the left */
 .presse-annee summary { display: flex; align-items: center; gap: .4rem; width: fit-content; padding: .45rem .6rem .45rem 0; color: var(--turquoise-titre); }
 .accordeon .presse-annee summary::after { content: none; }   /* no + or – of the accordion around it */

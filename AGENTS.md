@@ -123,7 +123,7 @@ with one `lien-discret` per line.
 | Page | Under |
 |---|---|
 | Home | Du Graap à L’ÉCART; Les Actualités (compact, three lists); one link in the Communication card |
-| Actions concrètes | introduction (one link, Texte fondateur); the card of the next guest ("Pour en savoir plus"); accordions Les Newsletters, Les Publications, La presse, nos choix (one list per year); ERS (one link); Café Prison (one link); Pétition; Festival: "Pour en savoir plus" and "Documentation" |
+| Actions concrètes | introduction (one link, Texte fondateur); the card of the next guest ("Pour en savoir plus"); accordions Les Newsletters, Les Publications, La presse, nos choix (one list per year); ERS (one link); Café Prison (one link); Pétition; Festival: the summaries of the debates (framed accordion with the poster; add each new summary there), "Pour en savoir plus" and "Documentation" |
 | Association | L’Organisation; accordions "Madeleine Pont et le Graap à l’honneur", "Action Maladie Psychique et Prison" (four lists), "Rapports d’activités" |
 | Collectif 59 | Deux victoires coup sur coup |
 | Articles | Affaire Christian, Affaire Joseph 2, Affaire Raphaël, L’univers imaginaire de Raphaël |

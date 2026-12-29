@@ -81,12 +81,12 @@ Blocks (shortcodes) in the text:
 | Button | `{{< bouton lien="/uploads/…pdf" >}}Label{{< /bouton >}}` |
 | Discreet link (white button with an ochre outline, on the left; document icon for a PDF, arrow for a page) | `{{< lien-discret lien="/uploads/…pdf" >}}Label (PDF){{< /lien-discret >}}` |
 | Press article in a compact list (logo left, title, date, summary, links) | `{{< presse logo="…png" journal="Le Temps" titre="« … »" date="…" lien="https://…" pdf="/uploads/….pdf" >}}Summary{{< /presse >}}` |
-| Quotation in a pale green band | `{{< citation source="rappelait …" suite="…" >}}« … »{{< /citation >}}` |
+| Quotation in a pale green band | `{{< citation source="rappelait …" suite="…" >}}« … »{{< /citation >}}`; option `taille="petite"`: smaller, green bar, at the bottom of a column |
 | A list of links (always one column on the left, same-width ochre buttons; `note="Interview de … – 2025"` adds author and date in grey inside) | `<div class="liens-discrets">`, a blank line, one `lien-discret` per line, a blank line, `</div>` |
 | Cards with the picture on the left, two per row | `<div class="cartes image-gauche">` around the `{{< carte image="…" … >}}` |
 | An image on its own, centred, 80% wide, rounded corners | `![description](/uploads/….png)` then `{.image-centree}` on the next line |
 | Photos sliding by themselves (3 at a time, one step every 5 s, CSS only; still for people who reduce motion) | `{{< defile >}}` then one `![description](/uploads/….jpg)` per line, then `{{< /defile >}}` |
-| Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival (also when the id is on a `<span class="ancre">` just before it) |
+| Accordion | `{{% accordeon titre="…" id="…" %}}` text `{{% /accordeon %}}`; with `id`, a link to `/page/#id` opens it on arrival; to put one forward, `image="/uploads/…"` (small picture on the left, green frame) and `sous_titre="…"` (also when the id is on a `<span class="ancre">` just before it) |
 | Meeting programme | `{{< programme >}}`: cards from `data/programme.yaml` (date on a dark band, title, text), sorted by date; past meetings hide themselves in the browser |
 | Rencontres | `{{< rencontres >}}` (next ones, large cards with a centred title and a link button) and `{{< rencontres passees >}}`: cards from `data/rencontres.yaml` linking to each page; a rencontre moves to the past list by itself |
 | Link in a box (looks like a closed accordion, "+" on the right; accordions and these boxes that follow one another alternate white and pale green by themselves) | `{{< boite-lien lien="/uploads/…pdf" >}}Title{{< /boite-lien >}}` |

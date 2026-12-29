@@ -316,11 +316,21 @@ Cependant, comme dit plus haut, on ne peut pas soigner en punissant, pas plus qu
 
 Face à cette aporie et **tant que cette disposition subsistera, la confusion entre punition et thérapie perdurera.** La détermination de L’ÉCART est claire : il faut changer la loi.
 
+{{< citation taille="petite" source="rappelait l’ancien conseiller d’État vaudois Pierre‑Yves Maillard." suite="Avec vous, nous allons y parvenir." >}}« Si la loi n’est pas juste, il faut changer la loi »,{{< /citation >}}
+
 {{% /colonnes %}}
 
 {{% /encadre %}}
 
-{{< citation source="rappelait l’ancien conseiller d’État vaudois Pierre‑Yves Maillard." suite="Avec vous, nous allons y parvenir." >}}« Si la loi n’est pas juste, il faut changer la loi »,{{< /citation >}}
+{{% accordeon titre="Les résumés des 4 débats et 4 dialogues croisés" sous_titre="Par Elix Kordo" image="/uploads/2026/11/Graap-AMPP_Affiche-200x420_Festival-de-film-scaled.jpg" %}}
+
+<div class="liens-discrets">
+
+{{< lien-discret lien="/resume-4eme-debat/" note="1er résumé, les 7 autres vont suivre" >}}La prison est-elle un lieu approprié pour exécuter une mesure thérapeutique ?{{< /lien-discret >}}
+
+</div>
+
+{{% /accordeon %}}
 
 {{% colonnes %}}
 
@@ -345,16 +355,6 @@ Mais une chose est sûre, L’ÉCART continuera de porter des événements capab
 nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
 
 Essentiel pour documenter la problématique de la santé mentale en prison, cet important travail de retranscription réalisé par Elix Kordo, a été rendu possible grâce à la générosité de Patricia Meylan, Dr jur., spécialisée en droit pénal à l’Université de Fribourg. C’est en mémoire de l’engagement de Madame Wilma Baer pour les personnes atteintes d’un handicap, que Madame Meylan a généreusement couvert les frais de rédaction de ces actes. Qu’elle voie dans ces quelques lignes la manifestation de notre entière gratitude. Grâce à elle et à Elix, nous conserverons une trace concrète de ces quatre jours d’échanges exceptionnels.
-
-{{% accordeon titre="Les résumés des 4 débats et 4 dialogues croisés - Par Elix Kordo" %}}
-
-**La prison est-elle un lieu approprié pour exécuter une mesure thérapeutique ?**
-
-{{< bouton lien="/resume-4eme-debat/" >}}L’article{{< /bouton >}}
-
-1<sup>er</sup> résumé, les 7 autres vont suivre.
-
-{{% /accordeon %}}
 
 {{% /colonnes %}}
 

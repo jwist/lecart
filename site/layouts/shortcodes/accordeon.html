@@ -1,7 +1,10 @@
 {{/* A folding block: {{% accordeon titre="…" id="…" %}} Markdown {{% /accordeon %}}.
-     With an id, a link to /page/#id opens the block on arrival (assets/js/menu.js). */}}
-<details class="accordeon"{{ with .Get "id" }} id="{{ . }}"{{ end }} data-bloc>
-<summary>{{ .Get "titre" }}</summary>
+     With an id, a link to /page/#id opens the block on arrival (assets/js/menu.js).
+     To put one forward: image="/uploads/…" shows a small picture on the left, in a green frame;
+     sous_titre="…" is the line under the title. */}}
+{{ $image := .Get "image" }}
+<details class="accordeon{{ with $image }} accordeon-image{{ end }}"{{ with .Get "id" }} id="{{ . }}"{{ end }} data-bloc>
+<summary>{{ with $image }}{{ $r := resources.Get (strings.TrimPrefix "/" .) }}{{ if not $r }}{{ errorf "accordeon: no picture %q in static/uploads" . }}{{ else }}{{ $v := $r.Resize "x300 webp q80" }}<img src="{{ $v.RelPermalink }}" width="{{ $v.Width }}" height="{{ $v.Height }}" alt="" loading="lazy">{{ end }}<span class="accordeon-titre"><strong>{{ $.Get "titre" }}</strong>{{ with $.Get "sous_titre" }}<span>{{ . }}</span>{{ end }}</span>{{ else }}{{ .Get "titre" }}{{ end }}</summary>
 <div class="accordeon-corps">
 
 {{ .Inner }}
