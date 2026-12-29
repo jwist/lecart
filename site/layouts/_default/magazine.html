@@ -1,0 +1,38 @@
+{{ define "main" }}
+{{/* The format of the long articles ("magazine"): title first, then the picture, then one narrow
+     column of text (about 75 characters a line). A page or an article asks for it in its front matter:
+       layout: magazine
+       bandeau: spirale-bleue        the picture (see data/ciels.yaml), or image: for an article
+       surtitre: …                   optional, small line above the title
+       sous_titre: …                 optional, under the title
+       auteur: Prénom Nom, lieu, mois et année     optional
+     In the text: the first paragraph is shown larger; "> " makes a quote stand out;
+     a heading marked {.encadre-article} puts its section in a pale green box (a table of dates and
+     sources reads as a list there). The look is in main.css, "long articles". */}}
+<article class="magazine" data-pagefind-body>
+  <header class="magazine-colonne magazine-tete">
+    {{ with .Params.surtitre }}<p class="magazine-surtitre">{{ partial "exposant" . }}</p>{{ end }}
+    <h1>{{ partial "exposant" .Title }}</h1>
+    {{ with .Params.sous_titre }}<p class="magazine-sous-titre">{{ partial "exposant" . }}</p>{{ end }}
+    {{ with .Params.auteur }}<p class="magazine-auteur">{{ partial "exposant" . }}</p>{{ end }}
+  </header>
+  {{ if or .Params.bandeau .Params.image }}
+  {{ $image := partial "bandeau-image" . }}{{ $img := $image.img }}
+  {{ $srcset := slice }}{{ $defaut := "" }}
+  {{ range $l := slice 700 1200 2000 }}
+    {{ if or (le $l $img.Width) (eq $l 700) }}
+      {{ $v := $img.Resize (printf "%dx webp q72" (cond (le $l $img.Width) $l $img.Width)) }}
+      {{ $srcset = $srcset | append (printf "%s %dw" $v.RelPermalink $v.Width) }}
+      {{ if or (not $defaut) (eq $l 1200) }}{{ $defaut = $v }}{{ end }}
+    {{ end }}
+  {{ end }}
+  <div class="magazine-image"><img src="{{ $defaut.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="(max-width: 1000px) 100vw, 960px"
+       width="{{ $defaut.Width }}" height="{{ $defaut.Height }}" alt="" fetchpriority="high" style="object-position: {{ $image.position | safeCSS }}"></div>
+  {{ end }}
+  <div class="magazine-colonne magazine-texte">
+    {{ range partial "sections" .Content }}
+    <section{{ with .classes }} class="{{ . }}"{{ end }}>{{ .html | safeHTML }}</section>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

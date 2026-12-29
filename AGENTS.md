@@ -151,6 +151,6 @@ How often these change is **to be defined** with the association.
 | Association, `content/association.md` | L’Organisation, Le Comité (`#comite`), La Coordinatrice, L’Équipe (`#equipe`), Les Archives (`#archives`), Les racines de L’ÉCART (one accordion per year) | in the page |
 | Soutenir, `content/soutenir.md` | Devenir membre (`#devenir-membre`, form), Pour vos versements (`#don`) | in the page |
 | Contact, `content/coordonnees.md` | Les Coordonnées, Newsletter (`#newsletter`), Formulaire de contact | in the page; footer details in `hugo.toml` |
-| L’ERS de Cery, `content/ers-cery.md` | one long text | in the page |
+| L’ERS de Cery, `content/ers-cery.md` | one long text, in the "magazine" format (`layout: magazine`, explained at the top of `layouts/_default/magazine.html`) | in the page; author, small line above the title and subtitle in its front matter |
 | Documents, `content/documents.md` | list of PDFs by group | `data/documents.yaml` |
 | Intervenants, `content/intervenants.md` | speakers’ bios | `data/intervenants.yaml` |

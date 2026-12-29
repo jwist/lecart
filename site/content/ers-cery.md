@@ -1,16 +1,15 @@
 ---
 title: ERS Cery
+layout: magazine
+surtitre: Un établissement de réinsertion sécurisé
+sous_titre: Un établissement thérapeutique pour exécuter des mesures pénales et civiles
+auteur: Catherine Favre, Lausanne, octobre 2025
 bandeau: spirale-bleue
 date: '2026-09-01T09:32:56'
 lastmod: '2026-12-02T10:58:11'
 description: "L’ERS de Cery, établissement de réinsertion sécurisé prévu à Prilly, n’a toujours pas vu le jour, alors que les besoins ne cessent d’augmenter."
 url: /ers-cery/
 ---
-
-## Un établissement de réinsertion sécurisé
-
-## Un établissement thérapeutique pour exécuter
-des mesures pénales et civiles
 
 L’ERS de Cery, à Prilly dans le canton de Vaud, **n’a toujours pas vu le jour**. Un retard qui interroge, alors que les besoins en places pour les personnes sous mesure thérapeutique, civile ou pénale, ne cessent d’augmenter.
 
@@ -58,7 +57,7 @@ Le Conseil d’État maintient officiellement le projet dans sa **planification 
 
 Un délai qui a de quoi inquiéter les milieux judiciaires et de la santé, d’autant plus que le dimensionnement du projet et son financement tel que prévu dans le projet de février 2013 doivent encore faire l’objet d’une validation de la part des autorités politiques.
 
-« *On discute d’un projet conçu en 2007 pour répondre à des besoins de 2007, alors que la situation a totalement changé* », confie un médecin du CHUV sous couvert d’anonymat.
+> « *On discute d’un projet conçu en 2007 pour répondre à des besoins de 2007, alors que la situation a totalement changé* », confie un médecin du CHUV sous couvert d’anonymat.
 
 ## Un projet coincé entre deux administrations
 
@@ -94,9 +93,7 @@ L’ÉCART continuera de porter ce dossier avec détermination, aux côtés des 
 
 Et avec l’engagement de toutes et tous, cet établissement verra le jour.
 
-*Jacqueline Couthon, Lausanne, octobre 2025*
-
-## Repères chronologiques et sources
+## Repères chronologiques et sources {.encadre-article}
 
 |  |  |
 | --- | --- |
@@ -106,6 +103,6 @@ Et avec l’engagement de toutes et tous, cet établissement verra le jour.
 | **2016** | Début du chantier |
 | **2021** | Ouverture des unités UPCHM et USPFM. |
 | **2023** | Inauguration du nouvel hôpital psychiatrique sans l’ERS |
-| **Avril 2025** | L’ERS est inclus dans la Planification hospitalière 2025-2028 du Canton de Vaud  [Calendrier de construction et de mise en service de l’Etablissement de réhabilitation sécurisé (ERS) | État de Vaud](https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/a8c78dcf-256c-4708-be5e-ade81af48b18) |
+| **Avril 2025** | L’ERS est inclus dans la Planification hospitalière 2025-2028 du Canton de Vaud  [Calendrier de construction et de mise en service de l’Etablissement de réhabilitation sécurisé (ERS), État de Vaud](https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/a8c78dcf-256c-4708-be5e-ade81af48b18) |
 | **Avril 2025** | Intervention au [*Festival de Film Santé mentale et Prison*](/actions-concretes/#festival-04-25) de la Prof. Kerstin von Plessen qui a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**. |
 | **Mai 2025** | Réponse du Conseil d’État à la question sur l’horizon temporel pour la réalisation de l’ERS à Cery : discussions encore en cours  [Rapport de la Commission Thématique de la santé publique](https://share.google/Anq2RmvPmP3Q5UiwM) |
