@@ -24,6 +24,6 @@
 {{ partial "palette.html" . }}
 {{ if .IsHome }}
 <script type="application/ld+json">
-{{ dict "@context" "https://schema.org" "@type" "NGO" "name" "L’ÉCART – Trouble Mental et Prison" "url" site.BaseURL "logo" (partial "lien-absolu" site.Params.logo) "email" site.Params.email "telephone" site.Params.telephone "sameAs" (slice site.Params.linkedin) "address" (dict "@type" "PostalAddress" "streetAddress" "Route de Pampigny 25" "postalCode" "1143" "addressLocality" "Apples" "addressCountry" "CH") | jsonify | safeJS }}
+{{ dict "@context" "https://schema.org" "@type" "NGO" "name" "L’ÉCART – Trouble Mental et Prison" "url" site.BaseURL "logo" (partial "lien-absolu" site.Params.logo) "email" site.Params.email "telephone" site.Params.telephone "sameAs" (slice site.Params.linkedin site.Params.instagram) "address" (dict "@type" "PostalAddress" "streetAddress" "Route de Pampigny 25" "postalCode" "1143" "addressLocality" "Apples" "addressCountry" "CH") | jsonify | safeJS }}
 </script>
 {{ end }}

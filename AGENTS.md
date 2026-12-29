@@ -60,9 +60,14 @@ All three are edited in `data/actualites.yaml` (how to write an entry is explain
 
 | Subsection | What goes in it | How it is updated |
 |---|---|---|
-| À découvrir sur le site | what is new on the site: one page or article in the spotlight, with its picture, and a few links | by hand (`decouvrir`). A new article does **not** appear on the home page by itself: ask whether to announce it here |
+| À découvrir sur le site | what is new on the site: one page or article in the spotlight, with its picture, and a few links | by hand (`decouvrir`), **only with the association’s agreement**: see the rule below |
 | La presse, nos choix | press articles about L’ÉCART and its actions, chosen by the association, newest first, about five | by hand (`presse`). Add the new one at the top and take the oldest off the end |
 | Activités de L’ÉCART | the group’s own activities: meetings, general assembly, bulletins | the next two meetings of the Groupe de Proches come by themselves from `data/programme.yaml`; the rest by hand (`activites`). What has a `date` disappears by itself the day after |
+
+**Rule for "À découvrir sur le site"** (association, December 2026): each time a page or a text is
+added to the site, propose to announce it there, and say whether as the spotlight or as a link, and
+what it would replace. Add it only after a yes: not everything new goes there, and nothing is added
+automatically.
 
 "La presse, nos choix" (home page) and the accordion "Les Médias, nos choix" (Actions concrètes) are
 two lists: a press article added to one is not added to the other. Ask whether it goes in both.
@@ -110,6 +115,12 @@ with one `lien-discret` per line.
 
 To list them again: `grep -rn "lien-discret\|liens-discrets" site/content` (those of Les Actualités are in
 `data/actualites.yaml`).
+
+## Footer (every page)
+
+Address, coordinator, three buttons, LinkedIn and Instagram icons, legal links. The details and the
+two social links are in `hugo.toml`, `[params]`; the layout is `layouts/partials/footer.html`. The
+address also appears on the Contact page (`content/coordonnees.md`): change both.
 
 ## Other pages
 

@@ -484,6 +484,9 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .pied-petit nav { display: flex; flex-wrap: wrap; column-gap: .8rem; }
 .pied-petit nav a { font-size: 13px; white-space: nowrap; }
 .pied-petit p { font-size: 11px; line-height: 1.5; }
+.pied-col .pied-reseaux { display: flex; justify-content: center; gap: .8rem; width: 297px; max-width: 100%; }   /* centred under the buttons */
+.pied-reseaux a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--vert-bouton); color: #fff; }
+.pied-reseaux a:hover, .pied-reseaux a:focus-visible { background: var(--vert-fonce); }
 .pied-actions { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; }
 .btn-pied { display: block; width: 297px; max-width: 100%; text-align: center; background: var(--vert-bouton); color: #fff !important; font-size: 16px; line-height: 22px; padding: 7px 24px; border-radius: 18px; text-decoration: none !important; }
 .btn-pied:hover { background: var(--vert-fonce); }

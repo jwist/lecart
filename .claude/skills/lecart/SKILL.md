@@ -50,7 +50,8 @@ Also ask, every time it applies:
    spaces or accents. Shrink big photos: `sips -Z 2000 photo.jpg` (keep JPEG for photos).
 3. The first picture goes both in `image:` (lists, sharing) and at the top of the text.
 4. It shows by itself on its category page. On the home page it shows only if it is announced in
-   `site/data/actualites.yaml` ("À découvrir sur le site"): ask whether to put it there.
+   `site/data/actualites.yaml` ("À découvrir sur le site"): propose it every time (spotlight or link,
+   and what it replaces), and add it only after a yes.
 
 ### A Word or PDF document to publish as an article or page
 - Word: `pandoc input.docx -t gfm --wrap=none --extract-media=<scratch dir>`, then move the images
@@ -162,6 +163,7 @@ position). Free images only (Unsplash licence, or the association's own), and re
 ### New page
 `site/content/<slug>.md` with `title`, `bandeau`, `description`, and the menu entry in
 `site/hugo.toml` (`[[menus.main]]`, with `parent` to put it in a sub-menu, `weight` for order).
+Then propose to announce it in "À découvrir sur le site" (rule in `AGENTS.md`).
 
 ### Contact details, bank details, donate link
 In `site/hugo.toml` `[params]` (footer and contact) and on `coordonnees.md` / `soutenir.md`:

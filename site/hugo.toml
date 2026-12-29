@@ -32,7 +32,9 @@ timeZone = "Europe/Zurich"
   email = "contact@lecart.ch"
   telephone = "+41 79 156 37 70"
   coordination = { nom = "Karen Hafsett Nye", role = "Coordinatrice de L’ÉCART · Animatrice du Groupe de Proches", email = "karen.hafsettnye@lecart.ch", telephone = "+41 79 239 69 87" }
+  # social networks: icons in the footer, and "sameAs" for search engines
   linkedin = "https://www.linkedin.com/company/lecart-tmp/"
+  instagram = "https://www.instagram.com/lecartassociation"
   don = "https://donate.stripe.com/cNi5kDcAT7zk7Tt6wn04800"
   # pages shown in the plain "legal" style (layouts/_default/single.html)
   pagesLegales = ["mentions-legales", "conditions-generales", "politique-de-confidentialite", "politique-de-cookies-ue"]
