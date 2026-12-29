@@ -224,7 +224,7 @@ a.etiquette:hover { color: #fff; }
 /* one reading column (une_colonne: true in the front matter, Actions concrètes): everything on the left at the
    width of the home page texts; the columns and the cards of the content follow one another, in the order of the file */
 .une-colonne .section > .contenu > * { max-width: var(--lecture); box-sizing: border-box; }
-.une-colonne .contenu :is(h2, h3, h4) { text-wrap: balance; }   /* a title is never wider than the text: it goes on two even lines */
+@media (min-width: 560px) { .une-colonne .contenu :is(h2, h3, h4) { text-wrap: balance; } }   /* a title is never wider than the text: it goes on two even lines */
 .page.une-colonne .section.centre > .contenu > h2:first-child { text-align: left; }
 .une-colonne .colonnes, .une-colonne .colonnes.rapport-1-2-2, .une-colonne .cartes.image-gauche { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
 .une-colonne :is(.contenu, .colonne) > ul { padding-left: 1.4rem; }
@@ -232,6 +232,13 @@ a.etiquette:hover { color: #fff; }
 .une-colonne .cartes.image-gauche .carte { grid-template-columns: 11rem 1fr; gap: .6rem; }
 .une-colonne .programme { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .une-colonne .affiche img { max-width: 11rem; }
+/* a poster set into the text, as in a book: on the left, the text runs beside it and then under it; on a phone it stays above */
+@media (min-width: 560px) {
+  .une-colonne .colonnes:has(> .colonne > .affiche) { display: flow-root; }
+  .une-colonne .colonnes:has(> .colonne > .affiche) > .colonne { display: block; }
+  .une-colonne .colonnes > .colonne:has(> .affiche) { float: left; width: 11rem; margin: .3rem 1.6rem .6rem 0; }
+  .une-colonne .colonnes:has(> .colonne > .affiche) > .colonne:not(:has(> .affiche)) + .colonne { margin-top: 1.6rem; }
+}
 .une-colonne .contenu .citation-petite { margin-top: 1.4rem; }
 .une-colonne .video-citation figcaption { grid-column: 1; }   /* under the video, not across the quote beside it */
 .une-colonne .image-centree img { max-width: 22rem; }
@@ -604,8 +611,11 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 /* search (Pagefind) */
 #recherche { --pagefind-ui-primary: var(--vert-fonce); --pagefind-ui-font: "Source Sans 3", sans-serif; }
 
-/* YouTube link with poster */
-.youtube-lien { display: block; position: relative; margin: 1rem 0; border-radius: var(--rayon); overflow: hidden; background: #000; text-decoration: none; }
+/* YouTube video: its poster, then the player in the same place after a click (assets/js/youtube.js) */
+.youtube { margin: 1rem 0; }
+.youtube figcaption { margin-top: .4rem; font-size: var(--t-petit); color: var(--gris); }
+.youtube-lecteur { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--rayon); background: #000; }
+.youtube-lien { display: block; position: relative; border-radius: var(--rayon); overflow: hidden; background: #000; text-decoration: none; }
 .youtube-lien img { display: block; width: 100%; opacity: .85; }
 .youtube-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,.75); color: #fff; padding: .7em 1.2em; border-radius: 999px; font-weight: 600; white-space: nowrap; }
 .youtube-lien:hover .youtube-play { background: var(--vert-fonce); }

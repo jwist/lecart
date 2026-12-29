@@ -96,7 +96,7 @@ Blocks (shortcodes) in the text:
 | Link in a box (looks like a closed accordion, "+" on the right; accordions and these boxes that follow one another alternate white and pale green by themselves) | `{{< boite-lien lien="/uploads/…pdf" >}}Title{{< /boite-lien >}}` |
 | Article list | `{{< liste-articles categorie="temoignages" >}}` |
 | Agenda | `{{< agenda nombre="3" >}}` |
-| Video | `{{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}`; options `largeur="60"` (percent of the column), `citation="…"` (short quote beside a small video, as on lecart.ch), `legende="…"` (caption under it), YouTube: `{{< youtube-lien id="…" >}}` |
+| Video | `{{< video src="/uploads/….mp4" poster="/uploads/….jpg" >}}`; options `largeur="60"` (percent of the column), `citation="…"` (short quote beside a small video, as on lecart.ch), `legende="…"` (caption under it), YouTube, played in the page after a click on its picture: `{{< youtube-lien id="…" poster="/uploads/….png" titre="…" >}}` |
 | Form, newsletter | `{{< formulaire >}}`, `{{< newsletter >}}` |
 
 `{{% %}}` blocks contain Markdown; `{{< >}}` blocks take their content as is.

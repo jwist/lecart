@@ -241,7 +241,7 @@ Les pétitionnaires ont développé leurs arguments devant la Commission des pé
 
 {{% colonne %}}
 
-{{< youtube-lien id="PHvynKE59nc" poster="/uploads/2026/10/Capture-decran-2026-10-01-a-06.58.59.png" >}}
+{{< youtube-lien id="PHvynKE59nc" titre="Le trouble mental n’est pas un crime, clip de Michel Finazzi" poster="/uploads/2026/10/Capture-decran-2026-10-01-a-06.58.59.png" >}}
 
 {{% /colonnes %}}
 

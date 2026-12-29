@@ -44,6 +44,10 @@ Veuillez lire la déclaration de confidentialité de ces réseaux sociaux (qui p
 
 La page Agenda peut afficher le calendrier de L’ÉCART tel que le présente Google Agenda. Ce calendrier ne s’affiche qu’après un clic sur « Afficher le calendrier » ; Google peut alors déposer ses propres cookies. Votre choix est retenu dans votre navigateur (stockage local) ; pour le retirer, effacez les données du site dans votre navigateur. Google se trouve aux États-Unis.
 
+### 4.5 Vidéos (YouTube)
+
+Une vidéo de YouTube ne se charge dans la page qu’après un clic sur son image ; Google, qui exploite YouTube, peut alors déposer ses propres cookies. Google se trouve aux États-Unis.
+
 ## 5. Cookies placés
 
 ### 6. Consentement

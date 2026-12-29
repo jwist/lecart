@@ -290,7 +290,8 @@ Asked by the association in December 2026 for Actions concrètes, after the home
 front matter. Titles on the left, 85 to 95 characters a line in the text, everything (titles, boxes, lists, accordions,
 photos) at that same width: a long title goes on two lines, never two columns. The blocks `colonnes` and `cartes image-gauche` stay in the
 content but follow one another, **in the order of the file**: write them in the order they should be read (title,
-text, then its picture or video). The look is in `assets/css/main.css`, "one reading column"; the width is
+text, then its picture or video). A poster (`{.affiche}`) in the first column is set into the text, as in a book: the
+text runs beside it, then under it (Festival, December 2026); on a phone it stays above. The look is in `assets/css/main.css`, "one reading column"; the width is
 `--lecture`, shared with the home page.
 
 ## Other pages
