@@ -69,7 +69,7 @@ Mais depuis 2007, un ajout à l’alinéa 3 autorise l’exécution de mesures t
 
 {{% colonnes %}}
 
-![](/uploads/2026/10/image008.png)
+![Merci à Me Gruber](/uploads/2026/12/merci-me-gruber.png)
 
 Nous tenons à souligner la très précieuse collaboration de L’ÉCART avec [**Me Kathrin Gruber**](/liste-des-breves-biographies-des-intervenants/#me-kathrin-gruber).
 

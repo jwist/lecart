@@ -167,6 +167,7 @@ the same height on the whole row. One template: `layouts/partials/carte-article.
   colours: `ciel: <key of data/ciels.yaml>`. Take a calm sky (those marked `tuile: true`), not the same as
   the tiles beside it; no red sunset, which looks like flames next to these stories. Without `ciel:`, a calm
   sky is chosen by itself. A real picture is always better: ask for one.
+  Two tiles about the same person carry the same picture (Raphaël’s drawing: Les Affaires and L’Univers de…).
 - **Order**: most recent first, by the date of the text itself. `date:` is the day it went on the site; an
   older text also gives `date_texte: 2021-06-25` (the day it was written, said or printed), and the list
   follows that one. Look for the date in the text or its PDF; ask if it is not there.
@@ -189,7 +190,7 @@ How often these change is **to be defined** with the association.
 | | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications, La presse (`#presse`, from `data/presse.yaml`) | in the page; bulletins in `data/bulletins.yaml` (one column, a picture, the whole box opens the PDF, no button) |
 | | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival de Film (`#festival-04-25`) | in the page |
 | Collectif 59, `content/collectif-59.md` | Une mission essentielle, Code pénal (`#code-penal`), Deux victoires (`#deux-victoires`), Assurances sociales (`#assurances`), Documentation (`#documentation`), Adresses utiles (`#adresses-utiles`) | in the page |
-| | Les Affaires (`#affaires`), L’Univers de… (`#univers-de`), Témoignages (`#temoignages`) | lists of articles, filled by their category |
+| | Les Affaires (`#affaires`), L’Univers de… (`#univers-de`), Témoignages (`#temoignages`) | lists of articles, filled by their category (see "Tiles that lead to an article") |
 | Association, `content/association.md` | L’Organisation, Le Comité (`#comite`), La Coordinatrice, L’Équipe (`#equipe`), Les Archives (`#archives`), Les racines de L’ÉCART (one accordion per year) | in the page |
 | Soutenir, `content/soutenir.md` | Devenir membre (`#devenir-membre`, form), Pour vos versements (`#don`) | in the page |
 | Contact, `content/coordonnees.md` | Les Coordonnées, Newsletter (`#newsletter`), Formulaire de contact | in the page; footer details in `hugo.toml` |
