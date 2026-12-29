@@ -287,8 +287,8 @@ The menu at the top and the footer keep their own sizes, the same on every page.
 ## Pages in one reading column
 
 Asked by the association in December 2026 for Actions concrètes, after the home page: `une_colonne: true` in the
-front matter. Titles on the left, 85 to 95 characters a line in the text, everything (boxes, lists, accordions,
-photos) at that same width, never two columns. The blocks `colonnes` and `cartes image-gauche` stay in the
+front matter. Titles on the left, 85 to 95 characters a line in the text, everything (titles, boxes, lists, accordions,
+photos) at that same width: a long title goes on two lines, never two columns. The blocks `colonnes` and `cartes image-gauche` stay in the
 content but follow one another, **in the order of the file**: write them in the order they should be read (title,
 text, then its picture or video). The look is in `assets/css/main.css`, "one reading column"; the width is
 `--lecture`, shared with the home page.

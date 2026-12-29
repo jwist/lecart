@@ -223,7 +223,8 @@ a.etiquette:hover { color: #fff; }
 
 /* one reading column (une_colonne: true in the front matter, Actions concrètes): everything on the left at the
    width of the home page texts; the columns and the cards of the content follow one another, in the order of the file */
-.une-colonne .section > .contenu > :not(h2) { max-width: var(--lecture); box-sizing: border-box; }
+.une-colonne .section > .contenu > * { max-width: var(--lecture); box-sizing: border-box; }
+.une-colonne .contenu :is(h2, h3, h4) { text-wrap: balance; }   /* a title is never wider than the text: it goes on two even lines */
 .page.une-colonne .section.centre > .contenu > h2:first-child { text-align: left; }
 .une-colonne .colonnes, .une-colonne .colonnes.rapport-1-2-2, .une-colonne .cartes.image-gauche { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
 .une-colonne :is(.contenu, .colonne) > ul { padding-left: 1.4rem; }
