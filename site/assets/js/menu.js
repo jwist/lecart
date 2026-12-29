@@ -1,4 +1,4 @@
-// Mobile menu toggle
+// Mobile menu: the hamburger opens it, a tile unfolds its sections (one open at a time)
 (function () {
   var b = document.querySelector('.menu-bouton');
   var m = document.getElementById('menu-principal');
@@ -6,6 +6,13 @@
   b.addEventListener('click', function () {
     var open = m.classList.toggle('ouvert');
     b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var sections = m.querySelectorAll('.menu-section');
+  sections.forEach(function (s) {
+    s.addEventListener('click', function () {
+      var ouvrir = s.getAttribute('aria-expanded') !== 'true';
+      sections.forEach(function (x) { x.setAttribute('aria-expanded', x === s && ouvrir ? 'true' : 'false'); });
+    });
   });
   m.addEventListener('click', function (e) {
     if (e.target.closest('a') && m.classList.contains('ouvert')) {
