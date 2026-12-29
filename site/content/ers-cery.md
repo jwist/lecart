@@ -3,7 +3,7 @@ title: ERS Cery
 layout: magazine
 surtitre: Un établissement de réinsertion sécurisé
 sous_titre: Un établissement thérapeutique pour exécuter des mesures pénales et civiles
-auteur: Lausanne, octobre 2025   # no name for now: the association is checking who wrote it
+auteur: Jacqueline Couthon, Lausanne, octobre 2025
 bandeau: spirale-bleue
 date: '2026-09-01T09:32:56'
 lastmod: '2026-12-02T10:58:11'

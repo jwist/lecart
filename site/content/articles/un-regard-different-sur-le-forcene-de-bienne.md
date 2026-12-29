@@ -10,7 +10,7 @@ description: "« Peter K., seul contre l’État », projeté en ouverture du fe
 layout: publication
 rubrique: publications
 genre: Article
-auteur: "[Catherine Favre](/association/#bio-catherine-favre), mars 2025. Documentation : [Jacqueline Couthon](/association/#bio-jacqueline-couthon)"
+auteur: "[Catherine Favre](/association/#bio-catherine-favre) et [Jacqueline Couthon](/association/#bio-jacqueline-couthon), mars 2025"
 pdf: /uploads/2026/11/z10-Peter-K.-un-autre-regard-de-J.acq_.-Couthon-et-Cath.-Favre.pdf
 ---
 
@@ -237,12 +237,4 @@ Comme le relève le titre de l’interview du Blick en 2022 : « *Peter K. est p
 
 Cela lui vaut-il la détention dans une vraie prison à vie ?
 
-Je crois à un travail de fond pour faire évoluer le système vers plus d’attention aux droits humains et aux nécessités psychiques des personnes qui tombent sous le coup de la loi. A cet égard, je salue tout particulièrement le travail du Graap (ndlr : actuellement L’ÉCART) : ses actions peuvent faire bouger les choses et changer la jurisprudence.
-
-»Tout ce qui va dans le sens d’une amélioration du sort des délinquants n’est jamais populaire et se heurte à une hostilité importante.
-
-»Mais un des angles d’attaque serait de demander aux autorités judiciaires fédérales de pouvoir faire un vrai bilan de l’article 59 depuis sa promulgation en 2008. Voir ce que sont devenus les gens sous mesure ? Combien de temps a duré leur privation de liberté ? Où sont-ils allés après ?
-
-Il y a matière à des recherches assez approfondies, pertinentes et intéressantes sur le parcours des gens dans le système pénal.
-
-Cela pourrait faire évoluer les choses et sortir notamment de l’exclusion et du passionnel.
+*Jacqueline Couthon*
