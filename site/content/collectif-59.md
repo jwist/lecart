@@ -138,7 +138,7 @@ L’ÉCART encourage la production de ces patients détenus. **Cette rubrique le
 
 ## Témoignages {#temoignages}
 
-{{< liste-articles categorie="temoignages" style="grille" >}}
+{{< liste-articles categorie="temoignages" style="grille" lignes="1" >}}
 
 ## Assurances sociales et détention {#assurances}
 

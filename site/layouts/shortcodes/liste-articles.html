@@ -1,8 +1,22 @@
+{{- /* The tiles of a category, most recent first.
+       lignes="1" (optional): only the first four show, in one row on a computer; the others open
+       with a triangle "Voir plus". */ -}}
 {{- $cat := .Get "categorie" -}}
 {{- with site.GetPage (printf "/categories/%s" $cat) -}}
-<div class="grille-articles">
-{{- range .Pages.ByDate.Reverse }}{{ partial "carte-article.html" . }}{{ end -}}
+{{- $articles := partial "articles-tries" .Pages -}}
+{{- $reste := slice -}}
+{{- with $.Get "lignes" }}{{ $n := mul 4 (int .) }}{{ $reste = after $n $articles }}{{ $articles = first $n $articles }}{{ end -}}
+<div class="grille-articles{{ if $.Get "lignes" }} par-quatre{{ end }}">
+{{- range $articles }}{{ partial "carte-article.html" . }}{{ end -}}
 </div>
+{{- with $reste }}
+<details class="voir-plus">
+<summary><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M5 8h14l-7 9z"/></svg><span class="plus">Voir plus</span><span class="moins">Voir moins</span></summary>
+<div class="grille-articles par-quatre">
+{{- range . }}{{ partial "carte-article.html" . }}{{ end -}}
+</div>
+</details>
+{{- end -}}
 {{- else -}}
 {{ errorf "liste-articles: catégorie inconnue %q dans %s" $cat .Page.File.Path }}
 {{- end -}}

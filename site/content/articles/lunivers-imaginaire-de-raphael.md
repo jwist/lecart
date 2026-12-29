@@ -5,7 +5,7 @@ lastmod: '2026-11-30T09:16:34'
 url: /lunivers-imaginaire-de-raphael/
 categories:
 - univers-de
-image: /uploads/2026/08/imageAffaires.png
+image: /uploads/2026/09/Capture-decran-2026-09-12-a-04.27.54.png
 description: "Raphaël, 32 ans, dont presque sept passés en prison sous l’article 59, écrit et dessine des mangas peuplés de justiciers au grand cœur."
 ---
 

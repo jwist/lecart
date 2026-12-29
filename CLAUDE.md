@@ -45,7 +45,8 @@ date: '2026-12-20T10:00:00'
 url: /temoignage-de-la-maman-de-christian/
 categories:
 - temoignages
-image: /uploads/2026/12/photo.jpg
+image: /uploads/2026/12/photo.jpg   # no picture: "ciel: mer-de-nuages" instead (AGENTS.md, "Tiles")
+date_texte: 2021-06-25              # only for an older text: its own date, which places it in the lists
 description: One or two sentences, shown in lists and by Google.
 ---
 

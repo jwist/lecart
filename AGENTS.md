@@ -156,6 +156,23 @@ Few passages put forward, or none stands out: ask the association which ones.
 Line length: 75 characters on a small window, up to 85 on a large one, never more (`.magazine-colonne`).
 The look is in `assets/css/main.css`, "long articles"; the template is `layouts/_default/magazine.html`.
 
+## Tiles that lead to an article
+
+Chosen by the association in December 2026, after the tiles of Les Affaires. The same everywhere (Les
+Affaires, L’Univers de…, Témoignages, category pages, "À lire aussi"): a picture, always the same size;
+the title; a short text (`description:`); then **« Lire »** (never « Lire la suite »), at the bottom, at
+the same height on the whole row. One template: `layouts/partials/carte-article.html`.
+
+- **Picture**: `image:` in the article. Without one, the tile shows a close-up of a sky in its own
+  colours: `ciel: <key of data/ciels.yaml>`. Take a calm sky (those marked `tuile: true`), not the same as
+  the tiles beside it; no red sunset, which looks like flames next to these stories. Without `ciel:`, a calm
+  sky is chosen by itself. A real picture is always better: ask for one.
+- **Order**: most recent first, by the date of the text itself. `date:` is the day it went on the site; an
+  older text also gives `date_texte: 2021-06-25` (the day it was written, said or printed), and the list
+  follows that one. Look for the date in the text or its PDF; ask if it is not there.
+- **Témoignages: one row of four**, the four most recent; the others open with the triangle « Voir plus »
+  (`liste-articles … lignes="1"`), the same button as under the programme of the meetings.
+
 ## Footer (every page)
 
 Address, coordinator, three buttons, LinkedIn and Instagram icons, legal links. The details and the

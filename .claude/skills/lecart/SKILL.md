@@ -50,6 +50,8 @@ Also ask, every time it applies:
 2. Pictures and PDFs into `site/static/uploads/<this year>/<this month>/`, file names without
    spaces or accents. Shrink big photos: `sips -Z 2000 photo.jpg` (keep JPEG for photos).
 3. The first picture goes in `image:` only: the magazine format shows it under the title.
+   No picture: `ciel: <key>`, a calm sky for its tile. An older text: also `date_texte:`, its own date
+   (`AGENTS.md`, "Tiles that lead to an article").
 4. It shows by itself on its category page. On the home page it shows only if it is announced in
    `site/data/actualites.yaml` ("À découvrir sur le site"): propose it every time (spotlight or link,
    and what it replaces), and add it only after a yes.

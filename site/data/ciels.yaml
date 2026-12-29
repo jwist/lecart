@@ -11,6 +11,7 @@
 # (700, 1200 and 2000 px wide) and the browser loads the one that fits the screen.
 # position: which part stays visible: center, center top, center bottom, right center or left center
 # (a page can also give any CSS object-position, e.g. bandeau: { image: arc-en-ciel, position: "center 30%" }).
+# tuile: true marks the calm skies used, in close-up, on the tiles of articles without a picture.
 images:
   - cle: arc-en-ciel
     fichier: arc-en-ciel.jpg
@@ -18,12 +19,14 @@ images:
     credit: L’ÉCART (lecart.ch)
     position: right center
   - cle: au-dessus-des-nuages
+    tuile: true
     fichier: au-dessus-des-nuages.jpg
     description: Mer de nuages vue d’avion, rayons de soleil
     credit: Kaushik Panchal, Unsplash
     source: https://unsplash.com/photos/0juC5JIhPks
     position: right center
   - cle: bleu-cumulus
+    tuile: true
     fichier: bleu-cumulus.jpg
     description: Cumulus blancs et rayons sur un bleu profond
     credit: Sam Schooler, Unsplash
@@ -53,6 +56,7 @@ images:
     source: https://unsplash.com/photos/6dIQqmC9__g
     position: center
   - cle: cumulus-turquoise
+    tuile: true
     fichier: cumulus-turquoise.jpg
     description: Grands cumulus blancs sur un ciel turquoise
     credit: Alex Machado, Unsplash
@@ -64,18 +68,21 @@ images:
     credit: L’ÉCART (lecart.ch)
     position: right center
   - cle: mer-de-nuages
+    tuile: true
     fichier: mer-de-nuages.jpg
     description: Mer de cumulus blancs sous un ciel pâle
     credit: Henrik, Unsplash
     source: https://unsplash.com/photos/StPUwIKffz8
     position: center bottom
   - cle: nuage-ciel-profond
+    tuile: true
     fichier: nuage-ciel-profond.jpg
     description: Rayons de soleil derrière un grand nuage blanc
     credit: Paul Csogi, Unsplash
     source: https://unsplash.com/photos/wgLPy2YBXuc
     position: center
   - cle: nuages-blancs-ciel-bleu
+    tuile: true
     fichier: nuages-blancs-ciel-bleu.jpg
     description: Nuages blancs dans un ciel bleu
     credit: engin akyurt, Unsplash
@@ -92,6 +99,7 @@ images:
     credit: L’ÉCART (lecart.ch)
     position: right center
   - cle: rayons-bleus
+    tuile: true
     fichier: rayons-bleus.jpg
     description: Rayons de soleil sur un ciel bleu clair
     credit: Thomas Koukas, Unsplash

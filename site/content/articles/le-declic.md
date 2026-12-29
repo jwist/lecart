@@ -1,6 +1,8 @@
 ---
 title: Le déclic
 date: '2026-09-12T05:12:17'
+date_texte: 2022-07-22
+ciel: mer-de-nuages
 lastmod: '2026-09-12T05:13:32'
 url: /le-declic/
 categories:

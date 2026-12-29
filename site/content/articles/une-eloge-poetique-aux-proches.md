@@ -1,6 +1,8 @@
 ---
 title: Un éloge poétique aux Proches
 date: '2026-09-12T05:15:49'
+date_texte: 2022-05-11   # 32nd Graap congress, 11-12 May 2022
+ciel: rayons-bleus
 lastmod: '2026-11-30T10:16:22'
 url: /une-eloge-poetique-aux-proches/
 categories:

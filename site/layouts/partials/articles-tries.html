@@ -1,0 +1,10 @@
+{{- /* The articles of a list, most recent first. An article written long before it went on the
+       site gives its own date in its front matter (date_texte: 2021-06-25): it is then placed
+       by that date, not by the day it was put online (date). */ -}}
+{{- $l := slice -}}
+{{- range . -}}
+  {{- $d := .Date -}}{{- with .Params.date_texte -}}{{- $d = time.AsTime . -}}{{- end -}}
+  {{- $l = $l | append (dict "page" . "jour" ($d.Format "2006-01-02T15:04:05")) -}}
+{{- end -}}
+{{- $r := slice -}}{{- range sort $l "jour" "desc" -}}{{- $r = $r | append .page -}}{{- end -}}
+{{- return $r -}}

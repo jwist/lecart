@@ -1,10 +1,10 @@
 <article class="carte-article">
   <a href="{{ .RelPermalink }}">
-    {{ with .Params.image }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ else }}<div class="sans-image" aria-hidden="true"></div>{{ end }}
+    {{ with .Params.image }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ else }}{{ with partial "ciel-tuile" . }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}{{ end }}
     <div class="carte-article-texte">
       <h3>{{ partial "exposant" .Title }}</h3>
       {{ with .Description }}<p>{{ . }}</p>{{ end }}
-      <span class="lire">Lire la suite</span>
+      <span class="lire">Lire</span>
     </div>
   </a>
 </article>

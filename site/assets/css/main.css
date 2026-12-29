@@ -286,10 +286,10 @@ main .actu-une-image img { position: absolute; inset: 0; width: 100%; height: 10
 .carte-rencontre-date { margin: 0; background: var(--vert-bouton); color: #fff; padding: .55rem 1rem; font-family: Poppins, system-ui, sans-serif; font-weight: 600; font-size: 1.05rem; }
 /* only the next meetings show; the button with the triangle unfolds the others */
 .carte-rencontre.replie { display: none; }
-.programme-suite { grid-column: 1 / -1; justify-self: center; display: inline-flex; align-items: center; gap: .35rem; margin-top: .2rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: 999px; background: #fff; color: var(--vert-fonce); font: inherit; font-size: .95rem; cursor: pointer; }
-.programme-suite:hover, .programme-suite:focus-visible { background: var(--vert-bouton); color: #fff; }
-.programme-suite svg { transition: transform .2s; }
-.programme-suite[aria-expanded="true"] svg { transform: rotate(180deg); }
+.programme-suite, .voir-plus summary { grid-column: 1 / -1; justify-self: center; display: inline-flex; align-items: center; gap: .35rem; margin-top: .2rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: 999px; background: #fff; color: var(--vert-fonce); font: inherit; font-size: .95rem; cursor: pointer; }
+.programme-suite:hover, .programme-suite:focus-visible, .voir-plus summary:hover, .voir-plus summary:focus-visible { background: var(--vert-bouton); color: #fff; }
+.programme-suite svg, .voir-plus summary svg { transition: transform .2s; }
+.programme-suite[aria-expanded="true"] svg, .voir-plus[open] summary svg { transform: rotate(180deg); }
 .programme-suite[hidden] { display: none; }
 /* a link as a white ochre-outlined button, icon on the left (shortcode lien-discret) */
 .lien-discret { margin: 1.2rem 0; }
@@ -372,13 +372,21 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
   .rencontre-infos dd { margin-bottom: .5rem; }
 }
 .programme-vide { grid-column: 1 / -1; font-style: italic; margin: 0; }
-.carte-article a { display: block; height: 100%; text-decoration: none; color: inherit; background: #fff; border-radius: var(--rayon); overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: transform .15s; }
+.carte-article a { display: flex; flex-direction: column; height: 100%; text-decoration: none; color: inherit; background: #fff; border-radius: var(--rayon); overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: transform .15s; }
 .carte-article a:hover { transform: translateY(-3px); }
-.carte-article img, .carte-article .sans-image { width: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; background: var(--fond-clair); }
-.carte-article-texte { padding: 1rem; }
+.carte-article img { width: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; background: var(--fond-clair); }
+.carte-article-texte { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
 .carte-article h3 { margin: 0 0 .4em; color: var(--gris); }
 .carte-article p { margin: 0 0 .6em; font-size: .95rem; }
-.carte-article .lire { color: var(--ocre); font-weight: 600; }
+.carte-article .lire { margin-top: auto; color: var(--ocre); font-weight: 600; }   /* at the bottom, at the same height on every tile of a row */
+/* a row of exactly four tiles, and the others behind a triangle "Voir plus" (liste-articles lignes="1") */
+.grille-articles.par-quatre { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .grille-articles.par-quatre { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .grille-articles.par-quatre { grid-template-columns: 1fr; } }
+.voir-plus summary { display: flex; width: fit-content; margin: .2rem auto 0; list-style: none; }   /* the look of .programme-suite */
+.voir-plus summary::-webkit-details-marker { display: none; }
+.voir-plus:not([open]) .moins, .voir-plus[open] .plus { display: none; }
+.voir-plus .grille-articles { margin-top: 1.2rem; }
 .a-lire { max-width: var(--large); margin: 0 auto; padding: 0 1rem 3rem; }
 
 /* accordion */

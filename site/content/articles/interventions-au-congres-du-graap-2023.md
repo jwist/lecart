@@ -1,6 +1,8 @@
 ---
 title: Interventions au Congrès du Graap
 date: '2026-09-12T05:09:01'
+date_texte: 2023-05-10
+ciel: cumulus-turquoise
 lastmod: '2026-11-30T09:18:40'
 url: /interventions-au-congres-du-graap-2023/
 categories:

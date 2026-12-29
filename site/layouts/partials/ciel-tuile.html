@@ -1,0 +1,13 @@
+{{- /* The picture of a tile whose article has none: a close-up of a sky from data/ciels.yaml.
+       The article picks it (front matter "ciel: mer-de-nuages"); without it, one of the calm
+       skies marked "tuile: true" is taken, always the same one for a given article. */ -}}
+{{- $calmes := where hugo.Data.ciels.images "tuile" true -}}
+{{- $entree := index $calmes (mod (hash.FNV32a .RelPermalink) (len $calmes)) -}}
+{{- with .Params.ciel -}}
+  {{- $choix := where hugo.Data.ciels.images "cle" . -}}
+  {{- if $choix -}}{{- $entree = index $choix 0 -}}{{- else -}}{{- errorf "%s: ciel %q is not a key of data/ciels.yaml" $.File.Path . -}}{{- end -}}
+{{- end -}}
+{{- $img := resources.Get (printf "ciels/%s" $entree.fichier) -}}
+{{- $l := math.Round (mul $img.Width 0.42) | int -}}
+{{- $h := math.Round (div (mul $l 2.0) 3) | int -}}
+{{- return ($img.Crop (printf "%dx%d Center" $l $h)).Resize "600x webp q75" -}}
