@@ -68,13 +68,15 @@ Also ask, every time it applies:
    concrètes shows it by itself, newest first.
 3. Add it to `data/documents.yaml` (group "Bulletins du Groupe de Proches").
 4. Ask whether it also needs an article (category `bulletins`), as past bulletins had.
-5. On the home page, replace the bulletin in `site/data/actualites.yaml` (`activites`) by this one.
+5. Ask whether it replaces the bulletin shown on the home page (`site/data/actualites.yaml`, `activites`).
 
 ### Les Actualités on the home page
 Three subsections in `site/data/actualites.yaml` (its top explains the entries, `AGENTS.md` says what
-goes where): what is new on the site, press articles, activities. A press article goes in
-`site/data/presse.yaml` (once, with its date): the home page shows the five most recent, the accordion
-"La presse, nos choix" on Actions concrètes shows them all.
+goes where): what is new on the site, press articles, activities. It is a showcase: **what it shows is
+chosen day by day by the association**, in all three. Ask which subjects to put forward, with a
+suggestion; without a choice, use the most recent items. Never change it without their answer.
+A press article always goes in `site/data/presse.yaml` (once, with its date): the accordion "La presse,
+nos choix" on Actions concrètes shows them all. Then ask whether it goes on the home page.
 
 ### Groupe de Proches: the three kinds of meeting information
 Actions concrètes, section "Groupe de Proches", shows meetings in three places. Pick the right

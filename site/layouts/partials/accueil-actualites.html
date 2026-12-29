@@ -1,5 +1,5 @@
 {{/* Home page news, from data/actualites.yaml: what is new on the site (one page in the spotlight,
-     with its banner), the five most recent press articles of data/presse.yaml, and the activities (the next meetings of data/programme.yaml
+     with its banner), the press (articles of data/presse.yaml: the chosen ones, or the five most recent), and the activities (the next meetings of data/programme.yaml
      plus the links of the data file). Past dates are hidden here and in the browser
      (assets/js/agenda.js), so the list stays right between two builds. */}}
 {{ $d := hugo.Data.actualites }}
@@ -35,9 +35,17 @@
     <div class="actu">
       <div>
         <h3>La presse, nos choix</h3>
-        <p class="actu-sous">Les cinq articles les plus récents</p>
+        {{ $articles := first 5 (sort hugo.Data.presse.articles "date" "desc") }}
+        {{ with $d.presse.choix }}
+          {{ $articles = slice }}
+          {{ range . }}
+            {{ $trouve := where hugo.Data.presse.articles "lien" . }}
+            {{ if $trouve }}{{ $articles = $articles | append (index $trouve 0) }}{{ else }}{{ errorf "data/actualites.yaml: no article of data/presse.yaml has the lien %q" . }}{{ end }}
+          {{ end }}
+        {{ end }}
+        <p class="actu-sous">Ce que les médias disent de nos actions</p>
         <div class="liens-discrets compacte">
-        {{ range first 5 (sort hugo.Data.presse.articles "date" "desc") }}
+        {{ range $articles }}
           {{ partial "lien-discret.html" (dict "lien" .lien "texte" (partial "exposant" .titre) "note" (.court | default .note)) }}
         {{ end }}
         </div>

@@ -56,25 +56,32 @@ only to correct a mistake**: for any other change to this page, check that it is
 ### Les Actualités: the three subsections
 
 All three are edited in `data/actualites.yaml` (how to write an entry is explained at its top; template
-`layouts/partials/accueil-actualites.html`). The titles were chosen by the association: keep them.
+`layouts/partials/accueil-actualites.html`). The titles of the subsections
+and the small line under each were chosen by the association: they never change, whatever is shown.
 
-| Subsection | What goes in it | How it is updated |
-|---|---|---|
-| À découvrir sur le site | what is new on the site: one page or article in the spotlight, with its picture, and a few links | by hand (`decouvrir`), **only with the association’s agreement**: see the rule below |
-| La presse, nos choix | the five most recent press articles chosen by the association, then the button "Toute la presse" to the full list | by itself, from `data/presse.yaml` |
-| Activités de L’ÉCART | the group’s own activities: meetings, general assembly, bulletins | the next two meetings of the Groupe de Proches come by themselves from `data/programme.yaml`; the rest by hand (`activites`). What has a `date` disappears by itself the day after |
+**Rule for all three subsections** (association, December 2026; replaces the earlier ones): this section
+is a showcase, and what it shows is **an individual choice, made day by day**. There is no fixed rule
+about what goes in or how many. Each time, ask the association’s staff which subjects they want to put
+forward, in each of the three subsections. Suggest something (what is new, and what it would replace),
+and change the showcase only after their answer.
 
-**Rule for "À découvrir sur le site"** (association, December 2026): each time a page or a text is
-added to the site, propose to announce it there, and say whether as the spotlight or as a link, and
-what it would replace. Add it only after a yes: not everything new goes there, and nothing is added
-automatically.
+**Without a choice, fall back on the most recent items.**
 
-**Rule for "La presse, nos choix"** (association, December 2026): the home page always shows the five
-most recent articles; the accordion of the same name on Actions concrètes (`#presse`) shows them all, by
-year. Both read one list, `data/presse.yaml`. So whoever updates the accordion adds the article to that
-file, with its date, and the home page follows by itself. Never write an article directly in
-`content/actions-concretes.md` or in `data/actualites.yaml`: the other place would miss it. After adding
-one, look at both pages. Nothing is taken off the list.
+| Subsection | What it is for | Without a choice | To show a choice |
+|---|---|---|---|
+| À découvrir sur le site | what is new on the site: one page or article in the spotlight, with its picture, and a few links | what is there stays; suggest the newest pages and texts | `decouvrir` (`une`, `liens`) |
+| La presse, nos choix | press articles, then the button "Toute la presse" to the full list | the five most recent of `data/presse.yaml`, by itself | `presse`, `choix`: the `lien` of each article wanted, in order. Empty the list to go back to the most recent |
+| Activités de L’ÉCART | the group’s own activities: meetings, general assembly, bulletins | the next two meetings, by themselves from `data/programme.yaml`, and the latest bulletin | `activites`: `prochaines` (how many meetings, 0 for none) and `liens`. What has a `date` disappears by itself the day after |
+
+**"Activités de L’ÉCART" has no page of its own**, and that is on purpose: it is only a set of links to
+pages that exist elsewhere on the site (a meeting, the Groupe de Proches section, a bulletin…). Do not
+create a page or a full list of the activities, and do not add a button like "Toute la presse" there.
+
+**The full press list is not a choice.** The accordion "La presse, nos choix" on Actions concrètes
+(`#presse`) shows every article, by year, from `data/presse.yaml`. A new article is added once, in that
+file, with its date; nothing is taken off. Then ask whether it goes in the showcase: if the home page has
+a choice (`choix`), the new article does not appear there by itself. Never write an article directly in
+`content/actions-concretes.md`.
 
 ## Agenda: hidden for now
 

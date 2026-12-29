@@ -1,5 +1,6 @@
 # "La presse, nos choix": every press article chosen by the association. One list, two places:
-#  - home page, "Les Actualités": the five most recent (layouts/partials/accueil-actualites.html);
+#  - home page, "Les Actualités": the ones chosen in data/actualites.yaml (presse, choix), or the five
+#    most recent when nothing is chosen (layouts/partials/accueil-actualites.html);
 #  - Actions concrètes, the accordion "La presse, nos choix": all of them, by year
 #    (layouts/shortcodes/presse-liste.html).
 # Add a new article anywhere: the site sorts by date and does the rest.

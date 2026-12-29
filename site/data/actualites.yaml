@@ -1,4 +1,6 @@
 # "Les Actualités" on the home page (layouts/partials/accueil-actualites.html): three subsections.
+# What they show is chosen day by day with the association (rule in AGENTS.md); without a choice,
+# the most recent items.
 # Every list shows in the order written here, except the activities, sorted by date.
 #
 # A link:
@@ -23,7 +25,13 @@ decouvrir:
       note: "Nouvelle page : tous les PDF, classés par type"
       lien: /documents/
 
-# 2. "La presse, nos choix": nothing here, the five most recent articles of data/presse.yaml
+# 2. "La presse, nos choix"
+presse:
+  # The articles to put forward: the "lien" of each, copied from data/presse.yaml, in the order wanted.
+  # Empty ([]): the five most recent articles, by themselves. Example:
+  #   choix:
+  #     - /uploads/2026/03/prison-info-2025-02-f-2.pdf
+  choix: []
 
 # 3. "Activités de L’ÉCART"
 activites:
