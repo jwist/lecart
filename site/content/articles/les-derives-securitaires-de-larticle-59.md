@@ -184,7 +184,7 @@ Ce n’est pas jouer sur les mots… C’est important d’avoir l’indépendan
 
 ## Gare au populisme pénal !
 
-**Contrairement à la plupart des États de droit où un délinquant jugé irresponsable est placé en milieu hospitalier, en Suisse, il est généralement incarcéré avec des détenus de droit commun. Cette pratique a pourtant été dénoncée dernièrement par la Convention européenne des droits humains (**[**Arrêt de la Cour européenne du 20 février 2024**](https://association.graap.ch/wp-content/uploads/2024/05/Communique-Arret-I.L.-c.-Suisse-n%C2%B0-2-detention-du-requerant-dans-des-conditions-inappropriees-a-son-etat-de-sante-.pdf)**).** **Une situation qualifiée par le psychiatre Bruno Gravier de « peu reluisante » !**
+**Contrairement à la plupart des États de droit où un délinquant jugé irresponsable est placé en milieu hospitalier, en Suisse, il est généralement incarcéré avec des détenus de droit commun. Cette pratique a pourtant été dénoncée dernièrement par la Convention européenne des droits humains (**[**Arrêt de la Cour européenne du 20 février 2024**](https://www.isdh.ch/fr/infoportal/les-droits-humains-en-un-coup-doeil/tous-les-jugements-cour-edh-concernant-la-suisse/cedh-i-l-contre-la-suisse-2024)**).** **Une situation qualifiée par le psychiatre Bruno Gravier de « peu reluisante » !**
 
 Bruno Gravier, vous vous êtes beaucoup engagé pour une meilleure intégration de la médecine forensique dans le milieu carcéral. Entre soigner et punir, faut-il vraiment choisir ?
 {.question}

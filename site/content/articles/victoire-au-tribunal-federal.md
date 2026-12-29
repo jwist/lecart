@@ -73,7 +73,7 @@ Alors oui, le combat continue. Toutefois, en dépit des méandres de la loi et d
 
 ## Les paradoxes de la loi pointés du doigt par une avocate engagée
 
-En femme de terrain engagée, [Me Kathrin Gruber](https://association.graap.ch/kathrin-gruber/) a porté jusqu’à la Cour européenne des droits de l’homme les recours de nombreux détenus condamnés à une mesure thérapeutique institutionnelle. Depuis quelques années, elle soutient et collabore avec l’équipe de L’ÉCART, anciennement *l’Action Maladie Psychique et Prison du Graap.*
+En femme de terrain engagée, [Me Kathrin Gruber](/liste-des-breves-biographies-des-intervenants/#me-kathrin-gruber) a porté jusqu’à la Cour européenne des droits de l’homme les recours de nombreux détenus condamnés à une mesure thérapeutique institutionnelle. Depuis quelques années, elle soutient et collabore avec l’équipe de L’ÉCART, anciennement *l’Action Maladie Psychique et Prison du Graap.*
 
 ### Les principaux paradoxes de l’article 59
 
@@ -102,6 +102,6 @@ Et l’avocate de conclure :
 ## Prochaines victoires ?
 
 - En premier : création d’établissements sécurisés de soins spécialisés hors la prison ;
-- Ensuite : suppression de l’alinéa 3 de [l’article 59 CPS](https://association.graap.ch/wp-content/uploads/2024/10/Art.-59-du-Code-penal-suisse.pdf) qui autorise la détention en prison de patients souffrant de troubles mentaux astreints à mesures thérapeutiques.
+- Ensuite : suppression de l’alinéa 3 de [l’article 59 CPS](https://juriup.ch/lois/cp/art-59/) qui autorise la détention en prison de patients souffrant de troubles mentaux astreints à mesures thérapeutiques.
 
 **Avec vous, c’est possible !**

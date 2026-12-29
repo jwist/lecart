@@ -75,7 +75,7 @@ Incarcéré en 2015, condamné en 2017, il a passé des années dans des établi
 - cet environnement punitif a vidé la mesure de tout contenu thérapeutique ;
 - malgré des avis médicaux recommandant un transfert à Curabilis, Joseph est resté en prison, subissant une détention illicite.
 
-**Violations invoquées par** [***Me Gruber***](https://archive.lecart.ch/kathrin-gruber/) :
+**Violations invoquées par** [***Me Gruber***](/liste-des-breves-biographies-des-intervenants/#me-kathrin-gruber) :
 
 - [**Article 3 CEDH**](https://fr.wikipedia.org/wiki/Article_3_de_la_Convention_europ%C3%A9enne_des_droits_de_l%27homme) **:** **Traitements inhumains ou dégradants**
 

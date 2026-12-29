@@ -105,7 +105,7 @@ L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses New
 
 #### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal.
 
-**Lire** [*24 Heures*](https://epaper.24heures.ch/read/124/124/2025-11-28/7) **:** « *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/victoire-au-tribunal-federal/) de L’ÉCART
+**Lire** [*24 Heures*](https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595) **:** « *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/victoire-au-tribunal-federal/) de L’ÉCART
 
 {{% /encadre %}}
 
