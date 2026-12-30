@@ -19,7 +19,7 @@ Leurs interventions à ce congrès ont mis en évidence une **injustice profonde
 
 De cette solidarité émergent des initiatives concrètes et nous sommes ravies de vous les présenter dans cette page.
 
-{{< lien-discret lien="/uploads/2026/09/No1-Texte-fondateur.-copie-2.pdf" >}}Texte fondateur{{< /lien-discret >}}
+{{< lien-discret lien="/texte-fondateur/" >}}Texte fondateur{{< /lien-discret >}}
 
 ## Groupe de Proches – Trouble Mental et Prison {#groupe-de-proches}
 
@@ -169,6 +169,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 {{< lien-discret lien="/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/" note="Interview du Dr. D. Marcot – p. Catherine Favre – 2025" >}}Un établissement psychiatrique médico-légal à la place de la prison{{< /lien-discret >}}
 {{< lien-discret lien="/les-derives-securitaires-de-larticle-59/" note="Interview du Prof. Bruno Gravier – p. Catherine Favre – 2024" >}}Les dérives sécuritaires de l’article 59 du Code pénal suisse{{< /lien-discret >}}
 {{< lien-discret lien="/un-regard-different-sur-le-forcene-de-bienne/" note="art. de Catherine Favre, documenté par Jacqueline Couthon – mars 2025" >}}Un regard différent sur « le Forcené de Bienne »{{< /lien-discret >}}
+{{< lien-discret lien="/texte-fondateur/" note="Intervention au 22<sup>ème</sup> Congrès du Graap – 11 mai 2011" >}}Texte fondateur de L’ÉCART{{< /lien-discret >}}
 
 </div>
 

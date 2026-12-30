@@ -25,7 +25,7 @@ Pour revenir sur les origines, elle invite à la rejoindre sur scène trois pers
 
 Madeleine revient sur l’étincelle qui a donné naissance à ce projet en 2011 et qui continue, quinze ans plus tard, de nous animer. Elle rappelle que c’est à l’occasion du congrès du GRAAP du 11-12 mai 2011, intitulé *« Maladie psychique, et les proches dans tout ça ? »*, que, pour la première fois, des proches de patients détenus ont pris la parole publiquement et témoigné à visage découvert, devant près de 500 participants. Cette intervention comportait six témoignages et en guise de conclusions des déterminations.
 
-Le texte de cette intervention au Congrès a valeur de [Texte fondateur](/uploads/2026/09/No1-Texte-fondateur.-copie-2.pdf) pour L’ÉCART. Il est le premier acte public du Groupe de Proches.
+Le texte de cette intervention au Congrès a valeur de [Texte fondateur](/texte-fondateur/) pour L’ÉCART. Il est le premier acte public du Groupe de Proches.
 
 ## Le texte fondateur : des revendications toujours d’actualité
 
