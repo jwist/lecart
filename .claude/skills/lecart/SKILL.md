@@ -167,7 +167,8 @@ Rules in `AGENTS.md`, "PDFs: clean them before they go on the site". In short:
    the one on the Documents page. It removes author, software, company, keywords, XMP and sets the title.
 3. It warns over 3 MB (offer to compress, same name; compare page 1 before and after) and for a scan
    without text (ask for the original export).
-The commit check stops a PDF that skipped step 2.
+The commit check stops a PDF that skipped step 2, and any e-mail, phone, IBAN or AVS number (in a PDF or in the
+text) that is not one of the association's public contacts (`scripts/donnees-publiques.txt`).
 
 ### Speaker bio
 Add an entry to `site/data/intervenants.yaml` (`nom`, `slug`, `photo`, `fonction`, `bio` in

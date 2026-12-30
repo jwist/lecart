@@ -1,14 +1,14 @@
 #!/bin/bash
 # Checks before every commit (rules in AGENTS.md, "Before every commit").
 # Switched on once per clone: git config core.hooksPath .githooks
-#   1. the files being committed: PDFs cleaned, upload names, no test settings or keys, weights, em-dashes;
+#   1. the files being committed: personal data, PDFs cleaned, upload names, no test settings or keys, weights, em-dashes;
 #   2. when the site itself changes: a full build against the mock and tests/check_site.py.
 # To skip step 2 for a quick text-only commit: SANS_SITE=1 git commit …  (step 1 always runs).
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
 echo "pre-commit: checking the files being committed"
-uv run --quiet --no-project --with pikepdf python -I scripts/verifier-commit.py
+uv run --quiet --no-project --with pikepdf --with pypdf python -I scripts/verifier-commit.py
 
 if [ "${SANS_SITE:-0}" != "1" ] && git diff --cached --name-only | grep -qE '^(site/|tests/)'; then
   echo "pre-commit: building the site and running the site checks"

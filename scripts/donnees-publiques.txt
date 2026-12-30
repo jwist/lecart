@@ -1,0 +1,10 @@
+# Personal data that may appear on the site: the association's own public contacts.
+# The commit check (scripts/verifier-commit.py) stops any e-mail address, phone number or IBAN that is not
+# listed here. Add a line ONLY when the person concerned agreed to it being published (say who agreed, when).
+# Never list a private address of a member, a patient, a relative or a detainee. Never an AVS number.
+# One value per line; a line "@domain" allows every address of that domain.
+
+@lecart.ch                    # the association's own mailboxes (contact@, the coordinator)
++41 79 239 69 87              # Accueil (coordinator), Contact page and footer
++41 79 156 37 70              # Adm. / finances, Contact page
+CH85 8080 8005 5800 3774 3    # donations account, Soutenir page
