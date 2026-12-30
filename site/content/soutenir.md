@@ -7,13 +7,17 @@ description: "Adhérer, faire un don ou parrainer : rejoindre un mouvement de so
 url: /soutenir/
 ---
 
-## Soutenir L’ÉCART
+## Soutenir L’ÉCART {#soutenir}
+
+{{< bouton lien="/soutenir/?demande=adhesion#devenir-membre" >}}Devenir membre{{< /bouton >}}
+{{< bouton lien="/soutenir/#don" >}}Faire un don{{< /bouton >}}
+{{< bouton lien="/soutenir/?demande=parrainage#devenir-membre" >}}Parrainer{{< /bouton >}}
 
 **C’est …**
 **Rejoindre** un mouvement de solidarité pour une justice toujours **plus humaine, donc plus sûre pour toutes et tous.**
 Chaque geste compte : une adhésion, un don, un parrainage… tout renforce notre action auprès des personnes vivant avec un trouble mental et confrontées au système pénal, ainsi que de leurs proches.
 
-**Adhérer,** c’est rejoindre notre communauté. **La cotisation annuelle est de CHF 30.-.**
+**Adhérer,** c’est rejoindre notre communauté. **La cotisation annuelle est de CHF 30.–**
 
 **Faire un don,** c’est choisir de **soutenir globalement** notre action.
 
@@ -35,7 +39,7 @@ Un seul formulaire : cochez ce que vous souhaitez. Vous pouvez parrainer ou sout
 
 {{% colonnes %}}
 
-### **Coordonnées bancaires**
+### Coordonnées bancaires {#banque}
 
 {{% encadre %}}
 
@@ -53,7 +57,7 @@ Code BIC/Swift : RAIFCH22XXX
 
 {{% /encadre %}}
 
-*[Bulletin de versement version imprimable](/uploads/2026/08/No3-BV-L_ECART_avec_Twint.pdf)*
+[Bulletin de versement à imprimer](/uploads/2026/08/No3-BV-L_ECART_avec_Twint.pdf)
 
 {{% colonne %}}
 

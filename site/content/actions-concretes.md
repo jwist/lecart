@@ -3,14 +3,14 @@ title: Actions concrètes
 bandeau: au-dessus-des-nuages
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-19T16:57:46'
-description: "Transformer la souffrance individuelle en projets communs : Rencontres du Groupe de Proches, Cafés Prison, pétition et Festival Film–Santé mentale et Prison."
+description: "Transformer la souffrance individuelle en projets communs : Rencontres du Groupe de Proches, Cafés Prison, pétition et Festival du Film–Santé mentale et Prison."
 url: /actions-concretes/
 une_colonne: true
 ---
 
 ## Transformer la souffrance individuelle en projets communs {.bande .centre}
 
-Des actions telles que les *Rencontres du Groupe de Proches*, les *Cafés Prison*, la *Pétition* ou le *Festival Film–Santé mentale et Prison* traduisent la volonté de L’ÉCART de transformer la **souffrance individuelle en force collective.**
+Des actions telles que les *Rencontres du Groupe de Proches*, les *Cafés Prison*, la *Pétition* ou le *Festival du Film–Santé mentale et Prison* traduisent la volonté de L’ÉCART de transformer la **souffrance individuelle en force collective.**
 
 Ces actions témoignent de la volonté de L’ÉCART de reconnaître et **mettre en mouvement les savoirs issus de l’expérience** afin qu’ils nourrissent la réflexion collective, renforcent la mobilisation citoyenne et servent la cause commune.
 
@@ -22,17 +22,37 @@ De cette solidarité émergent des initiatives concrètes et nous sommes ravies 
 
 {{< lien-discret lien="/uploads/2026/09/No1-Texte-fondateur.-copie-2.pdf" >}}Texte fondateur{{< /lien-discret >}}
 
-## Groupe de Proches - Trouble Mental et Prison {#groupe-de-proches}
+## Groupe de Proches – Trouble Mental et Prison {#groupe-de-proches}
+
+{{% colonnes fond="turquoise" %}}
+
+### Vous êtes le proche, parent d’un patient-détenu, un ami, un curateur {#proches}
+
+- Vous aimeriez être entendu, discuter, partager votre expérience, être informé,
+- Vous souhaitez rencontrer d’autres personnes qui sont dans la même situation que vous,
+- Vous avez peut-être aussi envie d’agir et de participer à des actions collectives,
+
+**Alors les rencontres du Groupe de Proches sont pour vous.**
+
+Pour plus d’information, contactez Karen notre animatrice. Un accueil individuel peut être organisé avant les rencontres.
+
+**Karen Hafsett Nye**, animatrice du Groupe de Proches\
+[karen.hafsettnye@lecart.ch](mailto:karen.hafsettnye@lecart.ch)\
+[+41 79 239 69 87](tel:+41792396987)
+
+{{% /colonnes %}}
 
 {{% colonnes %}}
 
-Être proche d’une personne vivant avec un trouble mental et confrontée au système pénal, c’est porter un poids invisible : **double stigmatisation, manque d’informations, isolement, questions sans réponse.**
+Être proche d’une personne vivant avec un trouble mental et confrontée au système pénal, c’est porter un poids invisible : **double stigmatisation, manque d’informations, isolement, questions sans réponse.**
 
 Notre groupe offre un espace réservé aux proches concernés où ces fardeaux peuvent être déposés, partagés, transformés. Ensemble, nous avons traversé les chagrins, les colères, les doutes, mais aussi les convictions, les élans d’espoir et **l’envie profonde de faire bouger les lignes**. Un lieu où l’on trouve du soutien, de la compréhension, et **surtout la force collective nécessaire pour agir.**
 
-Le Groupe de Proches de patients sous main de justice se réunit chaque mois depuis 2011. Ces rencontres sont, en principe une fois sur deux, enrichies de  la présence de spécialistes invités. Les rencontres ont lieu de 17h30 à 19h30, au stam à Yverdon, mais aussi parfois en d’autres endroits de Suisse romande. **Une invitation mensuelle est envoyée par email aux membres du groupe.**
+Le Groupe de Proches de patients sous main de justice se réunit chaque mois depuis 2011. Ces rencontres sont, en principe une fois sur deux, enrichies de la présence de spécialistes invités. Les rencontres ont lieu de 17 h 30 à 19 h 30, au stam à Yverdon, mais aussi parfois en d’autres endroits de Suisse romande. **Une invitation mensuelle est envoyée par email aux membres du groupe.**
 
 Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, [*Les Bulletins du Groupe de Proches*](/actions-concretes/#bulletins-acc), courriels mensuels, relaient les thèmes, les réflexions et diverses informations après chaque rencontre.
+
+La carte ci-dessous présente la prochaine rencontre annoncée en détail ; toutes les dates, rencontres libres comprises, sont dans le programme.
 
 {{% colonne %}}
 
@@ -44,27 +64,9 @@ Pour garder le lien avec celles et ceux qui ne peuvent pas toujours participer, 
 
 {{% colonnes fond="vert" %}}
 
-### Programme des rencontres du Groupe de Proches
+### Programme des rencontres du Groupe de Proches {#programme}
 
 {{< programme >}}
-
-{{% colonne fond="turquoise" %}}
-
-### Vous êtes le proche, parent d’un patient-détenu, un ami, un curateur,
-
-🌿 Vous aimeriez être entendu, discuter, partager votre expérience, être informé,
-
-🌿 Vous souhaitez rencontrer d’autres personnes qui sont dans la même situation que vous,
-
-🌿 Vous avez peut-être aussi envie d’agir et de participer à des actions collectives,
-
-**Alors les rencontres du Groupe de Proches sont pour vous.**
-
-Pour plus d’information, contactez Karen notre animatrice. Un accueil individuel peut être organisé avant les rencontres.
-
-**Karen Hafsett Nye**, animatrice du Groupe de Proches\
-[karen.hafsettnye@lecart.ch](mailto:karen.hafsettnye@lecart.ch)\
-+41 79 239 69 87
 
 {{% /colonnes %}}
 
@@ -90,7 +92,7 @@ Dans ces prises de position, l’état de santé de l’auteur disparaît. Le pr
 
 C’est précisément là que se situe **notre impératif :** veiller au grain, déconstruire les représentations, ouvrir des espaces de compréhension.
 
-La presse — écrite, audiovisuelle ou numérique — constitue un véritable troisième pouvoir : elle façonne nos imaginaires, influence nos jugements et transforme durablement les perceptions sociales.
+La presse, écrite, audiovisuelle ou numérique, constitue un véritable troisième pouvoir : elle façonne nos imaginaires, influence nos jugements et transforme durablement les perceptions sociales.
 
 Notre site accorde une place essentielle à la **circulation des informations, à la communication.**
 
@@ -104,7 +106,7 @@ L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses New
 
 {{% encadre %}}
 
-#### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal.
+#### Détenir en prison un patient alors qu’il n’est plus violent, c’est illégal
 
 **Lire** [*24 Heures*](https://www.24heures.ch/prison-la-haute-cour-recadre-les-autorites-penitentiaires-862333736595) **:** « *La Haute Cour recadre les autorités pénitentiaires* » et [*les commentaires*](/victoire-au-tribunal-federal/) de L’ÉCART
 
@@ -114,7 +116,7 @@ L’ÉCART vous présente ci-dessous Les Bulletins du Groupe de Proches, ses New
 
 #### Cinq questions à Madeleine Pont
 
-La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-info***](/uploads/2026/10/prison-info-2025-02-f-2.pdf)*, 02/12/2025*, revue de l’Office fédéral de la justice
+La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-info***](/uploads/2026/10/prison-info-2025-02-f-2.pdf)*, 2 décembre 2025*, revue de l’Office fédéral de la justice
 
 {{% /encadre %}}
 
@@ -155,7 +157,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 <div class="liens-discrets">
 
 {{< lien-discret lien="/double-peine-pour-marc/" note="de Catherine Favre, décembre 2025" >}}Double peine pour Marc, condamné à la prison en raison de son handicap mental{{< /lien-discret >}}
-{{< lien-discret lien="/victoire-au-tribunal-federal/" >}}Commentaire et résumé de L’ÉCART concernant l’arrêt du TF du 7.10.2025{{< /lien-discret >}}
+{{< lien-discret lien="/victoire-au-tribunal-federal/" >}}Commentaire et résumé de L’ÉCART concernant l’arrêt du TF du 7 octobre 2025{{< /lien-discret >}}
 {{< lien-discret lien="/derriere-les-murs-du-penitencier/" note="de Catherine Favre, mars 2026" >}}Derrière les murs du pénitencier{{< /lien-discret >}}
 {{< lien-discret lien="/les-mesures-du-code-penal-suisse/" >}}Brochure Les mesures du Code pénal suisse, mars 2026{{< /lien-discret >}}
 {{< lien-discret lien="/resume-4eme-debat/" >}}Festival 2025 – Résumé du 4<sup>ème</sup> débat : La prison, un lieu approprié pour exécuter une mesure ?{{< /lien-discret >}}
@@ -279,7 +281,7 @@ Les pétitionnaires ont développé leurs arguments devant la Commission des pé
 
 {{% colonne %}}
 
-### Depuis le 16 avril 2026, notre pétition est inscrite à l’ordre du jour du Grand Conseil.
+### Depuis le 16 avril 2026, notre pétition est inscrite à l’ordre du jour du Grand Conseil
 
 Mais d’ores et déjà, elle peut être qualifiée de succès. Ce travail de terrain nous a permis d’aller au-devant d’un large public, dans plusieurs cantons romands, pour sensibiliser la population et expliquer la situation souvent dramatique des personnes atteintes dans leur santé mentale sous main de justice.
 
@@ -302,7 +304,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 </div>
 
-## Festival de Film avril 2025 {#festival-04-25}
+## Festival du Film avril 2025 {#festival-04-25}
 
 {{% encadre %}}
 
@@ -310,7 +312,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 {{% colonnes rapport="1-2-2" %}}
 
-![Affiche du Festival de film Santé mentale et Prison, 4 au 7 avril 2025](/uploads/2026/11/Graap-AMPP_Affiche-200x420_Festival-de-film-scaled.jpg)
+![Affiche du Festival du Film Santé mentale et Prison, 4 au 7 avril 2025](/uploads/2026/11/Graap-AMPP_Affiche-200x420_Festival-de-film-scaled.jpg)
 {.affiche}
 
 {{% colonne %}}
@@ -321,7 +323,7 @@ Quatre jours d’échanges ont fait émerger un constat sans équivoque sur le p
 
 Plusieurs responsables pénitentiaires et spécialistes, dont le Prof. Hans Wolff, ont rappelé avec force que **la prison aggrave l’état de santé des personnes souffrant de troubles mentaux sévères et ne permet pas d’exécuter correctement les mesures thérapeutiques prévues par l’art. 59 CPS.**
 
-Une nécessité s’est imposée : créer des lieux spécifiques de soins en santé mentale, adaptés, sécurisés, pensés pour le traitement. La Prof. Kerstin von Plessen a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**— un premier pas vers une prise en charge enfin adéquate.
+Une nécessité s’est imposée : créer des lieux spécifiques de soins en santé mentale, adaptés, sécurisés, pensés pour le traitement. La Prof. Kerstin von Plessen a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**, un premier pas vers une prise en charge enfin adéquate.
 
 {{% colonne %}}
 
@@ -365,11 +367,9 @@ Face à cette aporie et **tant que cette disposition subsistera, la confusion en
 
 Y aura-t-il une deuxième édition ? En tout cas une suite, nous l’espérons bien, sous quelle forme ? L’avenir nous le dira.
 
-Mais une chose est sûre, L’ÉCART continuera de porter des événements capables de fédérer les incroyables énergies générées par le Festival de film Santé mentale et Prison.
+Mais une chose est sûre, L’ÉCART continuera de porter des événements capables de fédérer les incroyables énergies générées par le Festival du Film Santé mentale et Prison.
 
-### Concrètement,
-
-nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
+Concrètement, nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
 
 Essentiel pour documenter la problématique de la santé mentale en prison, cet important travail de retranscription réalisé par Elix Kordo, a été rendu possible grâce à la générosité de Patricia Meylan, Dr jur., spécialisée en droit pénal à l’Université de Fribourg. C’est en mémoire de l’engagement de Madame Wilma Baer pour les personnes atteintes d’un handicap, que Madame Meylan a généreusement couvert les frais de rédaction de ces actes. Qu’elle voie dans ces quelques lignes la manifestation de notre entière gratitude. Grâce à elle et à Elix, nous conserverons une trace concrète de ces quatre jours d’échanges exceptionnels.
 
@@ -377,7 +377,7 @@ Essentiel pour documenter la problématique de la santé mentale en prison, cet 
 
 {{% colonnes %}}
 
-### Pour en savoir plus sur le Festival :
+### Pour en savoir plus sur le Festival
 
 <div class="liens-discrets">
 

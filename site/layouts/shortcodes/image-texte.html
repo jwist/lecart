@@ -7,9 +7,9 @@
      lien="address the image opens". */}}
 {{- $cote := .Get "cote" | default "gauche" -}}
 {{- $largeur := .Get "largeur" | default "33" -}}
-{{- $src := .Get "image" | partial "lien" -}}
+{{- $l := math.Max 420 (math.Ceil (mul 11.48 (float $largeur))) | int -}}
 <div class="image-texte image-{{ $cote }}" style="--part-image: {{ $largeur }}%" data-bloc>
-<figure class="image-texte-image">{{ with .Get "lien" }}<a href="{{ . | partial "lien" }}">{{ end }}<img src="{{ $src }}" alt="{{ .Get "alt" }}" loading="lazy">{{ if .Get "lien" }}</a>{{ end }}{{ with .Get "legende" }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+<figure class="image-texte-image">{{ with .Get "lien" }}<a href="{{ . | partial "lien" }}">{{ end }}{{ partial "image" (dict "src" (.Get "image") "alt" (.Get "alt") "largeur" $l "sizes" (printf "(max-width: 800px) min(100vw, 420px), %dpx" $l)) }}{{ if .Get "lien" }}</a>{{ end }}{{ with .Get "legende" }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
 <div class="image-texte-corps">
 
 {{ .Inner }}

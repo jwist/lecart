@@ -2,6 +2,6 @@
          {{< citation source="rappelait …" suite="Avec vous, …" >}}« The words »{{< /citation >}}
        taille="petite": smaller, with a green bar, at the bottom of a column. */ -}}
 <figure class="{{ if eq (.Get "taille") "petite" }}citation-petite{{ else }}citation-bande{{ end }}">
-<blockquote>{{ .Inner | .Page.RenderString }}</blockquote>
-{{- if or (.Get "source") (.Get "suite") }}<figcaption>{{ with .Get "source" }}{{ . }}{{ end }}{{ with .Get "suite" }}<strong>{{ . }}</strong>{{ end }}</figcaption>{{ end }}
+<blockquote>{{ partial "typo-fr" (.Inner | .Page.RenderString) | safeHTML }}</blockquote>
+{{- if or (.Get "source") (.Get "suite") }}<figcaption>{{ with .Get "source" }}{{ partial "exposant" . }}{{ end }}{{ with .Get "suite" }}<strong>{{ partial "exposant" . }}</strong>{{ end }}</figcaption>{{ end }}
 </figure>

@@ -14,4 +14,4 @@ description: "Article de 24 Heures du 22 février 2020 : le témoignage d’une 
 
 Art. de 24 Heures du 22 février 2020. Témoignage d’une mère face au suicide de son fils. Il avait commis l’irréparable, alors qu’il était en phase de décompensation psychotique :
 
-{{< bouton lien="/uploads/2026/09/La-place-de-mon-fils-netait-pas-en-prison.pdf" >}}Le Témoignage{{< /bouton >}}
+{{< bouton lien="/uploads/2026/09/La-place-de-mon-fils-netait-pas-en-prison.pdf" >}}Lire le témoignage (PDF){{< /bouton >}}

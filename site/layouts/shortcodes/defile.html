@@ -1,6 +1,7 @@
 {{- /* A strip of photos that slides by itself, one step every 5 seconds, in a loop, in CSS only
        (the moving gallery of the Pétition section on lecart.ch). Three photos show at a time
-       (two on a phone); it pauses under the mouse, and stands still for people who asked their
+       (two on a phone); it pauses under the mouse and with the button « Pause » under it
+       (assets/js/defile.js, audit A11Y-04), and stands still for people who asked their
        device to reduce motion (they can scroll it by hand). Write the photos as Markdown images:
          {{< defile >}}
          ![description](/uploads/….jpg)
@@ -22,7 +23,13 @@
 </style>
 <div class="defile" role="region" aria-roledescription="carrousel" aria-label="Galerie de photos">
 <div class="defile-piste" style="--n: {{ $n }}; animation-name: {{ $nom }}; animation-duration: {{ mul $n 5 }}s">
-{{- range $imgs }}<img src="{{ index . 2 | partial "lien" }}" alt="{{ index . 1 }}" loading="lazy">{{ end -}}
-{{- range $imgs }}<img src="{{ index . 2 | partial "lien" }}" alt="" aria-hidden="true" loading="lazy">{{ end -}}
+{{- /* WebP copies with width and height (partials/image.html, audit PERF-01); the copy keeps aria-hidden */ -}}
+{{- range $imgs }}{{ partial "image" (dict "src" (index . 2) "alt" (index . 1) "largeur" 400 "sizes" "(max-width: 700px) 50vw, 33vw") }}{{ end -}}
+{{- range $imgs }}{{ replaceRE `^<img ` `<img aria-hidden="true" ` (partial "image" (dict "src" (index . 2) "alt" "" "largeur" 400 "sizes" "(max-width: 700px) 50vw, 33vw")) 1 | safeHTML }}{{ end -}}
 </div>
 </div>
+<p class="defile-commande"><button class="defile-pause" type="button" aria-pressed="false" hidden><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 0h3v10H1zM6 0h3v10H6z"/></svg>Pause<span class="visuellement-cache"> du défilement des photos</span></button></p>
+{{- if not (.Page.Store.Get "defile-js") }}{{ .Page.Store.Set "defile-js" true }}
+{{- with resources.Get "js/defile.js" }}{{ with . | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" defer></script>
+{{- end }}{{ end }}{{ end }}

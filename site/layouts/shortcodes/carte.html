@@ -1,6 +1,6 @@
 {{- $lien := .Get "lien" -}}
 <div class="carte">
-{{- with .Get "image" }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
+{{- with .Get "image" }}{{ partial "image" (dict "src" . "largeur" 480 "sizes" "(max-width: 520px) 100vw, 480px") }}{{ end }}
 <div class="carte-texte">
 {{- with .Get "titre" }}<h3>{{ if $lien }}<a href="{{ $lien | partial "lien" }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</h3>{{ end }}
 {{- with .Get "texte" }}<p>{{ . }}</p>{{ end }}

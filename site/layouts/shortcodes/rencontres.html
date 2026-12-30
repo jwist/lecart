@@ -15,7 +15,7 @@
 {{- if not $passees }}
 <div class="carte carte-rencontre" data-fin="{{ .dernier }}"{{ if $finie }} hidden{{ end }}>
 <p class="carte-rencontre-date">{{ partial "exposant" (partial "rencontre-dates" .) }}</p>
-{{- with .image }}<a href="{{ $page.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . | partial "lien" }}" alt="" loading="lazy"></a>{{ end }}
+{{- with .image }}<a href="{{ $page.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "image" (dict "src" . "largeur" 760) }}</a>{{ end }}
 <div class="carte-texte">
 <h3><a href="{{ $page.RelPermalink }}">{{ partial "exposant" .titre }}</a></h3>
 {{ partial "lien-discret.html" (dict "page" $page "texte" "Pour en savoir plus") }}
@@ -24,7 +24,7 @@
 {{- else }}
 <a class="carte carte-rencontre" href="{{ $page.RelPermalink }}" data-fin="{{ .dernier }}"{{ if not $finie }} hidden{{ end }}>
 <p class="carte-rencontre-date">{{ partial "exposant" (partial "rencontre-dates" .) }}</p>
-{{- with .image }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
+{{- with .image }}{{ partial "image" (dict "src" . "largeur" 400 "sizes" "(max-width: 440px) 100vw, 400px") }}{{ end }}
 <div class="carte-texte">
 <h4>{{ partial "exposant" .titre }}</h4>
 <span class="carte-rencontre-plus">Pour en savoir plus</span>

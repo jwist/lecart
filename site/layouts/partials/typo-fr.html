@@ -1,0 +1,17 @@
+{{- /* French spacing (audit READ-05): a non-breaking space before : ; ! ? and » and after «, so that
+       none of them is left alone at the start of a line. Takes HTML (a page's content, a label) or
+       plain text, returns the string; the caller marks it safe. Only a plain space is replaced, so a
+       text that already has its non-breaking spaces is left as it is, and the partial can run twice.
+       Used by partials/sections.html (every page cut into sections: home, pages, publications,
+       magazine), partials/exposant.html (titles and data lists) and the link templates.
+       Tags, scripts, styles and code are left untouched. Same rule as the publications had alone
+       before (layouts/_default/publication.html). */ -}}
+{{- $h := string . -}}
+{{- /* set aside what must never change: scripts, styles, code */ -}}
+{{- $gardes := findRE `(?s)<script.*?</script>|<style.*?</style>|<pre.*?</pre>|<code.*?</code>` $h -}}
+{{- range $i, $g := $gardes }}{{ $h = replace $h $g (printf "@@typo-fr-%d@@" $i) 1 }}{{ end -}}
+{{- $h = $h | replaceRE ` ([?!;:»])` "&nbsp;$1" | replaceRE `« ` "«&nbsp;" -}}
+{{- /* put the plain spaces back inside the tags (attributes) */ -}}
+{{- range uniq (findRE `<[^>]*&nbsp;[^>]*>` $h) }}{{ $h = replace $h . (replace . "&nbsp;" " ") }}{{ end -}}
+{{- range $i, $g := $gardes }}{{ $h = replace $h (printf "@@typo-fr-%d@@" $i) $g 1 }}{{ end -}}
+{{- return $h -}}

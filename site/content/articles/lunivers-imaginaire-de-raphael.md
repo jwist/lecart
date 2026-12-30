@@ -1,6 +1,7 @@
 ---
 title: L’univers imaginaire de Raphaël
 date: '2026-10-04T02:36:15'
+date_texte: 2026-03-11   # « Article publié le 11 mars 2026 », in the text
 lastmod: '2026-11-30T09:16:34'
 url: /lunivers-imaginaire-de-raphael/
 categories:
@@ -30,7 +31,9 @@ Atteint de troubles du spectre autistique diagnostiqués tardivement, Raphaël s
 <div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/11/z24-Un-voleur-au-grand-coeur-BD-2.pdf" >}}« Jack, un voleur au grand cœur », BD{{< /lien-discret >}}
+
 {{< lien-discret lien="/uploads/2026/11/z25-Larticle-de-la-honte-BD-2.pdf" >}}« 59, l’article de la honte », BD{{< /lien-discret >}}
+
 {{< lien-discret lien="/uploads/2026/11/z26-raphael-pour-madeleine-2.pdf" >}}Pour Madeleine{{< /lien-discret >}}
 
 </div>

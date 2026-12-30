@@ -10,7 +10,7 @@ auteur: "[Catherine Favre](/association/#bio-catherine-favre), décembre 2025"
 pdf: "/uploads/2026/10/No4-Commentaire-et-resume-Arret_TF_7.10.2025-de-C.-Favre.docx.pdf"
 categories:
 - non-classe
-description: "Détenir en prison un patient pour qu’il suive un programme thérapeutique alors qu’il n’est plus violent, c’est illégal : commentaire et résumé de l’arrêt du Tribunal fédéral du 7 octobre 2025."
+description: "Détenir en prison un patient qui n’est plus violent, c’est illégal : commentaire et résumé de l’arrêt du Tribunal fédéral du 7 octobre 2025."
 ---
 
 C’est écrit ! le Tribunal fédéral l’a écrit : détenir en prison un patient pour qu’il suive un programme thérapeutique alors qu’il n’est plus violent, c’est illégal.

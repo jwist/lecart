@@ -6,7 +6,7 @@ url: /un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/
 categories:
 - non-classe
 image: /uploads/2026/08/imageAffaires.png
-description: "À quoi pourrait ressembler une institution thérapeutique romande pour les personnes sous main de justice ? Le projet de Dominique Marcot, chef de la filière légale du canton de Neuchâtel."
+description: "Une institution thérapeutique romande pour les personnes sous main de justice : le projet de Dominique Marcot, chef de la filière légale du canton de Neuchâtel."
 layout: publication
 rubrique: publications
 genre: Interview

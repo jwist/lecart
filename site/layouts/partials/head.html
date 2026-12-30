@@ -1,6 +1,55 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{{ $title := cond .IsHome site.Title (printf "%s – L’ÉCART" (cond (eq .Kind "404") "Page introuvable" .Title)) }}
+{{- /* Content-Security-Policy (audit SEC-11): the browser runs only the site's own scripts and
+       Infomaniak's newsletter scripts, sends forms only to the site, the form handler and
+       Infomaniak, and frames only YouTube. Added by itself from the build's settings: the form
+       handler ([params.formulaires] endpoint; the mock on 127.0.0.1:8788 in the poc build) and,
+       when the Agenda page is published, the calendar API and Google's calendar view.
+       A build can add sources with [params.csp], one list per directive, for example
+         [params.csp]
+           img-src = ["https://example.org"]
+       GitHub Pages cannot send headers, so frame-ancestors (clickjacking) is not possible here. */ -}}
+{{- $csp := dict
+  "default-src" (slice "'self'")
+  "script-src" (slice "'self'" "'wasm-unsafe-eval'" "https://newsletter.infomaniak.com")
+  "style-src" (slice "'self'" "'unsafe-inline'")
+  "img-src" (slice "'self'" "data:" "blob:")
+  "font-src" (slice "'self'")
+  "connect-src" (slice "'self'" "https://newsletter.infomaniak.com")
+  "frame-src" (slice "https://www.youtube-nocookie.com")
+  "form-action" (slice "'self'" "https://newsletter.infomaniak.com")
+  "worker-src" (slice "'self'" "blob:")
+  "base-uri" (slice "'self'")
+  "object-src" (slice "'none'")
+-}}
+{{- with site.Params.formulaires.endpoint -}}
+  {{- $u := urls.Parse . -}}{{- $o := printf "%s://%s" $u.Scheme $u.Host -}}
+  {{- $csp = merge $csp (dict "connect-src" (index $csp "connect-src" | append $o) "form-action" (index $csp "form-action" | append $o)) -}}
+  {{- if eq $u.Host "script.google.com" -}}{{/* Apps Script answers through a redirect to this host */}}
+    {{- $csp = merge $csp (dict "connect-src" (index $csp "connect-src" | append "https://script.googleusercontent.com")) -}}
+  {{- end -}}
+{{- end -}}
+{{- with site.GetPage "/events" -}}{{/* only when the Agenda page is published (draft pages are not built) */}}
+  {{- with site.Params.agenda.apiBase -}}{{- $u := urls.Parse . -}}
+    {{- $csp = merge $csp (dict "connect-src" (index $csp "connect-src" | append (printf "%s://%s" $u.Scheme $u.Host))) -}}
+  {{- end -}}
+  {{- $csp = merge $csp (dict "frame-src" (index $csp "frame-src" | append "https://calendar.google.com")) -}}
+{{- end -}}
+{{- range $directive, $sources := site.Params.csp -}}
+  {{- $csp = merge $csp (dict $directive ((index $csp $directive | default slice) | append $sources)) -}}
+{{- end -}}
+{{- $regles := slice -}}
+{{- range $directive := slice "default-src" "script-src" "style-src" "img-src" "font-src" "connect-src" "frame-src" "form-action" "worker-src" "base-uri" "object-src" -}}
+  {{- $regles = $regles | append (printf "%s %s" $directive (delimit (uniq (index $csp $directive)) " ")) -}}
+{{- end }}
+<meta http-equiv="Content-Security-Policy" content="{{ delimit $regles "; " }}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{{/* bulletins and rencontres carry their date in the browser tab and in search results (audit NAV-09): several
+     bulletins share a title such as « Entre nous » */}}
+{{ $nom := .Title }}
+{{- if and (eq .Params.rubrique "bulletins") .Params.date_texte }}{{ $nom = printf "%s, bulletin du %s" .Title (partial "date-fr" .Params.date_texte) }}
+{{- else if .Params.rencontre }}{{ $nom = printf "%s, %s" .Title (partial "rencontre-dates" .Params.rencontre | replaceRE `^Du ` "du ") }}{{ end }}
+{{ $title := cond .IsHome site.Title (printf "%s – L’ÉCART" (cond (eq .Kind "404") "Page introuvable" $nom)) }}
 {{ $desc := or .Description .Summary site.Params.description | plainify | htmlUnescape | truncate 180 }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
@@ -8,21 +57,68 @@
 {{- if site.Params.noindex }}
 <meta name="robots" content="noindex, nofollow">{{/* preview copy: keep it out of search engines */}}
 {{- end }}
+{{- /* The two faces seen first (titles, text), fetched with the stylesheet instead of after it (audit PERF-15). */}}
+<link rel="preload" href="{{ "/fonts/poppins-latin-600-normal.woff2" | partial "lien" }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "/fonts/source-sans-3-latin-400-normal.woff2" | partial "lien" }}" as="font" type="font/woff2" crossorigin>
+{{- /* Picture shown when the page is shared (WhatsApp, e-mail, LinkedIn…): the page's own picture or,
+       without one, the site's card (logo on a sky), cut to 1200×630 and made light (audit PERF-07). */ -}}
+{{- $partage := false -}}{{- $partageAlt := "Logo de L’ÉCART – Trouble Mental et Prison" -}}
+{{- with .Params.image -}}{{- if hasPrefix . "/uploads/" -}}{{- with resources.Get (strings.TrimPrefix "/" .) -}}
+  {{- if in (slice "jpeg" "png" "webp") .MediaType.SubType -}}{{- $partage = . -}}{{- $partageAlt = $title -}}{{- end -}}
+{{- end -}}{{- end -}}{{- end -}}
+{{- if not $partage -}}{{- $partage = resources.Get "uploads/2026/12/partage-lecart.jpg" -}}{{- end -}}
+{{- with $partage -}}
+  {{- $w := cond (lt .Width 1200) .Width 1200 -}}
+  {{- $partage = .Fill (printf "%dx%d jpg q80 Smart" $w (int (math.Round (mul $w 0.525)))) -}}
+{{- end }}
 <meta property="og:type" content="{{ if eq .Section "articles" }}article{{ else }}website{{ end }}">
 <meta property="og:site_name" content="L’ÉCART">
 <meta property="og:locale" content="fr_CH">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
-{{ with or .Params.image site.Params.logo }}<meta property="og:image" content="{{ partial "lien-absolu" . }}">{{ end }}
+{{- with $partage }}
+<meta property="og:image" content="{{ .Permalink }}">
+<meta property="og:image:width" content="{{ .Width }}">
+<meta property="og:image:height" content="{{ .Height }}">
+<meta property="og:image:alt" content="{{ $partageAlt }}">
+{{- end }}
 <meta name="twitter:card" content="summary_large_image">
-{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
-{{ if not .Params.image }}{{ with site.Home.OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}{{ end }}
+{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ if $.IsHome }}{{ site.Title }}{{ else }}{{ $.Title }} – L’ÉCART{{ end }}">{{ end }}
+{{ if and (not .IsHome) (not .Params.image) }}{{ with site.Home.OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}{{ end }}
 <link rel="icon" href="{{ site.Params.logo | partial "lien" }}">
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $editeur := dict "@type" "NGO" "name" "L’ÉCART – Trouble Mental et Prison" "url" site.BaseURL "logo" (partial "lien-absolu" site.Params.logo) }}
 {{ if .IsHome }}
 <script type="application/ld+json">
 {{ dict "@context" "https://schema.org" "@type" "NGO" "name" "L’ÉCART – Trouble Mental et Prison" "url" site.BaseURL "logo" (partial "lien-absolu" site.Params.logo) "email" site.Params.email "telephone" site.Params.telephone "sameAs" (slice site.Params.linkedin site.Params.instagram) "address" (dict "@type" "PostalAddress" "streetAddress" "Route de Pampigny 25" "postalCode" "1143" "addressLocality" "Apples" "addressCountry" "CH") | jsonify | safeJS }}
 </script>
 {{ end }}
+{{- /* Structured data for search engines (audit PERF-17): an Event on each rencontre page
+       (data/rencontres.yaml), an Article on each article and magazine page. */ -}}
+{{- with .Params.rencontre }}
+{{- $tz := site.Params.agenda.fuseau | default "Europe/Zurich" -}}
+{{- $debut := (time.AsTime .date $tz).Format "2006-01-02" -}}
+{{- with .heure }}{{ with findRESubmatch `^(\d{1,2})\s*h\s*(\d{2})?` . }}
+  {{- $h := index (index . 0) 1 -}}{{- $m := index (index . 0) 2 | default "00" -}}
+  {{- $debut = (time.AsTime (printf "%sT%02d:%s:00" $debut (int $h) $m) $tz).Format "2006-01-02T15:04:05-07:00" -}}
+{{- end }}{{ end -}}
+{{- $e := dict "@context" "https://schema.org" "@type" "Event" "name" (.titre | plainify | htmlUnescape) "startDate" $debut "url" $.Permalink "eventStatus" "https://schema.org/EventScheduled" "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode" "organizer" $editeur -}}
+{{- with .organisateur }}{{ $e = merge $e (dict "organizer" (dict "@type" "Organization" "name" (. | $.RenderString | plainify | htmlUnescape))) }}{{ end -}}
+{{- with .fin }}{{ $e = merge $e (dict "endDate" ((time.AsTime . $tz).Format "2006-01-02")) }}{{ end -}}
+{{- with .lieu }}{{ $l := . | $.RenderString | plainify | htmlUnescape }}{{ $e = merge $e (dict "location" (dict "@type" "Place" "name" $l "address" $l)) }}{{ end -}}
+{{- with .theme }}{{ $e = merge $e (dict "description" (. | $.RenderString | plainify | htmlUnescape)) }}{{ end -}}
+{{- with $partage }}{{ $e = merge $e (dict "image" .Permalink) }}{{ end }}
+<script type="application/ld+json">
+{{ $e | jsonify | safeJS }}
+</script>
+{{- else }}{{ if and .IsPage (or (eq .Section "articles") (eq .Layout "magazine")) }}
+{{- $date := .Date -}}{{- with .Params.date_texte -}}{{- $date = time.AsTime . -}}{{- end -}}
+{{- $a := dict "@context" "https://schema.org" "@type" "Article" "headline" (.Title | truncate 110) "datePublished" ($date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "mainEntityOfPage" .Permalink "inLanguage" "fr-CH" "publisher" $editeur "author" $editeur -}}
+{{- with $partage }}{{ $a = merge $a (dict "image" .Permalink) }}{{ end -}}
+{{- with .Description }}{{ $a = merge $a (dict "description" (. | plainify | htmlUnescape)) }}{{ end }}
+<script type="application/ld+json">
+{{ $a | jsonify | safeJS }}
+</script>
+{{- end }}{{ end }}

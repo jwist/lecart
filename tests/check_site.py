@@ -1,6 +1,7 @@
-"""Static checks on the built site (site/public). Prints PASS/FAIL per check.
+"""Static checks on the built site (site/public). Prints PASS/FAIL per check, and WARN for
+things to look at that do not fail the run (weight, sizes, HTML errors, duplicate titles, banners).
 
-  uv run --with beautifulsoup4 python -I tests/check_site.py
+  uv run --quiet --no-project --with beautifulsoup4 --with html5lib --with pillow python -I tests/check_site.py
 """
 import re
 import sys
@@ -20,7 +21,12 @@ results = []
 
 
 def check(name, ok, detail=""):
-    results.append((name, ok, detail))
+    results.append((name, "PASS" if ok else "FAIL", detail))
+
+
+def warn(name, found, detail=""):
+    """A check that only warns: printed as WARN when it finds something, never fails the run."""
+    results.append((name, "WARN" if found else "PASS", detail))
 
 
 pages = {}
@@ -151,11 +157,112 @@ size = sum(f.stat().st_size for f in PUB.rglob("*") if f.is_file())
 html_size = sum(f.stat().st_size for f in pages)
 check("site size", True, f"{size/1e6:.0f} MB total, of which HTML {html_size/1e6:.1f} MB; {len(real)} pages")
 
-w = max(len(r[0]) for r in results)
-fails = 0
-for name, ok, detail in results:
-    fails += not ok
-    print(f"{'PASS' if ok else 'FAIL'}  {name}")
+# ---- weight, sizes and validity (audit PERF-19, VIS-01): warnings, except the form endpoint
+import html5lib
+from PIL import Image
+
+# what pages show or link to, to tell used files from files only copied into the build
+used = set()
+for f, s in real.items():
+    for e in s.find_all(["img", "source", "video", "a", "meta"]):
+        for attr in ("src", "poster", "href", "content"):
+            if e.get(attr):
+                used.add(unquote(urlparse(e[attr]).path))
+        for part in (e.get("srcset") or "").split(","):
+            if part.strip():
+                used.add(unquote(urlparse(part.split()[0]).path))
+used_files = {url_to_file(u) for u in used if u.startswith(BASE)}
+
+
+def ko(n):
+    return f"{n / 1e3:.0f} KB" if n < 1e6 else f"{n / 1e6:.1f} MB"
+
+
+# 17. heavy files: a picture over 300 KB, a PDF over 3 MB
+IMG_EXT = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif", ".tif", ".tiff", ".bmp"}
+heavy_img = sorted(((f.stat().st_size, f) for f in PUB.rglob("*") if f.suffix.lower() in IMG_EXT and f.stat().st_size > 300_000), reverse=True)
+heavy_pdf = sorted(((f.stat().st_size, f) for f in PUB.rglob("*") if f.suffix.lower() == ".pdf" and f.stat().st_size > 3_000_000), reverse=True)
+def _lines(lst, n=12):
+    return [f"{ko(z)}  {f.relative_to(PUB)}{'  (used by a page)' if f in used_files else ''}" for z, f in lst[:n]]
+warn("pictures under 300 KB, PDFs under 3 MB (audit PERF-19)", heavy_img or heavy_pdf,
+     f"{len(heavy_img)} pictures over 300 KB ({sum(f in used_files for _, f in heavy_img)} used by a page, {ko(sum(z for z, _ in heavy_img))} in all); "
+     f"{len(heavy_pdf)} PDFs over 3 MB ({sum(f in used_files for _, f in heavy_pdf)} linked)"
+     + "".join("\n      " + x for x in _lines(heavy_img) + _lines(heavy_pdf)))
+
+# 18. <img> without width and height (the page jumps while pictures load)
+nodim = defaultdict(set)
+for f, s in real.items():
+    for i in s.find_all("img"):
+        if not (i.get("width") and i.get("height")):
+            nodim[i.get("src")].add(str(f.relative_to(PUB)))
+n_tags = sum(1 for s in real.values() for i in s.find_all("img") if not (i.get("width") and i.get("height")))
+worst = sorted(nodim.items(), key=lambda kv: -len(kv[1]))
+warn("every <img> has width and height (audit PERF-19)", n_tags,
+     f"{n_tags} tags, {len(nodim)} different pictures, on {len(set().union(*nodim.values())) if nodim else 0} pages"
+     + "".join(f"\n      {len(v):3d} pages  {k}" for k, v in worst[:12]))
+
+# 19. HTML parse errors (html5lib, the parser browsers follow)
+parse_err, err_kinds = {}, defaultdict(int)
+for f in real:
+    parser = html5lib.HTMLParser(strict=False)
+    parser.parse(f.read_bytes(), likely_encoding="utf-8")
+    if parser.errors:
+        parse_err[str(f.relative_to(PUB))] = parser.errors
+        for _pos, code, _data in parser.errors:
+            err_kinds[code] += 1
+warn("HTML parses without errors (html5lib; audit PERF-19)", parse_err,
+     f"{sum(len(v) for v in parse_err.values())} errors on {len(parse_err)} pages; kinds: "
+     + ", ".join(f"{k} {n}" for k, n in sorted(err_kinds.items(), key=lambda kv: -kv[1]))
+     + "".join(f"\n      {len(v):3d}  {k}: {v[0][1]} {v[0][2] or ''} (line {v[0][0][0]})" for k, v in sorted(parse_err.items(), key=lambda kv: -len(kv[1]))[:12]))
+
+# 20. one <title> per page (search results and tabs tell pages apart by it)
+by_title = defaultdict(list)
+for f, s in real.items():
+    if s.title and s.title.string:
+        by_title[s.title.string.strip()].append(str(f.relative_to(PUB)).replace("index.html", ""))
+dups = {t: v for t, v in by_title.items() if len(v) > 1}
+warn("no two pages share a <title> (audit PERF-19)", dups,
+     f"{len(dups)} titles on {sum(len(v) for v in dups.values())} pages"
+     + "".join(f"\n      {len(v)}× « {t} »: {', '.join(sorted(v)[:4])}{' …' if len(v) > 4 else ''}" for t, v in sorted(dups.items(), key=lambda kv: -len(kv[1]))[:12]))
+
+# 21. no form without a destination, except in a local preview (poc against the mock, hugo server):
+# the build is local when the home page's canonical address is on this machine (baseURL of config/poc)
+_home = real.get(PUB / "index.html")
+_canon = _home.select_one('link[rel="canonical"]') if _home else None
+LOCAL = bool(_canon) and urlparse(_canon.get("href", "")).hostname in ("localhost", "127.0.0.1")
+empty_forms = sorted({str(f.relative_to(PUB)).replace("index.html", "") or "/" for f, s in real.items()
+                      for fo in s.find_all("form") if not (fo.get("action") or "").strip()})
+if LOCAL:
+    check("every form has a destination (not enforced in a local preview)", True,
+          f"local build; {len(empty_forms)} pages with an empty form[action]" + (": " + ", ".join(empty_forms) if empty_forms else ""))
+else:
+    check("every form has a destination (form[action] not empty; audit PERF-05/PERF-19)", not empty_forms, ", ".join(empty_forms))
+
+# 22. banners: every source in site/assets/ciels/ at least 2000 px wide (audit VIS-01: smaller ones blur on wide screens)
+SITE = Path(__file__).resolve().parent.parent / "site"
+small, unread = [], []
+_ciels = (SITE / "data" / "ciels.yaml").read_text()
+for cle, fichier in re.findall(r"^\s*-\s*cle:\s*(\S+)\s*\n(?:\s+(?!-)\S.*\n)*?\s+fichier:\s*(\S+)", _ciels, re.M):
+    src = SITE / "assets" / "ciels" / fichier
+    if fichier.startswith("/") or not src.exists():   # an upload (/uploads/...) is not a sky of the bank
+        continue
+    try:
+        with Image.open(src) as im:
+            if im.width < 2000:
+                small.append((im.width, cle, fichier, im.height))
+    except OSError:
+        unread.append(fichier)
+small.sort()
+warn("banner skies in data/ciels.yaml are at least 2000 px wide (audit VIS-01)", small or unread,
+     f"{len(small)} under 2000 px" + "".join(f"\n      {w:5d}×{h} px  {c} ({fi})" for w, c, fi, h in small)
+     + (f"\n      unreadable: {', '.join(unread)}" if unread else ""))
+
+fails = warns = 0
+for name, status, detail in results:
+    fails += status == "FAIL"
+    warns += status == "WARN"
+    print(f"{status}  {name}")
     if detail:
         print("      " + detail)
+print(f"\n{len(results)} checks: {len(results) - fails - warns} pass, {warns} warn, {fails} fail")
 sys.exit(1 if fails else 0)

@@ -1,0 +1,34 @@
+{{- /* « Sur cette page »: the list of the page's sections (its "##" headings and their ids), on the
+       pages in one reading column (une_colonne: true). Two copies of the same list, one shown at a
+       time (main.css, "Sur cette page"):
+       - under 1280px: a closed fold just under the banner, at the left edge of the text;
+       - from 1280px: a box in the empty space on the right of the reading column, which follows the
+         reader down the page (it neither moves the text nor the titles).
+       Included once, in layouts/_default/single.html, right after the banner. */ -}}
+{{- if .Params.une_colonne -}}
+{{- $liens := slice -}}
+{{- range partial "sections" .Content -}}
+  {{- $id := .id -}}
+  {{- if not $id }}{{ continue }}{{ end -}}
+  {{- with findRESubmatch `^<h2[^>]*>([\s\S]*?)</h2>` .html 1 -}}
+    {{- $titre := index (index . 0) 1 | plainify | htmlUnescape | strings.TrimSpace -}}
+    {{- $liens = $liens | append (dict "id" $id "titre" $titre) -}}
+  {{- end -}}
+{{- end -}}
+{{- if ge (len $liens) 3 -}}
+{{- $liste := "" -}}
+{{- range $liens }}{{ $liste = printf `%s<li><a href="#%s">%s</a></li>` $liste .id (partial "exposant" .titre) }}{{ end -}}
+<div class="contenu large sur-cette-page-pli">
+  <details>
+    <summary>Sur cette page</summary>
+    <nav aria-label="Sur cette page"><ul>{{ $liste | safeHTML }}</ul></nav>
+  </details>
+</div>
+<nav class="sur-cette-page" aria-label="Sur cette page">
+  <div class="sur-cette-page-boite">
+    <p class="sur-cette-page-titre">Sur cette page</p>
+    <ul>{{ $liste | safeHTML }}</ul>
+  </div>
+</nav>
+{{- end -}}
+{{- end -}}

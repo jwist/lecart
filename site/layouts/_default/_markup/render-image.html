@@ -1,4 +1,11 @@
+{{- /* Every Markdown image: a light copy of the upload (partials/image.html), 1148 px at most (the wide
+       column), lazy; the browser measures where the picture is shown (sizes="auto") and picks the file that
+       fits (a row of small posters does not download wide copies). */ -}}
 {{- $u := .Destination -}}
+{{- if hasPrefix $u "/uploads/" -}}
+{{- partial "image" (dict "src" $u "alt" .PlainText "titre" .Title "largeur" 1148 "auto" true) -}}
+{{- else -}}
 {{- if and (hasPrefix $u "/") (not (hasPrefix $u "//")) }}{{ $u = partial "lien" $u }}{{ end -}}
-<img src="{{ $u | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+<img src="{{ $u | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+{{- end -}}
 {{- /* keep: no trailing newline */ -}}

@@ -19,7 +19,7 @@ periode: 1er semestre 2027
 rencontres:
   - date: 2027-01-26
     titre: Entre Nous
-    texte: RENCONTRE LIBRE
+    texte: Rencontre libre
 
   - date: 2027-02-23
     titre: "Invité : Jean-Pascal Dujardin"
@@ -27,7 +27,7 @@ rencontres:
 
   - date: 2027-03-30
     titre: Entre Nous
-    texte: RENCONTRE LIBRE
+    texte: Rencontre libre
 
   - date: 2027-04-27
     titre: La rencontre aura lieu en Valais
@@ -36,7 +36,7 @@ rencontres:
 
   - date: 2027-05-25
     titre: Entre Nous
-    texte: RENCONTRE LIBRE
+    texte: Rencontre libre
 
   - date: 2027-06-29
     titre: Assemblée générale annuelle de L’ÉCART

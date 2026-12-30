@@ -12,4 +12,4 @@ description: "Notes d’entretien réécrites le 22 juillet 2022 par Catherine F
 
 Notes d’entretien réécrites le 22 juillet 2022, par Catherine Favre, lues et approuvées par Marc (prénom d’emprunt)
 
-{{< bouton lien="/uploads/2026/09/Le-declic.pdf" >}}L’article{{< /bouton >}}
+{{< bouton lien="/uploads/2026/09/Le-declic.pdf" >}}Lire l’article (PDF){{< /bouton >}}

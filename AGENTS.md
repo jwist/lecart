@@ -231,7 +231,7 @@ leads to /category/bulletins/, which fills itself.
 **Summaries of the Festival debates** (one page per debate, eight in all; the 4th came first, December 2026). The
 title is the question of the debate, not « Résumé 4ème débat »; the rest of the format does not change:
 `title: "La prison, un lieu approprié pour exécuter une mesure ?"`, `genre: "Résumé du 4ème débat"` (the green
-label, the ordinal in superscript by itself), `sous_titre: "Festival de Film-Santé Mentale et Prison – Débats et
+label, the ordinal in superscript by itself), `sous_titre: "Festival du Film-Santé Mentale et Prison – Débats et
 dialogues croisés"`, `auteur:` Elix Kordo and the month, `url: /resume-<n>eme-debat/` (the address stays the same if
 the title changes), `description:` « Résumé du 4ème débat (7 avril 2025) du Festival… ». The text starts with the
 thanks shared by the series, then `## 4<sup>ème</sup> débat - 7 avril 2025` and the summary; the question is not
@@ -245,6 +245,53 @@ is found by search engines much more easily. Ask before keeping them.
 
 The look is in `assets/css/main.css`, "publications and affaires" and "bulletins of the Groupe de Proches"; the template is
 `layouts/_default/publication.html`.
+
+## PDFs: clean them before they go on the site
+
+From the site audit of 30 December 2026. A PDF carries more than its pages: the name of whoever exported it,
+their software, a company, keywords, sometimes the path of the file on their computer. On a public site all of
+that can be read. **Every new or replaced PDF goes through `scripts/pdf-propre.py` before it is committed**:
+
+```bash
+uv run --no-project --with pikepdf python -I scripts/pdf-propre.py site/static/uploads/2027/01/file.pdf "Titre du document"
+```
+
+It sets the title (shown in the browser tab, read by screen readers: the same title as on the Documents page),
+removes author, software, company, keywords, subject, printer fields and XMP metadata, and checks the pages are
+unchanged. It never changes what the PDF says or shows. `--verifier` lists every PDF of the site still to clean.
+
+When someone sends a PDF to publish, **say that it will be cleaned this way, or offer to do it**, and also:
+
+- **Look at its content for personal details** before publishing it: private e-mail addresses or phone numbers
+  (a forwarded e-mail often has them), a surname, a case number, a date of birth, a diagnosis. Ask whether to
+  keep each one; the fix is a new export from the source document, never an edit of the PDF.
+- **Over 3 MB**: offer to compress it (same file name), and check that page 1 looks the same before and after.
+- **A scan without text** (no search, nothing for a screen reader): ask for the original export if there is one.
+- **The file name**: no spaces, no accents.
+
+The commit check (next section) stops a PDF that was not cleaned, and warns about the size and the scans.
+
+## Before every commit: the automatic check
+
+`.githooks/pre-commit` runs before each commit. Switch it on once per copy of the repository:
+`git config core.hooksPath .githooks`. It checks the files being committed (`scripts/verifier-commit.py`):
+
+| Stops the commit | Warns (say it, offer to fix) |
+|---|---|
+| a PDF not cleaned (see above), or not a readable PDF | a PDF over 3 MB, a scan without text (its personal data cannot be checked: read it) |
+| a file in uploads with a space or an accent in its name | a picture over 300 KB in uploads |
+| the git-ignored test settings (`site/config/test-google/`), a private key | an em-dash added in a page of the association (not in word-for-word texts) |
+| | **personal data**: an e-mail address, a phone number or an IBAN not listed in `scripts/donnees-publiques.txt`, an AVS number, what looks like a date of birth or a court case number; in the lines added to a text file and in the whole text of a PDF. A warning, never a block: tell the person what was found and ask whether it may be published |
+
+`scripts/donnees-publiques.txt` lists the association's public contacts (its @lecart.ch addresses, its two phone
+numbers, the donations account). Add a line only when the person concerned agreed to publication, and say who
+agreed and when; never a private address of a member, a patient, a relative or a detainee. A program cannot see
+names, diagnoses or other medical details, nor anything in a scanned PDF: those still need a person to read the text.
+
+When the site itself changes, it also builds the site against the mock and runs `tests/check_site.py` (links,
+pictures with width and height, empty forms, titles, banners under 2000 px…). `SANS_SITE=1 git commit …` skips
+that build for a quick text change; the file checks always run. Never get round the check with
+`--no-verify`: fix what it says, or tell the person what it found.
 
 ## Reading an article: reading bar, share links, « À lire aussi »
 
@@ -334,7 +381,7 @@ How often these change is **to be defined** with the association.
 |---|---|---|
 | Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; the next guest (large card under the text, without a heading: the association removed "À l’affiche") and the past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
 | | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications (`#publications`, each line leads to a page: see "Publications, affaires and bulletins"), La presse (`#presse`, from `data/presse.yaml`) | in the page; bulletins in `data/bulletins.yaml` (the four newest in one column, a picture, the whole box opens the page of the bulletin, which offers the PDF; the triangle leads to all of them) |
-| | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival de Film (`#festival-04-25`) | in the page |
+| | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival du Film (`#festival-04-25`) | in the page |
 | Collectif 59, `content/collectif-59.md` | Une mission essentielle, Code pénal (`#code-penal`), Deux victoires (`#deux-victoires`), Assurances sociales (`#assurances`), Documentation (`#documentation`), Adresses utiles (`#adresses-utiles`) | in the page |
 | | Les Affaires (`#affaires`), L’Univers de… (`#univers-de`), Témoignages (`#temoignages`) | lists of articles, filled by their category (see "Tiles that lead to an article") |
 | Association, `content/association.md` | L’Organisation, Le Comité (`#comite`), La Coordinatrice, L’Équipe (`#equipe`), Les Archives (`#archives`), Les racines de L’ÉCART (one accordion per year) | in the page |

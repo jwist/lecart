@@ -1,7 +1,8 @@
 {{- /* A link in a box that looks like a closed accordion (same border, title font and "+" on
        the right), for a lone link next to accordions:
          {{< boite-lien lien="/uploads/…pdf" >}}Title, *Markdown* allowed{{< /boite-lien >}}
-       PDFs and external links open in a new tab. */ -}}
+       PDFs and external links open in a new tab, which screen readers are told; a PDF says so,
+       with its size (partials/etiquette-pdf.html). */ -}}
 {{- $lien := .Get "lien" -}}
 {{- $externe := or (hasPrefix $lien "http") (strings.HasSuffix $lien ".pdf") -}}
-<a class="accordeon boite-lien" href="{{ $lien | partial "lien" }}"{{ if $externe }} target="_blank" rel="noopener"{{ end }}>{{ .Inner | .Page.RenderString }}</a>
+<a class="accordeon boite-lien" href="{{ $lien | partial "lien" }}"{{ if $externe }} target="_blank" rel="noopener"{{ end }}>{{ partial "etiquette-pdf" (dict "lien" $lien "texte" (partial "typo-fr" (.Inner | .Page.RenderString))) | safeHTML }}{{ if $externe }}<span class="visuellement-cache"> (nouvel onglet)</span>{{ end }}</a>

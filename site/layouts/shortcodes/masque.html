@@ -1,0 +1,10 @@
+{{- /* Hides what it holds, without deleting it: a section or an accordion that is not ready yet
+       ("Dossier bientôt disponible", "Rubrique en construction"; audit READ-06, VIS-15).
+         {{% masque %}}
+         ## Adresses utiles {#adresses-utiles}
+         …
+         {{% /masque %}}
+       Nothing of it reaches the page, the search or the « Sur cette page » list. To show it again,
+       remove the two lines {{% masque %}} and {{% /masque %}} (and, for a section, put its menu entry
+       back in hugo.toml). */ -}}
+{{- $cache := .Inner -}}

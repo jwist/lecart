@@ -12,10 +12,10 @@
       {{ range hugo.Data.intervenants.intervenants }}
       <details class="intervenant" id="{{ .slug }}" data-nom="{{ .nom }}">
         <summary>
-          {{ with .photo }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end }}
-          <span><strong>{{ .nom }}</strong>{{ with .fonction }}<br><small>{{ . }}</small>{{ end }}</span>
+          {{ with .photo }}{{ partial "image" (dict "src" . "largeur" 72 "remplir" "1:1" "sizes" "72px") }}{{ end }}
+          <span><strong>{{ partial "exposant" .nom }}</strong>{{ with .fonction }}<br><small>{{ partial "exposant" . }}</small>{{ end }}</span>
         </summary>
-        <div class="intervenant-bio">{{ .bio | markdownify }}</div>
+        <div class="intervenant-bio">{{ partial "typo-fr" (.bio | markdownify) | safeHTML }}</div>
       </details>
       {{ end }}
     </div>

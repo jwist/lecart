@@ -6,12 +6,13 @@
 {{ $legale := in (site.Params.pagesLegales | default slice) .File.ContentBaseName }}
 <article class="page{{ if $legale }} page-legale{{ end }}{{ if .Params.une_colonne }} une-colonne{{ end }}" data-pagefind-body>
   {{ if $legale }}
-  <div class="contenu large">
+  <div class="contenu large" data-pagefind-weight="0.2">
     <h1>{{ partial "exposant" .Title }}</h1>
-    {{ .Content }}
+    {{ partial "typo-fr" .Content | safeHTML }}
   </div>
   {{ else }}
   {{ partial "titre-page" . }}
+  {{ partial "sur-cette-page" . }}
   {{ range partial "sections" .Content }}
   <section class="section{{ with .classes }} {{ . }}{{ end }}{{ with .id }} section-{{ . }}{{ end }}">
     <div class="contenu large">{{ .html | safeHTML }}</div>

@@ -1,6 +1,8 @@
 {{ $js := slice (resources.Get "js/menu.js") }}
 {{ $nom := "menu" }}
-{{ if or (.HasShortcode "agenda") (.HasShortcode "programme") (.HasShortcode "rencontres") (eq .Layout "agenda") .IsHome }}{{ $js = $js | append (resources.Get "js/agenda.js") }}{{ $nom = print $nom "-agenda" }}{{ end }}
+{{/* agenda.js also hides past meetings: on the home page only when « Activités de L’ÉCART » is shown (audit PERF-14) */}}
+{{ $accueilActivites := and .IsHome (ne hugo.Data.actualites.activites.montrer false) }}
+{{ if or (.HasShortcode "agenda") (.HasShortcode "programme") (.HasShortcode "rencontres") (eq .Layout "agenda") $accueilActivites }}{{ $js = $js | append (resources.Get "js/agenda.js") }}{{ $nom = print $nom "-agenda" }}{{ end }}
 {{ if .HasShortcode "formulaire" }}{{ $js = $js | append (resources.Get "js/formulaires.js") }}{{ $nom = print $nom "-formulaires" }}{{ end }}
 {{ if .HasShortcode "carrousel" }}{{ $js = $js | append (resources.Get "js/carrousel.js") }}{{ $nom = print $nom "-carrousel" }}{{ end }}
 {{ if .HasShortcode "youtube-lien" }}{{ $js = $js | append (resources.Get "js/youtube.js") }}{{ $nom = print $nom "-video" }}{{ end }}

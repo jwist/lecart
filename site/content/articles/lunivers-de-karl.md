@@ -1,6 +1,7 @@
 ---
 title: L’univers de Karl
 date: '2026-10-04T02:30:10'
+date_texte: 2026-03-11   # « Article publié le 11 mars 2026 », in the text
 lastmod: '2026-11-26T12:22:16'
 url: /lunivers-de-karl/
 categories:

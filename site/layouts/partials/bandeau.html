@@ -20,10 +20,37 @@
   {{ $v := $img.Resize (printf "%dx webp q72" $img.Width) }}
   {{ $srcset = $srcset | append (printf "%s %dw" $v.RelPermalink $v.Width) }}
 {{ end }}
+{{/* On a landscape window (4:3 or wider) at least 600 px high the banner is a strip at least 2.6 times as wide as
+     it is high (about 2 × the window's shape, see .bandeau in main.css): there the browser gets copies
+     already cut to that strip, around the same part the CSS keeps (position), so it does not download
+     the half of the photo that object-fit would hide. Same picture on the screen, about 40 % lighter.
+     Only when the photo is less wide than the strip and its position is plain words (top, center,
+     bottom…); "center 30%" keeps the whole photo. */}}
+{{ $bande := 2.6 }}
+{{ $ancre := "" }}
+{{ $mots := split (lower $position) " " }}
+{{ if not (findRE `[0-9]` $position) }}
+  {{ $ancre = "Center" }}
+  {{ if in $mots "top" }}{{ $ancre = "Top" }}{{ else if in $mots "bottom" }}{{ $ancre = "Bottom" }}{{ end }}
+{{ end }}
+{{ $srcsetBande := slice }}
+{{ if and $ancre (lt (div (float $img.Width) $img.Height) $bande) }}
+  {{ $largeurs := slice }}
+  {{ range slice 1200 2000 }}{{ if le . $img.Width }}{{ $largeurs = $largeurs | append . }}{{ end }}{{ end }}
+  {{ if and (gt $img.Width 1200) (lt $img.Width 2000) }}{{ $largeurs = $largeurs | append $img.Width }}{{ end }}
+  {{ if not $largeurs }}{{ $largeurs = slice $img.Width }}{{ end }}
+  {{ range $largeurs }}
+    {{ $v := $img.Fill (printf "%dx%d webp q72 %s" . (int (math.Round (div (float .) $bande))) $ancre) }}
+    {{ $srcsetBande = $srcsetBande | append (printf "%s %dw" $v.RelPermalink $v.Width) }}
+  {{ end }}
+{{ end }}
 <header class="bandeau{{ if .IsHome }} bandeau-accueil{{ end }}">
-  <img class="bandeau-image" src="{{ $defaut.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="100vw"
+  <picture>
+    {{ with $srcsetBande }}<source media="(min-aspect-ratio: 4/3) and (min-height: 600px)" srcset="{{ delimit . ", " }}" sizes="100vw">{{ end }}
+    <img class="bandeau-image" src="{{ $defaut.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="100vw"
        width="{{ $defaut.Width }}" height="{{ $defaut.Height }}" alt="" fetchpriority="high"
        style="object-position: {{ $position | safeCSS }}">
+  </picture>
   <div class="bandeau-texte">
     <h1>{{ partial "exposant" .Title }}</h1>
     {{ with .Params.sous_titre }}<p>{{ . }}</p>{{ end }}

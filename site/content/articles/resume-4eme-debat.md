@@ -6,11 +6,11 @@ url: /resume-4eme-debat/
 categories:
 - non-classe
 image: /uploads/2026/08/imageAffaires.png
-description: "Résumé du 4ème débat (7 avril 2025) du Festival de Film-Santé Mentale et Prison, par Elix Kordo (janvier 2026)."
+description: "Résumé du 4ème débat (7 avril 2025) du Festival du Film-Santé Mentale et Prison, par Elix Kordo (janvier 2026)."
 layout: publication
 rubrique: publications
 genre: "Résumé du 4ème débat"
-sous_titre: "Festival de Film-Santé Mentale et Prison – Débats et dialogues croisés"
+sous_titre: "Festival du Film-Santé Mentale et Prison – Débats et dialogues croisés"
 auteur: "[Elix Kordo](/association/#bio-elix-kordo), janvier 2026"
 ---
 

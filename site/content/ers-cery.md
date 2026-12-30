@@ -1,4 +1,9 @@
 ---
+chemin:
+- titre: Actions concrètes
+  lien: /actions-concretes/
+- titre: L’ERS
+  lien: /actions-concretes/#ers
 title: ERS Cery
 layout: magazine
 surtitre: Un établissement de réinsertion sécurisé
@@ -70,16 +75,16 @@ Pourquoi un tel retard ?
 Le **rapport de la Commission de la santé publique** discuté lors de la séance du 11 avril 2025 l’explique : l’ERS est victime de son positionnement hybride. Relevant à la fois du département en charge de la santé et du département en charge de la sécurité, la réalisation de l’ERS dépend d’une **double gouvernance** complexe.
 
 Les discussions portent sur la répartition des coûts d’exploitation, la gestion du personnel de sécurité et la responsabilité médicale.
-En d’autres termes, **qui paiera quoi** — et **qui commandera** sur place ?
+En d’autres termes, **qui paiera quoi**, et **qui commandera** sur place ?
 Tant que ces questions ne sont pas tranchées, aucun chantier ne peut être lancé.
 
-On peut également s’interroger sur **la capacité de la psychiatrie contemporaine à accueillir pleinement le projet d’ERS** : est-elle prête à recevoir en son sein des patients marqués par la délinquance, porteurs de symptômes de violence, et lourdement stigmatisés ? Cela suppose de renouer avec l’idée d’un établissement sécurisé, de dépasser l’ancien modèle de l’asile psychiatrique d’avant les années 2000, et d’offrir — au-delà de l’asile — des thérapies réellement adaptées à ces patients, dont les besoins spécifiques exigent des dispositifs de soins robustes, spécialisés et protégés.
+On peut également s’interroger sur **la capacité de la psychiatrie contemporaine à accueillir pleinement le projet d’ERS** : est-elle prête à recevoir en son sein des patients marqués par la délinquance, porteurs de symptômes de violence, et lourdement stigmatisés ? Cela suppose de renouer avec l’idée d’un établissement sécurisé, de dépasser l’ancien modèle de l’asile psychiatrique d’avant les années 2000, et d’offrir, au-delà de l’asile, des thérapies réellement adaptées à ces patients, dont les besoins spécifiques exigent des dispositifs de soins robustes, spécialisés et protégés.
 
 ## Une question de volonté politique ?
 
 > « On ne peut plus se contenter d’emprisonner des personnes malades », rappelait déjà en 2013 le rapport du Conseil d’État.
 
-Pour les partisans du projet, l’ERS n’est pas un luxe mais une urgence humanitaire et sécuritaire. Lors du Festival de Film – Santé Mentale et Prison en avril 2025, les personnalités romandes invitées, confrontées quotidiennement aux questions de droits humains, de justice, de santé mentale et de détention l’ont exprimé clairement : les prisons romandes ne sont pas pensées, ni équipées pour soigner et encore moins pour exécuter des mesures thérapeutiques selon l’art. 59 du CPS. La création de lieux spécifiques pour les soins en santé mentale est reconnue comme évidente.
+Pour les partisans du projet, l’ERS n’est pas un luxe mais une urgence humanitaire et sécuritaire. Lors du Festival du Film – Santé Mentale et Prison en avril 2025, les personnalités romandes invitées, confrontées quotidiennement aux questions de droits humains, de justice, de santé mentale et de détention l’ont exprimé clairement : les prisons romandes ne sont pas pensées, ni équipées pour soigner et encore moins pour exécuter des mesures thérapeutiques selon l’art. 59 du CPS. La création de lieux spécifiques pour les soins en santé mentale est reconnue comme évidente.
 
 Mais entre inflation, priorités budgétaires et lourdeurs institutionnelles, le dossier stagne.
 
@@ -102,12 +107,12 @@ Et avec l’engagement de toutes et tous, cet établissement verra le jour.
 
 |  |  |
 | --- | --- |
-| **2007** | Crédit d’étude voté pour la modernisation du site et l’intégration de l’ERS  [17-04-2007\_Crédit\_études\_Cery\_Grand Conseil](https://scriptorium.bcu-lausanne.ch/zoom/287900/view?page=3&p=separate&search=%C3%A9tablissement%20r%C3%A9insertion%20s%C3%A9curis%C3%A9&hlid=67316698&tool=search&view=0,0,1649,2481) |
-| **2010** | Confirmation du projet d’ERS à Cery à l’horizon 2015-2016  [Bulletin du Grand Conseil du Canton de Vaud/ 2007-2012](https://scriptorium.bcu-lausanne.ch/zoom/286685/view?page=428&p=separate&search=%C3%A9tablissement%20r%C3%A9insertion%20s%C3%A9curis%C3%A9&hlid=53003979&tool=search&view=0,0,2467,2544) |
-| **2013** | Crédit d’investissement de 106,6 MCHF pour la construction du nouveau complexe psychiatrique  [Bull. du 29/10/2013\_Crédit d’investissement adopté](https://scriptorium.bcu-lausanne.ch/zoom/286639/view?page=81&p=separate&search=%C3%A9tablissement%20r%C3%A9insertion%20s%C3%A9curis%C3%A9&hlid=52955681&tool=search&view=0,925,2481,2583) |
+| **2007** | Crédit d’étude voté pour la modernisation du site et l’intégration de l’ERS  [Crédit d’études pour Cery, Grand Conseil, 17 avril 2007](https://scriptorium.bcu-lausanne.ch/zoom/287900/view?page=3&p=separate&search=%C3%A9tablissement%20r%C3%A9insertion%20s%C3%A9curis%C3%A9&hlid=67316698&tool=search&view=0,0,1649,2481) |
+| **2010** | Confirmation du projet d’ERS à Cery à l’horizon 2015-2016  [Bulletin du Grand Conseil du Canton de Vaud, 2007-2012](https://scriptorium.bcu-lausanne.ch/zoom/286685/view?page=428&p=separate&search=%C3%A9tablissement%20r%C3%A9insertion%20s%C3%A9curis%C3%A9&hlid=53003979&tool=search&view=0,0,2467,2544) |
+| **2013** | Crédit d’investissement de 106,6 MCHF pour la construction du nouveau complexe psychiatrique  [Crédit d’investissement adopté, Bulletin du Grand Conseil du 29 octobre 2013](https://scriptorium.bcu-lausanne.ch/zoom/286639/view?page=81&p=separate&search=%C3%A9tablissement%20r%C3%A9insertion%20s%C3%A9curis%C3%A9&hlid=52955681&tool=search&view=0,925,2481,2583) |
 | **2016** | Début du chantier |
 | **2021** | Ouverture des unités UPCHM et USPFM. |
 | **2023** | Inauguration du nouvel hôpital psychiatrique sans l’ERS |
 | **Avril 2025** | L’ERS est inclus dans la Planification hospitalière 2025-2028 du Canton de Vaud  [Calendrier de construction et de mise en service de l’Établissement de réhabilitation sécurisé (ERS), État de Vaud](https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/a8c78dcf-256c-4708-be5e-ade81af48b18) |
-| **Avril 2025** | Intervention au [*Festival de Film Santé mentale et Prison*](/actions-concretes/#festival-04-25) de la Prof. Kerstin von Plessen qui a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**. |
+| **Avril 2025** | Intervention au [*Festival du Film Santé mentale et Prison*](/actions-concretes/#festival-04-25) de la Prof. Kerstin von Plessen qui a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**. |
 | **Mai 2025** | Réponse du Conseil d’État à la question sur l’horizon temporel pour la réalisation de l’ERS à Cery : discussions encore en cours  [Rapport de la Commission Thématique de la santé publique](https://share.google/Anq2RmvPmP3Q5UiwM) |

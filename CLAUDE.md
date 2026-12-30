@@ -30,7 +30,8 @@ personal address into it.
 | Styles and scripts | `site/assets/css/main.css`, `site/assets/js/` |
 | Form handler (Google Apps Script) | `apps-script/Code.gs`, tests in `apps-script/test.mjs` |
 | Local stand-in for Google | `mock/server.mjs` (port 8788) |
-| Site checks | `tests/check_site.py` |
+| Site checks | `tests/check_site.py`; before each commit `.githooks/pre-commit` (`scripts/verifier-commit.py`) |
+| Cleaning a PDF before publishing | `scripts/pdf-propre.py` |
 | What was tested, open questions | `EVALUATION.md` |
 
 ## Content format
@@ -134,8 +135,12 @@ The README's "Page layout" section explains the banners and blocks in more detai
 
 ```bash
 scripts/build.sh poc                                     # build + search index, against the mock
-uv run --quiet --no-project --with beautifulsoup4 python -I tests/check_site.py   # 15 checks
+uv run --quiet --no-project --with beautifulsoup4 --with html5lib --with pillow python -I tests/check_site.py   # 22 checks
 ```
+
+Every new or replaced PDF is cleaned first with `scripts/pdf-propre.py` (AGENTS.md, "PDFs: clean them before they go
+on the site"). A check runs before each commit (`.githooks/pre-commit`, switched on with
+`git config core.hooksPath .githooks`): it stops a PDF that was not cleaned and runs the site checks.
 
 Preview with the mock (agenda and forms work offline): `node mock/server.mjs` in one terminal,
 `cd site && hugo server --environment poc` in another, then http://localhost:1313.

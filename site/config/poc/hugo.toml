@@ -10,3 +10,8 @@ baseURL = "http://localhost:8090/"
 
 [params.formulaires]
   endpoint = "http://127.0.0.1:8788/macros/s/POC/exec"
+
+# Content-Security-Policy (layouts/partials/head.html): the form endpoint above is allowed by itself;
+# the mock answers through a redirect to its googleusercontent stand-in on port 8789.
+[params.csp]
+  connect-src = ["http://127.0.0.1:8789"]

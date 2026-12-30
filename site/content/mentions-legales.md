@@ -10,7 +10,7 @@ aliases:
 
 *Dernière mise à jour : 15 octobre 2026*
 
-### Éditeur du site
+## Éditeur du site
 
 L’ÉCART – Trouble Mental et Prison
 Association au sens des art. 60 ss du Code civil suisse
@@ -21,25 +21,25 @@ Route de Pampigny 25
 Suisse
 Contact : [contact@lecart.ch](mailto:contact@lecart.ch)
 
-### Hébergement
+## Hébergement
 
 Infomaniak Network SA
 Rue Eugène-Marziano 25
 1227 Les Acacias (GE)
 Suisse
 
-### Réalisation du site
+## Réalisation du site
 
 FP Services
 
-### Propriété intellectuelle
+## Propriété intellectuelle
 
 L’ensemble des contenus de ce site (textes, images, logos, documents) est protégé par le droit d’auteur. Toute reproduction ou utilisation, totale ou partielle, sans autorisation préalable de l’association est interdite, sauf mention contraire.
 
-### Responsabilité
+## Responsabilité
 
 L’association s’efforce de fournir des informations exactes et à jour, sans pouvoir en garantir l’exhaustivité. Elle décline toute responsabilité quant au contenu des sites externes vers lesquels ce site renvoie.
 
-### Protection des données
+## Protection des données
 
 Le traitement des données personnelles est décrit dans notre [Politique de confidentialité](/politique-de-confidentialite/).

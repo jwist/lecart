@@ -17,12 +17,39 @@
   --texte: #3f4449;       /* body text; the live site’s #7A7A7A fails WCAG contrast */
   --fond-clair: #f3f8f5;
   --vert-titre: #2a7352;   /* 5.7:1 on white (was #399a6d, 3.5:1: too light for subtitles, WCAG 1.4.3) */
-  --vert-bouton: #338460;  /* the original's button green #43AD7D, darkened until white text reaches 4.5:1 */  /* the site's green, a shade darker so large headings reach 3:1 */
+  --vert-bouton: #338460;  /* the original's button green #43AD7D, darkened until white text reaches 4.5:1 */
   --bord: #dfe6e2;
   --ocre: #9a5220;        /* every link: in the text and link buttons (6:1 on white) */
   --ocre-fonce: #6f3a14;  /* a link in the text under the mouse */
   --ocre-clair: #d9a57f;  /* their outline */
   --rayon: 10px;
+  /* COLOUR AND SHAPE TOKENS: use these instead of writing a colour or a radius in a rule (audit VIS-09) */
+  --fond-vert: #e9f5f0;        /* pale green: bands, boxes, quotes, pills */
+  --fond-vert-doux: #eef7f2;   /* a shade lighter: home reading sections, box at the end of an article */
+  --fond-turquoise: #ddf6f4;   /* pale turquoise band and box */
+  --fond-gris: #eeeeee;        /* grey box, footer */
+  --fond-gris-clair: #f7f7f7;  /* light grey band */
+  --fond-bleu: #e4eef6;        /* bulletins of the Groupe de Proches */
+  --texte-doux: #5f6b66;       /* grey line under a title, hints in a form (5:1 on the pale greens) */
+  --texte-pied: #6b6b6b;       /* footer text */
+  --titre-nuit: #1d2327;       /* near-black title */
+  --nuit: #1c244b;             /* menu */
+  --nuit-survol: #324a6d;      /* menu item under the mouse */
+  --fond-menu: #f3f5f8;        /* drop-down menu */
+  --fond-menu-survol: #e8ecf1; /* its item under the mouse */
+  --fond-beige: #f7f2ee;       /* banner of the publications */
+  --fond-sombre: #26343a;      /* behind a banner picture while it loads */
+  --texte-fonce: #33403b;      /* text of a link with a picture (Les Actualités) */
+  --texte-legal: #4f5459;      /* bold in the legal pages */
+  --bord-tableau: #cfe3d8;     /* lines of a table in an article */
+  --bord-gris: #e3e3e3;        /* frame of the Google agenda */
+  --erreur: #b00020;           /* a form that could not be sent */
+  --bleu-bulletin: #1d3f63;    /* text on --fond-bleu */
+  --bord-champ: #768079;       /* edge of a form field: 3.8:1 on the form, visible (WCAG 1.4.11) */
+  --rayon-petit: 6px;          /* fields, small pictures */
+  --pilule: 999px;             /* round-ended buttons */
+  --rond: 50%;                 /* round icons and portraits */
+  --marge: 1rem;               /* space between the text and the edge of the window; also header and footer */
   --largeur: 760px;
   --large: 1180px;
   --lecture: clamp(43.5rem, 38.4rem + 9vw, 47.5rem);   /* reading column at 1.1875rem: 85 characters a line on a small window, 95 from 1600px wide */
@@ -37,8 +64,10 @@
   --t-page: clamp(2rem, 4vw, 2.625rem);        /* h1 */
 }
 @media (max-width: 800px) { :root { --t-texte: 1.125rem; --t-sous-titre: 1.2rem; --t-partie: 1.35rem; } }
+@media (min-width: 560px) and (max-width: 1100px) { :root { --marge: 1.5rem; } }   /* tablets: a little more air (audit VIS-20) */
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }   /* hidden stays hidden, whatever the look of the element (buttons shown by a script) */
 html { scroll-behavior: smooth; scroll-padding-top: 110px; }   /* anchored headings land below the 100px sticky header */
 body { margin: 0; font: 400 var(--t-texte)/1.6 "Source Sans 3", system-ui, sans-serif; color: var(--texte); background: #fff; }
 h1, h2, h3, h4 { font-family: "Poppins", system-ui, sans-serif; color: var(--gris); line-height: 1.25; font-weight: 600; }
@@ -60,60 +89,78 @@ img, video { max-width: 100%; height: auto; }
    (edge to edge), the newspapers' logos, and pictures at the top of a tile, which the tile already rounds. */
 main img { border-radius: var(--rayon); }
 main .bandeau-image, main .bandeau-image img, main .presse-logo img, main .carte > img, main .carte-article img, main .carte-rencontre img { border-radius: 0; }
-:focus-visible { outline: 3px solid #1d2327; outline-offset: 2px; }   /* dark, visible on every background (turquoise was 2.25:1) */
+:focus-visible { outline: 3px solid var(--titre-nuit); outline-offset: 2px; }   /* dark, visible on every background (turquoise was 2.25:1) */
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 100; background: #fff; padding: .5rem 1rem; }
+/* text for screen readers only (e.g. the title of a video after « Regarder la vidéo ») */
+.visuellement-cache, .visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+/* bold inside italics (or the reverse): the font has no bold italic, so the bold is kept upright rather than lost (audit VIS-16) */
+:is(em strong, strong em, i b, b i) { font-style: normal; }
+/* people who asked their device to reduce motion: no smooth scrolling, no sliding or lifting (audit A11Y-24) */
+@media (prefers-reduced-motion: reduce) {
+  html, .carrousel-piste { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+  .carte-article > a:hover, .carte-article.deux-liens:hover, a.carte-rencontre:hover { transform: none; }
+}
 
 /* what is in a box, a card, an accordion, a form is a little smaller than the running text, on every page */
 :is(.encadre, .colonne[class*="fond-"], .carte, .carte-article, .accordeon, .bulletin, .presse-article, .formulaire, .evenement, .abonnement, .intervenant, .documents, .video-citation, .citation-bande figcaption, .youtube-play, .magazine-auteur, .agenda-google-accord) { font-size: var(--t-encadre); }
 main small { font-size: var(--t-petit); }
 
 /* buttons */
-.btn { display: inline-block; background: var(--vert-fonce); color: #fff; padding: .6em 1.2em; border-radius: 999px; text-decoration: none; font-weight: 600; border: 2px solid var(--vert-fonce); cursor: pointer; font: inherit; font-size: var(--t-encadre); font-weight: 600; margin: .2em .2em .2em 0; }
+.btn { display: inline-block; background: var(--vert-fonce); color: #fff; padding: .6em 1.2em; border-radius: var(--pilule); text-decoration: none; font-weight: 600; border: 2px solid var(--vert-fonce); cursor: pointer; font: inherit; font-size: var(--t-encadre); font-weight: 600; margin: .2em .2em .2em 0; }
 .btn:hover { background: #fff; color: var(--vert-fonce); }
 .btn-clair { background: #fff; color: var(--vert-fonce); }
 .btn-clair:hover { background: var(--vert-fonce); color: #fff; }
 
 /* header and menu */
 /* header, measured on lecart.ch: 100px high, full width, logo 225px wide at the left,
-   menu in Poppins 16px #1c244b with a ▾ for submenus and a 1px underline on hover and on the
+   menu in Poppins 16px var(--nuit) with a ▾ for submenus and a 1px underline on hover and on the
    current item, Soutenir pill and search icon on the right. */
 .entete { position: sticky; top: 0; z-index: 50; background: #fff; }
-.entete-inner { min-height: 100px; padding: 0 1rem 0 1.5rem; display: flex; align-items: center; gap: 1.5rem; }
+/* the logo on the left edge of the page text, the buttons on its right edge (audit VIS-14) */
+.entete-inner { min-height: 100px; max-width: var(--large); margin: 0 auto; padding: 0 var(--marge); display: flex; align-items: center; gap: 1.5rem; }
+/* a very short window (a phone on its side, a page zoomed 400 %): the header scrolls away with the page (audit A11Y-22) */
+@media (max-height: 500px) { .entete { position: relative; } html { scroll-padding-top: 1rem; } }
 .logo img { display: block; width: 225px; height: auto; }
 .menu { flex: 1; display: flex; justify-content: center; }
 .menu > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.45rem; }
 .menu li { position: relative; }
-.menu a { display: flex; align-items: center; gap: .55rem; text-decoration: none; color: #1c244b; font-family: "Poppins", sans-serif; font-weight: 400; font-size: 1rem; }
+.menu a { display: flex; align-items: center; gap: .55rem; text-decoration: none; color: var(--nuit); font-family: "Poppins", sans-serif; font-weight: 400; font-size: 1rem; }
 .menu > ul > li > a { padding: 5px 0; border-bottom: 1px solid transparent; }
-.menu > ul > li > a:hover, .menu > ul > li.actif > a { color: #324a6d; border-bottom-color: #324a6d; }
+.menu > ul > li > a:hover, .menu > ul > li.actif > a { color: var(--nuit-survol); border-bottom-color: var(--nuit-survol); }
 .menu .fleche { width: 10px; height: 6px; fill: currentColor; }
-.sous-menu { display: none; position: absolute; left: 0; top: 100%; min-width: 240px; background: #f3f5f8; list-style: none; margin: 0; padding: 0; z-index: 60; }
+.sous-menu { display: none; position: absolute; left: 0; top: 100%; min-width: 240px; background: var(--fond-menu); list-style: none; margin: 0; padding: 0; z-index: 60; }
 .sous-menu a { padding: 13px 20px; }
-.sous-menu a:hover { color: #324a6d; background: #e8ecf1; }
-@media (min-width: 1101px) { .a-sous-menu:hover > .sous-menu, .a-sous-menu:focus-within > .sous-menu { display: block; } }
+.sous-menu a:hover { color: var(--nuit-survol); background: var(--fond-menu-survol); }
+/* drop-down menus only on a wide screen with a mouse; a touch tablet, even wide, gets the menu of the phones (audit NAV-16).
+   Escape closes an open one until the mouse or the focus leaves it (.ferme, assets/js/menu.js) */
+@media (min-width: 1101px) and (hover: hover) {
+  .a-sous-menu:hover > .sous-menu, .a-sous-menu:focus-within > .sous-menu { display: block; }
+  .a-sous-menu.ferme > .sous-menu { display: none; }
+}
 .menu-section, .toute-la-page, .menu .menu-soutenir { display: none; }   /* phones and tablets only */
 .entete-actions { display: flex; align-items: center; gap: 1.3rem; }
-.btn-soutenir { display: inline-block; background: var(--vert-bouton); color: #fff; font-family: "Poppins", sans-serif; font-size: 1rem; padding: 7px 30px; border-radius: 100px; text-decoration: none; border: 1px solid var(--vert-bouton); }
+.btn-soutenir { display: inline-block; background: var(--vert-bouton); color: #fff; font-family: "Poppins", sans-serif; font-size: 1rem; padding: 7px 30px; border-radius: var(--pilule); text-decoration: none; border: 1px solid var(--vert-bouton); }
 .btn-soutenir:hover { background: #fff; color: var(--vert-bouton); }
-.icone-recherche svg { width: 25px; height: 25px; fill: #1c244b; display: block; }
-.menu-bouton { display: none; margin-left: auto; width: 46px; height: 46px; padding: 10px; background: var(--vert-bouton); border: 0; border-radius: 8px; color: #fff; cursor: pointer; }
+.icone-recherche svg { width: 25px; height: 25px; fill: var(--nuit); display: block; }
+.menu-bouton { display: none; margin-left: auto; width: 46px; height: 46px; padding: 10px; background: var(--vert-bouton); border: 0; border-radius: var(--rayon); color: #fff; cursor: pointer; }
 .menu-bouton svg { display: block; width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 2.6; stroke-linecap: round; }
 .menu-bouton .croix, .menu-bouton[aria-expanded="true"] .barres { display: none; }
 .menu-bouton[aria-expanded="true"] .croix { display: inline; }
 
-@media (max-width: 1100px) {
-  .entete-inner { min-height: 80px; padding: 0 1rem; gap: 1rem; }
+@media (max-width: 1100px), (hover: none) {
+  .entete-inner { min-height: 80px; gap: 1rem; }
   .logo img { width: 180px; }
   .menu-bouton { display: block; }
   .menu { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--bord); max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); overflow: auto; }
   .menu.ouvert { display: block; }
   .menu > ul { flex-direction: column; gap: .5rem; padding: .8rem 1rem; }
   .menu > ul > li { border: 1px solid var(--bord); border-radius: var(--rayon); overflow: hidden; background: #fff; }
-  .menu > ul > li:nth-child(even) { background: #f1f8f4; }
+  .menu > ul > li:nth-child(even) { background: var(--fond-clair); }
   .menu > ul > li > a, .menu-section { display: flex; align-items: center; width: 100%; min-height: 48px; padding: .5rem 1rem; border: 0; }
   .menu .a-sous-menu > a { display: none; }   /* the tile opens instead; the page is its first line */
-  .menu-section { justify-content: space-between; background: none; color: #1c244b; font: 400 1rem "Poppins", sans-serif; text-align: left; cursor: pointer; }
+  .menu-section { justify-content: space-between; background: none; color: var(--nuit); font: 400 1rem "Poppins", sans-serif; text-align: left; cursor: pointer; }
   .triangle { width: 13px; height: 9px; fill: var(--vert-bouton); transition: transform .15s; }
   .menu-section[aria-expanded="true"] { background: var(--vert-bouton); color: #fff; }
   .menu-section[aria-expanded="true"] .triangle { fill: #fff; transform: rotate(180deg); }
@@ -123,58 +170,65 @@ main small { font-size: var(--t-petit); }
   .sous-menu a { padding: .55rem 1rem; }
   .toute-la-page { display: block; }
   .toute-la-page a { color: var(--vert-fonce); }
-  .menu .menu-soutenir { display: block; margin: 0 1rem 1rem; padding: .7rem; background: var(--vert-bouton); border-radius: 100px; text-align: center; }
+  .menu .menu-soutenir { display: block; margin: 0 1rem 1rem; padding: .7rem; background: var(--vert-bouton); border-radius: var(--pilule); text-align: center; }
   .entete .menu a.menu-soutenir { color: #fff; }
   .btn-soutenir { display: none; }
+  /* the page dims under the open menu; a tap on it closes the menu (audit VIS-17) */
+  body:has(.menu.ouvert)::after { content: ""; position: fixed; inset: 0; z-index: 40; background: rgba(0, 0, 0, .3); }
 }
 
 /* page layout */
 .page-titre { background: var(--fond-clair); padding: 3rem 1rem 2.5rem; text-align: center; }
 .page-titre .meta { margin: .5rem 0; font-size: var(--t-petit); }
-.contenu { max-width: var(--largeur); margin: 0 auto; padding: 1rem 1rem 3rem; }
+.contenu { max-width: var(--largeur); margin: 0 auto; padding: 1rem var(--marge) 3rem; }
 .contenu.large { max-width: var(--large); }
 .contenu > :first-child { margin-top: 1.5rem; }
 .contenu blockquote { border-left: 4px solid var(--vert); margin: 1.5em 0; padding: .2em 1.2em; font-style: italic; }
 .ancre { display: block; position: relative; }
-.etiquette { display: inline-block; background: var(--vert-fonce); color: #fff; border-radius: 999px; padding: .1em .8em; font-size: var(--t-note); text-decoration: none; margin: 0 .2em; }
+.etiquette { display: inline-block; background: var(--vert-fonce); color: #fff; border-radius: var(--pilule); padding: .1em .8em; font-size: var(--t-note); text-decoration: none; margin: 0 .2em; }
 a.etiquette:hover { color: #fff; }
 .image-une img { border-radius: var(--rayon); display: block; margin: 0 auto; max-height: 480px; width: auto; }
 
 /* legal pages, measured on lecart.ch/mentions-legales: 1100px column, title right under the menu,
    medium-weight grey text with no gap inside a block, headings close to their text.
-   Text #6b6b6b and headings #399a6d are a shade darker than the original's #7A7A7A / #43AD7D for contrast. */
-.page-legale .contenu { max-width: calc(1100px + 2.5rem); padding: .6rem 1.25rem 3rem; font-weight: 500; color: #6b6b6b; line-height: 1.53; }
+   Text var(--texte-pied) and headings var(--vert-titre) are a shade darker than the original's #7A7A7A / #43AD7D for contrast. */
+.page-legale .contenu { max-width: calc(1100px + 2.5rem); padding: .6rem 1.25rem 3rem; font-weight: 500; color: var(--texte-pied); line-height: 1.53; }
 .page-legale h1 { color: var(--vert-titre); font-size: var(--t-page); line-height: 1; margin: 0 0 1.2rem; }
 .page-legale .contenu p { margin: 0 0 .9em; }
 .page-legale .contenu p:has(+ h2, + h3) { margin-bottom: 0; }
 .page-legale .contenu h2, .page-legale .contenu h3 { font-family: "Source Sans 3", system-ui, sans-serif; color: var(--vert-titre); line-height: 1.2; margin: .5rem 0 1rem; }
 .page-legale .contenu h2 { font-size: var(--t-partie); font-weight: 600; }
 .page-legale .contenu h3 { font-size: var(--t-sous-titre); font-weight: 500; }
-.page-legale .contenu strong { color: #4f5459; }
+.page-legale .contenu strong { color: var(--texte-legal); }
 @media (min-width: 900px) { .page-legale .contenu { padding-left: 2.5rem; padding-right: 0; } }   /* the original's column sits 20px right of centre */
+.page-legale .contenu > * { max-width: var(--lecture); }   /* the text at the reading width, as on every page (audit READ-03) */
 
 /* home: laid out like lecart.ch (photo hero, then one band per heading) */
 /* page banner (partials/bandeau.html), measured on lecart.ch: 448px high at 1280x900, 10px from
    the page edges (the home banner touches them), darkened 27%, white 42px title 18% of the width
    from the top */
-.bandeau { position: relative; overflow: hidden; display: flex; flex-direction: column; min-height: clamp(280px, 50vh, 560px); margin: 0 10px; padding: clamp(4.5rem, 18vw, 14.4rem) 28% 3rem max(1rem, calc((100% - var(--large)) / 2 + 1rem - 10px)); color: #fff; background: #26343a; }   /* left: the title on the same edge as the titles of the sections (.contenu.large), 10px being the margin */
-.bandeau-accueil { margin: 0; padding-left: max(1rem, calc((100% - var(--large)) / 2 + 1rem)); }
+.bandeau { position: relative; overflow: hidden; display: flex; flex-direction: column; min-height: clamp(280px, 50vh, 560px); margin: 0 10px; padding: clamp(4.5rem, 18vw, 14.4rem) 28% 3rem calc(max(0px, (100% - var(--large)) / 2) + var(--marge) - 10px); color: #fff; background: var(--fond-sombre); }   /* left: the title on the same edge as the titles of the sections (.contenu.large), 10px being the margin */
+.bandeau-accueil { margin: 0; padding-left: calc(max(0px, (100% - var(--large)) / 2) + var(--marge)); }
 .bandeau-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.bandeau::after { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .27); }
+/* darker on the side of the title, lighter on the right, so the white title stays readable on a bright sky (audit A11Y-08) */
+.bandeau::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0, 0, 0, .5) 0%, rgba(0, 0, 0, .34) 55%, rgba(0, 0, 0, .18) 100%); }
 .bandeau-texte { position: relative; z-index: 1; }
-.bandeau h1 { color: #fff; font-size: var(--t-page); line-height: 1.05; margin: 0; text-shadow: 0 1px 8px rgba(0,0,0,.3); }
+.bandeau h1 { color: #fff; font-size: var(--t-page); line-height: 1.05; margin: 0; text-shadow: 0 1px 10px rgba(0,0,0,.45); text-wrap: balance; }
 .bandeau p { font-size: var(--t-encadre); max-width: 27rem; margin: .9rem 0 0; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
-@media (max-width: 700px) { .bandeau { margin: 0; padding: 7rem 1rem 2rem; min-height: 260px; } }
+@media (max-width: 700px) {
+  .bandeau { margin: 0; padding: 7rem var(--marge) 2rem; min-height: 260px; }
+  .bandeau::after { background: linear-gradient(0deg, rgba(0, 0, 0, .5) 0%, rgba(0, 0, 0, .3) 60%, rgba(0, 0, 0, .2) 100%); }   /* the title is at the bottom, across the width */
+}
 
 /* sections: one per "##" heading (partials/sections.html). The heading's classes pick the look:
    {.bande} pale green band, {.bande-turquoise} pale turquoise band, {.bande-grise} light grey band,
-   {.centre} centred grey title (lecart.ch's rgba(68,173,126,.12), rgba(27,193,178,.15) and #f7f7f7). */
+   {.centre} centred grey title (lecart.ch's rgba(68,173,126,.12), rgba(27,193,178,.15) and var(--fond-gris-clair)). */
 .section { padding: 1.6rem 0; }
 .section > .contenu > :first-child { margin-top: 0; }
 .page .section > .contenu > h2:first-child { color: var(--vert-titre); font-size: var(--t-section); line-height: 1.1; margin: .6rem 0 1.2rem; }
-.bande { background: #e9f5f0; }
-.bande-turquoise { background: #ddf6f4; }
-.bande-grise { background: #f7f7f7; }
+.bande { background: var(--fond-vert); }
+.bande-turquoise { background: var(--fond-turquoise); }
+.bande-grise { background: var(--fond-gris-clair); }
 .page .section.centre > .contenu > h2:first-child { text-align: center; color: var(--gris); }
 
 /* blocks inside a section: {{% colonnes %}} and {{% image-texte %}} (layouts/shortcodes/) */
@@ -190,7 +244,7 @@ a.etiquette:hover { color: #fff; }
 .colonne > :last-child { margin-bottom: 0; }
 /* compact tile (shortcode encadre): grouped short lines, e.g. contact details */
 .encadre { padding: 1.1rem 1.4rem; border-radius: var(--rayon); border-left: 4px solid var(--vert); margin: .5rem 0 1.5rem; line-height: 1.55; }
-.encadre.fond-vert { background: #e9f5f0; } .encadre.fond-turquoise { background: #ddf6f4; } .encadre.fond-gris { background: #eeeeee; }
+.encadre.fond-vert { background: var(--fond-vert); } .encadre.fond-turquoise { background: var(--fond-turquoise); } .encadre.fond-gris { background: var(--fond-gris); }
 .encadre p { margin: 0 0 .75rem; }
 .encadre > :last-child { margin-bottom: 0; }
 .encadre h4 { margin: 0 0 .35rem; }
@@ -201,9 +255,9 @@ a.etiquette:hover { color: #fff; }
 .colonne .encadre { margin: 0 0 .9rem; }   /* tiles in a column sit closer together */
 .encadre a[href^="tel:"] { text-decoration: none; border-bottom: 1px dotted currentColor; }
 .colonne.fond-vert, .colonne.fond-turquoise, .colonne.fond-gris { padding: 1.6rem 1.8rem; align-self: stretch; }
-.colonne.fond-vert { background: #e9f5f0; }
-.colonne.fond-turquoise { background: #ddf6f4; }
-.colonne.fond-gris { background: #eeeeee; }
+.colonne.fond-vert { background: var(--fond-vert); }
+.colonne.fond-turquoise { background: var(--fond-turquoise); }
+.colonne.fond-gris { background: var(--fond-gris); }
 .colonne img { max-width: 100%; height: auto; }
 .image-texte { display: grid; grid-template-columns: var(--part-image, 33%) 1fr; gap: 1.5rem 2.5rem; align-items: start; margin: 1.5rem 0; }
 .image-texte.image-droite { grid-template-columns: 1fr var(--part-image, 33%); }
@@ -251,32 +305,71 @@ a.etiquette:hover { color: #fff; }
 .une-colonne .colonne .liens-discrets { max-width: none; }   /* as wide as the lists outside the columns */
 @media (max-width: 480px) { .une-colonne .programme { grid-template-columns: minmax(0, 1fr); } }
 
+/* RUNNING TEXT AT THE READING WIDTH, on every page (audit READ-03, VIS-02): paragraphs, lists, quotes and titles
+   stop at --lecture, 85 to 95 characters a line, on the left edge as before. Grids, tiles, cards, tables, columns,
+   boxes, forms and pictures keep their own width. The pages in one reading column (above) already do this. */
+.page .section > .contenu > :is(p, ul, ol, blockquote, dl, h2, h3, h4):not(:has(img), .vignettes),
+.page .accordeon-corps > :is(p, ul, ol, blockquote, dl, h3, h4):not(:has(img), .vignettes),
+.page > .contenu > :is(p, ul, ol, blockquote, h2, h3):not(:has(img)),
+.accueil-bloc .contenu > :is(p, ul, ol):not(:has(img)) { max-width: var(--lecture); }
+.page .section.centre > .contenu > h2:first-child { max-width: none; }   /* a centred title stays centred on the page */
+.intervenant-bio { max-width: calc(var(--lecture) + 2rem); }   /* an open bio spans the grid: its text stops at the reading width (it has 1rem of padding a side) */
+#filtre-aucun:empty { margin: 0; }   /* the "no result" line, kept empty in the page while there are results (assets/js/intervenants.js) */
+
+/* « Sur cette page » (partials/sur-cette-page.html, pages in one reading column; audit NAV-10, VIS-03):
+   under 1280px a closed fold under the banner, from 1280px a box on the right that follows the reader */
+.sur-cette-page { display: none; }
+.contenu.sur-cette-page-pli { padding-bottom: 0; }
+.sur-cette-page-pli > details { max-width: var(--lecture); margin: .4rem 0 .2rem; border: 1px solid var(--bord); border-radius: var(--rayon); background: #fff; }
+.sur-cette-page-pli summary { cursor: pointer; padding: .7rem 1.1rem; font: 500 var(--t-encadre) "Poppins", sans-serif; color: var(--gris); }
+.sur-cette-page-pli summary::marker { color: var(--vert-fonce); }
+:is(.sur-cette-page-pli, .sur-cette-page) ul { list-style: none; margin: 0; padding: 0; }
+.sur-cette-page-pli ul { padding: 0 1.1rem .8rem; }
+:is(.sur-cette-page-pli, .sur-cette-page) li { margin: 0; }
+main :is(.sur-cette-page-pli, .sur-cette-page) li a { display: block; padding: .3rem 0 .3rem .8rem; border-left: 2px solid var(--bord); color: var(--ocre); font-size: var(--t-petit); font-style: normal; line-height: 1.35; text-decoration: none; }
+main :is(.sur-cette-page-pli, .sur-cette-page) li a:hover { border-left-color: var(--ocre); text-decoration: underline; }
+@media (min-width: 1280px) {
+  .sur-cette-page-pli { display: none; }
+  /* the page becomes a grid of one column plus a column of no width at its right edge, which holds the box:
+     the box follows the reader down to the last section and never over the footer */
+  .page.une-colonne:has(> .sur-cette-page) { display: grid; grid-template-columns: minmax(0, 1fr) 0; container-type: inline-size; }
+  .page.une-colonne:has(> .sur-cette-page) > * { grid-column: 1; }
+  .page.une-colonne > .sur-cette-page { display: block; grid-column: 2; grid-row: 2 / span 60; align-self: start; position: sticky; top: 120px; width: 0; z-index: 2; }
+  .sur-cette-page-boite { box-sizing: border-box; width: 15rem; max-height: calc(100vh - 140px); overflow: auto; padding: .9rem 1rem 1rem; background: #fff; border: 1px solid var(--bord); border-radius: var(--rayon); box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+    /* its right edge on the right edge of the page content (.contenu.large), as the buttons of the header */
+    margin-left: calc(-1 * (max(0px, (100vw - var(--large)) / 2) + var(--marge) + 15rem));
+    margin-left: calc(-1 * (max(0px, (100cqw - var(--large)) / 2) + var(--marge) + 15rem)); }
+  .sur-cette-page-titre { margin: 0 0 .5rem; font: 600 var(--t-petit) "Poppins", sans-serif; color: var(--gris); }
+}
+@media (min-width: 1280px) and (max-height: 500px) { .page.une-colonne > .sur-cette-page { top: 1rem; } }
+
 .accueil-bloc { padding: 1.2rem 0; }
 .accueil-bloc h2 { color: var(--vert-titre); font-size: var(--t-section); margin: 1.2rem 0 .8rem; }
 .accueil-bloc h2 + h3 { color: var(--vert-titre); font-weight: 400; font-size: var(--t-partie); margin-top: 0; }
-.bloc-pourquoi, .bloc-actualites { background: #eef7f2; }
+.bloc-pourquoi, .bloc-actualites { background: var(--fond-vert-doux); }
 /* the two reading sections: one column, 85 characters a line on a small window, 95 from 1600px wide;
    on the left, under the title, on the same edge as every other section of the page */
 .bloc-pourquoi .contenu > *, .bloc-graap .contenu > * { max-width: var(--lecture); box-sizing: border-box; }
-.bloc-pourquoi .contenu > h2 { color: #1d2327; }
+.bloc-pourquoi .contenu > h2 { color: var(--titre-nuit); }
 .bloc-pourquoi .contenu > blockquote { margin: 1.6em 0; padding: 0; border: 0; font-style: normal; }   /* no green bar: the bold and the « » are enough */
 .bloc-pourquoi blockquote > :first-child { margin-top: 0; }
 .bloc-pourquoi blockquote > :last-child { margin-bottom: 0; }
 .bloc-graap h2 { margin-bottom: .2rem; }
 .bloc-partenaires p:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
-.bloc-partenaires p:last-child img { width: auto; height: auto; max-width: 150px; max-height: 80px; display: block; }   /* sizes as on lecart.ch */
+.bloc-partenaires p:last-child img { width: auto; height: 44px; max-width: 180px; object-fit: contain; display: block; }
+.bloc-partenaires p:last-child img[alt^="Canton de Vaud"] { height: 104px; }   /* the canton's logo is upright: taller, so the three weigh about the same (audit VIS-19) */
 /* "Les Actualités": what is new on the site across the top, press and activities below */
 .actu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
 .actu { margin-top: 1.8rem; }
 .bloc-actualites h3 { margin: 1rem 0 .2rem; }
 .bloc-actualites .liens-discrets { margin-bottom: 0; }
-.actu-sous { margin: 0 0 .8rem; font-size: var(--t-petit); color: #5f6b66; }
+.actu-sous { margin: 0 0 .8rem; font-size: var(--t-petit); color: var(--texte-doux); }
 /* a subsection waiting for the association's choice: three dots; all three waiting: side by side */
 .actu-attente { margin: 0; font-size: 2rem; line-height: 1; letter-spacing: .1em; color: var(--ocre); }
 .actu-toutes-en-attente { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem 2rem; }
 .actu-toutes-en-attente .actu { display: contents; }
 .actu-suite { margin: .7rem 0 0; text-align: center; }
-.actu-suite a { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .9rem; border: 1px solid var(--ocre-clair); border-radius: 999px; background: #fff; font-size: var(--t-petit); text-decoration: none; }
+.actu-suite a { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .9rem; border: 1px solid var(--ocre-clair); border-radius: var(--pilule); background: #fff; font-size: var(--t-petit); text-decoration: none; }
 .actu-suite a:hover, .actu-suite a:focus-visible { color: var(--ocre); border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }
 /* its two kinds of links (layouts/partials/lien-actu.html): the rows are the height of a simple link,
    and a link with a picture takes three of them, gaps included */
@@ -284,8 +377,8 @@ a.etiquette:hover { color: #fff; }
 .bloc-actualites .lien-discret, .bloc-actualites .lien-discret a { height: 100%; box-sizing: border-box; }
 .bloc-actualites .liens-discrets.actu-haut { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
 .bloc-actualites .liens-discrets > .lien-image, .bloc-actualites .avec-image { grid-row: span 3; }
-.lien-image { display: grid; grid-template-columns: 38% 1fr; height: 100%; box-sizing: border-box; background: #fff; border: 1px solid var(--ocre-clair); border-radius: var(--rayon); overflow: hidden; color: #33403b; text-decoration: none; }
-.lien-image:hover, .lien-image:focus-visible { color: #33403b; border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }
+.lien-image { display: grid; grid-template-columns: 38% 1fr; height: 100%; box-sizing: border-box; background: #fff; border: 1px solid var(--ocre-clair); border-radius: var(--rayon); overflow: hidden; color: var(--texte-fonce); text-decoration: none; }
+.lien-image:hover, .lien-image:focus-visible { color: var(--texte-fonce); border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }
 .lien-image-photo { position: relative; }
 main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
 .lien-image-texte { display: flex; flex-direction: column; justify-content: center; padding: .5rem .9rem; line-height: 1.35; }
@@ -325,13 +418,13 @@ main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 
 /* programme cards: everything centred, title in italics, second line in capitals */
 .programme .carte-rencontre-date, .programme .carte-texte { text-align: center; }
 .programme .carte-texte h4 { font-style: italic; }
-.programme .programme-texte { text-transform: uppercase; letter-spacing: .02em; }
+.programme .programme-texte { letter-spacing: .02em; }
 .carte-rencontre { display: flex; flex-direction: column; }
 .carte-rencontre[hidden] { display: none; }   /* past meeting */
 .carte-rencontre-date { margin: 0; background: var(--vert-bouton); color: #fff; padding: .55rem 1rem; font-family: Poppins, system-ui, sans-serif; font-weight: 600; font-size: var(--t-encadre); }
 /* only the next meetings show; the button with the triangle unfolds the others */
 .carte-rencontre.replie { display: none; }
-.programme-suite, .voir-plus summary { grid-column: 1 / -1; justify-self: center; display: inline-flex; align-items: center; gap: .35rem; margin-top: .2rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: 999px; background: #fff; color: var(--vert-fonce); font: inherit; font-size: var(--t-petit); cursor: pointer; }
+.programme-suite, .voir-plus summary { grid-column: 1 / -1; justify-self: center; display: inline-flex; align-items: center; gap: .35rem; margin-top: .2rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: var(--pilule); background: #fff; color: var(--vert-fonce); font: inherit; font-size: var(--t-petit); cursor: pointer; }
 .programme-suite:hover, .programme-suite:focus-visible, .voir-plus summary:hover, .voir-plus summary:focus-visible { background: var(--vert-bouton); color: #fff; }
 .programme-suite svg, .voir-plus summary svg { transition: transform .2s; }
 .programme-suite[aria-expanded="true"] svg, .voir-plus[open] summary svg { transform: rotate(180deg); }
@@ -339,7 +432,7 @@ main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 
 /* a link as a white ochre-outlined button, icon on the left (shortcode lien-discret) */
 .lien-discret { margin: 1.2rem 0; }
 .lien-discret svg { flex-shrink: 0; }
-.lien-note { display: block; font-size: var(--t-note); color: #5f6b66; margin-top: .15rem; }   /* author, date: note="…" */
+.lien-note { display: block; font-size: var(--t-note); color: var(--texte-doux); margin-top: .15rem; }   /* author, date: note="…" */
 .carte-texte .lien-discret { margin: .7rem 0 0; }   /* at the bottom of a card */
 /* a list of them: one column on the left, all the same width (<div class="liens-discrets"> around them) */
 .liens-discrets { display: grid; grid-template-columns: minmax(0, 1fr); gap: .45rem; max-width: 40rem; margin: 1.5rem 0; }
@@ -357,14 +450,14 @@ main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 
 .presse-logo img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 0; }
 .presse-texte p { margin: 0; }
 .presse-titre { font-weight: 600; color: var(--gris); line-height: 1.35; }
-.presse-meta { font-size: var(--t-petit); font-style: italic; color: #5f6b66; margin-top: .15rem !important; }
+.presse-meta { font-size: var(--t-petit); font-style: italic; color: var(--texte-doux); margin-top: .15rem !important; }
 .presse-resume { font-size: var(--t-petit); margin-top: .4rem; }
 .presse-resume p { margin: 0 0 .3rem; }
 .presse-liens { text-align: left; display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem !important; }
 .presse-liens a { font-size: var(--t-note); padding: .25rem .8rem; }
 @media (max-width: 480px) { .presse-article { grid-template-columns: 1fr; gap: .5rem; } .presse-logo { height: 2rem; max-width: 9rem; } }
 /* a quotation in a pale green band (shortcode citation) */
-.citation-bande { margin: 2rem 0; padding: 1.4rem 1.6rem; background: #e9f5f0; border-radius: var(--rayon); text-align: center; }
+.citation-bande { margin: 2rem 0; padding: 1.4rem 1.6rem; background: var(--fond-vert); border-radius: var(--rayon); text-align: center; }
 .citation-bande blockquote { margin: 0; border: 0; padding: 0; font-family: Poppins, sans-serif; font-size: var(--t-sous-titre); font-weight: 500; color: var(--vert-fonce); line-height: 1.4; }
 .citation-bande blockquote p { margin: 0; }
 .citation-bande figcaption { margin-top: .5rem; color: var(--gris); }
@@ -373,7 +466,7 @@ main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 
 .colonnes:has(> .colonne > .citation-petite) { align-items: stretch; }
 .colonne:has(> .citation-petite) { display: flex; flex-direction: column; }
 .contenu .citation-petite { margin: auto 0 0; padding: .1rem 0 .1rem 1rem; border-left: 4px solid var(--vert); }
-.contenu .citation-petite blockquote { margin: 0; border: 0; padding: 0; font: italic 500 var(--t-texte)/1.4 "Poppins", sans-serif; color: var(--vert-fonce); text-wrap: balance; }
+.contenu .citation-petite blockquote { margin: 0; border: 0; padding: 0; font: italic 500 var(--t-texte)/1.4 "Poppins", sans-serif; color: var(--vert-titre); text-wrap: balance; }   /* 5:1 on the pale green (audit A11Y-12) */
 .citation-petite blockquote p { margin: 0; }
 .citation-petite figcaption { margin-top: .3rem; font-size: var(--t-petit); line-height: 1.45; color: var(--gris); }
 .citation-petite figcaption strong { display: block; margin-top: .15rem; }
@@ -382,7 +475,7 @@ main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 
 .lien-discret a:hover, .lien-discret a:focus-visible { background: #fff; color: var(--ocre); border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }   /* stays white on hover: only the border thickens */
 /* calendar icon on the band, top left: downloads the meeting as an .ics file */
 .programme .carte-rencontre-date { position: relative; padding-left: 2.4rem; padding-right: 2.4rem; }
-.ajout-agenda { position: absolute; left: .55rem; top: 50%; transform: translateY(-50%); display: flex; color: #fff; opacity: .9; padding: .2rem; border-radius: 4px; }
+.ajout-agenda { position: absolute; left: .55rem; top: 50%; transform: translateY(-50%); display: flex; color: #fff; opacity: .9; padding: .2rem; border-radius: var(--rayon-petit); }
 .ajout-agenda:hover, .ajout-agenda:focus-visible { opacity: 1; background: rgba(255,255,255,.18); }
 .carte-rencontre .carte-texte h4 { margin: 0 0 .2em; font-size: var(--t-encadre); font-family: inherit; color: inherit; }
 .carte-rencontre-lien { margin: .4rem 0 0; font-size: var(--t-petit); }
@@ -456,9 +549,9 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 .accordeon-corps { padding: 0 1.1rem 1rem; }
 /* an accordion put forward: green frame, small picture on the left (accordeon image="…") */
 .accordeon-image { border: 2px solid var(--vert); margin: 1.6rem 0 1.8rem; }
-.accordeon-image summary { display: flex; align-items: center; gap: 1.5rem; padding: 1rem 3.5rem 1rem 1.2rem; border-radius: 8px; }
+.accordeon-image summary { display: flex; align-items: center; gap: 1.5rem; padding: 1rem 3.5rem 1rem 1.2rem; border-radius: var(--rayon); }
 .accordeon-image summary:hover { background: var(--fond-clair); }
-.accordeon-image summary img { flex: none; width: auto; height: 150px; border-radius: 6px; box-shadow: 0 1px 6px rgba(0, 0, 0, .2); }
+.accordeon-image summary img { flex: none; width: auto; height: 150px; border-radius: var(--rayon-petit); box-shadow: 0 1px 6px rgba(0, 0, 0, .2); }
 .accordeon-image summary::after { top: 50%; right: 1.4rem; transform: translateY(-50%); font-size: 1.9rem; }
 .accordeon-titre strong { display: block; font-size: var(--t-sous-titre); font-weight: 600; line-height: 1.3; color: var(--vert-fonce); }
 .accordeon-titre span { display: block; margin-top: .35rem; font-weight: 400; }
@@ -479,12 +572,12 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 .bulletins { display: grid; gap: .8rem; max-width: 46rem; padding-top: .3rem; }
 .bulletin { display: flex; align-items: center; gap: 1.2rem; padding: .6rem; border: 1px solid var(--bord); border-radius: var(--rayon); background: #fff; color: var(--texte); text-decoration: none; }
 .bulletin:hover, .bulletin:focus-visible { color: var(--texte); border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }
-.bulletin img { flex: none; width: 144px; height: 120px; object-fit: cover; border-radius: 6px; }
+.bulletin img { flex: none; width: 144px; height: 120px; object-fit: cover; border-radius: var(--rayon-petit); }
 .bulletin-texte { min-width: 0; }
 .bulletin-texte h3 { margin: 0 0 .3rem; }
 .bulletin-texte p { margin: 0; line-height: 1.45; }
 @media (max-width: 480px) { .bulletin { gap: .9rem; } .bulletin img { width: 96px; height: 80px; } }
-.accordeon.alterne { background: #f1f8f4; }   /* every other one in a run (assets/js/menu.js) */
+.accordeon.alterne { background: var(--fond-clair); }   /* every other one in a run (assets/js/menu.js) */
 /* a lone link in a box shaped like a closed accordion (shortcode boite-lien) */
 sup { line-height: 0; }   /* superscripts (4ème, 1er) do not make their line taller */
 a.boite-lien { display: block; padding: .9rem 2.5rem .9rem 1.1rem; position: relative; font-family: "Poppins", sans-serif; font-weight: 500; color: var(--gris); text-decoration: none; }
@@ -497,13 +590,13 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .carrousel-piste > p { display: contents; }
 .carrousel-piste img { flex: 0 0 100%; scroll-snap-align: center; max-height: 460px; object-fit: contain; background: var(--fond-clair); border-radius: var(--rayon); }
 .carrousel-nav { display: flex; justify-content: center; gap: .5rem; margin-top: .5rem; }
-.carrousel-nav button { background: #fff; border: 2px solid var(--vert-fonce); color: var(--vert-fonce); border-radius: 999px; width: 2.4rem; height: 2.4rem; font-size: 1.2rem; cursor: pointer; }
+.carrousel-nav button { background: #fff; border: 2px solid var(--vert-fonce); color: var(--vert-fonce); border-radius: var(--pilule); width: 2.4rem; height: 2.4rem; font-size: 1.2rem; cursor: pointer; }
 /* an image on its own, centred, at 80% of its column, with rounded corners: {.image-centree} on the line under it */
 .image-centree { text-align: center; }
 .image-centree img { width: 80%; height: auto; border-radius: var(--rayon); }
 /* a row of small posters under a text, before the next section: {.vignettes} on the line under the images */
 .vignettes { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .8rem; margin: 2rem 0 0; }
-.vignettes img { display: block; width: 100%; aspect-ratio: 5 / 7; object-fit: cover; object-position: top; border: 1px solid var(--bord); border-radius: 6px; }
+.vignettes img { display: block; width: 100%; aspect-ratio: 5 / 7; object-fit: cover; object-position: top; border: 1px solid var(--bord); border-radius: var(--rayon-petit); }
 @media (max-width: 560px) { .vignettes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 /* A strip of photos that slides by itself (shortcode defile): the keyframes come with the shortcode,
    one step per photo; the track holds the photos twice, so one step is 1/(2n) of its width */
@@ -511,20 +604,28 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .defile-piste { display: flex; width: calc(200% * var(--n) / var(--vus)); animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
 .defile-piste img { flex: 0 0 calc(100% / (2 * var(--n))); min-width: 0; box-sizing: border-box; aspect-ratio: 4/3; object-fit: cover; padding: 0 .25rem; display: block; border-radius: calc(var(--rayon) + .25rem); }
 @media (max-width: 480px) { .defile { --vus: 2; } }
-.defile:hover .defile-piste, .defile:focus-within .defile-piste { animation-play-state: paused; }
-@media (prefers-reduced-motion: reduce) { .defile { overflow-x: auto; } .defile-piste { animation: none !important; } }
+.defile:hover .defile-piste, .defile.en-pause .defile-piste { animation-play-state: paused; }
+/* its pause button, under it on the right (assets/js/defile.js; audit A11Y-04) */
+.defile-commande { display: flex; justify-content: flex-end; margin: -1rem 0 1.5rem; }
+.defile-pause { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem .9rem; border: 1px solid var(--vert-bouton); border-radius: var(--pilule); background: #fff; color: var(--vert-fonce); font: inherit; font-size: var(--t-petit); cursor: pointer; }
+.defile-pause:hover { box-shadow: 0 0 0 1px var(--vert-bouton); }
+.defile-pause[aria-pressed="true"] { background: var(--vert-bouton); color: #fff; }   /* pressed: the strip stands still */
+.defile-pause svg { width: .75rem; height: .75rem; fill: currentColor; }
+.defile-pause[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .defile { overflow-x: auto; } .defile-piste { animation: none !important; } .defile-commande { display: none; } }
 .video { display: block; max-width: 100%; max-height: 75vh; margin: 1rem auto; border-radius: var(--rayon); background: #000; }
 /* video with a quote beside it and a caption (shortcode video, citation="…" legende="…") */
 .video-citation { margin: .4rem 0 1.4rem; }
 .video-citation.avec-citation { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: .4rem 1.2rem; align-items: start; }
-.video-citation .video { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; margin: 0; }
+.video-citation .video { width: auto; max-width: 100%; max-height: min(70vh, 34rem); margin: 0 auto; }   /* keeps its own shape, portrait or landscape (audit VIS-04) */
 .video-citation blockquote { margin: .4rem 0 0; padding: 0; border: 0; background: none; font-style: italic; text-align: center; }
 .video-citation figcaption { grid-column: 1 / -1; text-align: center; font-style: italic; font-size: var(--t-petit); }
+@media (max-width: 560px) { .video-citation.avec-citation { grid-template-columns: minmax(0, 1fr); } }   /* on a phone the quote goes under the video */
 
 /* agenda */
 .agenda { margin: 1rem 0 2rem; }
 .evenement { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding: 1rem; border: 1px solid var(--bord); border-radius: var(--rayon); margin-bottom: .8rem; background: #fff; }
-.evenement-date { text-align: center; background: var(--vert-fonce); color: #fff; border-radius: 8px; padding: .5rem .2rem; font-family: "Poppins", sans-serif; line-height: 1.1; align-self: start; }
+.evenement-date { text-align: center; background: var(--vert-fonce); color: #fff; border-radius: var(--rayon); padding: .5rem .2rem; font-family: "Poppins", sans-serif; line-height: 1.1; align-self: start; }
 .evenement-date .jour { font-size: 1.8rem; font-weight: 600; display: block; }
 .evenement-date .mois { font-size: .85rem; text-transform: uppercase; }
 .evenement-date .annee { font-size: .8rem; display: block; opacity: .9; }
@@ -536,7 +637,7 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .passe .evenement-date { background: var(--gris); }
 .agenda-etat { font-style: italic; }
 .abonnement { background: var(--fond-clair); border-radius: var(--rayon); padding: .2rem 1.2rem 1rem; }
-.agenda-google { margin: 2rem 0 .5rem; border: 1px solid #e3e3e3; border-radius: var(--rayon); overflow: hidden; }
+.agenda-google { margin: 2rem 0 .5rem; border: 1px solid var(--bord-gris); border-radius: var(--rayon); overflow: hidden; }
 .agenda-google iframe { display: block; width: 100%; height: 660px; border: 0; }
 .agenda-google-accord { min-height: 260px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 2rem 1.5rem; background: var(--fond-clair); }
 .agenda-google-accord p { max-width: 34rem; margin: .4rem 0; }
@@ -550,12 +651,14 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .formulaire label { display: block; font-weight: 600; }
 .formulaire .large { grid-column: 1 / -1; }
 .formulaire .champs > label { display: flex; flex-direction: column; justify-content: flex-end; }   /* boxes line up when a hint wraps */
-.formulaire input[type=text], .formulaire input[type=email], .formulaire input[type=tel], .formulaire textarea { display: block; width: 100%; margin-top: .25rem; padding: .6rem .7rem; font: inherit; border: 1px solid #b9c4be; border-radius: 6px; background: #fff; }
+.formulaire input[type=text], .formulaire input[type=email], .formulaire input[type=tel], .formulaire textarea { display: block; width: 100%; margin-top: .25rem; padding: .6rem .7rem; font: inherit; border: 1px solid var(--bord-champ); border-radius: var(--rayon-petit); background: #fff; }
 .formulaire fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
 .formulaire legend { font-weight: 600; margin-bottom: .3rem; }
 .formulaire .choix { font-weight: 400; margin: .3rem 0 1rem; }
 .formulaire .demandes .choix { margin: .35rem 0; }
-.formulaire .aide { font-weight: 400; font-size: var(--t-petit); color: #5d6369; }
+/* checkboxes a little larger, in the site's green (audit VIS-15) */
+.formulaire input[type=checkbox] { width: 1.2rem; height: 1.2rem; margin: 0 .35rem 0 0; vertical-align: -.2rem; accent-color: var(--vert-fonce); }
+.formulaire .aide { font-weight: 400; font-size: var(--t-petit); color: var(--texte-doux); }
 .formulaire .libelle > .aide::before { content: "("; } .formulaire .libelle > .aide::after { content: ")"; }
 .formulaire legend > .aide::before, .formulaire legend > .aide::after, .formulaire .choix > .aide::before, .formulaire .choix > .aide::after { content: none; }
 /* with JavaScript, show each hint only when it applies */
@@ -564,19 +667,19 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .formulaire .piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .formulaire-etat { margin: .8rem 0 0; font-weight: 600; }
 .formulaire-etat.ok { color: var(--vert-fonce); }
-.formulaire-etat.erreur { color: #b00020; }
+.formulaire-etat.erreur { color: var(--erreur); }
 @media (max-width: 640px) { .formulaire .champs { grid-template-columns: 1fr; } }
 
 /* speakers */
 .filtre { max-width: 640px; margin: 1rem auto 2rem; }
 .filtre label { font-weight: 600; display: block; }
-.filtre input { width: 100%; padding: .9rem 1rem; font: inherit; font-size: var(--t-encadre); border: 2px solid #b9c4be; border-radius: 6px; }
+.filtre input { width: 100%; padding: .9rem 1rem; font: inherit; font-size: var(--t-encadre); border: 2px solid var(--bord-champ); border-radius: var(--rayon-petit); }
 #filtre-aucun { text-align: center; font-style: italic; }
 .intervenants { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; align-items: start; }
 .intervenant { border: 1px solid var(--bord); border-radius: var(--rayon); background: #fff; }
 .intervenant summary { display: flex; gap: .8rem; align-items: center; padding: .7rem; cursor: pointer; list-style: none; }
 .intervenant summary::-webkit-details-marker { display: none; }
-.intervenant summary img { width: 72px; height: 72px; object-fit: cover; border-radius: 50%; flex: none; }
+.intervenant summary img { width: 72px; height: 72px; object-fit: cover; border-radius: var(--rond); flex: none; }
 .intervenant[open] { grid-column: 1 / -1; }
 .intervenant-bio { padding: 0 1rem 1rem; }
 .intervenant:target { outline: 3px solid var(--turquoise); }
@@ -587,43 +690,68 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .documents small { color: var(--gris); }
 
 /* footer */
-/* footer, laid out like lecart.ch (#efefef, three columns over the full width, grey medium-weight
+/* footer, laid out like lecart.ch (var(--fond-gris), three columns over the full width, grey medium-weight
    text, ochre e-mail links, three 297px-wide buttons) but tighter: text 16px/23px, 36px buttons 10px
    apart, no minimum height (the original is 17px/26px, 50px buttons 40px apart, 310px tall).
-   Text #6b6b6b and buttons #338460 are a shade darker than the original's #7A7A7A / #43AD7D for contrast. */
-.pied { background: #efefef; color: #6b6b6b; font-weight: 500; font-size: 16px; line-height: 23px; }
-.pied a { color: #6b6b6b; text-decoration: none; }
+   Text var(--texte-pied) and buttons var(--vert-bouton) are a shade darker than the original's #7A7A7A / #43AD7D for contrast. */
+.pied { background: var(--fond-gris); color: var(--texte-pied); font-weight: 500; font-size: 16px; line-height: 23px; }
+.pied a { color: var(--texte-pied); text-decoration: underline; text-underline-offset: 2px; }   /* underlined: they do not look like the text around them (audit A11Y-16) */
 .pied a[href^="mailto:"] { color: var(--ocre); }
-.pied a:hover { text-decoration: underline; }
+.pied a:hover { color: var(--ocre-fonce); }
 .pied .tel { font-size: 16px; }
-.pied-inner { display: grid; grid-template-columns: 328fr 445fr 445fr; padding: 6px 10px; }   /* more compact than lecart.ch (310px) */
+.pied-inner { display: grid; grid-template-columns: 328fr 445fr 445fr; max-width: var(--large); margin: 0 auto; padding: 6px 0; }   /* more compact than lecart.ch (310px); on the edges of the page text (audit VIS-14) */
 .pied-col { padding: 18px 30px; }
-.pied-col:first-child { padding-left: 20px; }
+.pied-col:first-child { padding-left: var(--marge); }
 .pied-col p { margin: 0; }
-.pied-petit { margin-top: .9rem; font-size: 13px; line-height: 1.5; color: #6a6a6a; }
-.pied-petit nav { display: flex; flex-wrap: wrap; column-gap: .8rem; }
-.pied-petit nav a { font-size: 13px; white-space: nowrap; }
-.pied-petit p { font-size: 11px; line-height: 1.5; }
+.pied-petit { margin-top: .9rem; font-size: 13px; line-height: 1.5; color: var(--texte-pied); }
+.pied-petit nav { display: flex; flex-wrap: wrap; column-gap: 1rem; row-gap: .2rem; margin-bottom: .3rem; }
+.pied-petit nav a { display: inline-block; padding: .2rem 0; font-size: 13px; white-space: nowrap; }   /* 24px tall or more, easier to tap (audit A11Y-15) */
+.pied-petit p { font-size: 13px; line-height: 1.5; }
 .pied-col .pied-reseaux { display: flex; justify-content: center; gap: .8rem; width: 297px; max-width: 100%; }   /* centred under the buttons */
-.pied-reseaux a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--vert-bouton); color: #fff; }
+.pied-reseaux a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: var(--rond); background: var(--vert-bouton); color: #fff; }
 .pied-reseaux a:hover, .pied-reseaux a:focus-visible { background: var(--vert-fonce); }
 .pied-actions { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; }
-.btn-pied { display: block; width: 297px; max-width: 100%; text-align: center; background: var(--vert-bouton); color: #fff !important; font-size: 16px; line-height: 22px; padding: 7px 24px; border-radius: 18px; text-decoration: none !important; }
+.btn-pied { display: block; width: 297px; max-width: 100%; text-align: center; background: var(--vert-bouton); color: #fff !important; font-size: 16px; line-height: 22px; padding: 7px 24px; border-radius: var(--pilule); text-decoration: none !important; }
+.pied-reseaux a { text-decoration: none; }
 .btn-pied:hover { background: var(--vert-fonce); }
 @media (max-width: 800px) {
   .pied-inner { display: flex; flex-direction: column; }
-  .pied-col { padding: 14px 10px; }
-  .pied-actions { gap: 10px; }
+  .pied-col { padding: 14px var(--marge); }
+  .pied-actions { gap: 10px; align-items: stretch; }
+  .btn-pied, .pied-col .pied-reseaux { width: 100%; }   /* buttons as wide as the column (audit VIS-14) */
   .pied-col:first-child { display: contents; }            /* on phones the small print goes last */
-  .pied-col:first-child > p { padding: 14px 10px; }
-  .pied-petit { order: 9; margin: 0; padding: 10px 10px 20px; }
+  .pied-col:first-child > p { padding: 14px var(--marge); }
+  .pied-petit { order: 9; margin: 0; padding: 10px var(--marge) 20px; }
 }
 
-/* newsletter embed spacing */
-#newsletter-inscription { margin: 1.5rem 0; }
+/* newsletter (partials/newsletter-infomaniak.html): Infomaniak's form in the look of the site's own form; it and
+   Infomaniak's scripts arrive only after a click on « S’inscrire à la newsletter » (assets/js/newsletter.js;
+   audit VIS-05, A11Y-02, SEC-10). The class names inf-… are Infomaniak's: keep them. */
+#newsletter-inscription { margin: .5rem 0 1.5rem; }
+.newsletter { background: var(--fond-clair); border-radius: var(--rayon); padding: 1.2rem; font-size: var(--t-encadre); }
+.newsletter-intro { margin: 0 0 .9rem; }
+.newsletter .newsletter-ouvrir { margin: 0; }
+.newsletter .inf-form > :first-child { margin-top: 0; }
+.newsletter .inf-input { margin-bottom: .8rem; }
+.newsletter .inf-input label { display: block; font-weight: 600; }
+.newsletter .inf-input .aide { font-weight: 400; font-size: var(--t-petit); color: var(--texte-doux); }
+.newsletter .inf-input input { display: block; width: 100%; margin-top: .25rem; padding: .6rem .7rem; font: inherit; color: var(--texte); border: 1px solid var(--bord-champ); border-radius: var(--rayon-petit); background: #fff; }
+.newsletter .inf-input.inf-error input { border-color: var(--erreur); }
+.newsletter .inf-input span.inf-message { color: var(--erreur); font-size: var(--t-petit); }
+.newsletter .inf-input.inf-error span.inf-message { display: block; }
+.newsletter .inf-rgpd { margin: 1rem 0; font-size: var(--t-petit); color: var(--texte-doux); }
+.newsletter .inf-submit { margin-top: 1rem; }
+.newsletter .inf-submit input { display: inline-block; background: var(--vert-fonce); color: #fff; padding: .6em 1.2em; border: 2px solid var(--vert-fonce); border-radius: var(--pilule); font: inherit; font-weight: 600; cursor: pointer; }
+.newsletter .inf-submit input:hover { background: #fff; color: var(--vert-fonce); }
+.newsletter .inf-submit input.disabled { opacity: .5; }
+.newsletter .inf-success h4 { margin: 0 0 .8rem; font-size: var(--t-encadre); color: var(--vert-fonce); }
+.newsletter .inf-btn { display: inline-block; padding: .3rem .8rem; border: 1px solid var(--vert-bouton); border-radius: var(--pilule); background: #fff; color: var(--vert-fonce); text-decoration: none; font-style: normal; }
+.newsletter .altcha-label span { color: var(--texte); }
+.newsletter-note { margin: .5rem 0 0; font-size: var(--t-petit); color: var(--texte-doux); }
 
 /* search (Pagefind) */
-#recherche { --pagefind-ui-primary: var(--vert-fonce); --pagefind-ui-font: "Source Sans 3", sans-serif; }
+#recherche { --pagefind-ui-primary: var(--vert-fonce); --pagefind-ui-font: "Source Sans 3", sans-serif; --pagefind-ui-border: var(--bord-champ); }
+.recherche-libelle { display: block; margin: 0 0 .4rem; font-weight: 600; }   /* visible label of the search box (audit A11Y-14) */
 
 /* YouTube video: its poster, then the player in the same place after a click (assets/js/youtube.js) */
 .youtube { margin: 1rem 0; }
@@ -631,7 +759,7 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .youtube-lecteur { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--rayon); background: #000; }
 .youtube-lien { display: block; position: relative; border-radius: var(--rayon); overflow: hidden; background: #000; text-decoration: none; }
 .youtube-lien img { display: block; width: 100%; opacity: .85; }
-.youtube-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,.75); color: #fff; padding: .7em 1.2em; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+.youtube-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,.75); color: #fff; padding: .7em 1.2em; border-radius: var(--pilule); font-weight: 600; white-space: nowrap; }
 .youtube-lien:hover .youtube-play { background: var(--vert-fonce); }
 
 /* long articles (front matter "layout: magazine", see layouts/_default/magazine.html) */
@@ -663,12 +791,12 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .magazine-texte ul:has(> li > p.en-avant) { padding-left: 40px; }
 .magazine-texte li:has(> p.en-avant) { position: relative; margin: 1em 0; }
 .magazine-texte li:has(> p.en-avant)::before { content: ""; position: absolute; left: -40px; top: .15rem; bottom: .15rem; width: 4px; background: var(--vert); }
-.magazine-texte section.encadre-article { background: #eef7f2; border-radius: var(--rayon); margin-top: 3rem; padding: 1.4rem 1.6rem; }
+.magazine-texte section.encadre-article { background: var(--fond-vert-doux); border-radius: var(--rayon); margin-top: 3rem; padding: 1.4rem 1.6rem; }
 .magazine-texte section.encadre-article h2 { border: 0; margin: 0 0 .8rem; padding: 0; }
 .magazine-texte section.encadre-article a { overflow-wrap: anywhere; }
 .magazine-texte table { width: 100%; border-collapse: collapse; font-size: var(--t-encadre); line-height: 1.55; }
 .magazine-texte thead:not(:has(th:not(:empty))) { display: none; }   /* a table written without headings */
-.magazine-texte td { padding: .75rem 0; border-top: 1px solid #cfe3d8; vertical-align: top; text-align: left; }
+.magazine-texte td { padding: .75rem 0; border-top: 1px solid var(--bord-tableau); vertical-align: top; text-align: left; }
 .magazine-texte td:first-child { width: 6.6rem; padding-right: 1rem; }
 @media (max-width: 700px) {
   .magazine { padding-top: 1.8rem; }
@@ -679,7 +807,7 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 }
 
 /* publications and affaires (layout: publication) */
-.publication-banniere { max-width: 60rem; margin: 0 auto 2.6rem; background: #f7f2ee; border-radius: var(--rayon); }
+.publication-banniere { max-width: 60rem; margin: 0 auto 2.6rem; background: var(--fond-beige); border-radius: var(--rayon); }
 .publication-banniere img { display: block; width: 100%; max-width: 46rem; margin: 0 auto; border-radius: 0; }
 .publication-tete { max-width: 54rem; margin: 0 auto; text-align: center; padding-bottom: 1.8rem; }
 .publication-tete .insecable { white-space: nowrap; }
@@ -704,11 +832,13 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
   .publication-banniere { margin-bottom: 1.6rem; }
 }
 
-.publication-banniere.affaires { background: #eaf4ee; }
+.publication-banniere.affaires { background: var(--fond-vert); }
 .publication-chemin { font: 500 var(--t-petit) "Poppins", sans-serif; color: var(--gris); margin: 0 0 .7rem; }
 .publication-chemin a.chemin { color: var(--ocre); text-decoration: none; }
 .publication-chemin a.chemin:hover { text-decoration: underline; }
-.publication-genre { margin: 0; padding: .15rem .8rem; border-radius: 999px; background: #eaf4ee; color: var(--vert-fonce); font: 600 var(--t-petit)/1.6 "Poppins", sans-serif; }
+.publication-chemin-fin { margin: 2rem 0 0; }   /* the path again at the end of the text (audit NAV-03) */
+.rencontre-passee { margin: .3rem 0 .8rem; color: var(--vert-titre); }   /* « Cette rencontre a eu lieu. » */
+.publication-genre { margin: 0; padding: .15rem .8rem; border-radius: var(--pilule); background: var(--fond-vert); color: var(--vert-titre); font: 600 var(--t-petit)/1.6 "Poppins", sans-serif; }
 .publication-pdf { margin-top: 1rem; gap: .8rem; flex-wrap: wrap; align-items: center; }
 .publication-image { margin: 0 auto 2rem; text-align: center; }
 .publication-image img { display: inline-block; max-width: min(100%, clamp(36.5rem, 28.4rem + 13vw, 41.5rem)); max-height: 30rem; width: auto; height: auto; }
@@ -716,14 +846,14 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 
 /* bulletins of the Groupe de Proches: the same page, in blue; the list on Actions concrètes ends with a
    triangle that leads to all of them (/category/bulletins/, same banner) */
-.publication-banniere.bulletins-haut { background: #e4eef6; }
-.bulletins-haut ~ .publication-tete .publication-genre { background: #e4eef6; color: #1d3f63; }
+.publication-banniere.bulletins-haut { background: var(--fond-bleu); }
+.bulletins-haut ~ .publication-tete .publication-genre { background: var(--fond-bleu); color: var(--bleu-bulletin); }
 .bulletins-haut ~ .publication-image img { max-height: 19rem; }
 .page > .publication-banniere { margin-top: 2.6rem; width: calc(100% - 2.5rem); }
 .page > .publication-tete h1 { color: var(--vert-titre); }
-.carte-article .carte-date { margin: 0 0 .2rem; font: 500 var(--t-petit) "Poppins", sans-serif; color: #1d3f63; }
+.carte-article .carte-date { margin: 0 0 .2rem; font: 500 var(--t-petit) "Poppins", sans-serif; color: var(--bleu-bulletin); }
 .bulletins-tous { margin: 1.2rem 0 .2rem; max-width: 46rem; text-align: center; }
-main p.bulletins-tous a:not([class]) { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: 999px; background: #fff; color: var(--vert-fonce); font-size: var(--t-petit); font-style: normal; text-decoration: none; }
+main p.bulletins-tous a:not([class]) { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: var(--pilule); background: #fff; color: var(--vert-fonce); font-size: var(--t-petit); font-style: normal; text-decoration: none; }
 main p.bulletins-tous a:not([class]):is(:hover, :focus-visible) { background: var(--vert-bouton); color: #fff; }
 
 /* ===== Reading an article (publications, affaires, bulletins, testimonies, long articles) =====

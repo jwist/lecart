@@ -1,10 +1,24 @@
 {{ define "main" }}
+{{/* Lists of articles: the category pages (/category/<name>/) and /articles/.
+     The categories shown on Collectif 59 say where they belong, with the same path as the
+     publications ("Collectif 59 › Témoignages", audit NAV-03). The tiles' titles are h3
+     (partials/carte-article.html): a heading for the list, read by screen readers only, keeps the
+     levels in order (h1, h2, h3; audit A11Y-17). */}}
+{{ $chemins := dict
+  "temoignages" (dict "titre" "Témoignages" "ancre" "#temoignages")
+  "univers-de" (dict "titre" "L’Univers de…" "ancre" "#univers-de")
+  "affaires" (dict "titre" "Les Affaires" "ancre" "#affaires")
+}}
 <section class="page">
   {{ if .Params.rubrique | eq "bulletins" }}<div class="publication-banniere bulletins-haut">{{ with resources.Get "bulletins-lecart.png" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">{{ end }}</div>
   <header class="publication-tete"><p class="publication-chemin"><a class="chemin" href="{{ partial "lien" "/actions-concretes/#groupe-de-proches" }}">Groupe de Proches</a></p><h1>{{ .Title }}</h1></header>
   {{ else }}{{ partial "titre-page" . }}{{ end }}
   <div class="contenu large">
-    {{ .Content }}
+    {{ with and (eq .Kind "term") (index $chemins .Data.Term) }}
+    <p class="publication-chemin"><a class="chemin" href="{{ partial "lien" "/collectif-59/" }}">Collectif 59</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" (printf "/collectif-59/%s" .ancre) }}">{{ .titre }}</a></p>
+    {{ end }}
+    {{ partial "typo-fr" .Content | safeHTML }}
+    <h2 class="visuellement-cache">{{ if eq .Kind "taxonomy" }}Les catégories{{ else }}Les articles{{ end }}</h2>
     <div class="grille-articles">
       {{ range partial "articles-tries" .Pages }}{{ partial "carte-article.html" . }}{{ end }}
     </div>

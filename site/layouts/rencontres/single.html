@@ -1,14 +1,17 @@
 {{ define "main" }}
 {{/* A rencontre or event page, from one entry of data/rencontres.yaml (see the template there). */}}
 {{ $r := .Params.rencontre }}
+{{/* past (checked at each build): says so and hides the registration box (audit NAV-12) */}}
+{{ $passee := lt ((time.AsTime ($r.fin | default $r.date)).Format "2006-01-02") (now.Format "2006-01-02") }}
 <article class="page" data-pagefind-body>
   {{ partial "titre-page" . }}
   <section class="section">
     <div class="contenu large">
       <div class="rencontre">
-        {{ with $r.image }}<div class="rencontre-image"><img src="{{ . | partial "lien" }}" alt="" loading="lazy"></div>{{ end }}
+        {{ with $r.image }}<div class="rencontre-image">{{ partial "image" (dict "src" . "alt" ($r.alt | default "") "largeur" 460 "lazy" false "sizes" "(max-width: 700px) 100vw, 460px") }}</div>{{ end }}
         <div class="rencontre-texte">
           <p class="rencontre-date">{{ partial "exposant" (partial "rencontre-dates" $r) }}{{ with $r.heure }}, {{ . }}{{ end }}</p>
+          {{ if $passee }}<p class="rencontre-passee"><strong>Cette rencontre a eu lieu.</strong></p>{{ end }}
           <dl class="rencontre-infos">
             {{ with $r.lieu }}<dt>Lieu :</dt><dd>{{ . | $.RenderString }}</dd>{{ end }}
             {{ with $r.theme }}<dt>Thème :</dt><dd>{{ . | $.RenderString }}</dd>{{ end }}
@@ -16,8 +19,8 @@
           </dl>
           {{ with $r.texte }}{{ . | $.RenderString (dict "display" "block") }}{{ end }}
           {{ with $r.liens }}<p class="rencontre-liens">{{ range . }}{{ $externe := or (hasPrefix .url "http") (strings.HasSuffix .url ".pdf") }}<a class="btn" href="{{ .url | partial "lien" }}"{{ if $externe }} target="_blank" rel="noopener"{{ end }}>{{ .titre }}</a> {{ end }}</p>{{ end }}
-          {{ if $r.inscription }}{{ with hugo.Data.rencontres.inscription }}<div class="rencontre-inscription">{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}{{ end }}
-          <p class="rencontre-retour"><a href="{{ "/actions-concretes/#a-l-affiche" | partial "lien" }}">Prochaines rencontres</a> · <a href="{{ "/actions-concretes/#rencontres-passees" | partial "lien" }}">Rencontres et événements passés</a></p>
+          {{ if and $r.inscription (not $passee) }}{{ with hugo.Data.rencontres.inscription }}<div class="rencontre-inscription" data-pagefind-ignore>{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}{{ end }}
+          <p class="rencontre-retour" data-pagefind-ignore><a href="{{ "/actions-concretes/#a-l-affiche" | partial "lien" }}">Prochaines rencontres</a> · <a href="{{ "/actions-concretes/#rencontres-passees" | partial "lien" }}">Rencontres et événements passés</a></p>
         </div>
       </div>
     </div>
