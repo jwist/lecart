@@ -333,13 +333,22 @@ a.etiquette:hover { color: #fff; }
 .sur-cette-page { display: none; }
 .contenu.sur-cette-page-pli { padding-bottom: 0; }
 .sur-cette-page-pli > details { max-width: var(--lecture); margin: .4rem 0 .2rem; border: 1px solid var(--bord); border-radius: var(--rayon); background: #fff; }
-.sur-cette-page-pli summary { cursor: pointer; padding: .7rem 1.1rem; font: 500 var(--t-encadre) "Poppins", sans-serif; color: var(--gris); }
-.sur-cette-page-pli summary::marker { color: var(--vert-fonce); }
+.sur-cette-page-pli > details > summary { cursor: pointer; padding: .7rem 1.1rem; font: 500 var(--t-encadre) "Poppins", sans-serif; color: var(--gris); }
+.sur-cette-page-pli > details > summary::marker { color: var(--vert-fonce); }
 :is(.sur-cette-page-pli, .sur-cette-page) ul { list-style: none; margin: 0; padding: 0; }
 .sur-cette-page-pli ul { padding: 0 1.1rem .8rem; }
 :is(.sur-cette-page-pli, .sur-cette-page) li { margin: 0; }
 main :is(.sur-cette-page-pli, .sur-cette-page) li a { display: block; padding: .3rem 0 .3rem .8rem; border-left: 2px solid var(--bord); color: var(--ocre); font-size: var(--t-petit); font-style: normal; line-height: 1.35; text-decoration: none; }
 main :is(.sur-cette-page-pli, .sur-cette-page) li a:hover { border-left-color: var(--ocre); text-decoration: underline; }
+/* a section with accordions: a triangle on the right of its title folds and unfolds their list */
+.scp-plie summary { display: flex; align-items: flex-start; list-style: none; cursor: pointer; }
+.scp-plie summary::-webkit-details-marker { display: none; }
+.scp-plie summary > a { flex: 1; }
+.scp-triangle { flex: none; width: 1.6rem; height: 1.6rem; margin-top: .05rem; border-radius: 50%; background: no-repeat center / .85rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3 1.5 7.5 5 3 8.5z' fill='%239a5220'/%3E%3C/svg%3E"); transition: transform .15s; }
+.scp-plie summary:hover .scp-triangle { background-color: var(--fond-vert-doux); }
+.scp-plie details[open] .scp-triangle { transform: rotate(90deg); }
+main :is(.sur-cette-page-pli, .sur-cette-page) .scp-plie ul { padding: 0 0 .2rem .8rem; }
+main :is(.sur-cette-page-pli, .sur-cette-page) .scp-plie ul a { font-size: var(--t-note); padding-top: .2rem; padding-bottom: .2rem; }
 @media (min-width: 1280px) {
   .sur-cette-page-pli { display: none; }
   /* the page becomes a grid of one column plus a column of no width at its right edge, which holds the box:

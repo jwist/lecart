@@ -5,22 +5,42 @@
        - from 1280px: a box in the empty space on the right of the reading column, which follows the
          reader down the page (it neither moves the text nor the titles).
        Included in layouts/_default/single.html, right after the banner, and at the top of the home page
-       (layouts/index.html). */ -}}
+       (layouts/index.html) and the Documents page, whose sections the template writes itself
+       (layouts/_default/documents.html, .Store "contenu"). */ -}}
 {{- if .Params.une_colonne -}}
 {{- $liens := slice -}}
-{{- range partial "sections" .Content -}}
+{{- range partial "sections" (.Store.Get "contenu" | default .Content) -}}
   {{- $id := .id -}}
+  {{- $html := .html -}}
   {{- if not $id }}{{ continue }}{{ end -}}
   {{- with findRESubmatch `^<h2[^>]*>([\s\S]*?)</h2>` .html 1 -}}
     {{- $titre := index (index . 0) 1 | plainify | htmlUnescape | strings.TrimSpace -}}
-    {{- $liens = $liens | append (dict "id" $id "titre" $titre) -}}
+    {{- $titre = replaceRE `\s*\(\d+\)$` "" $titre -}}{{/* a count after a title (Documents: « (9) ») stays out of the box */}}
+    {{- /* the accordions of the section (shortcode accordeon, each has an id): listed under its title,
+           folded, opened by the triangle */ -}}
+    {{- $sous := slice -}}
+    {{- range findRESubmatch `<details class="accordeon[^"]*" id="([^"]+)"[^>]*>\s*<summary>([\s\S]*?)</summary>` $html -}}
+      {{- $t := index . 2 -}}
+      {{- with findRESubmatch `<strong>([\s\S]*?)</strong>` $t 1 }}{{ $t = index (index . 0) 1 }}{{ end -}}
+      {{- $sous = $sous | append (dict "id" (index . 1) "titre" ($t | plainify | htmlUnescape | strings.TrimSpace)) -}}
+    {{- end -}}
+    {{- $liens = $liens | append (dict "id" $id "titre" $titre "sous" $sous) -}}
   {{- end -}}
   {{- /* home page: the news (layouts/partials/accueil-actualites.html) come after the "graap" band */ -}}
   {{- if and $.IsHome (eq $id "graap") }}{{ $liens = $liens | append (dict "id" "actualites" "titre" "Les Actualités") }}{{ end -}}
 {{- end -}}
 {{- if ge (len $liens) 3 -}}
 {{- $liste := "" -}}
-{{- range $liens }}{{ $liste = printf `%s<li><a href="#%s">%s</a></li>` $liste .id (partial "exposant" .titre) }}{{ end -}}
+{{- range $liens -}}
+  {{- $lien := printf `<a href="#%s">%s</a>` .id (partial "exposant" .titre) -}}
+  {{- with .sous -}}
+    {{- $sous := "" -}}
+    {{- range . }}{{ $sous = printf `%s<li><a href="#%s">%s</a></li>` $sous .id (partial "exposant" .titre) }}{{ end -}}
+    {{- $liste = printf `%s<li class="scp-plie"><details><summary>%s<span class="scp-triangle" aria-hidden="true"></span><span class="visuellement-cache">(%d sous-parties)</span></summary><ul>%s</ul></details></li>` $liste $lien (len .) $sous -}}
+  {{- else -}}
+    {{- $liste = printf `%s<li>%s</li>` $liste $lien -}}
+  {{- end -}}
+{{- end -}}
 <div class="contenu large sur-cette-page-pli">
   <details>
     <summary>Sur cette page</summary>

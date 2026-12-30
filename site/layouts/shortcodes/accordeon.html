@@ -1,9 +1,12 @@
 {{/* A folding block: {{% accordeon titre="…" id="…" %}} Markdown {{% /accordeon %}}.
-     With an id, a link to /page/#id opens the block on arrival (assets/js/menu.js).
+     A link to /page/#id opens the block on arrival (assets/js/menu.js). Without id="…", the id is made
+     from the title (« Le Parcours de Madeleine Pont » → le-parcours-de-madeleine-pont): the « Sur cette page »
+     box lists the blocks under their section (partials/sur-cette-page.html).
      To put one forward: image="/uploads/…" shows a small picture on the left, in a green frame;
      sous_titre="…" is the line under the title. */}}
 {{ $image := .Get "image" }}
-<details class="accordeon{{ with $image }} accordeon-image{{ end }}"{{ with .Get "id" }} id="{{ . }}"{{ end }} data-bloc>
+{{ $id := .Get "id" | default (.Get "titre" | plainify | htmlUnescape | anchorize) }}
+<details class="accordeon{{ with $image }} accordeon-image{{ end }}" id="{{ $id }}" data-bloc>
 <summary>{{ with $image }}{{ $r := resources.Get (strings.TrimPrefix "/" .) }}{{ if not $r }}{{ errorf "accordeon: no picture %q in static/uploads" . }}{{ else }}{{ $v := $r.Resize "x300 webp q80" }}<img src="{{ $v.RelPermalink }}" width="{{ $v.Width }}" height="{{ $v.Height }}" alt="" loading="lazy">{{ end }}<span class="accordeon-titre"><strong>{{ partial "typo-fr" ($.Get "titre") | safeHTML }}</strong>{{ with $.Get "sous_titre" }}<span>{{ partial "typo-fr" . | safeHTML }}</span>{{ end }}</span>{{ else }}{{ partial "typo-fr" (.Get "titre") | safeHTML }}{{ end }}</summary>
 <div class="accordeon-corps">
 

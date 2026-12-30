@@ -375,6 +375,12 @@ from data, after « Du Graap à L’ÉCART »); its news keep the layout chosen 
 (`par-trois`, `par-quatre`) go two a row in the reading column, one a row on a phone. Portraits
 (`cartes portraits`, Association): one person a row, the photo on the left of the name and role, the « Parcours »
 under it across the column; a lone person (La Coordinatrice) stays on the left.
+The **Documents** page too: its template (`layouts/_default/documents.html`) writes one `##` section per group
+of `data/documents.yaml`, each document a link button (`lien-discret`: icon, title, « PDF » and size), and hands
+those sections to the « Sur cette page » box (`.Store "contenu"`); the counts « (9) » stay out of the box.
+In the box, a section that holds accordions gets a triangle on the right of its title: it unfolds the list of
+its accordions (folded at first); a click on one opens it on the page (assets/js/menu.js). Every accordion has
+an id for this: `id="…"` when given, otherwise made from its title (`le-parcours-de-madeleine-pont`).
 **Café Prison is one continuous text, not tiles** (December 2026): its paragraphs follow one another, and the posters
 are a row of small pictures at the bottom (`{.vignettes}`), a break before the next section. The look is in `assets/css/main.css`, "one reading column"; the width is
 `--lecture`, shared with the home page.

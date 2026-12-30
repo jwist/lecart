@@ -1,20 +1,26 @@
 {{ define "main" }}
-<section class="page">
+{{/* The Documents page: the lists of data/documents.yaml, one "##" section per group, laid out as the
+     other pages in one reading column (une_colonne: true in content/documents.md), with the
+     « Sur cette page » box. Each document is a link button (partials/lien-discret.html), as every list of
+     links on the site: icon, title, then « PDF » and its size. */}}
+{{ $ordre := slice "Bulletins du Groupe de Proches" "Affaires et témoignages" "Entretiens, interviews et analyses" "Pétition et lettres ouvertes" "Presse et communication" "Programmes, Cafés Prison et Festival" "Rapports, statuts et historique" "Autres documents" }}
+{{ $html := string .Content }}
+{{ range $ordre }}
+  {{ $groupe := . }}
+  {{ with where hugo.Data.documents "groupe" $groupe }}
+    {{ $html = printf `%s<h2 id="%s">%s <small>(%d)</small></h2><div class="liens-discrets">` $html (urlize $groupe) $groupe (len .) }}
+    {{ range . }}{{ $html = printf "%s%s" $html (partial "lien-discret.html" (dict "lien" .fichier "texte" (partial "exposant" .titre))) }}{{ end }}
+    {{ $html = printf "%s</div>" $html }}
+  {{ end }}
+{{ end }}
+{{ .Store.Set "contenu" $html }}
+<article class="page{{ if .Params.une_colonne }} une-colonne{{ end }}" data-pagefind-body>
   {{ partial "titre-page" . }}
-  <div class="contenu" data-pagefind-body>
-    {{ .Content }}
-    {{ $ordre := slice "Bulletins du Groupe de Proches" "Affaires et témoignages" "Entretiens, interviews et analyses" "Pétition et lettres ouvertes" "Presse et communication" "Programmes, Cafés Prison et Festival" "Rapports, statuts et historique" "Autres documents" }}
-    {{ range $ordre }}
-      {{ $groupe := . }}
-      {{ with where hugo.Data.documents "groupe" $groupe }}
-      <h2>{{ $groupe }} <small>({{ len . }})</small></h2>
-      <ul class="documents">
-        {{ range . }}
-        <li><a href="{{ .fichier | partial "lien" }}" target="_blank" rel="noopener">{{ partial "exposant" .titre }}</a> <small>PDF</small></li>
-        {{ end }}
-      </ul>
-      {{ end }}
-    {{ end }}
-  </div>
-</section>
+  {{ partial "sur-cette-page" . }}
+  {{ range partial "sections" $html }}
+  <section class="section{{ with .classes }} {{ . }}{{ end }}{{ with .id }} section-{{ . }}{{ end }}">
+    <div class="contenu large">{{ .html | safeHTML }}</div>
+  </section>
+  {{ end }}
+</article>
 {{ end }}
