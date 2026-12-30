@@ -198,7 +198,7 @@ example to copy). The text looks the same in all three; **the top tells the read
 | Path above the title | Actions concrètes › Publications | Collectif 59 › Les Affaires | Groupe de Proches › Bulletins |
 | Picture under the title | none | `image:`, with `legende:` if there is a caption | the same: the guest or the place. Without `image:`, nothing on the page and the logo « Les Rencontres » on the tile; `image_en_page: false` keeps a picture too small for the page on the tile only |
 
-Under the title, all optional: `sous_titre:`, `auteur:` (Markdown, with the link to the person’s bio),
+Above the title, optional: `surtitre:` (a series, such as « Débats et dialogues croisés »). Under the title, all optional: `sous_titre:`, `auteur:` (Markdown, with the link to the person’s bio),
 `genre:` (Article, Interview, Commentaire, Brochure, Résumé, Intervention; Affaire en cours; Bulletin) and `pdf:`, which
 shows « Télécharger le PDF ». **When there is an original PDF, always give it.**
 
@@ -231,8 +231,8 @@ leads to /category/bulletins/, which fills itself.
 **Summaries of the Festival debates** (one page per debate, eight in all; the 4th came first, December 2026). The
 title is the question of the debate, not « Résumé 4ème débat »; the rest of the format does not change:
 `title: "La prison, un lieu approprié pour exécuter une mesure ?"`, `genre: "Résumé du 4ème débat"` (the green
-label, the ordinal in superscript by itself), `sous_titre: "Festival du Film-Santé Mentale et Prison – Débats et
-dialogues croisés"`, `auteur:` Elix Kordo and the month, `url: /resume-<n>eme-debat/` (the address stays the same if
+label, the ordinal in superscript by itself), `surtitre: "Débats et dialogues croisés"` (above the title),
+`sous_titre: "Festival du Film-Santé Mentale et Prison"`, `auteur:` Elix Kordo and the month, `url: /resume-<n>eme-debat/` (the address stays the same if
 the title changes), `description:` « Résumé du 4ème débat (7 avril 2025) du Festival… ». The text starts with the
 thanks shared by the series, then `## 4<sup>ème</sup> débat - 7 avril 2025` and the summary; the question is not
 repeated as a heading. Link each new summary from the Festival section of Actions concrètes.
@@ -370,7 +370,7 @@ the 404 page all have **the same format**, with nothing to set in the front matt
 | Piece | How it works |
 |---|---|
 | Banner | `bandeau:` in the front matter; without it, the calm sky `bleu-cumulus` (legal pages, search, lists…) |
-| « Sur cette page » | under the banner on a small window, a box on the right from 1280px; one line per `##` section. A section that holds accordions gets a triangle on the right of its title: it unfolds the list of its accordions (folded at first); a click on one opens it on the page (`assets/js/menu.js`). Every accordion has an id for this: `id="…"` when given, otherwise made from its title (`le-parcours-de-madeleine-pont`) |
+| « Sur cette page » | under the banner on a small window (a closed fold), a box on the right from 1080px (narrower up to 1280px); one line per `##` section. A section that holds accordions gets a triangle on the right of its title: it unfolds the list of its accordions (folded at first); a click on one opens it on the page (`assets/js/menu.js`). Every accordion has an id for this: `id="…"` when given, otherwise made from its title (`le-parcours-de-madeleine-pont`) |
 | Sections | one per `##` heading, **pale green and white in turn, by themselves**, the first green, so the reader sees where a new section starts. A page with a single section stays white. No class on a heading changes this: never colour one section by hand |
 | Reading column | titles on the left, 85 to 95 characters a line in the text (`--lecture`), everything (titles, boxes, lists, accordions, photos) at that same width; a long title goes on two lines |
 

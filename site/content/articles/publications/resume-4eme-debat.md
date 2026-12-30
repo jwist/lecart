@@ -10,7 +10,8 @@ description: "Résumé du 4ème débat (7 avril 2025) du Festival du Film-Santé
 layout: publication
 rubrique: publications
 genre: "Résumé du 4ème débat"
-sous_titre: "Festival du Film-Santé Mentale et Prison – Débats et dialogues croisés"
+surtitre: "Débats et dialogues croisés"
+sous_titre: "Festival du Film-Santé Mentale et Prison"
 auteur: "[Elix Kordo](/association/#bio-elix-kordo), janvier 2026"
 ---
 

@@ -1,6 +1,6 @@
 {{/* layout: publication. The common format of the texts of L’ÉCART, with two tops so that the reader
      knows the section: rubrique "publications" (Actions concrètes) or "affaires" (Collectif 59).
-     Front matter: rubrique, genre, sous_titre, auteur (Markdown), pdf; for affaires also image, legende.
+     Front matter: rubrique, genre, surtitre (line above the title), sous_titre, auteur (Markdown), pdf; for affaires also image, legende.
      How to write one: AGENTS.md, "Publications, affaires and bulletins". */}}
 {{ define "main" }}
 <article class="magazine publication" data-pagefind-body>
@@ -12,6 +12,7 @@
   </div>
   <header class="publication-tete">
     <p class="publication-chemin">{{ if $affaire }}<a class="chemin" href="{{ partial "lien" "/collectif-59/" }}">Collectif 59</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/collectif-59/#affaires" }}">Les Affaires</a>{{ else if $bulletin }}<a class="chemin" href="{{ partial "lien" "/actions-concretes/#groupe-de-proches" }}">Groupe de Proches</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/actions-concretes/#bulletins-acc" }}">Bulletins</a>{{ else }}<a class="chemin" href="{{ partial "lien" "/actions-concretes/" }}">Actions concrètes</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/actions-concretes/#publications" }}">Publications</a>{{ end }}</p>
+    {{ with .Params.surtitre }}<p class="publication-surtitre">{{ partial "exposant" . }}</p>{{ end }}
     <h1>{{ partial "exposant" .Title | replaceRE `(\p{L}+-\p{L}+)` `<span class="insecable">$1</span>` | replaceRE ` ([?!;:»])` "&nbsp;$1" | safeHTML }}</h1>
     {{ with .Params.sous_titre }}<p class="magazine-sous-titre">{{ partial "exposant" . }}</p>{{ end }}
     {{ with .Params.auteur }}<p class="magazine-auteur">{{ . | markdownify }}</p>{{ end }}
