@@ -4,6 +4,18 @@
      box lists the blocks under their section (partials/sur-cette-page.html).
      To put one forward: image="/uploads/…" shows a small picture on the left, in a green frame;
      sous_titre="…" is the line under the title. */}}
+{{- /* A year of a timeline: annee="2021" titre="…" resume="…", inside <div class="frise"> (Association, Les racines). */ -}}
+{{ with .Get "annee" }}
+<details class="accordeon annee" id="annee-{{ . }}" data-bloc>
+<summary><strong class="annee-an">{{ . }}</strong><span class="annee-texte"><b>{{ partial "typo-fr" ($.Get "titre") | safeHTML }}</b>{{ with $.Get "resume" }}<span>{{ partial "typo-fr" . | safeHTML }}</span>{{ end }}</span></summary>
+<div class="accordeon-corps">
+
+{{ $.Inner }}
+
+</div>
+</details>
+<div data-fin-bloc hidden></div>
+{{ else }}
 {{ $image := .Get "image" }}
 {{ $id := .Get "id" | default (.Get "titre" | plainify | htmlUnescape | anchorize) }}
 <details class="accordeon{{ with $image }} accordeon-image{{ end }}" id="{{ $id }}" data-bloc>
@@ -15,3 +27,4 @@
 </div>
 </details>
 <div data-fin-bloc hidden></div>
+{{ end }}

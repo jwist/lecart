@@ -828,3 +828,22 @@ body { timeline-scope: --lecture; }
 .partage-cote { flex-direction: column; align-items: flex-start; gap: .55rem; }
 .partage-cote .partage-titre { margin: 0 0 .2rem; }
 @media (min-width: 1280px) { .lecture-rail { display: block; } .partage-bas { display: none; } }
+
+/* timeline of years (accordeon annee="…" inside <div class="frise">, Association) */
+.frise { position: relative; margin: 1.5rem 0; }
+.frise::before { content: ""; position: absolute; left: 5.6rem; top: .8rem; bottom: .8rem; width: 3px; background: #cfe3d8; }
+.frise .accordeon.annee, .frise .accordeon.annee.alterne { border: 0; background: transparent; margin: 0 0 .4rem; padding-left: 7rem; position: relative; }
+.annee summary { position: static; padding: .5rem 2.5rem .7rem 0; color: var(--gris); }
+.annee summary::before { content: ""; position: absolute; left: 5.05rem; top: .85rem; width: 13px; height: 13px; border-radius: 50%; background: #fff; border: 3px solid var(--vert); }
+.annee[open] summary::before { background: var(--vert); }
+.annee-an { position: absolute; left: 0; top: .35rem; width: 4.4rem; text-align: right; font-size: 1.45rem; font-weight: 600; color: var(--vert-titre); }
+.annee-texte b { display: block; font-weight: 600; color: var(--gris); }
+.annee-texte span { display: block; font-family: "Source Sans 3", system-ui, sans-serif; font-weight: 400; margin-top: .15rem; }
+.annee summary:hover .annee-texte b { color: var(--vert-fonce); }
+.annee .accordeon-corps { padding: 0 1rem 1rem 0; }
+@media (max-width: 700px) {
+  .frise::before { left: 3.85rem; }
+  .frise .accordeon.annee, .frise .accordeon.annee.alterne { padding-left: 5rem; }
+  .annee summary::before { left: 3.3rem; }
+  .annee-an { width: 2.9rem; font-size: 1.1rem; top: .45rem; }
+}

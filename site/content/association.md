@@ -406,7 +406,9 @@ Rubrique en construction.
 
 ***Le 25 juin 2025***, le Graap-Association est dissout, la Fondation devient l’unique dépositaire du nom [GRAAP](https://graap.ch/), tandis que l’association romande L’ÉCART – Trouble Mental et Prison reprend l’« Action Maladie Psychique et Prison ».
 
-{{% accordeon titre="2021" %}}
+<div class="frise">
+
+{{% accordeon annee="2021" titre="263 membres et le Collectif 59" resume="11 rencontres du groupe de proches ; création du Collectif 59 le 30 juin." %}}
 
 **Situation de l’association**
 
@@ -426,7 +428,7 @@ Le groupe de proches a été particulièrement actif avec 11 rencontres. La réa
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2020" %}}
+{{% accordeon annee="2020" titre="Nouveau site, nouvelle présidente" resume="Le site du Graap-A en ligne ; Dominique Hafner élue présidente." %}}
 
 **Janvier**
 
@@ -464,7 +466,7 @@ Participation au Forum social et à l’AG de la CORAASP
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2019" %}}
+{{% accordeon annee="2019" titre="Les proches de détenus au Congrès du Graap" resume="10e Café Prison ; rencontre avec le groupe de proches du Valais." %}}
 
 **Avril**
 
@@ -488,7 +490,7 @@ Délégation auprès d’Agile lors de leur Conférence sur les Droits de l’Ho
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2018" %}}
+{{% accordeon annee="2018" titre="Les proches témoignent à l’UNIL" resume="9e Café Prison ; témoignages sur le transport des détenus remis au Conseil d’État." %}}
 
 **Mars** Egalité pour les personnes handicapées : le Graap – A et AGILE manifestent à Berne.
 
@@ -502,7 +504,7 @@ Délégation auprès d’Agile lors de leur Conférence sur les Droits de l’Ho
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2017" %}}
+{{% accordeon annee="2017" titre="Les 30 ans du Graap" resume="Premier poste de paire-praticienne ; Bal de l’entraide, plus de 600 personnes." %}}
 
 **16 janvier**
 
@@ -522,7 +524,7 @@ Bal de l’entraide – plus de 600 personnes. Les dons et participations financ
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2016" %}}
+{{% accordeon annee="2016" titre="Partenariat avec le Service pénitentiaire vaudois" resume="6e et 7e Cafés Prison ; arrivée de Fleur Delafontaine." %}}
 
 **4 mars**
 
@@ -554,7 +556,7 @@ Deux membres de notre groupe de proches « *Maladie psychique et prison* »  ont
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2015" %}}
+{{% accordeon annee="2015" titre="Une intervenante pour « Maladie psychique et prison »" resume="Engagement de Marie-Laure Del Vecchio." %}}
 
 **Juin**
 
@@ -566,7 +568,7 @@ Engagement bénévole de Marie-Laure Del Vecchio comme intervenante psychosocial
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2014" %}}
+{{% accordeon annee="2014" titre="Un Café Prison qui fait salle comble" resume="Plus de 130 personnes au 5e Café Prison." %}}
 
 Le groupe de proches « Maladie psychique et prison » se réunit tous les mois depuis maintenant 4 ans.
 
@@ -580,7 +582,7 @@ Le 5<sup>ème</sup> Café Prison fait un tabac. Plus de 130 personnes y ont part
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2013" %}}
+{{% accordeon annee="2013" titre="Deux structures autonomes" resume="3e et 4e Cafés Prison ; début de la mobilisation pour le RBI." %}}
 
 1<sup>ère</sup> année de fonctionnement autonome des deux structures du Graap
 
@@ -600,7 +602,7 @@ Début de la mobilisation pour un projet qui capte l’intérêt des membres du 
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2012" %}}
+{{% accordeon annee="2012" titre="Le premier Café Prison" resume="Madeleine Pont prend sa retraite ; Graap-Association et Graap-Fondation officialisés." %}}
 
 **8 février**
 
@@ -624,7 +626,7 @@ Officialisation des 2 entités du Graap : Graap-Association – Graap-Fondation
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2011" %}}
+{{% accordeon annee="2011" titre="Mérite cantonal et naissance de la Fondation" resume="Signature de l’acte de création du Graap-Fondation." %}}
 
 **Janvier**
 Le Conseil d’Etat vaudois décerne le Mérite cantonal à Madeleine Pont, directrice et fondatrice du Graap.
@@ -643,7 +645,7 @@ Signature de l’acte de création du Graap-Fondation.
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2010" %}}
+{{% accordeon annee="2010" titre="Le GRAAP aux Pays-Bas et au Comptoir suisse" resume="Création d’une Commission de politique sociale." %}}
 
 **Avril**
 Aux Pays-Bas, le GRAAP présente son programme d’implantation de la sociocratie au Centre mondial de la sociocratie.
@@ -659,7 +661,7 @@ Participation de 2 membres du GRAAP pour la troisième fois au colloque de l’A
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2009" %}}
+{{% accordeon annee="2009" titre="Le financement additionnel de l’AI accepté" resume="20e Congrès du GRAAP ; premier numéro de « L’Echo du GRAAP »." %}}
 
 **Janvier**
 Le comité s’est prononcé pour l’acceptation du financement additionnel de l’AI. Diverses actions sont menées jusqu’en septembre.
@@ -682,7 +684,7 @@ Le centre de la Rive à Montreux a signé un contrat de prestation avec la commu
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2008" %}}
+{{% accordeon annee="2008" titre="La sociocratie entre au GRAAP" resume="Contrat de La Berge avec la Fondation Baud ; nouvel organigramme." %}}
 
 **Février**
 Le Comité approuve la proposition de la directrice d’implanter le mode sociocratique de gouvernance au sein du GRAAP. Celui-ci est présenté à l’Assemblée générale.
@@ -697,7 +699,7 @@ Un nouvel organigramme est mis en place. Cet organigramme a été présenté au 
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2007" %}}
+{{% accordeon annee="2007" titre="20 ans, ça se fête !" resume="Référendum contre la 5e révision de l’AI ; Bal de l’entraide, plus de 700 personnes." %}}
 
 **Janvier**
 20 ans, ça se fête ! Journée rétrospective avec les membres fondateurs à Montbenon, le 14 janvier.
@@ -724,7 +726,7 @@ Le Bal de l’entraide clôture cette année de jubilé ; il a réuni plus de 70
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2006" %}}
+{{% accordeon annee="2006" titre="Naissance de Grain de Sol" resume="La chorale du GRAAP ; soutien au référendum contre la 5e révision de l’AI." %}}
 
 Création de la commission de formation pour le perfectionnement de tous.
 
@@ -738,7 +740,7 @@ Le GRAAP décide de soutenir le référendum contre la 5<sup>ème</sup> révisio
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2005" %}}
+{{% accordeon annee="2005" titre="Le GRAAP propriétaire !" resume="Achat d’un local à Nyon pour La Berge ; certification renouvelée." %}}
 
 L’Académie suisse de médecine consulte le GRAAP pour son projet de réglementation concernant les mesures de contention dans l’exercice de la médecine.
 
@@ -749,7 +751,7 @@ Le GRAAP reçoit le 1<sup>er</sup> juin le renouvellement de la « Certification
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2004" %}}
+{{% accordeon annee="2004" titre="Un financement qui garantit toutes les structures" resume="Contrat avec l’OFAS ; nouveaux locaux rue de la Borde 27." %}}
 
 Signatures du contrat TAEP avec l’OFAS, la planification d’un financement qui garantit le maintien de toutes les structures du GRAAP, ainsi que l’octroi d’un crédit complémentaire de l’Etat de Vaud. Ces garanties consolident les bases financières du GRAAP.
 
@@ -763,7 +765,7 @@ Location d’une belle surface à la rue de la Borde 27 : enfin le Service socia
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2003" %}}
+{{% accordeon annee="2003" titre="Première commission fédérale" resume="Atelier d’expression artistique à La Chotte ; pétition contre les licenciements." %}}
 
 **Janvier**
 Ouverture d’un atelier (selon art. 73 OFAS) : Service social – Entraide.
@@ -792,7 +794,7 @@ Branle-bas de combat suite à l’annonce de mesures d’allègement budgétaire
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2002" %}}
+{{% accordeon annee="2002" titre="Naissance de « Diagonales »" resume="Certification de la qualité ; la Halte-Jeux devient garderie-nurserie." %}}
 
 Les ateliers d’écriture du GRAAP sont invités à Paris pour le Congrès international du Non-Faire. Dominique Scheder, Nelly Perey, Sylvie Trolliet, André Lauener interviendront avec quatre exposés.
 
@@ -816,7 +818,7 @@ Premier audit de suivi de la démarche qualité, les 7 et 8 novembre.
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2001" %}}
+{{% accordeon annee="2001" titre="750 personnes au 12e Congrès" resume="CD du GRAAP-Cabaret ; première journée « Folie et Créativité »." %}}
 
 **Janvier**
 « Le Curieux » devient un journal trimestriel vaudois de la santé mentale et tire à 30 000 exemplaires.
@@ -834,14 +836,14 @@ Deux journées d’audit de la démarche qualité, les 13 et 14 décembre. Obten
 
 {{% /accordeon %}}
 
-{{% accordeon titre="2000" %}}
+{{% accordeon annee="2000" titre="La Rive ouvre à Montreux" resume="Le GRAAP présent dans les quatre coins du canton." %}}
 
 **Juin**
 La Rive, à Montreux, assoit le GRAAP dans les quatre coins du canton.
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1999" %}}
+{{% accordeon annee="1999" titre="« Patients psychiques en prison »" resume="Deux journées d’étude ; La Berge à Nyon ; création de la CORAASP." %}}
 
 **Février**
 Introduction de l’informatique et du courrier électronique dans tous les secteurs du GRAAP.
@@ -871,7 +873,7 @@ Introduction de la démarche qualité, suite à la demande de l’OFAS, (art. 74
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1998" %}}
+{{% accordeon annee="1998" titre="Un partenaire reconnu" resume="Début de la formation en communication non violente." %}}
 
 De par ses actions, de par sa philosophie, le GRAAP est reconnu comme partenaire tant au niveau des autorités communales, cantonales que fédérales. Sur le plan de la santé publique, on le reconnaît comme un expert. Sa participation est sollicitée dans divers comités et commissions. A la suite de plusieurs interventions du GRAAP, le Conseil d’Etat crée une commission pour la révision de la loi sur la santé publique.
 
@@ -879,7 +881,7 @@ Un programme de formation en CNV (communication non violente) débute au GRAAP. 
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1997" %}}
+{{% accordeon annee="1997" titre="Le Bateau, première antenne hors de Lausanne" resume="Le site www.graap.ch en ligne ; le P’tit Mag à Cery." %}}
 
 **Mars**
 Le Bateau, à Yverdon, première antenne du GRAAP en dehors de Lausanne, est inauguré.
@@ -902,7 +904,7 @@ Participation de Madeleine Pont et Nelly Perey au Congrès international des inf
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1996" %}}
+{{% accordeon annee="1996" titre="Contre l’attachement des patients" resume="Pétition de plus de 7000 signatures ; première Patrouille des Sentiers." %}}
 
 **Juin**
 Toujours avec cette intention d’intégration, en plus de la volonté d’agir concrètement dans le sens de la démystification de la maladie psychique, le GRAAP met sur pied un nouvel atelier, La Borde du futur. Cette action de développement communautaire comprend trois secteurs : une garderie d’enfants, un lieu d’animation pour les jeunes et une action de quartier. Une dizaine de postes de travail protégés sont réservés à nos membres.
@@ -917,7 +919,7 @@ Le GRAAP dénonce l’attachement des patients psychiques à leur lit. Il lance 
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1995" %}}
+{{% accordeon annee="1995" titre="Nouveaux locaux à la Borde" resume="Création du journal « Le Curieux » ; le Brico-Service à Prilly." %}}
 
 **Février**
 Le GRAAP inaugure ses nouveaux locaux à la rue de la Borde 23.
@@ -930,7 +932,7 @@ L’un de nos membres parti à la retraite nous offre de reprendre à bon prix s
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1994" %}}
+{{% accordeon annee="1994" titre="Madeleine Pont directrice" resume="Le GRAAP reprend le secrétariat romand de Pro Mente Sana." %}}
 
 **Janvier**
 Désaccord entre la Fondation suisse Pro Mente Sana et son secrétariat romand. Pro Mente Sana ferme ce dernier et le GRAAP le reprend à son compte (services social et juridique, magazine « Tout Comme Vous »), ainsi que l’équipe des salariés et la subvention de l’OFAS, au 1<sup>er</sup> janvier.
@@ -944,7 +946,7 @@ Yvette Jaggi, alors syndique, intervient auprès des propriétaires en les prian
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1993" %}}
+{{% accordeon annee="1993" titre="L’Oreille de nuit" resume="Création de la CORAP ; premier passage à la Télévision Suisse Romande." %}}
 
 Création de la CORAP, Coordination romande des associations de patients psychiques.
 
@@ -958,7 +960,7 @@ Premier passage à la Télévision Suisse Romande le 5 novembre : présentation 
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1992" %}}
+{{% accordeon annee="1992" titre="« Les proches, quel rôle ? »" resume="Jumelage avec une association polonaise ; naissance de l’AFAAP à Fribourg." %}}
 
 Congrès du GRAAP : « Les proches, quel rôle ? »
 
@@ -970,7 +972,7 @@ Antoinette Ray met sur pied une structure sur le même modèle que le GRAAP à F
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1991" %}}
+{{% accordeon annee="1991" titre="Accès au dossier médical" resume="Un Groupe de proches à Lausanne ; naissance de l’ANAAP à Neuchâtel." %}}
 
 Après un temps de bénévolat, Heidy Stricker collabore professionnellement à l’intendance du Grain de Sel.
 
@@ -990,7 +992,7 @@ Partant du même concept que celui du GRAAP, Carmen Del Fresno fonde le 18 septe
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1990" %}}
+{{% accordeon annee="1990" titre="Premier congrès du GRAAP" resume="450 personnes à Montbenon ; premières subventions de l’OFAS et du SPAS." %}}
 
 **Février**
 Le Service de la sécurité sociale de la Ville de Lausanne octroie un prêt de 80 000 francs permettant l’engagement de deux employés permanents à 50%, Anne Durrig et Bernard Naville, pour assurer l’accompagnement des travailleurs du restaurant. Jusque-là, tout travail était bénévole. A partir de cette date, le comité décide d’accorder une indemnité de 5 francs pour trois heures de travail aux membres du GRAAP.
@@ -1012,13 +1014,13 @@ Le SPAS (Service de prévoyance et d’aide sociale) reconnaît l’utilité du 
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1989" %}}
+{{% accordeon annee="1989" titre="La solidarité en action" resume="Accompagnement des camarades hospitalisés." %}}
 
 La solidarité effective et efficace du GRAAP permet d’accompagner plusieurs camarades hospitalisés par une collaboration judicieuse avec les services concernés. Cela se concrétise par la mise sur pied du Réseau de l’amitié mené par Marianne Chevalier.
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1988" %}}
+{{% accordeon annee="1988" titre="Au Grain de Sel" resume="Premier bail et premier centre d’accueil, grâce à la Loterie Romande." %}}
 
 **Janvier**
 La Loterie Romande offre 80 000 francs qui permettent la création d’un lieu d’accueil.
@@ -1033,7 +1035,7 @@ Inauguration du restaurant Au Grain de Sel, premier centre d’accueil, offrant 
 
 {{% /accordeon %}}
 
-{{% accordeon titre="1987" %}}
+{{% accordeon annee="1987" titre="Naissance du GRAAP" resume="Premier numéro de « Tout Comme Vous » ; statuts signés le 25 novembre." %}}
 
 **Janvier**
 Madeleine Pont, alors assistante sociale au secrétariat romand de la Fondation suisse Pro Mente Sana, invite, le 14 janvier, sept personnes souffrant de troubles psychiques et deux personnes proches de patients, au centre de loisirs de la PPU (Policlinique psychiatrique universitaire), à la rue César-Roux à Lausanne. A la suite de cette première séance, le groupe décide de se rencontrer tous les mercredis soir. Le groupe d’entraide du GRAAP est ainsi né. Un premier procès-verbal est rédigé, il s’intitule « Le Rapporteur ». Les buts généraux du groupe sont fixés.
@@ -1048,3 +1050,5 @@ Le GRAAP se constitue en association et signe ses statuts le 25 novembre. Son co
 Malgré la réticence des responsables, les locaux de la PPU (Policlinique psychiatrique universitaire) voient les membres du GRAAP naissant organiser et vivre leur premier Noël entre eux, le 24 décembre. De telles petites ou grandes fêtes vont jalonner dès lors la vie du GRAAP.
 
 {{% /accordeon %}}
+
+</div>
