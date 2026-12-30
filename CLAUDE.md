@@ -14,12 +14,12 @@ personal address into it.
 | What | Where |
 |---|---|
 | Pages | `site/content/*.md` (`_index.md` is the home page) |
-| Articles (news, testimonies, bulletins, affaires) | `site/content/articles/<slug>.md` |
+| Articles, one folder per section of the site | `site/content/articles/<section>/<slug>.md`: `affaires`, `bulletins`, `publications`, `temoignages`, `univers-de` |
 | Images, PDFs, videos | `site/static/uploads/<year>/<month>/`, linked as `/uploads/<year>/<month>/<file>` |
 | Banner images | `site/assets/ciels/`, listed in `site/data/ciels.yaml` |
 | Groupe de Proches meeting programme (cards on Actions concrètes) | `site/data/programme.yaml` |
 | Rencontres and events with their own page (/event/<adresse>/, cards on Actions concrètes) | `site/data/rencontres.yaml` (template at the top), pages from `site/content/rencontres/_content.gotmpl` |
-| Bulletins of the Groupe de Proches (accordion on Actions concrètes, `{{< bulletins >}}`) | `site/data/bulletins.yaml` (picture optional), each with its page in `site/content/articles/` |
+| Bulletins of the Groupe de Proches (accordion on Actions concrètes, `{{< bulletins >}}`) | `site/data/bulletins.yaml` (picture optional), each with its page in `site/content/articles/bulletins/` |
 | "Les Actualités" on the home page (new on the site, press, activities) | `site/data/actualites.yaml` |
 | Documents page (PDF list) | `site/data/documents.yaml` |
 | Speakers' bios | `site/data/intervenants.yaml` |
@@ -32,7 +32,6 @@ personal address into it.
 | Local stand-in for Google | `mock/server.mjs` (port 8788) |
 | Site checks | `tests/check_site.py`; before each commit `.githooks/pre-commit` (`scripts/verifier-commit.py`) |
 | Cleaning a PDF before publishing | `scripts/pdf-propre.py` |
-| What was tested, open questions | `EVALUATION.md` |
 
 ## Content format
 
@@ -61,6 +60,9 @@ Text in Markdown.
   not built, issue #6; the old addresses `/category/affaires/` and `/category/non-classe/` redirect); Collectif 59 lists `affaires`,
   `univers-de` and `temoignages`. The home page does not list articles by itself: they are announced in
   `data/actualites.yaml`.
+- The folder of an article is the section where it is listed: its `rubrique:` for a publication, an affaire or a
+  bulletin, otherwise its category (`temoignages`, `univers-de`). The folder changes nothing on the site; the file
+  name is the page address (`url: /<file name>/`). An article that fits no folder: ask where it belongs.
 - `url` is the page address. Old articles keep their WordPress address; a new one uses its slug:
   lower case, no accents, words joined by hyphens, and not already used by another page
   (`grep -rh '^url:' site/content`).

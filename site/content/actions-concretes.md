@@ -144,7 +144,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 {{< lien-discret lien="https://newsletter.infomaniak.com/v3/campaigns/2007956/preview?signature=20343167810852452317524abca58c323c64b25a11fe8e07193a5083014363ef" >}}11 déc. 2026 – Le site web de L’ÉCART est EN LIGNE{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/12/LECART-18-decembre-2025-V3.pdf" >}}18 déc. 2025 – Handicap mental, abus carcéraux et nouvelles victoires au Tribunal fédéral{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/12/LECART-Victoire-Tribunal-federal-28-nov2025.pdf" >}}28 nov. 2025 – L’ÉCART : Première VICTOIRE au Tribunal fédéral{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/3-3-nov.-2025-–-Premiere-Newsletter-de-LECART.pdf" >}}3 nov. 2025 – Première Newsletter de L’ÉCART{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/3-nov-2025-Premiere-Newsletter-de-LECART.pdf" >}}3 nov. 2025 – Première Newsletter de L’ÉCART{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/11/Action-Maladie-psychique-et-Prison-du-Graap-Association-devient-Association-romande-LECART-Trouble-Mental-et-Prison.pdf" >}}23 juil. 2025 – L’Action Maladie Psychique et Prison du Graap devient : L’ÉCART – Trouble Mental et Prison{{< /lien-discret >}}
 
 </div>

@@ -16,7 +16,7 @@ timeZone = "Europe/Zurich"
   rencontres = "/event/:contentbasename/"
 
 [markup.goldmark.renderer]
-  unsafe = true   # content keeps a few HTML anchors and wrappers from the migration
+  unsafe = true   # content keeps a few HTML anchors and wrappers from the old site
 
 [markup.goldmark.parser.attribute]
   block = true

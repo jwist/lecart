@@ -48,7 +48,8 @@ Also ask, every time it applies:
 ## Recipes
 
 ### New article (news, testimony, affaire, univers de…, bulletin)
-1. `site/content/articles/<slug>.md` with the front matter from `CLAUDE.md` (`url: /<slug>/`),
+1. `site/content/articles/<section>/<slug>.md` (section: `affaires`, `bulletins`, `publications`,
+   `temoignages` or `univers-de`, where it will be listed) with the front matter from `CLAUDE.md` (`url: /<slug>/`),
    in the magazine format (`layout: magazine`, see "Online articles" in `AGENTS.md`). A publication of L’ÉCART or an affaire
    uses `layout: publication` ("Publications, affaires and bulletins" in `AGENTS.md`). Ask who the author is.
 2. Pictures and PDFs into `site/static/uploads/<this year>/<this month>/`, file names without

@@ -188,7 +188,7 @@ The look is in `assets/css/main.css`, "long articles"; the template is `layouts/
 ## Publications, affaires and bulletins
 
 One format for every text of « Les Publications de L’ÉCART » (Actions concrètes), « Les Affaires »
-(Collectif 59) and « Les Bulletins du Groupe de Proches » (Actions concrètes), after the PDF « Double peine pour Marc » (`content/articles/double-peine-pour-marc.md`, the
+(Collectif 59) and « Les Bulletins du Groupe de Proches » (Actions concrètes), after the PDF « Double peine pour Marc » (`content/articles/publications/double-peine-pour-marc.md`, the
 example to copy). The text looks the same in all three; **the top tells the reader which section they are in**.
 
 | | Publications | Affaires | Bulletins |
@@ -215,13 +215,13 @@ In the text:
 | Paragraph that starts with a letter a., b. (law articles) | `{.lettre}` |
 | Box at the end (Pour aller plus loin, Bibliographie, Notes, Prochaine rencontre) | `{.encadre-article}` after the `##` title |
 
-To add a publication: 1. the PDF in `static/uploads/<year>/<month>/`; 2. the article, with the text of the PDF
+To add a publication: 1. the PDF in `static/uploads/<year>/<month>/`; 2. the article in `content/articles/publications/` (an affaire: `affaires/`), with the text of the PDF
 word for word (title, author and date go in the front matter, not in the text); 3. a line in the accordion
 « Les Publications » (`#publications`) of `content/actions-concretes.md`, which leads **to the page, not to the
 PDF**; 4. the PDF in `data/documents.yaml`. An affaire appears by itself in Les Affaires (category `affaires`).
 
-To add a bulletin (copy `content/articles/bulletin-26-mai-invite-justice-restaurative.md`): 1. the PDF in
-`static/uploads/<year>/<month>/`; 2. the article, category `bulletins`, `date_texte:` = day of the meeting,
+To add a bulletin (copy `content/articles/bulletins/bulletin-26-mai-invite-justice-restaurative.md`): 1. the PDF in
+`static/uploads/<year>/<month>/`; 2. the article in `content/articles/bulletins/`, category `bulletins`, `date_texte:` = day of the meeting,
 title = the subject (« Entre nous », « Visite à Curabilis »: never the date), `sous_titre: "Rencontre du 26 mai
 2026 à …"`, author and date of the signature, `pdf:`; the text of the PDF word for word, the box « Prochaine
 rencontre » included; 3. an entry in `data/bulletins.yaml` with `page:` and `pdf:`; 4. the PDF in

@@ -387,7 +387,7 @@ Rubrique en construction.
 
 <div class="liens-discrets">
 
-{{< lien-discret lien="/uploads/2022/08/Rapport_Activite%CC%81_2021_Graap_Association.pdf" >}}Rapport d’activités 2021{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2022/08/Rapport_Activite_2021_Graap_Association.pdf" >}}Rapport d’activités 2021{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2023/06/RA_2022_Graap_Association_Site-web.pdf" >}}Rapport d’activités 2022{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2024/07/Rapport-dactivite-2023.pdf" >}}Rapport d’activités 2023{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2025/10/graap-RA-2024.pdf" >}}Rapport d’activités 2024{{< /lien-discret >}}

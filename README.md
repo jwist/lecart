@@ -5,17 +5,14 @@ replaced. Events come from a public Google Calendar; the site's form (one form: 
 sponsorship, ticked as wanted) goes to a Google Apps Script that emails the association, with a
 subject saying what the request is about, and keeps a copy in a Google Sheet.
 
-The results of the tests are in [EVALUATION.md](EVALUATION.md).
-
 ## Folders
 
 | Folder | What it holds |
 |---|---|
-| `site/` | The Hugo site: `content/` (pages and articles in Markdown), `data/` (speaker bios, documents list), `layouts/` (templates), `assets/` (CSS, the small scripts, the banner images in `ciels/`), `static/uploads/` (images, PDFs, videos copied from the live site) |
+| `site/` | The Hugo site: `content/` (pages, and articles in `articles/<section>/`, in Markdown), `data/` (speaker bios, documents list), `layouts/` (templates), `assets/` (CSS, the small scripts, the banner images in `ciels/`), `static/uploads/` (images, PDFs, videos copied from the live site) |
 | `site/config/poc/` | Prototype settings: calendar and forms point at the local mock instead of Google |
 | `apps-script/` | `Code.gs`, the form handler to paste into Google Apps Script, plus its tests |
 | `mock/` | A local stand-in for Google (Calendar API and Apps Script) used for testing |
-| `migration/` | The scripts that converted the WordPress site, the raw export (`raw/`), the event export for Google Calendar (`out/lecart-evenements.ics`) and the conversion report (`out/report.txt`) |
 | `scripts/` | `build.sh` (site + search index), `serve-poc.sh` and `serve.mjs` (local preview) |
 | `tests/` | `check_site.py`, the static checks on the built site |
 | `.claude/skills/lecart/` | The `lecart` skill: how Claude edits and publishes the site (see below) |
@@ -98,28 +95,13 @@ node --test apps-script/test.mjs
 ```
 
 ```bash
-uv run --no-project --with beautifulsoup4 python -I tests/check_site.py
+uv run --quiet --no-project --with beautifulsoup4 --with html5lib --with pillow python -I tests/check_site.py
 ```
-
-## Re-run the migration
-
-```bash
-cd migration && uv run --with beautifulsoup4 --with markdownify --with pyyaml python -I convert.py
-```
-
-```bash
-cd migration && uv run --with beautifulsoup4 python -I events_export.py
-```
-
-`convert.py` overwrites the converted pages and articles in `site/content/` (not the hand-written
-ones: `events.md`, `intervenants.md`, `documents.md`, `recherche.md`, `redirections/`).
-`fetch_assets.sh` downloads any image or PDF not yet in `site/static/uploads/`.
 
 ## Connecting the real Google services
 
 1. **Calendar.** In the association's Google account, create a calendar "L’ÉCART – Agenda".
    Settings > Access permissions: *Make available to public* with *See all event details*.
-   Settings > Import & export: import `migration/out/lecart-evenements.ics` (11 events).
    Copy the *Calendar ID* (Settings > Integrate calendar).
 2. **API key.** In Google Cloud Console: create a project, enable *Google Calendar API*,
    create an API key. Restrict it: *Websites* `https://lecart.ch/*`, and *API* = Calendar API only.
