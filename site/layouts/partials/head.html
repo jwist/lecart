@@ -35,7 +35,9 @@
   {{- end -}}
   {{- $csp = merge $csp (dict "frame-src" (index $csp "frame-src" | append "https://calendar.google.com")) -}}
 {{- end -}}
-{{- with site.Params.statistiques.goatcounter -}}{{/* visitor statistics: GoatCounter's script, and its counting address */}}
+{{- /* visitor statistics: never on a page with a form (contact, newsletter, membership and donations) */ -}}
+{{- $stats := cond (or (.HasShortcode "formulaire") (.HasShortcode "newsletter")) "" (site.Params.statistiques.goatcounter | default "") -}}
+{{- with $stats -}}{{/* visitor statistics: GoatCounter's script, and its counting address */}}
   {{- $u := urls.Parse . -}}{{- $o := printf "%s://%s" $u.Scheme $u.Host -}}
   {{- $csp = merge $csp (dict "script-src" (index $csp "script-src" | append "https://gc.zgo.at") "connect-src" (index $csp "connect-src" | append $o) "img-src" (index $csp "img-src" | append $o)) -}}
 {{- end -}}
@@ -48,7 +50,7 @@
 {{- end }}
 <meta http-equiv="Content-Security-Policy" content="{{ delimit $regles "; " }}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-{{- with site.Params.statistiques.goatcounter }}
+{{- with $stats }}
 {{/* visitor statistics (GoatCounter): one count per page view, no cookie; PDF and outside links are counted
      as events by assets/js/statistiques.js */}}
 <script data-goatcounter="{{ . }}" async src="https://gc.zgo.at/count.js"></script>

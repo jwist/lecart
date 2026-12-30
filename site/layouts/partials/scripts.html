@@ -7,6 +7,6 @@
 {{ if .HasShortcode "youtube-lien" }}{{ $js = $js | append (resources.Get "js/youtube.js") }}{{ $nom = print $nom "-video" }}{{ end }}
 {{ if or (eq .Section "articles") (eq .Layout "magazine") }}{{ $js = $js | append (resources.Get "js/partage.js") }}{{ $nom = print $nom "-partage" }}{{ end }}
 {{ if eq .Layout "intervenants" }}{{ $js = $js | append (resources.Get "js/intervenants.js") }}{{ $nom = print $nom "-intervenants" }}{{ end }}
-{{ if site.Params.statistiques.goatcounter }}{{ $js = $js | append (resources.Get "js/statistiques.js") }}{{ $nom = print $nom "-stats" }}{{ end }}
+{{ if and site.Params.statistiques.goatcounter (not (or (.HasShortcode "formulaire") (.HasShortcode "newsletter"))) }}{{/* no statistics on form pages (partials/head.html) */}}{{ $js = $js | append (resources.Get "js/statistiques.js") }}{{ $nom = print $nom "-stats" }}{{ end }}
 {{ $bundle := $js | resources.Concat (printf "js/%s.js" $nom) | minify | fingerprint }}
 <script src="{{ $bundle.RelPermalink }}" defer></script>
