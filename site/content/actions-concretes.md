@@ -163,6 +163,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 {{< lien-discret lien="/entre-logique-therapeutique-et-logique-carcerale/" >}}Logique carcérale – logique thérapeutique – juillet 2026{{< /lien-discret >}}
 {{< lien-discret lien="/entre-logique-therapeutique-et-logique-securitaire/" >}}Entre thérapie et sécurité, une tension – Claudia Andrade{{< /lien-discret >}}
 {{< lien-discret lien="/visibiliser-linvisible/" >}}Visibiliser l’invisible – Elix Kordo, janvier 2025{{< /lien-discret >}}
+{{< lien-discret lien="/bref-historique-ampp/" >}}Bref historique de l’Action Maladie Psychique et Prison – Madeleine Pont, mars 2025{{< /lien-discret >}}
 {{< lien-discret lien="/une-eloge-poetique-aux-proches/" >}}Un éloge aux Proches – Pierre Dominique Scheder – 2022{{< /lien-discret >}}
 {{< lien-discret lien="/larticle-59-un-veritable-contresens/" note="Interview de la Prof. Cristina Ferreira – p. Catherine Favre" >}}L’article 59, un véritable contresens{{< /lien-discret >}}
 {{< lien-discret lien="/un-etablissement-psychiatrique-medico-legal-a-la-place-de-la-prison/" note="Interview du Dr. D. Marcot – p. Catherine Favre – 2025" >}}Un établissement psychiatrique médico-légal à la place de la prison{{< /lien-discret >}}

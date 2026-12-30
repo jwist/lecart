@@ -51,7 +51,8 @@ ids = {f: {e["id"] for e in s.select("[id]")} for f, s in real.items()}
 
 # 1. counts
 arts = [f for f, s in real.items() if s.select_one("article.article, article.publication")]
-check("33 articles built", len(arts) == 33, f"{len(arts)}")
+n_md = len([f for f in (Path(__file__).resolve().parent.parent / "site/content/articles").rglob("*.md") if f.name != "_index.md"])
+check("every article built (one per file of content/articles/)", len(arts) == n_md, f"{len(arts)} pages, {n_md} files")
 check("redirects: 34 speakers, /politique-de-cookies/, /accueil/, /ers-cery-2/, /les-mentions-legales/, /category/intervenants/, /category/affaire-en-cours/, /category/affaires/, /category/non-classe/",
       len(redirects) == 42, f"{len(redirects)} redirect pages")
 # the old event addresses are real pages again, one per entry of data/rencontres.yaml

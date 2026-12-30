@@ -2,7 +2,13 @@
   Inside <div class="grille-articles par-trois">, one per line:
   {{< tuile titre="…" texte="…" image="/uploads/…" lien="/page/#section" >}}
   The picture is shown 3:2: give a copy already cut to that shape, without a border or cut words.
-  bouton="Label" bouton-lien="/page/"  a second link, at the bottom of the tile */ -}}
+  bouton="Label" bouton-lien="/page/"  a second link, at the bottom of the tile
+  {{< tuile article="/visibiliser-linvisible/" >}}  the tile of an article, exactly as in its lists (its address, its url:) */ -}}
+{{- with .Get "article" }}
+{{- $p := index (where site.RegularPages "Params.url" .) 0 }}
+{{- if not $p }}{{ errorf "tuile: no article has the address %q (%s)" . $.Page.File.Path }}{{ end }}
+{{- partial "carte-article" $p }}
+{{- else }}
 <article class="carte-article{{ with .Get "bouton-lien" }} deux-liens{{ end }}">
 <a href="{{ .Get "lien" | partial "lien" }}">
 {{ partial "image" (dict "src" (.Get "image") "largeur" 500 "remplir" "3:2" "sizes" "(max-width: 540px) 100vw, 370px") }}
@@ -14,3 +20,4 @@
 </a>
 {{- with .Get "bouton-lien" }}{{ partial "lien-discret.html" (dict "lien" . "texte" ($.Get "bouton")) }}{{ end }}
 </article>
+{{- end }}
