@@ -231,7 +231,7 @@ leads to /category/bulletins/, which fills itself.
 **Summaries of the Festival debates** (one page per debate, eight in all; the 4th came first, December 2026). The
 title is the question of the debate, not « Résumé 4ème débat »; the rest of the format does not change:
 `title: "La prison, un lieu approprié pour exécuter une mesure ?"`, `genre: "Résumé du 4ème débat"` (the green
-label, the ordinal in superscript by itself), `sous_titre: "Festival de Film-Santé Mentale et Prison – Débats et
+label, the ordinal in superscript by itself), `sous_titre: "Festival du Film-Santé Mentale et Prison – Débats et
 dialogues croisés"`, `auteur:` Elix Kordo and the month, `url: /resume-<n>eme-debat/` (the address stays the same if
 the title changes), `description:` « Résumé du 4ème débat (7 avril 2025) du Festival… ». The text starts with the
 thanks shared by the series, then `## 4<sup>ème</sup> débat - 7 avril 2025` and the summary; the question is not
@@ -381,7 +381,7 @@ How often these change is **to be defined** with the association.
 |---|---|---|
 | Actions concrètes, `content/actions-concretes.md` | Groupe de Proches (`#groupe-de-proches`) | text in the page; the next guest (large card under the text, without a heading: the association removed "À l’affiche") and the past meetings in `data/rencontres.yaml`; programme in `data/programme.yaml` |
 | | Communication (`#communication`): video, press comments, then the accordions Bulletins (`#bulletins-acc`), Newsletters (`#newsletters`), Publications (`#publications`, each line leads to a page: see "Publications, affaires and bulletins"), La presse (`#presse`, from `data/presse.yaml`) | in the page; bulletins in `data/bulletins.yaml` (the four newest in one column, a picture, the whole box opens the page of the bulletin, which offers the PDF; the triangle leads to all of them) |
-| | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival de Film (`#festival-04-25`) | in the page |
+| | ERS (`#ers`), Café Prison (`#cafe-prison-ac`), Pétition (`#petition`), Festival du Film (`#festival-04-25`) | in the page |
 | Collectif 59, `content/collectif-59.md` | Une mission essentielle, Code pénal (`#code-penal`), Deux victoires (`#deux-victoires`), Assurances sociales (`#assurances`), Documentation (`#documentation`), Adresses utiles (`#adresses-utiles`) | in the page |
 | | Les Affaires (`#affaires`), L’Univers de… (`#univers-de`), Témoignages (`#temoignages`) | lists of articles, filled by their category (see "Tiles that lead to an article") |
 | Association, `content/association.md` | L’Organisation, Le Comité (`#comite`), La Coordinatrice, L’Équipe (`#equipe`), Les Archives (`#archives`), Les racines de L’ÉCART (one accordion per year) | in the page |

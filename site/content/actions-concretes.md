@@ -3,14 +3,14 @@ title: Actions concrètes
 bandeau: au-dessus-des-nuages
 date: '2026-08-28T08:56:04'
 lastmod: '2026-12-19T16:57:46'
-description: "Transformer la souffrance individuelle en projets communs : Rencontres du Groupe de Proches, Cafés Prison, pétition et Festival Film–Santé mentale et Prison."
+description: "Transformer la souffrance individuelle en projets communs : Rencontres du Groupe de Proches, Cafés Prison, pétition et Festival du Film–Santé mentale et Prison."
 url: /actions-concretes/
 une_colonne: true
 ---
 
 ## Transformer la souffrance individuelle en projets communs {.bande .centre}
 
-Des actions telles que les *Rencontres du Groupe de Proches*, les *Cafés Prison*, la *Pétition* ou le *Festival Film–Santé mentale et Prison* traduisent la volonté de L’ÉCART de transformer la **souffrance individuelle en force collective.**
+Des actions telles que les *Rencontres du Groupe de Proches*, les *Cafés Prison*, la *Pétition* ou le *Festival du Film–Santé mentale et Prison* traduisent la volonté de L’ÉCART de transformer la **souffrance individuelle en force collective.**
 
 Ces actions témoignent de la volonté de L’ÉCART de reconnaître et **mettre en mouvement les savoirs issus de l’expérience** afin qu’ils nourrissent la réflexion collective, renforcent la mobilisation citoyenne et servent la cause commune.
 
@@ -304,7 +304,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 </div>
 
-## Festival de Film avril 2025 {#festival-04-25}
+## Festival du Film avril 2025 {#festival-04-25}
 
 {{% encadre %}}
 
@@ -312,7 +312,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 {{% colonnes rapport="1-2-2" %}}
 
-![Affiche du Festival de film Santé mentale et Prison, 4 au 7 avril 2025](/uploads/2026/11/Graap-AMPP_Affiche-200x420_Festival-de-film-scaled.jpg)
+![Affiche du Festival du Film Santé mentale et Prison, 4 au 7 avril 2025](/uploads/2026/11/Graap-AMPP_Affiche-200x420_Festival-de-film-scaled.jpg)
 {.affiche}
 
 {{% colonne %}}
@@ -367,7 +367,7 @@ Face à cette aporie et **tant que cette disposition subsistera, la confusion en
 
 Y aura-t-il une deuxième édition ? En tout cas une suite, nous l’espérons bien, sous quelle forme ? L’avenir nous le dira.
 
-Mais une chose est sûre, L’ÉCART continuera de porter des événements capables de fédérer les incroyables énergies générées par le Festival de film Santé mentale et Prison.
+Mais une chose est sûre, L’ÉCART continuera de porter des événements capables de fédérer les incroyables énergies générées par le Festival du Film Santé mentale et Prison.
 
 Concrètement, nous avons le plaisir de publier le premier résumé des huit Tables rondes dont le thème était : *La prison, un lieu approprié pour exécuter une mesure thérapeutique ?*
 

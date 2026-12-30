@@ -79,7 +79,7 @@ On peut également s’interroger sur **la capacité de la psychiatrie contempor
 
 > « On ne peut plus se contenter d’emprisonner des personnes malades », rappelait déjà en 2013 le rapport du Conseil d’État.
 
-Pour les partisans du projet, l’ERS n’est pas un luxe mais une urgence humanitaire et sécuritaire. Lors du Festival de Film – Santé Mentale et Prison en avril 2025, les personnalités romandes invitées, confrontées quotidiennement aux questions de droits humains, de justice, de santé mentale et de détention l’ont exprimé clairement : les prisons romandes ne sont pas pensées, ni équipées pour soigner et encore moins pour exécuter des mesures thérapeutiques selon l’art. 59 du CPS. La création de lieux spécifiques pour les soins en santé mentale est reconnue comme évidente.
+Pour les partisans du projet, l’ERS n’est pas un luxe mais une urgence humanitaire et sécuritaire. Lors du Festival du Film – Santé Mentale et Prison en avril 2025, les personnalités romandes invitées, confrontées quotidiennement aux questions de droits humains, de justice, de santé mentale et de détention l’ont exprimé clairement : les prisons romandes ne sont pas pensées, ni équipées pour soigner et encore moins pour exécuter des mesures thérapeutiques selon l’art. 59 du CPS. La création de lieux spécifiques pour les soins en santé mentale est reconnue comme évidente.
 
 Mais entre inflation, priorités budgétaires et lourdeurs institutionnelles, le dossier stagne.
 
@@ -109,5 +109,5 @@ Et avec l’engagement de toutes et tous, cet établissement verra le jour.
 | **2021** | Ouverture des unités UPCHM et USPFM. |
 | **2023** | Inauguration du nouvel hôpital psychiatrique sans l’ERS |
 | **Avril 2025** | L’ERS est inclus dans la Planification hospitalière 2025-2028 du Canton de Vaud  [Calendrier de construction et de mise en service de l’Établissement de réhabilitation sécurisé (ERS), État de Vaud](https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/a8c78dcf-256c-4708-be5e-ade81af48b18) |
-| **Avril 2025** | Intervention au [*Festival de Film Santé mentale et Prison*](/actions-concretes/#festival-04-25) de la Prof. Kerstin von Plessen qui a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**. |
+| **Avril 2025** | Intervention au [*Festival du Film Santé mentale et Prison*](/actions-concretes/#festival-04-25) de la Prof. Kerstin von Plessen qui a annoncé la relance d’un **établissement sécurisé sur le site de Cery, prévu pour 2028**. |
 | **Mai 2025** | Réponse du Conseil d’État à la question sur l’horizon temporel pour la réalisation de l’ERS à Cery : discussions encore en cours  [Rapport de la Commission Thématique de la santé publique](https://share.google/Anq2RmvPmP3Q5UiwM) |

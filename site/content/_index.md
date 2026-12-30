@@ -54,7 +54,7 @@ L’ÉCART mène également un travail de **sensibilisation publique**. Elle met
 
 {{< tuile titre="La Pétition" texte="« Le trouble mental n’est pas un crime » a été déposée au Grand Conseil en avril 2025. Elle est à l’ordre du jour du Grand Conseil vaudois." image="/uploads/2026/12/tuile-petition.jpg" lien="/actions-concretes/#petition" >}}
 
-{{< tuile titre="Festival de Films Santé Mentale et Prison Avril 2025" texte="Publication du premier résumé des huit tables rondes" image="/uploads/2026/12/tuile-festival-film.jpg" lien="/actions-concretes/#festival-04-25" >}}
+{{< tuile titre="Festival du Film Santé Mentale et Prison Avril 2025" texte="Publication du premier résumé des huit tables rondes" image="/uploads/2026/12/tuile-festival-film.jpg" lien="/actions-concretes/#festival-04-25" >}}
 
 {{< tuile titre="Communication" texte="Notre impératif : agir sur les mentalités." image="/uploads/2026/12/tuile-communication.png" lien="/actions-concretes/#communication" bouton="Les Newsletters de L’ÉCART" bouton-lien="/actions-concretes/#newsletters" >}}
 

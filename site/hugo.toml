@@ -114,7 +114,7 @@ timeZone = "Europe/Zurich"
     weight = 5
   [[menus.main]]
     parent = "actions"
-    name = "Festival de Film avril 2025"
+    name = "Festival du Film avril 2025"
     url = "/actions-concretes/#festival-04-25"
     weight = 6
   [[menus.main]]
