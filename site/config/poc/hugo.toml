@@ -15,3 +15,7 @@ baseURL = "http://localhost:8090/"
 # the mock answers through a redirect to its googleusercontent stand-in on port 8789.
 [params.csp]
   connect-src = ["http://127.0.0.1:8789"]
+
+# No visitor statistics in local previews
+[params.statistiques]
+  goatcounter = ""

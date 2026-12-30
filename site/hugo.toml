@@ -60,6 +60,11 @@ timeZone = "Europe/Zurich"
   [params.formulaires]
     endpoint = ""
 
+  # Visitor statistics: GoatCounter (no cookies, no personal data kept; dashboard at
+  # https://lecart.goatcounter.com). Empty: nothing is loaded (local previews).
+  [params.statistiques]
+    goatcounter = "https://lecart.goatcounter.com/count"
+
 [menus]
   [[menus.main]]
     identifier = "accueil"

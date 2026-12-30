@@ -17,3 +17,8 @@ baseURL = "https://jwist.github.io/lecart/"
 # (mail to that account, copy in the "lecart.ch – formulaires (test du prototype)" Sheet).
 [params.formulaires]
   endpoint = "https://script.google.com/macros/s/AKfycbxNB93oqiKN5_zxaJ0-XKdNffvHANzDaDhcv_dtTrxMDf19mnAJIM-tty4qzp3zG_bw/exec"
+
+# Visitor statistics: GoatCounter (no cookies, no personal data kept; dashboard at
+# https://lecart.goatcounter.com). Empty or absent: nothing is loaded.
+[params.statistiques]
+  goatcounter = "https://lecart.goatcounter.com/count"

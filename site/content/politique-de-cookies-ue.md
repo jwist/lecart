@@ -12,7 +12,7 @@ aliases:
 
 ## Ce site ne dépose aucun cookie
 
-Ce site ne dépose aucun cookie et n’utilise aucun outil de statistiques ni de publicité. C’est pourquoi il ne vous demande pas votre consentement.
+Ce site ne dépose aucun cookie et n’utilise aucun outil de publicité. Ses statistiques de visite (GoatCounter) se passent de cookie et n’enregistrent pas votre adresse IP ; voir notre [politique de confidentialité](/politique-de-confidentialite/). C’est pourquoi il ne vous demande pas votre consentement.
 
 ## Des services extérieurs, seulement si vous les utilisez
 

@@ -35,6 +35,10 @@
   {{- end -}}
   {{- $csp = merge $csp (dict "frame-src" (index $csp "frame-src" | append "https://calendar.google.com")) -}}
 {{- end -}}
+{{- with site.Params.statistiques.goatcounter -}}{{/* visitor statistics: GoatCounter's script, and its counting address */}}
+  {{- $u := urls.Parse . -}}{{- $o := printf "%s://%s" $u.Scheme $u.Host -}}
+  {{- $csp = merge $csp (dict "script-src" (index $csp "script-src" | append "https://gc.zgo.at") "connect-src" (index $csp "connect-src" | append $o) "img-src" (index $csp "img-src" | append $o)) -}}
+{{- end -}}
 {{- range $directive, $sources := site.Params.csp -}}
   {{- $csp = merge $csp (dict $directive ((index $csp $directive | default slice) | append $sources)) -}}
 {{- end -}}
@@ -44,6 +48,11 @@
 {{- end }}
 <meta http-equiv="Content-Security-Policy" content="{{ delimit $regles "; " }}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+{{- with site.Params.statistiques.goatcounter }}
+{{/* visitor statistics (GoatCounter): one count per page view, no cookie; PDF and outside links are counted
+     as events by assets/js/statistiques.js */}}
+<script data-goatcounter="{{ . }}" async src="https://gc.zgo.at/count.js"></script>
+{{- end }}
 {{/* bulletins and rencontres carry their date in the browser tab and in search results (audit NAV-09): several
      bulletins share a title such as « Entre nous » */}}
 {{ $nom := .Title }}
