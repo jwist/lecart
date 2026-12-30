@@ -14,4 +14,4 @@ description: "Interview de J.Marc (prénom d’emprunt) par Raphaël Cand, parue
 
 Interview de J.Marc (prénom d’emprunt) dans 24 Heures, par Raphaël Cand
 
-{{< bouton lien="/uploads/2026/09/Extrait-24-Heures-9-10-oct.21-Temoignage-Marc.pdf" >}}L’interview{{< /bouton >}}
+{{< bouton lien="/uploads/2026/09/Extrait-24-Heures-9-10-oct.21-Temoignage-Marc.pdf" >}}Lire l’interview (PDF){{< /bouton >}}

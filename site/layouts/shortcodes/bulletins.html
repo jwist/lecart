@@ -11,7 +11,7 @@
 <img src="{{ $v.RelPermalink }}" width="144" height="120" alt="" loading="lazy">
 <div class="bulletin-texte">
 <h3>{{ partial "exposant" (partial "rencontre-dates" .) }}</h3>
-<p>{{ .titre | $.Page.RenderString }}</p>
+<p>{{ partial "typo-fr" (.titre | $.Page.RenderString) | safeHTML }}{{ if not .page }}<span class="visuellement-cache"> (PDF, nouvel onglet)</span>{{ end }}</p>
 </div>
 </a>
 {{- end }}{{ end }}

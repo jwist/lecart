@@ -1,4 +1,28 @@
+{{- /* Every Markdown link of the content, [text](address) and the bare addresses written in a text
+       (audit READ-09, A11Y-20):
+       - "/page/" gets the site's sub-folder (partials/lien.html);
+       - a PDF says so after its text, with its size: "Charte des Cafés Prison (PDF, 120 Ko)"
+         (partials/etiquette-pdf.html);
+       - a bare address written as the text ("https://www.plansfixes.ch/films/madeleine-pont/") is
+         shown short and readable ("plansfixes.ch/films/madeleine-pont"); the link stays complete.
+       Markdown links open in the same tab. Nothing to write in the content for any of this. */ -}}
 {{- $u := .Destination -}}
+{{- $texte := .Text | string -}}
 {{- if and (hasPrefix $u "/") (not (hasPrefix $u "//")) }}{{ $u = partial "lien" $u }}{{ end -}}
-<a href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- /* a bare address as text: drop https://, www. and the last slash; a long path becomes "…" */ -}}
+{{- $brut := $texte | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- if and (findRE `^(https?://|www\.)\S+$` $brut 1) (or (eq $brut .Destination) (eq (printf "https://%s" $brut) .Destination) (eq (printf "http://%s" $brut) .Destination) (eq (replaceRE `/$` "" $brut) (replaceRE `/$` "" .Destination))) -}}
+  {{- $court := $brut | replaceRE `^https?://` "" | replaceRE `^www\.` "" | replaceRE `[?#].*$` "" | replaceRE `/+$` "" -}}
+  {{- if gt (len $court) 45 -}}
+    {{- $morceaux := split $court "/" -}}
+    {{- $court = printf "%s/…" (index $morceaux 0) -}}
+    {{- /* the last part of the address tells the links of one site apart: "rts.ch/…/prison-1-5-en-colonie-fermee" */ -}}
+    {{- with after 1 $morceaux }}{{ with last 1 . }}{{ $fin := index . 0 | replaceRE `(-\d{5,})?\.html?$` "" }}
+      {{- if gt (strings.RuneCount $fin) 40 }}{{ $fin = printf "%s…" (substr $fin 0 40) }}{{ end }}
+      {{- $court = printf "%s/…/%s" (index $morceaux 0) $fin }}{{ end }}{{ end -}}
+  {{- end -}}
+  {{- $texte = $court | htmlEscape -}}
+{{- end -}}
+{{- $texte = partial "etiquette-pdf" (dict "lien" .Destination "texte" $texte) -}}
+<a href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ $texte | safeHTML }}</a>
 {{- /* keep: no trailing newline */ -}}

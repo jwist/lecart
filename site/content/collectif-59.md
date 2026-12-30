@@ -72,7 +72,7 @@ Mais depuis 2007, un ajout à l’alinéa 3 autorise l’exécution de mesures t
 
 {{% colonnes %}}
 
-Le Tribunal fédéral l’a rappelé dans deux arrêts récents ([*7 oct. 7B\_278/2025*](https://juriup.ch/jurisprudence/tf/7b-278-2025/) et [*13 nov. 2025 7B\_551/2025*)](https://search.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?lang=fr&type=show_document&highlight_docid=aza://13-11-2025-7B_551-2025&print=yes) : la prison ne peut remplacer un établissement de soins.
+Le Tribunal fédéral l’a rappelé dans deux arrêts récents ([7 octobre 2025, 7B\_278/2025](https://juriup.ch/jurisprudence/tf/7b-278-2025/) et [13 novembre 2025, 7B\_551/2025](https://search.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?lang=fr&type=show_document&highlight_docid=aza://13-11-2025-7B_551-2025&print=yes)) : la prison ne peut remplacer un établissement de soins.
 
 Le TF a notamment jugé que l’exécution d’une mesure thérapeutique en milieu ouvert à la [Colonie ouverte](https://www.vd.ch/securite/penitentiaire/etablissements-penitentiaires/etablissements-de-la-plaine-de-lorbe) de la Plaine de l’Orbe ne repose sur aucune base légale.
 
@@ -93,7 +93,7 @@ Elle donne énormément de son temps à notre cause et au traitement de nos doss
 
 *déclarant le placement à la Colonie ouverte des EPO illégal.*
 
-![](/uploads/2026/08/Sortie.png)
+![Photo de groupe de la sortie de fin d’année 2025](/uploads/2026/08/Sortie.png)
 
 *De gauche à droite* : Catherine Favre, Huguette Wist, Madeleine Pont, Kathrin Gruber, Karen Hafsett Nye.
 
@@ -101,9 +101,9 @@ Elle donne énormément de son temps à notre cause et au traitement de nos doss
 
 <div class="liens-discrets">
 
-{{< lien-discret lien="/victoire-au-tribunal-federal/" >}}Commentaire et résumé-Arrêt_TF_7.10.2025 de C. Favre{{< /lien-discret >}}
+{{< lien-discret lien="/victoire-au-tribunal-federal/" >}}Commentaire de l’arrêt du Tribunal fédéral du 7 octobre 2025, par Catherine Favre{{< /lien-discret >}}
 {{< lien-discret lien="/entre-logique-therapeutique-et-logique-carcerale/" >}}Entre logique thérapeutique et logique carcérale, une impasse structurelle{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/Article-24HEURES-28.11.2025-Trouble-mental-et-prison.pdf" >}}24Heures-28.11.2025 de Flavienne Wahli Di Matteo{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/11/Article-24HEURES-28.11.2025-Trouble-mental-et-prison.pdf" >}}Article de Flavienne Wahli Di Matteo, *24 heures*, 28 novembre 2025{{< /lien-discret >}}
 {{< lien-discret lien="https://jusletter.weblaw.ch/juslissues/2024/1215/la-sante-des-prisonn_76ee465358.html__ONCE&login=false" >}}La santé en prison – Arrêt de la Cour européenne des droits de l’homme, 21 octobre 2024{{< /lien-discret >}}
 
 </div>
@@ -112,17 +112,15 @@ Elle donne énormément de son temps à notre cause et au traitement de nos doss
 
 À travers quelques situations emblématiques, portées par le courage et la détermination de proches et de leur patient-détenu, le Collectif 59 met en lumière les dérives de l’art. 59 al. 3 CPS.
 
-Ces Affaires, que nous pouvons présenter publiquement, sont la voix de celles et ceux qui vivent l’injustice d’une mesure exécutée en prison. Elles incarnent notre volonté de rendre la justice plus humaine. Aux côtés des patients-détenus et de leurs proches, L’ÉCART cherche des réponses concrètes : maintenant, ensemble, que fait-on, où va-t-on, avec qui ? En constituant un réseau autour de chaque Affaire, L’ÉCART coordonne les ressources disponibles et apporte soutien, conseils et expertise — sociale, psychiatrique et judiciaire — en collaboration avec son avocate, Me Kathrin Gruber. En un premier temps, Christian\*, accompagné de ses proches, s’est engagé activement pour témoigner publiquement de son parcours carcéral. Puis d’autres patients-détenus avec leurs proches sortent aussi courageusement de l’ombre.
-
-Vous retrouverez dans cette rubrique le récit de certaines de ces « Affaires ».
+Ces Affaires, que nous pouvons présenter publiquement, sont la voix de celles et ceux qui vivent l’injustice d’une mesure exécutée en prison. Elles incarnent notre volonté de rendre la justice plus humaine. Aux côtés des patients-détenus et de leurs proches, L’ÉCART cherche des réponses concrètes : maintenant, ensemble, que fait-on, où va-t-on, avec qui ? En constituant un réseau autour de chaque Affaire, L’ÉCART coordonne les ressources disponibles et apporte soutien, conseils et expertise (sociale, psychiatrique et judiciaire) en collaboration avec son avocate, Me Kathrin Gruber. En un premier temps, Christian\*, accompagné de ses proches, s’est engagé activement pour témoigner publiquement de son parcours carcéral. Puis d’autres patients-détenus avec leurs proches sortent aussi courageusement de l’ombre.
 
 *\*pseudonyme*
 
-### Les Affaires
+Vous retrouverez dans cette rubrique le récit de certaines de ces « Affaires ».
 
 {{< liste-articles categorie="affaires" style="grille" >}}
 
-## L’Univers de … {#univers-de .bande}
+## L’Univers de… {#univers-de .bande}
 
 Ils dessinent, écrivent et témoignent de leur expérience de vie à travers de multiples formes d’expression. **Certains s’évadent dans des univers artistiques imaginaires**, d’autres racontent leur journée sous mesure thérapeutique en prison (art. 59 al.3 CPS). Une mesure qui les maintient en détention pour une durée indéterminée.
 
@@ -137,6 +135,8 @@ L’ÉCART encourage la production de ces patients détenus. **Cette rubrique le
 ## Témoignages {#temoignages}
 
 {{< liste-articles categorie="temoignages" style="grille" lignes="1" >}}
+
+{{% masque %}}
 
 ## Assurances sociales et détention {#assurances}
 
@@ -161,3 +161,5 @@ Dossier bientôt disponible
 ## Adresses utiles {#adresses-utiles}
 
 Dossier bientôt disponible
+
+{{% /masque %}}

@@ -14,4 +14,6 @@ description: "Le témoignage de la maman de Christian sur le parcours de son fil
 
 Veuillez trouver ci-dessous son témoignage :
 
-{{< bouton lien="/uploads/2026/09/Temoignage-de-la-maman-de-Christian.pdf" >}}Le Témoignage{{< /bouton >}}
+{{< bouton lien="/uploads/2026/09/Temoignage-de-la-maman-de-Christian.pdf" >}}Lire le témoignage (PDF){{< /bouton >}}
+
+*\* Pseudonyme*

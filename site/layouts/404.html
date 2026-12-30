@@ -9,7 +9,15 @@
     <form action="{{ "/recherche/" | partial "lien" }}" method="get" class="filtre">
       <label for="q404">Rechercher sur le site</label>
       <input id="q404" type="search" name="q">
+      <button type="submit" class="btn">Rechercher</button>
     </form>
+    {{/* three ways on for a lost visitor (audit NAV-13) */}}
+    <p>Vous cherchiez peut-être&nbsp;:</p>
+    <div class="liens-discrets">
+      {{ partial "lien-discret.html" (dict "lien" "/actions-concretes/#groupe-de-proches" "texte" "Le Groupe de Proches") }}
+      {{ partial "lien-discret.html" (dict "lien" "/coordonnees/" "texte" "Nous contacter") }}
+      {{ partial "lien-discret.html" (dict "lien" "/soutenir/" "texte" "Soutenir L’ÉCART") }}
+    </div>
     <p><a class="btn" href="{{ "/" | partial "lien" }}">Retour à l’accueil</a></p>
   </div>
 </section>

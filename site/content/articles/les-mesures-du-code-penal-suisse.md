@@ -10,7 +10,7 @@ auteur: "Mélissa Staecheli – Madeleine Pont, avec la collaboration de Me Kath
 pdf: "/uploads/2026/03/Brochure-Les-mesures-du-CPS-mars2026.pdf"
 categories:
 - non-classe
-description: "Trouble mental et délits : les mesures thérapeutiques et l’internement prévus par le Code pénal suisse, expliqués avec Me Kathrin Gruber. Article paru dans REISO en 2018, mis à jour en 2026."
+description: "Les mesures thérapeutiques et l’internement du Code pénal suisse, expliqués avec Me Kathrin Gruber. Paru dans REISO en 2018, mis à jour en 2026."
 ---
 
 Créée le 25 juin 2025, l’association romande L’ÉCART – Trouble Mental et Prison prend la relève de l’Action Maladie Psychique et Prison du Graap-A. Elle continue de défendre les droits et les intérêts des personnes atteintes de troubles mentaux sous main de justice, aux côtés de leurs proches. C’est pourquoi L’ÉCART réédite cette brochure dont les informations sont toujours d’actualité.

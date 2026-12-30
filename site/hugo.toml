@@ -37,7 +37,7 @@ timeZone = "Europe/Zurich"
 
 [params]
   description = "Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches."
-  logo = "/uploads/2026/11/cropped-Capture-decran-2026-11-09-a-15.10.51.png"
+  logo = "/uploads/2026/11/logo-lecart-450.webp"
   adresse = ["L’ÉCART – Trouble Mental et Prison", "Route de Pampigny 25", "1143 Apples"]
   email = "contact@lecart.ch"
   telephone = "+41 79 156 37 70"
@@ -74,16 +74,8 @@ timeZone = "Europe/Zurich"
     url = "/#actualites"
     weight = 1
   # "Agenda" (weight 2) is declared in content/events.md, and hidden with that page
-  [[menus.main]]
-    parent = "accueil"
-    name = "Des Actions concrètes"
-    url = "/#actions-concretes"
-    weight = 3
-  [[menus.main]]
-    parent = "accueil"
-    name = "Le Collectif 59"
-    url = "/#collectif-59"
-    weight = 4
+  # "Des Actions concrètes" (/#actions-concretes) and "Le Collectif 59" (/#collectif-59) are not here: the
+  # same words already lead to their own pages in the menu (audit NAV-04).
   [[menus.main]]
     parent = "accueil"
     name = "Des Partenaires"
@@ -122,9 +114,14 @@ timeZone = "Europe/Zurich"
     weight = 5
   [[menus.main]]
     parent = "actions"
-    name = "Festival Film 04.2025"
+    name = "Festival de Film avril 2025"
     url = "/actions-concretes/#festival-04-25"
     weight = 6
+  [[menus.main]]
+    parent = "actions"
+    name = "La presse"
+    url = "/actions-concretes/#presse"
+    weight = 7
 
   [[menus.main]]
     identifier = "collectif"
@@ -146,21 +143,23 @@ timeZone = "Europe/Zurich"
     name = "Témoignages"
     url = "/collectif-59/#temoignages"
     weight = 3
-  [[menus.main]]
-    parent = "collectif"
-    name = "Assurances sociales et détention"
-    url = "/collectif-59/#assurances"
-    weight = 4
-  [[menus.main]]
-    parent = "collectif"
-    name = "Documentation"
-    url = "/collectif-59/#documentation"
-    weight = 5
-  [[menus.main]]
-    parent = "collectif"
-    name = "Adresses utiles"
-    url = "/collectif-59/#adresses-utiles"
-    weight = 6
+  # Hidden until they have content, like their sections in content/collectif-59.md (audit READ-06):
+  # to show one again, remove the "# " in front of its five lines and its {{% masque %}} in the page.
+  # [[menus.main]]
+  #   parent = "collectif"
+  #   name = "Assurances sociales et détention"
+  #   url = "/collectif-59/#assurances"
+  #   weight = 4
+  # [[menus.main]]
+  #   parent = "collectif"
+  #   name = "Documentation"
+  #   url = "/collectif-59/#documentation"
+  #   weight = 5
+  # [[menus.main]]
+  #   parent = "collectif"
+  #   name = "Adresses utiles"
+  #   url = "/collectif-59/#adresses-utiles"
+  #   weight = 6
 
 
   [[menus.main]]
@@ -175,24 +174,29 @@ timeZone = "Europe/Zurich"
     weight = 1
   [[menus.main]]
     parent = "association"
+    name = "La Coordinatrice"
+    url = "/association/#coordinatrice"
+    weight = 2
+  [[menus.main]]
+    parent = "association"
     name = "L’Équipe"
     url = "/association/#equipe"
-    weight = 2
+    weight = 3
   [[menus.main]]
     parent = "association"
     name = "Les Archives"
     url = "/association/#archives"
-    weight = 3
+    weight = 4
   [[menus.main]]
     parent = "association"
-    name = "Historique"
+    name = "Les racines de L’ÉCART"
     url = "/association/#historique"
-    weight = 4
+    weight = 5
   [[menus.main]]
     parent = "association"
     name = "Documents"
     url = "/documents/"
-    weight = 5
+    weight = 6
 
   [[menus.main]]
     identifier = "contact"

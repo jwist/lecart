@@ -14,4 +14,4 @@ description: "Le témoignage d’une visiteuse de prison (2023)."
 
 Retrouvez ci-dessous son témoignage :
 
-{{< bouton lien="/uploads/2026/09/No5-Temoignage-dune-visiteuse-de-prison-2023.pdf" >}}Le Témoignage{{< /bouton >}}
+{{< bouton lien="/uploads/2026/09/No5-Temoignage-dune-visiteuse-de-prison-2023.pdf" >}}Lire le témoignage (PDF){{< /bouton >}}

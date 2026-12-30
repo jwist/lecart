@@ -7,7 +7,7 @@ description: "L’ÉCART – Trouble Mental et Prison, association romande sans 
 url: /association/
 ---
 
-## L’ÉCART - Trouble Mental et Prison
+## L’ÉCART – Trouble Mental et Prison {#organisation}
 
 ### L’Organisation
 
@@ -21,9 +21,9 @@ Son fonctionnement repose sur un principe central : **l’équivalence** entre
 
 <div class="liens-discrets">
 
-{{< lien-discret lien="/uploads/2025/10/StatutsEcart-v2-signes-copie.docx.pdf" >}}Les Statuts – Version imprimable en pdf{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2025/10/StatutsEcart-v2-signes-copie.docx.pdf" >}}Les Statuts de L’ÉCART{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/09/No1-Rapport-dactivite-2025-.pdf" >}}Rapport d’Activité de L’ÉCART 2025{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/10/z-Bilan-2025-Graap-Fondation-RA-Groupe-de-soutien-des-proches-copie.pdf" >}}BILAN des activités Groupe de Proches – Graap-Fondation-2025{{< /lien-discret >}}
+{{< lien-discret lien="/uploads/2026/10/z-Bilan-2025-Graap-Fondation-RA-Groupe-de-soutien-des-proches-copie.pdf" >}}Bilan des activités 2025 du Groupe de Proches, Graap-Fondation{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/11/z28-Bref-historique-dAMPP.pdf" >}}Bref historique de l’Action Maladie Psychique et Prison{{< /lien-discret >}}
 
 </div>
@@ -60,7 +60,7 @@ En 2025, à la dissolution du Graap‑Association, elle prend la présidence de 
 
 {{% /accordeon %}}
 
-{{% accordeon titre="Madeleine Pont et le Graap à l'honneur" %}}
+{{% accordeon titre="Madeleine Pont et le Graap à l’honneur" %}}
 
 <div class="cartes">
 
@@ -105,7 +105,7 @@ Nelly Perey, Présidente
 
 Figure charismatique de l’assistance sociale, Madeleine Pont crée à Lausanne, le 14 janvier 1987, le Graap. Soit le Groupe romand d’accueil et d’action psychiatrique. Œuvrant alors à Pro Mente Sana, elle est frappée par la souffrance et les « traitements inacceptables » qu’endurent ceux que l’on appelle encore les « fous ». Trente-et-un ans plus tard, le Graap demeure, avec ses cinq centres en Suisse romande, ce lieu d’entraide et de solidarité qu’avait rêvé cette femme à la force tranquille. Le combat de toute une vie, un engagement humaniste et militant afin d’« aider à mieux vivre ». A Jérôme Galichet qui l’interroge, Madeleine Pont confie les rencontres qui l’ont marquée et, en particulier, celle avec le Père Joseph Wresinski, fondateur du Mouvement ATD Quart Monde. « Pour les gens qui sont dans la misère, c’est moins de la soupe qu’il faut leur donner mais un projet de civilisation » lui avait-il dit. De cette conviction, Madeleine Pont a fait son credo.
 
-Accès au film : <https://www.plansfixes.ch/films/madeleine-pont/>
+Accès au film : [Madeleine Pont, sur le site de Plans-Fixes](https://www.plansfixes.ch/films/madeleine-pont/)
 
 {{% /accordeon %}}
 
@@ -149,7 +149,7 @@ Visites aux détenus, accompagnement de proches, rédaction de récits de vie et
 
 {{% /colonnes %}}
 
-## La Coordinatrice {.bande-grise}
+## La Coordinatrice {#coordinatrice .bande-grise}
 
 {{% colonnes rapport="1-1-1" %}}
 
@@ -321,9 +321,13 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 ## Les Archives {#archives}
 
-{{% accordeon titre="Newsletters de l'AMPP de 2021 - juin 2025 (Rubrique en construction)" %}}
+{{% masque %}}
+
+{{% accordeon titre="Newsletters de l’AMPP de 2021 à juin 2025 (Rubrique en construction)" %}}
 
 {{% /accordeon %}}
+
+{{% /masque %}}
 
 {{% accordeon titre="Action Maladie Psychique et Prison" %}}
 
@@ -361,7 +365,7 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 <div class="liens-discrets">
 
-{{< lien-discret lien="https://www.24heures.ch/prisons-des-elues-vaudoises-reagissent-a-la-condamnation-de-la-suisse-par-la-cedh-746701932641" note="24 Heures, article du 13 mars 2024" >}}La Suisse condamnée par la CEDH — Manque de soins en prison : des élues vaudoises réagissent{{< /lien-discret >}}
+{{< lien-discret lien="https://www.24heures.ch/prisons-des-elues-vaudoises-reagissent-a-la-condamnation-de-la-suisse-par-la-cedh-746701932641" note="24 Heures, article du 13 mars 2024" >}}La Suisse condamnée par la CEDH – Manque de soins en prison : des élues vaudoises réagissent{{< /lien-discret >}}
 {{< lien-discret lien="https://epaper.24heures.ch/read/124/124/2024-03-25/2" note="24 Heures, article du 25 mars 2024" >}}Soins en prison – Derrière les barreaux, des détenus prisonniers de leur santé{{< /lien-discret >}}
 {{< lien-discret lien="https://www.24heures.ch/les-prisons-suisses-epinglees-par-la-cedh-nicolas-queloz-critique-le-systeme-863315416822" note="24 Heures, article du 16 avril 2024" >}}Nos juges appliquent le droit un peu à la va-vite{{< /lien-discret >}}
 
@@ -369,13 +373,17 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 {{% /accordeon %}}
 
+{{% masque %}}
+
 {{% accordeon titre="Publications diverses (Rubrique en construction)" %}}
 
 Rubrique en construction.
 
 {{% /accordeon %}}
 
-{{% accordeon titre="Rapports d'activités du Graap-Association" %}}
+{{% /masque %}}
+
+{{% accordeon titre="Rapports d’activités du Graap-Association" %}}
 
 <div class="liens-discrets">
 
@@ -436,10 +444,6 @@ Le 11e Café Prison « Santé psychique et prison : place et rôle des proches �
 
 Le Service de la Santé publique a sollicité la participation de proches de patients psychiques à un groupe de travail sur le Plan de Crise Conjoint (PCC).
 
-**Août**
-
-Participation au Forum de Politique Sociale (ForPolSoc) et à l’AG des délégués d’AGILE
-
 **Juin**
 
 Annulation de l’Assemblée Générale prévue le 23 juin ; Election du comité législature 2020-2022 par courrier ; la nouvelle Présidente élue est Dominique Hafner
@@ -449,6 +453,10 @@ Annulation de l’Assemblée Générale prévue le 23 juin ; Election du comité
 Piquenique du groupe Facebook « Même pas seul(e) » (176 membres actuellement)
 
 À la suite du départ de Madeleine Pont et de Nelly Perey, Dominique Hafner présidente de l’Association, et Colette Brunner vice-présidente, ont rejoint le Conseil de Fondation du Graap-F
+
+**Août**
+
+Participation au Forum de Politique Sociale (ForPolSoc) et à l’AG des délégués d’AGILE
 
 **Octobre**
 
@@ -608,7 +616,7 @@ Jean-Pierre Zbinden reprend la direction générale du Graap.
 
 25<sup>ème</sup> assemblée générale du Graap. Madeleine Pont est élue présidente
 
-Officialisation des 2 entités du Graap : Graap-Association   — Graap-Fondation
+Officialisation des 2 entités du Graap : Graap-Association – Graap-Fondation
 
 **5 novembre**
 

@@ -33,7 +33,7 @@
 <p class="carte-rencontre-date"><a class="ajout-agenda" href="{{ $ics }}" download="lecart-{{ $jour }}.ics" title="Ajouter à mon agenda" aria-label="Ajouter le {{ $date }} à mon agenda"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg></a><time datetime="{{ $jour }}">{{ partial "exposant" $date }}</time></p>
 <div class="carte-texte">
 <h4>{{ partial "exposant" .titre }}</h4>
-{{- with .texte }}<p class="programme-texte">{{ . }}</p>{{ end }}
+{{- with .texte }}<p class="programme-texte">{{ partial "exposant" . }}</p>{{ end }}
 {{- with $page }}
 <p class="carte-rencontre-lien"><a href="{{ .RelPermalink }}">Pour en savoir plus</a></p>{{ end }}
 </div>

@@ -1,0 +1,20 @@
+{{- /* The label of a link to a PDF says so, with the size of the file (audit READ-09, A11Y-20, PERF-03):
+         "Statuts"           becomes "Statuts (PDF, 240 Ko)"
+         "Programme (PDF)"   becomes "Programme (PDF, 1,2 Mo)"
+         "Télécharger le PDF" becomes "Télécharger le PDF (1,2 Mo)"
+       Takes (dict "lien" address "texte" label as HTML); returns the label, unchanged when the link is
+       not a PDF. The size is read from the file at each build (partials/taille-pdf.html); a PDF of another
+       site gets "(PDF)" only. Used by lien-discret.html, boite-lien and the Markdown links. */ -}}
+{{- $texte := string (.texte | default "") -}}
+{{- $lien := replaceRE `[#?].*$` "" (.lien | default "") -}}
+{{- if strings.HasSuffix (lower $lien) ".pdf" -}}
+  {{- $taille := partial "taille-pdf" $lien -}}
+  {{- if findRE `\(PDF\)\s*$` $texte 1 -}}
+    {{- with $taille }}{{ $texte = replaceRE `\(PDF\)\s*$` (printf "(PDF, %s)" .) $texte }}{{ end -}}
+  {{- else if findRE `(?i)\bpdf\b` ($texte | plainify) 1 -}}
+    {{- with $taille }}{{ $texte = printf "%s (%s)" $texte . }}{{ end -}}
+  {{- else -}}
+    {{- $texte = printf "%s (PDF%s)" $texte (cond (ne $taille "") (printf ", %s" $taille) "") -}}
+  {{- end -}}
+{{- end -}}
+{{- return $texte -}}

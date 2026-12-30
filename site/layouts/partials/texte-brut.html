@@ -1,0 +1,4 @@
+{{- /* Markdown of a data file as plain text, for a description: "**Mme X** : [site](https://…)" becomes
+       "Mme X : site". For content/rencontres/_content.gotmpl, where markdownify cannot run yet. */ -}}
+{{- $t := (string .) | replaceRE `!\[[^\]]*\]\([^)]*\)` "" | replaceRE `\[([^\]]*)\]\([^)]*\)` "$1" | replaceRE `[*_]+` "" | replaceRE `\\\s*\n` " " | replaceRE `\s+` " " | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- return $t -}}

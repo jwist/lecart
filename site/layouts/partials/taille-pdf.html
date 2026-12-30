@@ -1,0 +1,17 @@
+{{- /* The size of a PDF of the site, written the French way: "240 Ko", "5,4 Mo" (audit PERF-03).
+       Takes the link as written in the content ("/uploads/2026/08/x.pdf"); returns "" for a PDF of
+       another site or a file not found. Read at each build, so a lighter file shows its new size. */ -}}
+{{- $t := "" -}}
+{{- $lien := . | default "" -}}
+{{- if and (hasPrefix $lien "/uploads/") (strings.HasSuffix (lower $lien) ".pdf") -}}
+  {{- $f := path.Join "static" (urls.PathUnescape (strings.TrimPrefix "/" $lien)) -}}
+  {{- if fileExists $f -}}
+    {{- $o := (os.Stat $f).Size -}}
+    {{- if lt $o 1000000 -}}
+      {{- $t = printf "%d Ko" (int (math.Max 1 (math.Round (div $o 1000.0)))) -}}
+    {{- else -}}
+      {{- $t = replace (printf "%.1f Mo" (div $o 1000000.0)) "." "," -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $t -}}

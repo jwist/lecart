@@ -46,9 +46,9 @@ Comment Raphaël se voit-il dans quelques années ? Arrive-t-il à se projeter ?
 
 Ce sens de l’autodérision, Raphaël le cultive dans ses dessins inspirés des mangas japonais. En prison, il noircissait des milliers de feuillets d’un trait affuté. « Maintenant, je dessine surtout quand ça va mal. » Cela veut dire encore bien trop souvent. Mais quand le soleil revient, il travaille à la réalisation d’une bande dessinée en 8 volumes. Deux tomes sont déjà prêts. Des histoires de super-héros combattant pour la justice dans un univers hostile. Des histoires qui finissent bien. CFA
 
-![](/uploads/2026/09/image001.png)
+![Couverture de la BD « 59, l’article de la honte », dessinée par Raphaël](/uploads/2026/09/image001.png)
 
-« [*59, l’article de la honte*](/uploads/2023/11/59-Larticle-de-la-honte-BD.pdf)», BD réalisée par Raphaël
+« [*59, l’article de la honte*](/uploads/2023/11/59-Larticle-de-la-honte-BD.pdf) », BD réalisée par Raphaël
 
 ## Des effets dévastateurs
 

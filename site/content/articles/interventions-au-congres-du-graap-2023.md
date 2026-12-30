@@ -14,7 +14,7 @@ description: "Congrès du Graap des 10 et 11 mai 2023, « Lieux de vie et transi
 
 Congrès GRAAP – Lieux de vie et transitions – 10 et 11 mai 2023
 
-*Lieux de vie instables et précaires — impact sur la santé mentale*
+*Lieux de vie instables et précaires : impact sur la santé mentale*
 
 *les exemples de la rue et de la prison*
 
@@ -22,4 +22,4 @@ Congrès GRAAP – Lieux de vie et transitions – 10 et 11 mai 2023
 
 *et d’une proche AMPP*
 
-{{< bouton lien="/uploads/2026/09/3-Interventions-au-Congres-du-Graap-2023.pdf" >}}L’article{{< /bouton >}}
+{{< bouton lien="/uploads/2026/09/3-Interventions-au-Congres-du-Graap-2023.pdf" >}}Lire l’article (PDF){{< /bouton >}}

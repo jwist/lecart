@@ -1,11 +1,18 @@
 {{/* One page per rencontre of data/rencontres.yaml, at /event/<adresse>/ ([permalinks] rencontres).
      The page layout is layouts/rencontres/single.html. The meeting day is not the page's date:
-     Hugo does not publish pages dated in the future. */}}
+     Hugo does not publish pages dated in the future.
+     The description (search results, sharing) is made from the entry: title, date, place and theme,
+     under 160 characters (audit PERF-08). */}}
 {{ range hugo.Data.rencontres.rencontres }}
+  {{ $desc := printf "%s, %s" (partial "texte-brut" .titre) (partial "rencontre-dates" . | replaceRE `^Du ` "du ") }}
+  {{ with .lieu }}{{ $desc = printf "%s, %s" $desc (partial "texte-brut" . | replaceRE `^À ` "à ") }}{{ end }}
+  {{ $desc = printf "%s." $desc }}
+  {{ with .theme }}{{ $t := partial "texte-brut" . }}{{ if not (strings.Contains $desc $t) }}{{ $desc = printf "%s %s" $desc (replaceRE `([^.!?…])$` "$1." $t) }}{{ end }}{{ end }}
   {{ $.AddPage (dict
       "path" .adresse
       "title" .titre
       "kind" "page"
-      "params" (dict "rencontre" . "description" (printf "%s, %s" .titre (partial "rencontre-dates" .)) "image" .image)
+      "description" ($desc | truncate 160)
+      "params" (dict "rencontre" . "image" .image)
   ) }}
 {{ end }}
