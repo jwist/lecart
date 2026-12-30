@@ -133,6 +133,14 @@ check("RSS feed is valid XML with items", len(rss.findall(".//item")) > 0, f"{le
 noalt = [f"{f.relative_to(PUB)}: {i.get('src')}" for f, s in real.items() for i in s.find_all("img") if i.get("alt") is None]
 check("every <img> has an alt attribute", not noalt, "\n      ".join(noalt[:20]))
 
+# 7b. no script written into a page: the security policy (head.html, script-src 'self') blocks it without a word
+#     (the old-address redirect of the 404 page stopped working that way after the audit). JSON-LD is data, allowed.
+inline = sorted({f"{f.relative_to(PUB)}: {'<script>' if t.name == 'script' else t.name + ' ' + a}"
+                 for f, s in pages.items()
+                 for t in s.find_all(True)
+                 for a in ([None] if t.name == "script" and not t.get("src") and t.get("type") not in ("application/ld+json", "application/json") else [k for k in t.attrs if k.startswith("on")])})
+check("no script or onclick written into a page (blocked by the security policy)", not inline, "\n      ".join(inline[:20]))
+
 # 8. third-party hosts the pages load or link to
 loads = {h: k for h, k in ext_hosts.items() if any(not x.startswith("a[") for x in k)}
 check("third-party resources loaded by pages (expected: Infomaniak newsletter, Google's calendar view on the Agenda page; forms/calendar data go to the mock here)",
