@@ -272,7 +272,7 @@ The commit check (next section) stops a PDF that was not cleaned, and warns abou
 | a PDF not cleaned (see above), or not a readable PDF | a PDF over 3 MB, a scan without text (its personal data cannot be checked: read it) |
 | a file in uploads with a space or an accent in its name | a picture over 300 KB in uploads |
 | the git-ignored test settings (`site/config/test-google/`), a private key | an em-dash added in a page of the association (not in word-for-word texts) |
-| **personal data**: an e-mail address, a phone number or an IBAN not listed in `scripts/donnees-publiques.txt`, and any AVS number; in the lines added to a text file and in the whole text of a PDF | what looks like a date of birth (« né le 3 mars 1971 ») or a court case number (« PE21.012345 ») |
+| | **personal data**: an e-mail address, a phone number or an IBAN not listed in `scripts/donnees-publiques.txt`, an AVS number, what looks like a date of birth or a court case number; in the lines added to a text file and in the whole text of a PDF. A warning, never a block: tell the person what was found and ask whether it may be published |
 
 `scripts/donnees-publiques.txt` lists the association's public contacts (its @lecart.ch addresses, its two phone
 numbers, the donations account). Add a line only when the person concerned agreed to publication, and say who

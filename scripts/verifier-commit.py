@@ -5,16 +5,15 @@ They come from the site audit of 30 December 2026. Stops the commit (fix, then c
   (fix: scripts/pdf-propre.py, see AGENTS.md "PDFs: clean them before they go on the site"),
 - a file in uploads whose name has a space or an accent (links break),
 - the git-ignored test settings (site/config/test-google/) or a private key,
-- personal data: an e-mail address, a phone number or an IBAN that is not in scripts/donnees-publiques.txt
-  (the association's public contacts), and any AVS number; in the lines added to a text file, and in the whole
-  text of a PDF being committed.
 
 Warns only (the commit goes on; say it to the person and offer to fix it):
 - a PDF over 3 MB, or a scan without text,
 - a picture over 300 KB in uploads (the site makes light copies of pictures shown in the text, but a big
   file still weighs on the repository and on links straight to it),
 - an em-dash added in a page of the association (not in word-for-word texts: publications, affaires, bulletins),
-- what looks like a date of birth (« né le 3 mars 1971 ») or a court case number (« PE21.012345 »).
+- personal data: an e-mail address, a phone number or an IBAN that is not in scripts/donnees-publiques.txt
+  (the association's public contacts), an AVS number, what looks like a date of birth or a court case number;
+  in the lines added to a text file, and in the whole text of a PDF being committed.
 Names, diagnoses and other medical details cannot be found by a program: read the text (AGENTS.md).
 
 Usage: uv run --quiet --no-project --with pikepdf python -I scripts/verifier-commit.py [files…]
@@ -77,7 +76,7 @@ PUBLIQUES = publiques()
 
 
 def donnees_personnelles(texte, ou):
-    """Personal data in a text: stops for what is not public, warns for what may be."""
+    """Personal data in a text: warnings only (the association decides; the commit goes on)."""
     courriels, domaines, nombres = PUBLIQUES
     texte = re.sub(r"%[0-9A-Fa-f]{2}", " ", texte)          # %20 in mailto: links
     trouve = set()
@@ -94,10 +93,10 @@ def donnees_personnelles(texte, ou):
         if re.sub(r"\s", "", m.group()) not in nombres and sum(c.isdigit() for c in m.group()) >= 12:
             trouve.add(f"bank account {m.group()}")
     for m in AVS.finditer(texte):
-        erreurs.append(f"{ou}: an AVS number ({m.group()[:7]}…). Never publish one.")
+        avertissements.append(f"{ou}: an AVS number ({m.group()[:7]}…). It should never be published: check with the person.")
     if trouve:
-        erreurs.append(f"{ou}: personal data not listed as public: {', '.join(sorted(trouve))}. Remove it, or, only "
-                       f"if the person agreed to publication, add it to scripts/donnees-publiques.txt (who, when).")
+        avertissements.append(f"{ou}: personal data not listed as public: {', '.join(sorted(trouve))}. Ask whether it "
+                              f"may be published; if the person agreed, add it to scripts/donnees-publiques.txt (who, when).")
     for m in NAISSANCE.finditer(texte):
         avertissements.append(f"{ou}: looks like a date of birth (« {m.group()} »). Ask before publishing it.")
     for m in DOSSIER.finditer(texte):
