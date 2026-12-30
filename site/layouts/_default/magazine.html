@@ -31,9 +31,11 @@
        width="{{ $defaut.Width }}" height="{{ $defaut.Height }}" alt="" fetchpriority="high" style="object-position: {{ $image.position | safeCSS }}"></div>
   {{ end }}
   <div class="magazine-colonne magazine-texte">
+    {{ partial "lecture/rail" . }}
     {{ range partial "sections" .Content }}
     <section{{ with .classes }} class="{{ . }}"{{ end }}>{{ .html | safeHTML }}</section>
     {{ end }}
   </div>
+  <div class="magazine-colonne">{{ partial "lecture/fin" . }}</div>
 </article>
 {{ end }}

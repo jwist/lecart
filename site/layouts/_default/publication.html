@@ -19,11 +19,14 @@
   </header>
   {{ if and (or $affaire $bulletin) (ne .Params.image_en_page false) }}{{ with .Params.image }}<figure class="publication-image"><img src="{{ . | partial "lien" }}" alt="">{{ with $.Params.legende }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
   <div class="magazine-colonne magazine-texte">
+    {{ partial "lecture/rail" . }}
     {{/* no lone "?" or "»" at the start of a line */}}
     {{ $html := .Content | replaceRE ` ([?!;:»])` "&nbsp;$1" | replaceRE `« ` "«&nbsp;" }}
     {{ range partial "sections" $html }}
     <section{{ with .classes }} class="{{ . }}"{{ end }}>{{ .html | safeHTML }}</section>
     {{ end }}
   </div>
+  <div class="magazine-colonne">{{ partial "lecture/fin" . }}</div>
+  {{ partial "lecture/a-lire" . }}
 </article>
 {{ end }}

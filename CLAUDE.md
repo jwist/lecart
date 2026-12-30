@@ -26,6 +26,7 @@ personal address into it.
 | Menu, contact details, site settings | `site/hugo.toml` |
 | Settings per build | `site/config/pages/` (GitHub Pages preview), `site/config/poc/` (local, against the mock) |
 | Templates and blocks | `site/layouts/` (`shortcodes/` are the blocks used in the text) |
+| Reading bar, share links, « À lire aussi » under each article | `site/layouts/partials/lecture/` (rules in AGENTS.md, "Reading an article") |
 | Styles and scripts | `site/assets/css/main.css`, `site/assets/js/` |
 | Form handler (Google Apps Script) | `apps-script/Code.gs`, tests in `apps-script/test.mjs` |
 | Local stand-in for Google | `mock/server.mjs` (port 8788) |

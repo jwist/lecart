@@ -237,6 +237,26 @@ is found by search engines much more easily. Ask before keeping them.
 The look is in `assets/css/main.css`, "publications and affaires" and "bulletins of the Groupe de Proches"; the template is
 `layouts/_default/publication.html`.
 
+## Reading an article: reading bar, share links, « À lire aussi »
+
+Chosen by the association in December 2026 (mockup C), on every article: publications, affaires, bulletins,
+testimonies, « L'univers de… » and the long articles (`magazine`). Nothing to write in the front matter.
+
+- **Reading bar**: a thin green line under the menu, which grows as the reader goes through the text (the text
+  only, not the banner or the footer). CSS only (scroll-driven animation); a browser without support (Firefox
+  for now) shows no bar, and nothing breaks.
+- **Share links**: copy the link, e-mail, WhatsApp, Facebook, LinkedIn. Plain links: nothing is loaded from
+  these networks before a click, so no cookie and no change to the privacy policy. From 1280px wide they stand
+  in a column on the right of the text and stay in view while reading; on smaller screens they come under the
+  text. Instagram has no way to share a link from a web page.
+- **« À lire aussi »** at the bottom of every article, the same block everywhere: three articles of the same
+  category, as tiles (`[related]` in `hugo.toml`). The association preferred it to an « Autres publications »
+  block with the older and the newer text of the series (December 2026): the two said the same thing.
+
+Templates: `layouts/partials/lecture/` (share links, right column, « À lire aussi »); the bar is in
+`partials/header.html`; the "Copier le lien" button in `assets/js/partage.js`; the look in `main.css`,
+"Reading an article".
+
 ## Tiles that lead to an article
 
 Chosen by the association in December 2026, after the tiles of Les Affaires. The same everywhere (Les

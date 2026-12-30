@@ -3,6 +3,7 @@
      Phones and tablets: a hamburger opens the menu as green tiles; a tile with a ▾ unfolds its
      sections (menu.js), the first line being the page itself, and Soutenir is at the bottom. */}}
 <header class="entete">
+  {{/* the reading bar of the articles (main.css, "Reading an article") */}}{{ if or (eq .Section "articles") (eq .Layout "magazine") }}<div class="lecture-progres" aria-hidden="true"></div>{{ end }}
   <div class="entete-inner">
     <a class="logo" href="{{ "/" | partial "lien" }}"><img src="{{ site.Params.logo | partial "lien" }}" alt="L’ÉCART – Trouble Mental et Prison, accueil" width="225" height="83"></a>
     <button class="menu-bouton" aria-expanded="false" aria-controls="menu-principal" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="barres" d="M3 6h18M3 12h18M3 18h18"/><path class="croix" d="M5 5l14 14M19 5 5 19"/></svg></button>
