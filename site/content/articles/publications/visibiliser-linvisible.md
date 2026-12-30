@@ -8,6 +8,7 @@ genre: "Article"
 sous_titre: "La mobilisation du GRAAP face à l’article 59 CPS"
 auteur: "[Elix Kordo](/association/#bio-elix-kordo), janvier 2025"
 pdf: "/uploads/2026/10/Visibiliser-linvisible.pdf"
+ciel: cumulus-turquoise
 categories:
 - non-classe
 description: "La mobilisation du GRAAP face à l’article 59 CPS : comment un sujet aussi complexe parvient à émerger dans le débat public."

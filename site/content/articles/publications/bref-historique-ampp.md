@@ -7,6 +7,7 @@ rubrique: publications
 sous_titre: "Action Maladie Psychique et Prison – AMPP"
 auteur: "[Madeleine Pont](/association/#le-parcours-de-madeleine-pont), 22 mars 2025"
 pdf: "/uploads/2025/04/Bref-historique-dAMPP-16.48.27.pdf"
+ciel: mer-de-nuages
 categories:
 - non-classe
 description: "De 1984 au premier recours à la Cour européenne des droits humains : les étapes de l’Action Maladie Psychique et Prison du Graap."

@@ -12,3 +12,6 @@ node_modules/
 
 # Personal test deployment of the form handler (real Apps Script URL)
 site/config/test-google/
+
+# Work reports and audits (kept locally, not published)
+rapport/
