@@ -1,0 +1,78 @@
+{{- /* One picture, made light by Hugo. Every template that shows an uploaded picture calls this
+       partial; editors still write the plain address (/uploads/…), nothing changes for them.
+         partial "image" (dict "src" "/uploads/…" "largeur" 480)
+       src          the address as written in the content (/uploads/…); anything else is shown as is
+       largeur      the widest the picture is shown on the page, in CSS pixels: WebP copies are made at that
+                    width and twice it (sharp on high-density screens), plus half of it for phones when it is
+                    600 or more, never wider than the original
+       remplir      optional, a shape such as "3:2" or "1:1": the picture is cut to it around its centre, the
+                    same part the CSS shows (object-fit: cover)
+       sizes        optional, how wide the picture is shown, for the browser to choose a file; default: the
+                    whole window up to largeur (or the original's width if smaller), that width above
+       auto         optional, true: the browser measures the picture's place itself to choose the file
+                    (sizes="auto", lazy pictures only). The picture then has no size of its own until it loads:
+                    its place comes from the CSS or from width/height (an inline contain-intrinsic-size keeps
+                    rules such as "width: auto" working). Used for Markdown pictures, whose place the template
+                    cannot know (a row of small posters, a centred picture, a column).
+       alt, titre, classe   the alt text ("" by default: decorative), a title, a class
+       style        optional inline CSS, e.g. "width: auto" where the CSS sizes the picture by its height only
+       lazy         false for the lead picture of a page (loaded at once, fetchpriority="high"); default true
+       A GIF, an SVG, a missing file or an address outside /uploads/ keeps the plain tag (with width and
+       height when Hugo can read them). */ -}}
+{{- $src := .src | default "" -}}
+{{- $L := int (.largeur | default 760) -}}
+{{- $lazy := true -}}{{- if isset . "lazy" -}}{{- $lazy = .lazy -}}{{- end -}}
+{{- $res := false -}}
+{{- if hasPrefix $src "/uploads/" -}}
+  {{- with resources.Get (strings.TrimPrefix "/" $src) -}}{{- $res = . -}}{{- end -}}
+{{- end -}}
+{{- $traitable := false -}}
+{{- if $res -}}{{- $traitable = in (slice "jpeg" "png" "webp" "tiff" "bmp") $res.MediaType.SubType -}}{{- end -}}
+{{- $v1 := false -}}{{- $srcset := slice -}}{{- $W := 0 -}}{{- $H := 0 -}}
+{{- if $traitable -}}
+  {{- /* the widest useful width: the original, or the widest the shape allows */ -}}
+  {{- $max := $res.Width -}}{{- $rw := 0.0 -}}{{- $rh := 0.0 -}}
+  {{- with .remplir -}}
+    {{- $p := split . ":" -}}{{- $rw = float (index $p 0) -}}{{- $rh = float (index $p 1) -}}
+    {{- $max = int (math.Min $res.Width (math.Floor (div (mul $res.Height $rw) $rh))) -}}
+  {{- end -}}
+  {{- /* widths wanted, each at most the original's, smallest first, without repeats */ -}}
+  {{- $voulues := slice -}}
+  {{- range $l := slice (cond (ge $L 600) (div $L 2) 0) $L (mul $L 2) -}}
+    {{- if gt $l 0 -}}
+      {{- $w := cond (gt $l $max) $max $l -}}
+      {{- if not (in $voulues $w) -}}{{- $voulues = $voulues | append $w -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- /* a width less than 25 % below the next one is not worth a file: the next one serves it */ -}}
+  {{- $largeurs := slice -}}
+  {{- range $i, $w := $voulues -}}
+    {{- $suivante := 0 -}}{{- if lt (add $i 1) (len $voulues) -}}{{- $suivante = index $voulues (add $i 1) -}}{{- end -}}
+    {{- if or (eq $suivante 0) (ge (float $suivante) (mul $w 1.25)) -}}{{- $largeurs = $largeurs | append $w -}}{{- end -}}
+  {{- end -}}
+  {{- range $w := $largeurs -}}
+    {{- $v := false -}}
+    {{- if $rw -}}
+      {{- $v = $res.Fill (printf "%dx%d webp q75 Center" $w (int (math.Round (div (mul $w $rh) $rw)))) -}}
+    {{- else -}}
+      {{- $v = $res.Resize (printf "%dx webp q75" $w) -}}
+    {{- end -}}
+    {{- $srcset = $srcset | append (printf "%s %dw" $v.RelPermalink $v.Width) -}}
+    {{- /* src: the first file at least as wide as the picture is shown */ -}}
+    {{- if and (not $v1) (ge $v.Width (math.Min $L $max)) -}}{{- $v1 = $v -}}{{- end -}}
+  {{- end -}}
+  {{- $W = int (math.Min $L $max) -}}
+  {{- $H = int (math.Round (div (mul $W $v1.Height) (float $v1.Width))) -}}
+{{- end -}}
+{{- $sizes := .sizes | default (printf "(max-width: %dpx) 100vw, %dpx" $W $W) -}}
+{{- $auto := and $lazy .auto -}}
+{{- if $auto -}}{{- $sizes = printf "auto, %s" $sizes -}}{{- end -}}
+{{- $style := slice -}}
+{{- with .style -}}{{- $style = $style | append . -}}{{- end -}}
+{{- if $v1 -}}
+{{- if and $auto (gt (len $srcset) 1) -}}{{- $style = $style | append (printf "contain-intrinsic-size: %dpx %dpx" $W $H) -}}{{- end -}}
+<img src="{{ $v1.RelPermalink }}"{{ if gt (len $srcset) 1 }} srcset="{{ delimit $srcset ", " }}" sizes="{{ $sizes }}"{{ end }} width="{{ $W }}" height="{{ $H }}"
+{{- else -}}
+<img src="{{ $src | partial "lien" }}"{{ if and $res (eq $res.MediaType.SubType "gif") }} width="{{ $res.Width }}" height="{{ $res.Height }}"{{ end }}
+{{- end }}{{ with $style }} style="{{ delimit . "; " | safeCSS }}"{{ end }} alt="{{ .alt | default "" }}"{{ with .titre }} title="{{ . }}"{{ end }}{{ with .classe }} class="{{ . }}"{{ end }}{{ if $lazy }} loading="lazy"{{ else }} fetchpriority="high"{{ end }} decoding="async">
+{{- /* keep: no trailing newline */ -}}

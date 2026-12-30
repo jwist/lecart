@@ -1,6 +1,11 @@
+{{- /* RSS feed: the site's articles (home) or those of one list (category pages), most recent first.
+       An older text dated by date_texte is placed and dated by that day, as in the lists on the site
+       (partials/articles-tries.html), not by the day it went online (audit PERF-18). */ -}}
 {{- $pages := where site.RegularPages "Section" "articles" -}}
 {{- if not .IsHome }}{{ $pages = .RegularPages }}{{ end -}}
-{{- $pages = $pages.ByDate.Reverse | first 30 -}}
+{{- $pages = partial "articles-tries" $pages | first 30 -}}
+{{- $jour := dict -}}
+{{- range $pages }}{{ $d := .Date }}{{ with .Params.date_texte }}{{ $d = time.AsTime . }}{{ end }}{{ $jour = merge $jour (dict .RelPermalink $d) }}{{ end -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -8,13 +13,13 @@
     <link>{{ .Permalink }}</link>
     <description>{{ site.Params.description }}</description>
     <language>fr-CH</language>
-    {{ with (index $pages 0) }}<lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>{{ end }}
+    {{ with $pages }}{{ with index . 0 }}<lastBuildDate>{{ (index $jour .RelPermalink).Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>{{ end }}{{ end }}
     {{ with .OutputFormats.Get "RSS" }}<atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml" />{{ end }}
     {{- range $pages }}
     <item>
       <title>{{ .Title }}</title>
       <link>{{ .Permalink }}</link>
-      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      <pubDate>{{ (index $jour .RelPermalink).Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
       <guid>{{ .Permalink }}</guid>
       <description>{{ or .Description .Summary | plainify | htmlUnescape }}</description>
     </item>

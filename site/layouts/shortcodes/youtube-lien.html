@@ -5,7 +5,7 @@
 {{- $id := .Get "id" -}}
 <figure class="youtube">
 <a class="youtube-lien" href="https://www.youtube.com/watch?v={{ $id }}" data-video="{{ $id }}" data-titre="{{ .Get "titre" | default "Vidéo" }}" target="_blank" rel="noopener">
-{{- with .Get "poster" }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ end -}}
-<span class="youtube-play">▶ Regarder la vidéo</span></a>
+{{- with .Get "poster" }}{{ partial "image" (dict "src" . "largeur" 760) }}{{ end -}}
+<span class="youtube-play"><span aria-hidden="true">▶ </span>Regarder la vidéo<span class="visuellement-cache"> : {{ .Get "titre" | default "vidéo YouTube" }}</span></span></a>
 <figcaption>La vidéo est lue depuis YouTube, qui peut alors déposer des cookies (<a href="{{ "/politique-de-confidentialite/" | partial "lien" }}">politique de confidentialité</a>).</figcaption>
 </figure>

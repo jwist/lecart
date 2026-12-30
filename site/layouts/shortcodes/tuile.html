@@ -5,7 +5,7 @@
   bouton="Label" bouton-lien="/page/"  a second link, at the bottom of the tile */ -}}
 <article class="carte-article{{ with .Get "bouton-lien" }} deux-liens{{ end }}">
 <a href="{{ .Get "lien" | partial "lien" }}">
-<img src="{{ .Get "image" | partial "lien" }}" alt="" loading="lazy">
+{{ partial "image" (dict "src" (.Get "image") "largeur" 500 "remplir" "3:2" "sizes" "(max-width: 540px) 100vw, 370px") }}
 <div class="carte-article-texte">
 <h3>{{ .Get "titre" }}</h3>
 {{- with .Get "texte" }}<p>{{ . }}</p>{{ end }}

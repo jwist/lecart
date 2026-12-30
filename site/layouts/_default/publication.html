@@ -17,7 +17,7 @@
     {{ with .Params.auteur }}<p class="magazine-auteur">{{ . | markdownify }}</p>{{ end }}
     {{ if or .Params.genre .Params.pdf }}<div class="publication-pdf">{{ with .Params.genre }}<p class="publication-genre">{{ . }}</p>{{ end }}{{ with .Params.pdf }}{{ partial "lien-discret.html" (dict "lien" . "texte" "Télécharger le PDF") }}{{ end }}</div>{{ end }}
   </header>
-  {{ if and (or $affaire $bulletin) (ne .Params.image_en_page false) }}{{ with .Params.image }}<figure class="publication-image"><img src="{{ . | partial "lien" }}" alt="">{{ with $.Params.legende }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
+  {{ if and (or $affaire $bulletin) (ne .Params.image_en_page false) }}{{ with .Params.image }}<figure class="publication-image">{{ partial "image" (dict "src" . "largeur" 664 "lazy" false) }}{{ with $.Params.legende }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
   <div class="magazine-colonne magazine-texte">
     {{/* no lone "?" or "»" at the start of a line */}}
     {{ $html := .Content | replaceRE ` ([?!;:»])` "&nbsp;$1" | replaceRE `« ` "«&nbsp;" }}

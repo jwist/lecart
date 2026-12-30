@@ -6,7 +6,7 @@
   <section class="section">
     <div class="contenu large">
       <div class="rencontre">
-        {{ with $r.image }}<div class="rencontre-image"><img src="{{ . | partial "lien" }}" alt="" loading="lazy"></div>{{ end }}
+        {{ with $r.image }}<div class="rencontre-image">{{ partial "image" (dict "src" . "largeur" 460 "lazy" false "sizes" "(max-width: 700px) 100vw, 460px") }}</div>{{ end }}
         <div class="rencontre-texte">
           <p class="rencontre-date">{{ partial "exposant" (partial "rencontre-dates" $r) }}{{ with $r.heure }}, {{ . }}{{ end }}</p>
           <dl class="rencontre-infos">
