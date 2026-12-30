@@ -4,7 +4,8 @@
        - under 1280px: a closed fold just under the banner, at the left edge of the text;
        - from 1280px: a box in the empty space on the right of the reading column, which follows the
          reader down the page (it neither moves the text nor the titles).
-       Included once, in layouts/_default/single.html, right after the banner. */ -}}
+       Included in layouts/_default/single.html, right after the banner, and at the top of the home page
+       (layouts/index.html). */ -}}
 {{- if .Params.une_colonne -}}
 {{- $liens := slice -}}
 {{- range partial "sections" .Content -}}
@@ -14,6 +15,8 @@
     {{- $titre := index (index . 0) 1 | plainify | htmlUnescape | strings.TrimSpace -}}
     {{- $liens = $liens | append (dict "id" $id "titre" $titre) -}}
   {{- end -}}
+  {{- /* home page: the news (layouts/partials/accueil-actualites.html) come after the "graap" band */ -}}
+  {{- if and $.IsHome (eq $id "graap") }}{{ $liens = $liens | append (dict "id" "actualites" "titre" "Les Actualités") }}{{ end -}}
 {{- end -}}
 {{- if ge (len $liens) 3 -}}
 {{- $liste := "" -}}

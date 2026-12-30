@@ -5,6 +5,7 @@ date: '2026-08-28T08:56:04'
 lastmod: '2026-12-13T09:12:13'
 description: "L’ÉCART – Trouble Mental et Prison, association romande sans but lucratif : son organisation, son comité, son équipe, ses archives et son histoire."
 url: /association/
+une_colonne: true
 ---
 
 ## L’ÉCART – Trouble Mental et Prison {#organisation}

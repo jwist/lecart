@@ -369,6 +369,12 @@ content but follow one another, **in the order of the file**: write them in the 
 text, then its picture or video). A poster (`{.affiche}`) in the first column is set into the text, as in a book: the
 text runs beside it, then under it (Festival, December 2026); on a phone it stays above. A picture beside a text (`image-texte`) is set into the text the same way (Collectif 59);
 a picture on its own that would fill the column too much takes `{.image-centree}` (the heart « merci à Me Gruber »).
+Since 30 December 2026 the **home page** and **Association** too (`une_colonne: true` in `content/_index.md`
+and `association.md`). The home page gets the « Sur cette page » box as well (with « Les Actualités », which come
+from data, after « Du Graap à L’ÉCART »); its news keep the layout chosen (mock-up B), only narrower. Tiles
+(`par-trois`, `par-quatre`) go two a row in the reading column, one a row on a phone. Portraits
+(`cartes portraits`, Association): one person a row, the photo on the left of the name and role, the « Parcours »
+under it across the column; a lone person (La Coordinatrice) stays on the left.
 **Café Prison is one continuous text, not tiles** (December 2026): its paragraphs follow one another, and the posters
 are a row of small pictures at the bottom (`{.vignettes}`), a break before the next section. The look is in `assets/css/main.css`, "one reading column"; the width is
 `--lecture`, shared with the home page.
