@@ -14,6 +14,12 @@
     {{ if or (not $defaut) (eq $l 1200) }}{{ $defaut = $v }}{{ end }}
   {{ end }}
 {{ end }}
+{{/* A source between the steps (900, 1600 px…) is also offered at its own width, so a wide
+     screen gets the sharpest picture there is instead of the step below it, stretched. */}}
+{{ if and (gt $img.Width 700) (lt $img.Width 2000) (ne $img.Width 1200) }}
+  {{ $v := $img.Resize (printf "%dx webp q72" $img.Width) }}
+  {{ $srcset = $srcset | append (printf "%s %dw" $v.RelPermalink $v.Width) }}
+{{ end }}
 <header class="bandeau{{ if .IsHome }} bandeau-accueil{{ end }}">
   <img class="bandeau-image" src="{{ $defaut.RelPermalink }}" srcset="{{ delimit $srcset ", " }}" sizes="100vw"
        width="{{ $defaut.Width }}" height="{{ $defaut.Height }}" alt="" fetchpriority="high"

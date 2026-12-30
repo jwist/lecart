@@ -4,6 +4,9 @@
      Optional: coche="adhesion" (or parrainage, fdj) ticks a box in advance.
      Without JavaScript the browser posts straight to the web app and gets a thank-you page. */}}
 {{ $endpoint := site.Params.formulaires.endpoint }}
+{{ if and hugo.IsProduction (not $endpoint) }}
+  {{ errorf "The form on %q has no destination: set [params.formulaires] endpoint in hugo.toml (the Apps Script /exec address) before building for lecart.ch. Without it every message would be lost." .Page.RelPermalink }}
+{{ end }}
 {{ $coche := .Get "coche" | default "" }}
 {{ $demandes := slice
   (dict "cle" "adhesion" "texte" "Devenir membre de L’ÉCART" "aide" "cotisation annuelle CHF 30.–")

@@ -5,6 +5,8 @@ date: '2026-08-28T08:56:04'
 lastmod: '2026-12-10T13:34:30'
 description: "Une mobilisation née d’une injustice : depuis 2021, les proches se mobilisent publiquement pour que les troubles mentaux soient soignés, et non punis."
 url: /collectif-59/
+aliases:
+- /category/affaire-en-cours/
 ---
 
 ## Le Collectif 59

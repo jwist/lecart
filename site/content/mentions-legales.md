@@ -4,6 +4,8 @@ date: '2026-10-15T15:13:44'
 lastmod: '2026-10-15T15:27:35'
 description: "Mentions légales du site de L’ÉCART – Trouble Mental et Prison."
 url: /mentions-legales/
+aliases:
+- /les-mentions-legales/
 ---
 
 *Dernière mise à jour : 15 octobre 2026*

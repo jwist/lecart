@@ -25,6 +25,16 @@ timeZone = "Europe/Zurich"
   home = ["HTML", "RSS"]
   section = ["HTML", "RSS"]
 
+# "À lire aussi" at the end of an article (layouts/articles/single.html): other articles of the same category.
+# Without this block Hugo's default indices never matched and the section stayed empty on every page.
+[related]
+  includeNewer = true
+  threshold = 1
+  toLower = false
+  [[related.indices]]
+    name = "categories"
+    weight = 100
+
 [params]
   description = "Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches."
   logo = "/uploads/2026/11/cropped-Capture-decran-2026-11-09-a-15.10.51.png"

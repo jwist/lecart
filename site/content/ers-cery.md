@@ -9,6 +9,8 @@ date: '2026-09-01T09:32:56'
 lastmod: '2026-12-02T10:58:11'
 description: "L’ERS de Cery, établissement de réinsertion sécurisé prévu à Prilly, n’a toujours pas vu le jour, alors que les besoins ne cessent d’augmenter."
 url: /ers-cery/
+aliases:
+- /ers-cery-2/
 ---
 
 L’ERS de Cery, à Prilly dans le canton de Vaud, **n’a toujours pas vu le jour**. Un retard qui interroge, alors que les besoins en places pour les personnes sous mesure thérapeutique, civile ou pénale, ne cessent d’augmenter.

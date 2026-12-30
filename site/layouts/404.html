@@ -1,4 +1,7 @@
 {{ define "main" }}
+{{/* Old WordPress files (/wp-content/uploads/2025/04/x.pdf, linked from the press, partners and e-mails)
+     are now at /uploads/2025/04/x.pdf: send the visitor there. GitHub Pages has no server redirects. */}}
+<script>if (location.pathname.indexOf("/wp-content/uploads/") !== -1) location.replace(location.pathname.replace("/wp-content/uploads/", "/uploads/") + location.search + location.hash);</script>
 <section class="page">
   <header class="page-titre"><h1>Page introuvable</h1></header>
   <div class="contenu">

@@ -59,6 +59,8 @@ Code BIC/Swift : RAIFCH22XXX
 
 {{< bouton lien="https://donate.stripe.com/cNi5kDcAT7zk7Tt6wn04800" >}}Faire un don{{< /bouton >}}
 
-![](/uploads/2026/11/Capture-decran-2026-11-30-a-09.31.37.png)
+Avec TWINT : scannez ce code dans l’application TWINT.
+
+![Code QR TWINT pour faire un don à L’ÉCART](/uploads/2026/11/Capture-decran-2026-11-30-a-09.31.37.png)
 
 {{% /colonnes %}}

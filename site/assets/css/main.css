@@ -16,7 +16,7 @@
   --gris: #54595F;        /* secondary */
   --texte: #3f4449;       /* body text; the live site’s #7A7A7A fails WCAG contrast */
   --fond-clair: #f3f8f5;
-  --vert-titre: #399a6d;
+  --vert-titre: #2a7352;   /* 5.7:1 on white (was #399a6d, 3.5:1: too light for subtitles, WCAG 1.4.3) */
   --vert-bouton: #338460;  /* the original's button green #43AD7D, darkened until white text reaches 4.5:1 */  /* the site's green, a shade darker so large headings reach 3:1 */
   --bord: #dfe6e2;
   --ocre: #9a5220;        /* every link: in the text and link buttons (6:1 on white) */
@@ -60,7 +60,7 @@ img, video { max-width: 100%; height: auto; }
    (edge to edge), the newspapers' logos, and pictures at the top of a tile, which the tile already rounds. */
 main img { border-radius: var(--rayon); }
 main .bandeau-image, main .bandeau-image img, main .presse-logo img, main .carte > img, main .carte-article img, main .carte-rencontre img { border-radius: 0; }
-:focus-visible { outline: 3px solid var(--turquoise); outline-offset: 2px; }
+:focus-visible { outline: 3px solid #1d2327; outline-offset: 2px; }   /* dark, visible on every background (turquoise was 2.25:1) */
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 100; background: #fff; padding: .5rem 1rem; }
 
