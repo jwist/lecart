@@ -3,7 +3,7 @@
     {{ with .Params.image }}<img src="{{ . | partial "lien" }}" alt="" loading="lazy">{{ else }}{{ if in .Params.categories "bulletins" }}<img src="{{ partial "lien" "/uploads/2026/09/Rencontre.png" }}" alt="" loading="lazy">{{ else }}{{ with partial "ciel-tuile" . }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}{{ end }}{{ end }}
     <div class="carte-article-texte">
       {{- if in .Params.categories "bulletins" }}{{ with .Params.date_texte }}<p class="carte-date">{{ partial "date-fr" (time.AsTime .) }}</p>{{ end }}{{ end }}
-      <h3>{{ partial "exposant" (.Title | replaceRE "« " "« " | replaceRE " »" " »") }}</h3>
+      <h3>{{ partial "exposant" (.Title | replaceRE "« " "« " | replaceRE " »" " »" | replaceRE " ([?!;:])" " $1") }}</h3>
       {{ with .Description }}<p>{{ . }}</p>{{ end }}
       <span class="lire">Lire</span>
     </div>

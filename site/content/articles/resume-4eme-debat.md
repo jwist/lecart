@@ -1,15 +1,15 @@
 ---
-title: Résumé 4ème débat
+title: "La prison, un lieu approprié pour exécuter une mesure ?"
 date: '2026-11-24T18:49:26'
 lastmod: '2026-11-24T19:02:52'
 url: /resume-4eme-debat/
 categories:
 - non-classe
 image: /uploads/2026/08/imageAffaires.png
-description: "Résumé des débats et dialogues croisés du Festival Film–Santé mentale et Prison, par Elix Kordo (janvier 2026)."
+description: "Résumé du 4ème débat (7 avril 2025) du Festival de Film-Santé Mentale et Prison, par Elix Kordo (janvier 2026)."
 layout: publication
 rubrique: publications
-genre: Résumé
+genre: "Résumé du 4ème débat"
 sous_titre: "Festival de Film-Santé Mentale et Prison – Débats et dialogues croisés"
 auteur: "[Elix Kordo](/association/#bio-elix-kordo), janvier 2026"
 ---
@@ -25,8 +25,6 @@ Nous transmettons ici le résumé du dernier débat.
 Les sept autres résumés vont suivre.
 
 ## 4<sup>ème</sup> débat - 7 avril 2025
-
-### La prison, un lieu approprié pour exécuter une mesure ?
 
 *En guise de film pour clore ce festival, comment ne pas évoquer* [*Un Triomphe*](https://association.graap.ch/festival-graap/un-triomphe/) *d’Emmanuel Courcol et Irène Muscari, où des détenus montent* *En attendant Godot et prouvent que l’art, la confiance et la relation humaine permettent de renaître à la vie… même derrière les barreaux.*
 

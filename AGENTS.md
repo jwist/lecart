@@ -228,6 +228,15 @@ rencontre » included; 3. an entry in `data/bulletins.yaml` with `page:` and `pd
 `data/documents.yaml`. The list on Actions concrètes shows the four newest; its triangle « Tous les bulletins »
 leads to /category/bulletins/, which fills itself.
 
+**Summaries of the Festival debates** (one page per debate, eight in all; the 4th came first, December 2026). The
+title is the question of the debate, not « Résumé 4ème débat »; the rest of the format does not change:
+`title: "La prison, un lieu approprié pour exécuter une mesure ?"`, `genre: "Résumé du 4ème débat"` (the green
+label, the ordinal in superscript by itself), `sous_titre: "Festival de Film-Santé Mentale et Prison – Débats et
+dialogues croisés"`, `auteur:` Elix Kordo and the month, `url: /resume-<n>eme-debat/` (the address stays the same if
+the title changes), `description:` « Résumé du 4ème débat (7 avril 2025) du Festival… ». The text starts with the
+thanks shared by the series, then `## 4<sup>ème</sup> débat - 7 avril 2025` and the summary; the question is not
+repeated as a heading. Link each new summary from the Festival section of Actions concrètes.
+
 **Compare each page with its PDF, word by word, before publishing**: the bulletin of 26 May carried for months
 a passage of the February one, pasted by mistake.
 
