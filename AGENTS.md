@@ -272,7 +272,7 @@ the same height on the whole row. One template: `layouts/partials/carte-article.
 - **Order**: most recent first, by the date of the text itself. `date:` is the day it went on the site; an
   older text also gives `date_texte: 2021-06-25` (the day it was written, said or printed), and the list
   follows that one. Look for the date in the text or its PDF; ask if it is not there.
-- **Témoignages: one row of four**, the four most recent; the others open with the triangle « Voir plus »
+- **Témoignages: one row of four** (two rows of two on a page in one reading column, where four across is too narrow), the four most recent; the others open with the triangle « Voir plus »
   (`liste-articles … lignes="1"`), the same button as under the programme of the meetings.
 - **The same tile for a section or a page** (home page, "Des Actions concrètes" and "Le Collectif 59", December 2026): `{{< tuile titre="…"
   texte="…" image="…" lien="/page/#section" >}}` inside `<div class="grille-articles par-trois">`, three per row. The
@@ -306,12 +306,13 @@ The menu at the top and the footer keep their own sizes, the same on every page.
 
 ## Pages in one reading column
 
-Asked by the association in December 2026 for Actions concrètes, after the home page: `une_colonne: true` in the
-front matter. Titles on the left, 85 to 95 characters a line in the text, everything (titles, boxes, lists, accordions,
+Asked by the association in December 2026 for Actions concrètes, after the home page, then for Collectif 59:
+`une_colonne: true` in the front matter. Titles on the left, 85 to 95 characters a line in the text, everything (titles, boxes, lists, accordions,
 photos) at that same width: a long title goes on two lines, never two columns. The blocks `colonnes` stay in the
 content but follow one another, **in the order of the file**: write them in the order they should be read (title,
 text, then its picture or video). A poster (`{.affiche}`) in the first column is set into the text, as in a book: the
-text runs beside it, then under it (Festival, December 2026); on a phone it stays above.
+text runs beside it, then under it (Festival, December 2026); on a phone it stays above. A picture beside a text (`image-texte`) is set into the text the same way (Collectif 59);
+a picture on its own that would fill the column too much takes `{.image-centree}` (the heart « merci à Me Gruber »).
 **Café Prison is one continuous text, not tiles** (December 2026): its paragraphs follow one another, and the posters
 are a row of small pictures at the bottom (`{.vignettes}`), a break before the next section. The look is in `assets/css/main.css`, "one reading column"; the width is
 `--lecture`, shared with the home page.

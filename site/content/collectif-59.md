@@ -5,6 +5,7 @@ date: '2026-08-28T08:56:04'
 lastmod: '2026-12-10T13:34:30'
 description: "Une mobilisation née d’une injustice : depuis 2021, les proches se mobilisent publiquement pour que les troubles mentaux soient soignés, et non punis."
 url: /collectif-59/
+une_colonne: true
 aliases:
 - /category/affaire-en-cours/
 ---
@@ -71,7 +72,18 @@ Mais depuis 2007, un ajout à l’alinéa 3 autorise l’exécution de mesures t
 
 {{% colonnes %}}
 
+Le Tribunal fédéral l’a rappelé dans deux arrêts récents ([*7 oct. 7B\_278/2025*](https://juriup.ch/jurisprudence/tf/7b-278-2025/) et [*13 nov. 2025 7B\_551/2025*)](https://search.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?lang=fr&type=show_document&highlight_docid=aza://13-11-2025-7B_551-2025&print=yes) : la prison ne peut remplacer un établissement de soins.
+
+Le TF a notamment jugé que l’exécution d’une mesure thérapeutique en milieu ouvert à la [Colonie ouverte](https://www.vd.ch/securite/penitentiaire/etablissements-penitentiaires/etablissements-de-la-plaine-de-lorbe) de la Plaine de l’Orbe ne repose sur aucune base légale.
+
+Une mesure au sens de l’art. 59 CPS doit être exécutée dans une institution adaptée, **hors la prison.**
+
+Une bataille de gagnée. La suivante : obtenir la suppression de l’ajout à l’art. 59 al. 3 CPS : « **Il peut aussi être effectué dans un établissement pénitentiaire »** !
+
+{{% colonne %}}
+
 ![Merci à Me Gruber](/uploads/2026/12/merci-me-gruber.png)
+{.image-centree}
 
 Nous tenons à souligner la très précieuse collaboration de L’ÉCART avec [**Me Kathrin Gruber**](/liste-des-breves-biographies-des-intervenants/#me-kathrin-gruber).
 
@@ -84,16 +96,6 @@ Elle donne énormément de son temps à notre cause et au traitement de nos doss
 ![](/uploads/2026/08/Sortie.png)
 
 *De gauche à droite* : Catherine Favre, Huguette Wist, Madeleine Pont, Kathrin Gruber, Karen Hafsett Nye.
-
-{{% colonne %}}
-
-Le Tribunal fédéral l’a rappelé dans deux arrêts récents ([*7 oct. 7B\_278/2025*](https://juriup.ch/jurisprudence/tf/7b-278-2025/) et [*13 nov. 2025 7B\_551/2025*)](https://search.bger.ch/ext/eurospider/live/fr/php/aza/http/index.php?lang=fr&type=show_document&highlight_docid=aza://13-11-2025-7B_551-2025&print=yes) : la prison ne peut remplacer un établissement de soins.
-
-Le TF a notamment jugé que l’exécution d’une mesure thérapeutique en milieu ouvert à la [Colonie ouverte](https://www.vd.ch/securite/penitentiaire/etablissements-penitentiaires/etablissements-de-la-plaine-de-lorbe) de la Plaine de l’Orbe ne repose sur aucune base légale.
-
-Une mesure au sens de l’art. 59 CPS doit être exécutée dans une institution adaptée, **hors la prison.**
-
-Une bataille de gagnée. La suivante : obtenir la suppression de l’ajout à l’art. 59 al. 3 CPS : « **Il peut aussi être effectué dans un établissement pénitentiaire »** !
 
 {{% /colonnes %}}
 
@@ -122,21 +124,15 @@ Vous retrouverez dans cette rubrique le récit de certaines de ces « Affaires �
 
 ## L’Univers de … {#univers-de .bande}
 
-{{% colonnes %}}
-
 Ils dessinent, écrivent et témoignent de leur expérience de vie à travers de multiples formes d’expression. **Certains s’évadent dans des univers artistiques imaginaires**, d’autres racontent leur journée sous mesure thérapeutique en prison (art. 59 al.3 CPS). Une mesure qui les maintient en détention pour une durée indéterminée.
 
 Ils racontent leur quotidien, leurs réalisations, leurs projets, mais aussi leurs rêves et leurs espoirs. Dans un système judiciaire implacable, créer et s’exprimer constituent non seulement une fenêtre ouverte, mais aussi une manière de **redonner du sens à leur quotidien, de redevenir acteurs de leur vie.**
 
 L’ÉCART encourage la production de ces patients détenus. **Cette rubrique leur est dédiée.**
 
-{{< liste-articles categorie="univers-de" style="grille" >}}
-
-{{% colonne %}}
-
 ![](/uploads/2026/08/intro-temoignage-univers-de-1024x682.jpg)
 
-{{% /colonnes %}}
+{{< liste-articles categorie="univers-de" style="grille" >}}
 
 ## Témoignages {#temoignages}
 
