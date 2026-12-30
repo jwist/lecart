@@ -24,7 +24,7 @@ Son fonctionnement repose sur un principe central : **l’équivalence** entre
 {{< lien-discret lien="/uploads/2025/10/StatutsEcart-v2-signes-copie.docx.pdf" >}}Les Statuts de L’ÉCART{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/09/No1-Rapport-dactivite-2025-.pdf" >}}Rapport d’Activité de L’ÉCART 2025{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/10/z-Bilan-2025-Graap-Fondation-RA-Groupe-de-soutien-des-proches-copie.pdf" >}}Bilan des activités 2025 du Groupe de Proches, Graap-Fondation{{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/z28-Bref-historique-dAMPP.pdf" >}}Bref historique de l’Action Maladie Psychique et Prison{{< /lien-discret >}}
+{{< lien-discret lien="/bref-historique-ampp/" >}}Bref historique de l’Action Maladie Psychique et Prison{{< /lien-discret >}}
 
 </div>
 
@@ -342,9 +342,9 @@ Elle souhaite contribuer à L’ÉCART en donnant une place à leurs récits et 
 
 <div class="liens-discrets">
 
-{{< lien-discret lien="/uploads/2026/11/z30-Entretien-de-CF-avec-Prof.-B.Gravier-13.pdf" >}}Les dérives sécuritaires de l’article 59 (1/3){{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/z31-Entretien-de-CF-avec-Prof.-B.Gravier-23.pdf" >}}« J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique » (2/3){{< /lien-discret >}}
-{{< lien-discret lien="/uploads/2026/11/z32-Entretien-de-CF-avec-Prof.-B.Gravier-33.pdf" >}}Gare au populisme pénal ! (3/3){{< /lien-discret >}}
+{{< lien-discret lien="/les-derives-securitaires-de-larticle-59/" >}}Les dérives sécuritaires de l’article 59 (1/3){{< /lien-discret >}}
+{{< lien-discret lien="/les-derives-securitaires-de-larticle-59/#boussole-ethique" >}}« J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique » (2/3){{< /lien-discret >}}
+{{< lien-discret lien="/les-derives-securitaires-de-larticle-59/#populisme-penal" >}}Gare au populisme pénal ! (3/3){{< /lien-discret >}}
 
 </div>
 

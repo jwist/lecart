@@ -125,7 +125,7 @@ C’est très préoccupant, cela contribue à l’augmentation et au vieillissem
 
 » Les études montrent que les détenus souffrant de troubles psychiatriques sont les plus mal traités en prison. Ils ont moins accès au travail, aux activités, aux formations. Ils sont extrêmement vulnérables.
 
-## « J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique »
+## « J’ai essayé, oui j’ai essayé de ne pas perdre ma boussole éthique » {#boussole-ethique}
 
 **Soigner en milieu carcéral relève d’un exercice d’équilibrisme de haut vol. Ce n’est pas l’ancien patron de la médecine pénitentiaire vaudoise, Bruno Gravier, qui dira le contraire.**
 
@@ -182,7 +182,7 @@ Ce n’est pas jouer sur les mots… C’est important d’avoir l’indépendan
 
 »À partir de là, je suis bien sûr aussi sensible à la protection de la société. C’est en construisant cette articulation et en m’autorisant à échanger sur mes préoccupations que j’y contribue.
 
-## Gare au populisme pénal !
+## Gare au populisme pénal ! {#populisme-penal}
 
 **Contrairement à la plupart des États de droit où un délinquant jugé irresponsable est placé en milieu hospitalier, en Suisse, il est généralement incarcéré avec des détenus de droit commun. Cette pratique a pourtant été dénoncée dernièrement par la Convention européenne des droits humains (**[**Arrêt de la Cour européenne du 20 février 2024**](https://www.isdh.ch/fr/infoportal/les-droits-humains-en-un-coup-doeil/tous-les-jugements-cour-edh-concernant-la-suisse/cedh-i-l-contre-la-suisse-2024)**).** **Une situation qualifiée par le psychiatre Bruno Gravier de « peu reluisante » !**
 
