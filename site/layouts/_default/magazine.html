@@ -4,6 +4,7 @@
        layout: magazine
        bandeau: spirale-bleue        the picture (see data/ciels.yaml), or image: for an article
        surtitre: …                   optional, small line above the title
+       chemin: [{titre, lien}, …]     optional, the path above the title and again at the end (audit NAV-03)
        sous_titre: …                 optional, under the title
        auteur: Prénom Nom, lieu, mois et année     optional
      In the text: the first paragraph is shown larger; "> " makes a quote stand out;
@@ -12,6 +13,7 @@
      sources reads as a list there). The look is in main.css, "long articles". */}}
 <article class="magazine" data-pagefind-body>
   <header class="magazine-colonne magazine-tete">
+    {{ with .Params.chemin }}<p class="publication-chemin">{{ range $i, $c := . }}{{ if $i }} <span aria-hidden="true">›</span> {{ end }}<a class="chemin" href="{{ $c.lien | partial "lien" }}">{{ $c.titre }}</a>{{ end }}</p>{{ end }}
     {{ with .Params.surtitre }}<p class="magazine-surtitre">{{ partial "exposant" . }}</p>{{ end }}
     <h1>{{ partial "exposant" .Title }}</h1>
     {{ with .Params.sous_titre }}<p class="magazine-sous-titre">{{ partial "exposant" . }}</p>{{ end }}
@@ -36,6 +38,6 @@
     <section{{ with .classes }} class="{{ . }}"{{ end }}>{{ .html | safeHTML }}</section>
     {{ end }}
   </div>
-  <div class="magazine-colonne">{{ partial "lecture/fin" . }}</div>
+  <div class="magazine-colonne">{{ partial "lecture/fin" . }}{{ with .Params.chemin }}<p class="publication-chemin publication-chemin-fin">Retour : {{ range $i, $c := . }}{{ if $i }} <span aria-hidden="true">›</span> {{ end }}<a class="chemin" href="{{ $c.lien | partial "lien" }}">{{ $c.titre }}</a>{{ end }}</p>{{ end }}</div>
 </article>
 {{ end }}

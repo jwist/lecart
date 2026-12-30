@@ -44,7 +44,12 @@
 {{- end }}
 <meta http-equiv="Content-Security-Policy" content="{{ delimit $regles "; " }}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-{{ $title := cond .IsHome site.Title (printf "%s – L’ÉCART" (cond (eq .Kind "404") "Page introuvable" .Title)) }}
+{{/* bulletins and rencontres carry their date in the browser tab and in search results (audit NAV-09): several
+     bulletins share a title such as « Entre nous » */}}
+{{ $nom := .Title }}
+{{- if and (eq .Params.rubrique "bulletins") .Params.date_texte }}{{ $nom = printf "%s, bulletin du %s" .Title (partial "date-fr" .Params.date_texte) }}
+{{- else if .Params.rencontre }}{{ $nom = printf "%s, %s" .Title (partial "rencontre-dates" .Params.rencontre | replaceRE `^Du ` "du ") }}{{ end }}
+{{ $title := cond .IsHome site.Title (printf "%s – L’ÉCART" (cond (eq .Kind "404") "Page introuvable" $nom)) }}
 {{ $desc := or .Description .Summary site.Params.description | plainify | htmlUnescape | truncate 180 }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">

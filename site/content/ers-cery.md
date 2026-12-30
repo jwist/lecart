@@ -1,4 +1,9 @@
 ---
+chemin:
+- titre: Actions concrètes
+  lien: /actions-concretes/
+- titre: L’ERS
+  lien: /actions-concretes/#ers
 title: ERS Cery
 layout: magazine
 surtitre: Un établissement de réinsertion sécurisé

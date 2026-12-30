@@ -418,7 +418,7 @@ main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 
 /* programme cards: everything centred, title in italics, second line in capitals */
 .programme .carte-rencontre-date, .programme .carte-texte { text-align: center; }
 .programme .carte-texte h4 { font-style: italic; }
-.programme .programme-texte { text-transform: uppercase; letter-spacing: .02em; }
+.programme .programme-texte { letter-spacing: .02em; }
 .carte-rencontre { display: flex; flex-direction: column; }
 .carte-rencontre[hidden] { display: none; }   /* past meeting */
 .carte-rencontre-date { margin: 0; background: var(--vert-bouton); color: #fff; padding: .55rem 1rem; font-family: Poppins, system-ui, sans-serif; font-weight: 600; font-size: var(--t-encadre); }
@@ -836,6 +836,8 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .publication-chemin { font: 500 var(--t-petit) "Poppins", sans-serif; color: var(--gris); margin: 0 0 .7rem; }
 .publication-chemin a.chemin { color: var(--ocre); text-decoration: none; }
 .publication-chemin a.chemin:hover { text-decoration: underline; }
+.publication-chemin-fin { margin: 2rem 0 0; }   /* the path again at the end of the text (audit NAV-03) */
+.rencontre-passee { margin: .3rem 0 .8rem; color: var(--vert-titre); }   /* « Cette rencontre a eu lieu. » */
 .publication-genre { margin: 0; padding: .15rem .8rem; border-radius: var(--pilule); background: var(--fond-vert); color: var(--vert-titre); font: 600 var(--t-petit)/1.6 "Poppins", sans-serif; }
 .publication-pdf { margin-top: 1rem; gap: .8rem; flex-wrap: wrap; align-items: center; }
 .publication-image { margin: 0 auto 2rem; text-align: center; }

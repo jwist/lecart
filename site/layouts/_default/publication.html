@@ -26,7 +26,7 @@
     <section{{ with .classes }} class="{{ . }}"{{ end }}>{{ .html | safeHTML }}</section>
     {{ end }}
   </div>
-  <div class="magazine-colonne">{{ partial "lecture/fin" . }}</div>
+  <div class="magazine-colonne">{{ partial "lecture/fin" . }}<p class="publication-chemin publication-chemin-fin">Retour : {{ if $affaire }}<a class="chemin" href="{{ partial "lien" "/collectif-59/" }}">Collectif 59</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/collectif-59/#affaires" }}">Les Affaires</a>{{ else if $bulletin }}<a class="chemin" href="{{ partial "lien" "/actions-concretes/#groupe-de-proches" }}">Groupe de Proches</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/actions-concretes/#bulletins-acc" }}">Bulletins</a>{{ else }}<a class="chemin" href="{{ partial "lien" "/actions-concretes/" }}">Actions concrètes</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/actions-concretes/#publications" }}">Publications</a>{{ end }}</p></div>
   {{ partial "lecture/a-lire" . }}
 </article>
 {{ end }}

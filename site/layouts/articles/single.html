@@ -3,7 +3,8 @@
   <header class="page-titre">
     <p class="meta">{{ range .GetTerms "categories" }}<a class="etiquette" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>
     <h1>{{ partial "exposant" .Title }}</h1>
-    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+    {{ $d := .Date }}{{ with .Params.date_texte }}{{ $d = time.AsTime . }}{{ end }}
+    <p class="meta"><time datetime="{{ $d.Format "2006-01-02" }}">{{ partial "exposant" (partial "date-fr" $d) }}</time>{{ if .Params.date_texte }} · mis en ligne le {{ partial "exposant" (partial "date-fr" .Date) }}{{ end }}</p>
   </header>
   <div class="contenu">
     <div class="lecture-texte">
@@ -11,7 +12,7 @@
     {{/* the featured image, unless the article body already shows it (Elementor often did) */}}
     {{ with .Params.image }}{{ $stem := replaceRE `(-\d+x\d+)?(-scaled)?\.\w+$` "" (path.Base .) }}
     {{ if not (strings.Contains $.RawContent $stem) }}<figure class="image-une">{{ partial "image" (dict "src" . "largeur" 728 "lazy" false) }}</figure>{{ end }}{{ end }}
-    {{ .Content }}
+    {{ partial "typo-fr" .Content | safeHTML }}
     </div>
     {{ partial "lecture/fin" . }}
   </div>

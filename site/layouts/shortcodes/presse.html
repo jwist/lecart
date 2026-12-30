@@ -12,8 +12,8 @@
 {{- with .Get "date" }}<p class="presse-meta">{{ . | partial "exposant" }}</p>{{ end }}
 {{- with .Inner }}<div class="presse-resume">{{ . | $.Page.RenderString (dict "display" "block") }}</div>{{ end }}
 <p class="presse-liens lien-discret">
-{{- with .Get "lien" }}<a href="{{ . | partial "lien" }}" target="_blank" rel="noopener">{{ $fleche | safeHTML }}<span>Lire en ligne</span></a>{{ end -}}
-{{- with .Get "pdf" }}<a href="{{ . | partial "lien" }}" target="_blank" rel="noopener">{{ $doc | safeHTML }}<span>PDF</span></a>{{ end -}}
+{{- with .Get "lien" }}<a href="{{ . | partial "lien" }}" target="_blank" rel="noopener">{{ $fleche | safeHTML }}<span>Lire en ligne</span><span class="visuellement-cache"> (nouvel onglet)</span></a>{{ end -}}
+{{- with .Get "pdf" }}<a href="{{ . | partial "lien" }}" target="_blank" rel="noopener">{{ $doc | safeHTML }}<span>PDF{{ with partial "taille-pdf" . }}, {{ . }}{{ end }}</span><span class="visuellement-cache"> (nouvel onglet)</span></a>{{ end -}}
 </p>
 </div>
 </div>
