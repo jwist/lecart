@@ -41,6 +41,9 @@ Also ask, every time it applies:
   whether to publish it, and suggest the first name only (the site writes "Christian*").
 - **Pictures of people**: ask whether the person agreed to be on the site, unless already public.
 - **Replacing or removing** existing text or files: quote what goes and ask before doing it.
+- **A PDF**: say it will be cleaned (title set, author, software, company, keywords removed) and offer
+  to do it; tell them what you saw that needs them (private e-mail or phone in a forwarded e-mail, over
+  3 MB, a scan without text). Recipe below.
 
 ## Recipes
 
@@ -50,6 +53,7 @@ Also ask, every time it applies:
    uses `layout: publication` ("Publications, affaires and bulletins" in `AGENTS.md`). Ask who the author is.
 2. Pictures and PDFs into `site/static/uploads/<this year>/<this month>/`, file names without
    spaces or accents. Shrink big photos: `sips -Z 2000 photo.jpg` (keep JPEG for photos).
+   Clean every PDF (recipe "Every PDF, before it is committed" below).
 3. The first picture goes in `image:` only: the magazine format shows it under the title.
    No picture: `ciel: <key>`, a calm sky for its tile. An older text: also `date_texte:`, its own date
    (`AGENTS.md`, "Tiles that lead to an article").
@@ -153,7 +157,17 @@ If the calendar ID is empty or "demo", the site has no real calendar yet: say so
 
 ### Document for the documents page
 Add `titre`, `groupe`, `mis_en_ligne` (YYYY-MM) and `fichier` to `site/data/documents.yaml`, in
-alphabetical order within its group. The PDF goes into uploads.
+alphabetical order within its group. The PDF goes into uploads, cleaned (next recipe).
+
+### Every PDF, before it is committed
+Rules in `AGENTS.md`, "PDFs: clean them before they go on the site". In short:
+1. Read it (Read tool) for personal details: private e-mail addresses and phones (forwarded e-mails),
+   surnames, case numbers, dates of birth, diagnoses. Ask about each; the fix is a new export, never an edit.
+2. `uv run --no-project --with pikepdf python -I scripts/pdf-propre.py <file> "<title>"`, the title being
+   the one on the Documents page. It removes author, software, company, keywords, XMP and sets the title.
+3. It warns over 3 MB (offer to compress, same name; compare page 1 before and after) and for a scan
+   without text (ask for the original export).
+The commit check stops a PDF that skipped step 2.
 
 ### Speaker bio
 Add an entry to `site/data/intervenants.yaml` (`nom`, `slug`, `photo`, `fonction`, `bio` in
@@ -179,10 +193,10 @@ From `~/sandbox/lecart-hugo`:
 
 ```bash
 scripts/build.sh poc
-uv run --quiet --no-project --with beautifulsoup4 python -I tests/check_site.py
+uv run --quiet --no-project --with beautifulsoup4 --with html5lib --with pillow python -I tests/check_site.py
 ```
 
-All 15 checks must pass (the "third-party resources" and "broken links" checks fail if a running
+All 22 checks must pass (warnings may stay; say them) (the "third-party resources" and "broken links" checks fail if a running
 `hugo server` rewrote `site/public/` with its live-reload script: build again). The reverse also happens:
 after `scripts/build.sh` runs next to a `hugo server`, the server may serve the other build's settings
 (for example the stand-in calendar's address): restart the server. Then preview:
@@ -198,6 +212,10 @@ git commit -m "<what changed, in English, one line>"     # plus the co-author li
 git push origin main
 gh run watch -R jwist/lecart "$(gh run list -R jwist/lecart --limit 1 --json databaseId --jq '.[0].databaseId')" --exit-status
 ```
+
+The commit runs `.githooks/pre-commit` (if `git config core.hooksPath` is not `.githooks`, set it first). If it
+stops the commit, fix what it names (usually a PDF to clean) and commit again; never `--no-verify`. Tell the
+person about its warnings and offer to fix them.
 
 Then load the live page (https://jwist.github.io/lecart/…, add `?v=<random>` to skip the cache)
 and give them its address. If the build fails, read the log (`gh run view --log-failed`), fix,

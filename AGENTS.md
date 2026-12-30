@@ -237,6 +237,47 @@ is found by search engines much more easily. Ask before keeping them.
 The look is in `assets/css/main.css`, "publications and affaires" and "bulletins of the Groupe de Proches"; the template is
 `layouts/_default/publication.html`.
 
+## PDFs: clean them before they go on the site
+
+From the site audit of 30 December 2026. A PDF carries more than its pages: the name of whoever exported it,
+their software, a company, keywords, sometimes the path of the file on their computer. On a public site all of
+that can be read. **Every new or replaced PDF goes through `scripts/pdf-propre.py` before it is committed**:
+
+```bash
+uv run --no-project --with pikepdf python -I scripts/pdf-propre.py site/static/uploads/2027/01/file.pdf "Titre du document"
+```
+
+It sets the title (shown in the browser tab, read by screen readers: the same title as on the Documents page),
+removes author, software, company, keywords, subject, printer fields and XMP metadata, and checks the pages are
+unchanged. It never changes what the PDF says or shows. `--verifier` lists every PDF of the site still to clean.
+
+When someone sends a PDF to publish, **say that it will be cleaned this way, or offer to do it**, and also:
+
+- **Look at its content for personal details** before publishing it: private e-mail addresses or phone numbers
+  (a forwarded e-mail often has them), a surname, a case number, a date of birth, a diagnosis. Ask whether to
+  keep each one; the fix is a new export from the source document, never an edit of the PDF.
+- **Over 3 MB**: offer to compress it (same file name), and check that page 1 looks the same before and after.
+- **A scan without text** (no search, nothing for a screen reader): ask for the original export if there is one.
+- **The file name**: no spaces, no accents.
+
+The commit check (next section) stops a PDF that was not cleaned, and warns about the size and the scans.
+
+## Before every commit: the automatic check
+
+`.githooks/pre-commit` runs before each commit. Switch it on once per copy of the repository:
+`git config core.hooksPath .githooks`. It checks the files being committed (`scripts/verifier-commit.py`):
+
+| Stops the commit | Warns (say it, offer to fix) |
+|---|---|
+| a PDF not cleaned (see above), or not a readable PDF | a PDF over 3 MB, a scan without text |
+| a file in uploads with a space or an accent in its name | a picture over 300 KB in uploads |
+| the git-ignored test settings (`site/config/test-google/`), a private key | an em-dash added in a page of the association (not in word-for-word texts) |
+
+When the site itself changes, it also builds the site against the mock and runs `tests/check_site.py` (links,
+pictures with width and height, empty forms, titles, banners under 2000 px…). `SANS_SITE=1 git commit …` skips
+that build for a quick text change; the file checks always run. Never get round the check with
+`--no-verify`: fix what it says, or tell the person what it found.
+
 ## Reading an article: reading bar, share links, « À lire aussi »
 
 Chosen by the association in December 2026 (mockup C), on every article: publications, affaires, bulletins,
