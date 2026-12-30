@@ -415,7 +415,7 @@ L’association est constituée de 263 membres en fin 2021. Les finances se port
 
 **Délégations et représentations**
 
-L’association reste présente auprès de ses faîtières et partenaires : [AGILE.CH](http://agile.ch/), le Graap – Fondation et elle est représentée dans le forum des patients à l’hôpital de Cery. Des membres de l’association se sont exprimés à la radio lors du Congrès du Graap 2021, sur le sujet « Physique, psychique : inséparables ».
+L’association reste présente auprès de ses faîtières et partenaires : [AGILE.CH](https://agile.ch/), le Graap – Fondation et elle est représentée dans le forum des patients à l’hôpital de Cery. Des membres de l’association se sont exprimés à la radio lors du Congrès du Graap 2021, sur le sujet « Physique, psychique : inséparables ».
 
 **Le site web**
 

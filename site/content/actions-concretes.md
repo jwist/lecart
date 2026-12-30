@@ -297,7 +297,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 <div class="liens-discrets">
 
 {{< lien-discret lien="/uploads/2026/11/z3-Petition-Le-trouble-mental-nest-pas-un-crime.pdf" >}}Pétition « Le trouble mental n’est pas un crime »{{< /lien-discret >}}
-{{< lien-discret lien="/actions-concretes/#petition" >}}Le clip de Michel Finazzi{{< /lien-discret >}}
+{{< lien-discret lien="https://www.youtube.com/watch?v=PHvynKE59nc" >}}Le clip de Michel Finazzi{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/04/aa-Lettre-ouverte-au-President-coul.pdf" >}}Lettre au Président du Grand Conseil{{< /lien-discret >}}
 {{< lien-discret lien="/uploads/2026/04/Rapport-de-la-Commission-des-petitions-septembre-2025.pdf" >}}Rapport de la Commission des pétitions, septembre 2025{{< /lien-discret >}}
 {{< lien-discret lien="https://www.rts.ch/audio-podcast/2024/audio/prison-et-internement-en-suisse-28466262.html" >}}Le prof. Bruno Gravier dans « Tribu », RTS, 13 avril 2025{{< /lien-discret >}}

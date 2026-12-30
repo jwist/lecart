@@ -57,7 +57,8 @@ Text in Markdown.
 ```
 
 - Categories in use: `affaires`, `affaire-en-cours`, `temoignages`, `univers-de`, `bulletins`,
-  `non-classe`. Each has a page at `/category/<name>/`; Collectif 59 lists `affaires`,
+  `non-classe`. Only `bulletins`, `temoignages` and `univers-de` have a page at `/category/<name>/` (the others are
+  not built, issue #6; the old addresses `/category/affaires/` and `/category/non-classe/` redirect); Collectif 59 lists `affaires`,
   `univers-de` and `temoignages`. The home page does not list articles by itself: they are announced in
   `data/actualites.yaml`.
 - `url` is the page address. Old articles keep their WordPress address; a new one uses its slug:

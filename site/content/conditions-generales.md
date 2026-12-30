@@ -77,7 +77,7 @@ Toute réclamation est à adresser par écrit à [contact@lecart.ch](mailto:cont
 
 ## Protection des données
 
-Les données personnelles sont traitées conformément à notre [Politique de confidentialité](/politique-de-confidentialite/) et à notre [Politique de cookies](/politique-de-cookies/).
+Les données personnelles sont traitées conformément à notre [Politique de confidentialité](/politique-de-confidentialite/) et à notre [Politique de cookies](/politique-de-cookies-ue/).
 
 ## Droit applicable et for
 

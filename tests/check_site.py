@@ -52,8 +52,8 @@ ids = {f: {e["id"] for e in s.select("[id]")} for f, s in real.items()}
 # 1. counts
 arts = [f for f, s in real.items() if s.select_one("article.article, article.publication")]
 check("33 articles built", len(arts) == 33, f"{len(arts)}")
-check("redirects: 34 speakers, /politique-de-cookies/, /accueil/, /ers-cery-2/, /les-mentions-legales/, /category/intervenants/, /category/affaire-en-cours/",
-      len(redirects) == 40, f"{len(redirects)} redirect pages")
+check("redirects: 34 speakers, /politique-de-cookies/, /accueil/, /ers-cery-2/, /les-mentions-legales/, /category/intervenants/, /category/affaire-en-cours/, /category/affaires/, /category/non-classe/",
+      len(redirects) == 42, f"{len(redirects)} redirect pages")
 # the old event addresses are real pages again, one per entry of data/rencontres.yaml
 evts = sorted(f.parent.name for f in real if f.parent.parent.name == "event")
 check("8 old events have their page at /event/<slug>/", len(evts) >= 8 and all(real[PUB / "event" / e / "index.html"].select_one(".rencontre") for e in evts), f"{len(evts)}: {', '.join(evts)}")
