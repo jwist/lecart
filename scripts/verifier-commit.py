@@ -27,6 +27,7 @@ import sys
 import pikepdf
 import pypdf
 
+sys.dont_write_bytecode = True   # no __pycache__ in scripts/
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "scripts"))
 from importlib import util as _u  # noqa: E402
