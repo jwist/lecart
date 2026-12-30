@@ -46,8 +46,6 @@ timeZone = "Europe/Zurich"
   linkedin = "https://www.linkedin.com/company/lecart-tmp/"
   instagram = "https://www.instagram.com/lecartassociation"
   don = "https://donate.stripe.com/cNi5kDcAT7zk7Tt6wn04800"
-  # pages shown in the plain "legal" style (layouts/_default/single.html)
-  pagesLegales = ["mentions-legales", "conditions-generales", "politique-de-confidentialite", "politique-de-cookies-ue"]
 
   # Google Calendar: a public calendar, read in the browser through the Calendar API.
   # id: from Google Calendar > Settings > Integrate calendar > Calendar ID

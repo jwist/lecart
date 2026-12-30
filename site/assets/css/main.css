@@ -40,7 +40,6 @@
   --fond-beige: #f7f2ee;       /* banner of the publications */
   --fond-sombre: #26343a;      /* behind a banner picture while it loads */
   --texte-fonce: #33403b;      /* text of a link with a picture (Les Actualités) */
-  --texte-legal: #4f5459;      /* bold in the legal pages */
   --bord-tableau: #cfe3d8;     /* lines of a table in an article */
   --bord-gris: #e3e3e3;        /* frame of the Google agenda */
   --erreur: #b00020;           /* a form that could not be sent */
@@ -76,14 +75,14 @@ h2 { font-size: var(--t-partie); margin: 2.2em 0 .6em; }
 h3 { font-size: var(--t-sous-titre); font-weight: 500; margin: 1.6em 0 .4em; }
 h4 { font-size: var(--t-texte); font-weight: 500; }
 /* subsection titles in the page text, turquoise as on lecart.ch (#1BC1B2 darkened to reach 4.5:1) */
-.page .contenu h3:not(.carte h3, .carte-article h3) { color: var(--turquoise-titre); font-weight: 600; font-size: var(--t-sous-titre); }
+.page .contenu h3:not(.carte h3, .carte-article h3), .magazine-texte h3 { color: var(--turquoise-titre); font-weight: 600; font-size: var(--t-sous-titre); }
 .page .contenu h4 { font-size: var(--t-texte); }
 /* links in the text, on every page; menus, buttons and cards set their own colour */
 a { color: var(--ocre); }
 a:hover { color: var(--ocre-fonce); }
 /* a link inside the text is also in italics; the links that are buttons, or a list of files, stay upright */
 main :is(p, li, td, label) a:not([class]) { font-style: italic; }
-main :is(.lien-discret, .actu-suite, .rencontre-retour, .carte-rencontre-lien, .documents) a:not([class]) { font-style: normal; }
+main :is(.lien-discret, .actu-suite, .rencontre-retour, .carte-rencontre-lien) a:not([class]) { font-style: normal; }
 img, video { max-width: 100%; height: auto; }
 /* Every picture in a page has rounded corners, wherever it comes from. Exceptions: the sky banners
    (edge to edge), the newspapers' logos, and pictures at the top of a tile, which the tile already rounds. */
@@ -93,22 +92,22 @@ main .bandeau-image, main .bandeau-image img, main .presse-logo img, main .carte
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 100; background: #fff; padding: .5rem 1rem; }
 /* text for screen readers only (e.g. the title of a video after « Regarder la vidéo ») */
-.visuellement-cache, .visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+.visuellement-cache { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 /* bold inside italics (or the reverse): the font has no bold italic, so the bold is kept upright rather than lost (audit VIS-16) */
 :is(em strong, strong em, i b, b i) { font-style: normal; }
 /* people who asked their device to reduce motion: no smooth scrolling, no sliding or lifting (audit A11Y-24) */
 @media (prefers-reduced-motion: reduce) {
-  html, .carrousel-piste { scroll-behavior: auto; }
+  html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
   .carte-article > a:hover, .carte-article.deux-liens:hover, a.carte-rencontre:hover { transform: none; }
 }
 
 /* what is in a box, a card, an accordion, a form is a little smaller than the running text, on every page */
-:is(.encadre, .colonne[class*="fond-"], .carte, .carte-article, .accordeon, .bulletin, .presse-article, .formulaire, .evenement, .abonnement, .intervenant, .documents, .video-citation, .citation-bande figcaption, .youtube-play, .magazine-auteur, .agenda-google-accord) { font-size: var(--t-encadre); }
+:is(.encadre, .colonne[class*="fond-"], .carte, .carte-article, .accordeon, .bulletin, .presse-article, .formulaire, .evenement, .abonnement, .intervenant, .video-citation, .citation-bande figcaption, .youtube-play, .magazine-auteur, .agenda-google-accord) { font-size: var(--t-encadre); }
 main small { font-size: var(--t-petit); }
 
 /* buttons */
-.btn { display: inline-block; background: var(--vert-fonce); color: #fff; padding: .6em 1.2em; border-radius: var(--pilule); text-decoration: none; font-weight: 600; border: 2px solid var(--vert-fonce); cursor: pointer; font: inherit; font-size: var(--t-encadre); font-weight: 600; margin: .2em .2em .2em 0; }
+.btn { display: inline-block; background: var(--vert-fonce); color: #fff; padding: .6em 1.2em; border-radius: var(--pilule); text-decoration: none; border: 2px solid var(--vert-fonce); cursor: pointer; font: inherit; font-size: var(--t-encadre); font-weight: 600; margin: .2em .2em .2em 0; }
 .btn:hover { background: #fff; color: var(--vert-fonce); }
 .btn-clair { background: #fff; color: var(--vert-fonce); }
 .btn-clair:hover { background: var(--vert-fonce); color: #fff; }
@@ -189,20 +188,6 @@ main small { font-size: var(--t-petit); }
 a.etiquette:hover { color: #fff; }
 .image-une img { border-radius: var(--rayon); display: block; margin: 0 auto; max-height: 480px; width: auto; }
 
-/* legal pages, measured on lecart.ch/mentions-legales: 1100px column, title right under the menu,
-   medium-weight grey text with no gap inside a block, headings close to their text.
-   Text var(--texte-pied) and headings var(--vert-titre) are a shade darker than the original's #7A7A7A / #43AD7D for contrast. */
-.page-legale .contenu { max-width: calc(1100px + 2.5rem); padding: .6rem 1.25rem 3rem; font-weight: 500; color: var(--texte-pied); line-height: 1.53; }
-.page-legale h1 { color: var(--vert-titre); font-size: var(--t-page); line-height: 1; margin: 0 0 1.2rem; }
-.page-legale .contenu p { margin: 0 0 .9em; }
-.page-legale .contenu p:has(+ h2, + h3) { margin-bottom: 0; }
-.page-legale .contenu h2, .page-legale .contenu h3 { font-family: "Source Sans 3", system-ui, sans-serif; color: var(--vert-titre); line-height: 1.2; margin: .5rem 0 1rem; }
-.page-legale .contenu h2 { font-size: var(--t-partie); font-weight: 600; }
-.page-legale .contenu h3 { font-size: var(--t-sous-titre); font-weight: 500; }
-.page-legale .contenu strong { color: var(--texte-legal); }
-@media (min-width: 900px) { .page-legale .contenu { padding-left: 2.5rem; padding-right: 0; } }   /* the original's column sits 20px right of centre */
-.page-legale .contenu > * { max-width: var(--lecture); }   /* the text at the reading width, as on every page (audit READ-03) */
-
 /* home: laid out like lecart.ch (photo hero, then one band per heading) */
 /* page banner (partials/bandeau.html), measured on lecart.ch: 448px high at 1280x900, 10px from
    the page edges (the home banner touches them), darkened 27%, white 42px title 18% of the width
@@ -220,25 +205,19 @@ a.etiquette:hover { color: #fff; }
   .bandeau::after { background: linear-gradient(0deg, rgba(0, 0, 0, .5) 0%, rgba(0, 0, 0, .3) 60%, rgba(0, 0, 0, .2) 100%); }   /* the title is at the bottom, across the width */
 }
 
-/* sections: one per "##" heading (partials/sections.html). The heading's classes pick the look:
-   {.bande} pale green band, {.bande-turquoise} pale turquoise band, {.bande-grise} light grey band,
-   {.centre} centred grey title (lecart.ch's rgba(68,173,126,.12), rgba(27,193,178,.15) and var(--fond-gris-clair)). */
+/* EVERY PAGE (home, pages, lists, search, 404) is one frame: <article class="page une-colonne"> (home: <div class="accueil
+   une-colonne">), the banner, the « Sur cette page » box, then one <section class="section"> per "##" heading
+   (partials/sections.html). Articles have their own frames (magazine, publication), further down. */
 .section { padding: 1.6rem 0; }
 .section > .contenu > :first-child { margin-top: 0; }
 .page .section > .contenu > h2:first-child { color: var(--vert-titre); font-size: var(--t-section); line-height: 1.1; margin: .6rem 0 1.2rem; }
-.bande { background: var(--fond-vert); }
-.bande-turquoise { background: var(--fond-turquoise); }
-.bande-grise { background: var(--fond-gris-clair); }
-.page .section.centre > .contenu > h2:first-child { text-align: center; color: var(--gris); }
+/* the bands of a page, one per "##" section, pale green and white in turn so the reader sees where a section
+   starts; the first is green (a page with a single section stays white) */
+.une-colonne:has(> .section ~ .section) > .section:nth-child(odd of .section) { background: var(--fond-vert-doux); }
 
-/* blocks inside a section: {{% colonnes %}} and {{% image-texte %}} (layouts/shortcodes/) */
-.colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 2.5rem; align-items: start; margin: 1.5rem 0; }
-.colonnes.rapport-1-2 { grid-template-columns: 1fr 2fr; }
-.colonnes.rapport-2-1 { grid-template-columns: 2fr 1fr; }
-.colonnes.rapport-1-1-1 { grid-template-columns: repeat(3, 1fr); }
-.colonnes.rapport-1-2-2 { grid-template-columns: 1fr 2fr 2fr; }
-/* three columns: a block with a single column (one person alone) puts it in the middle */
-.colonnes.rapport-1-1-1 > .colonne:only-child { grid-column: 2; }
+/* blocks inside a section: {{% colonnes %}} and {{% image-texte %}} (layouts/shortcodes/). Every page is one reading
+   column, so the columns follow one another, in the order of the file (rapport="…" changes nothing any more) */
+.colonnes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.2rem; align-items: start; margin: 1.5rem 0; }
 .colonne { min-width: 0; }
 .colonne > :first-child { margin-top: 0; }
 .colonne > :last-child { margin-bottom: 0; }
@@ -250,7 +229,7 @@ a.etiquette:hover { color: #fff; }
 .encadre h4 { margin: 0 0 .35rem; }
 .encadre > h3:first-child { margin-top: 0; }
 /* a poster in a narrow column: {.affiche} on the line under the image; smaller and centred on phones */
-.affiche img { width: 100%; height: auto; border-radius: var(--rayon); display: block; }
+.affiche img { width: 100%; max-width: 11rem; height: auto; border-radius: var(--rayon); display: block; }
 @media (max-width: 800px) { .affiche img { max-width: 11rem !important; margin: 0 auto; } }
 .colonne .encadre { margin: 0 0 .9rem; }   /* tiles in a column sit closer together */
 .encadre a[href^="tel:"] { text-decoration: none; border-bottom: 1px dotted currentColor; }
@@ -258,33 +237,18 @@ a.etiquette:hover { color: #fff; }
 .colonne.fond-vert { background: var(--fond-vert); }
 .colonne.fond-turquoise { background: var(--fond-turquoise); }
 .colonne.fond-gris { background: var(--fond-gris); }
-.colonne img { max-width: 100%; height: auto; }
-.image-texte { display: grid; grid-template-columns: var(--part-image, 33%) 1fr; gap: 1.5rem 2.5rem; align-items: start; margin: 1.5rem 0; }
-.image-texte.image-droite { grid-template-columns: 1fr var(--part-image, 33%); }
-.image-texte.image-droite .image-texte-image { order: 2; }
-.image-texte-image { margin: 0; }
+.image-texte { display: grid; grid-template-columns: 1fr; gap: 1.5rem 2.5rem; align-items: start; margin: 1.5rem 0; }
+.image-texte-image { margin: 0; max-width: 420px; }
 .image-texte-image img { display: block; max-width: 100%; height: auto; margin: 0 auto; }   /* a small image keeps its own size */
 .image-texte-image figcaption { font-size: var(--t-petit); color: var(--gris); margin-top: .5rem; text-align: center; }
 .image-texte-corps { min-width: 0; }
 .image-texte-corps > :first-child { margin-top: 0; }
-@media (max-width: 800px) {
-  .colonnes, .colonnes.rapport-1-2, .colonnes.rapport-2-1, .colonnes.rapport-1-1-1, .colonnes.rapport-1-2-2 { grid-template-columns: 1fr; }
-  .colonnes.rapport-1-1-1 > .colonne:only-child { grid-column: auto; }
-  .image-texte, .image-texte.image-droite { grid-template-columns: 1fr; }
-  .image-texte.image-droite .image-texte-image { order: 0; }
-  .image-texte-image { max-width: 420px; }
-}
 
-/* one reading column (une_colonne: true in the front matter, Actions concrètes): everything on the left at the
-   width of the home page texts; the columns and the cards of the content follow one another, in the order of the file */
+/* ONE READING COLUMN, on every page: everything on the left at --lecture, 85 to 95 characters a line */
 .une-colonne .section > .contenu > * { max-width: var(--lecture); box-sizing: border-box; }
 @media (min-width: 560px) { .une-colonne .contenu :is(h2, h3, h4) { text-wrap: balance; } }   /* a title is never wider than the text: it goes on two even lines */
-.page.une-colonne .section.centre > .contenu > h2:first-child { text-align: left; }
-.une-colonne .colonnes, .une-colonne .colonnes.rapport-1-2-2 { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; }
-.une-colonne .colonnes.rapport-1-1-1 > .colonne:only-child { grid-column: auto; }   /* a lone person (La Coordinatrice) stays on the left edge */
 .une-colonne :is(.contenu, .colonne) > ul { padding-left: 1.4rem; }
 .une-colonne .programme { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.une-colonne .affiche img { max-width: 11rem; }
 /* a poster set into the text, as in a book: on the left, the text runs beside it and then under it; on a phone it stays above */
 @media (min-width: 560px) {
   .une-colonne .colonnes:has(> .colonne > .affiche) { display: flow-root; }
@@ -294,10 +258,8 @@ a.etiquette:hover { color: #fff; }
 }
 .une-colonne .contenu .citation-petite { margin-top: 1.4rem; }
 .une-colonne .video-citation figcaption { grid-column: 1; }   /* under the video, not across the quote beside it */
-.une-colonne .image-centree img { max-width: 22rem; }
 .une-colonne .grille-articles:is(.par-trois, .par-quatre) { grid-template-columns: repeat(2, minmax(0, 1fr)); }   /* two tiles a row: three or four across would be too narrow in the reading column */
 @media (max-width: 560px) { .une-colonne .grille-articles:is(.par-trois, .par-quatre) { grid-template-columns: minmax(0, 1fr); } }   /* one a row on a phone */
-.une-colonne .bloc-actualites .contenu > * { max-width: var(--lecture); box-sizing: border-box; }   /* home news: in the reading column too (it is not a .section) */
 /* a picture beside a text ({{% image-texte %}}) is set into the text: the text runs beside it, then under it; on a phone it stays above */
 @media (min-width: 560px) {
   .une-colonne .image-texte { display: flow-root; }
@@ -306,8 +268,8 @@ a.etiquette:hover { color: #fff; }
   .une-colonne .image-texte-corps > :first-child { margin-top: 0; }
 }
 .une-colonne .colonne .liens-discrets { max-width: none; }   /* as wide as the lists outside the columns */
-/* portraits (Association): one person a row, the photo on the left of the name as in the cards with a picture
-   on the left (.cartes.image-gauche), the « Parcours » folds under it across the whole reading column */
+/* portraits (Association): one person a row, the photo on the left of the name and role, the « Parcours » folds
+   under it across the whole reading column */
 .une-colonne .cartes.portraits { grid-template-columns: minmax(0, 1fr); margin: 0 0 .9rem; }
 .une-colonne .cartes.portraits .carte { display: grid; grid-template-columns: 9rem 1fr; align-items: center; }
 .une-colonne .cartes.portraits .carte img { height: 100%; }
@@ -317,18 +279,11 @@ a.etiquette:hover { color: #fff; }
 @media (max-width: 480px) { .une-colonne .cartes.portraits .carte { grid-template-columns: 6.5rem 1fr; } }
 @media (max-width: 480px) { .une-colonne .programme { grid-template-columns: minmax(0, 1fr); } }
 
-/* RUNNING TEXT AT THE READING WIDTH, on every page (audit READ-03, VIS-02): paragraphs, lists, quotes and titles
-   stop at --lecture, 85 to 95 characters a line, on the left edge as before. Grids, tiles, cards, tables, columns,
-   boxes, forms and pictures keep their own width. The pages in one reading column (above) already do this. */
-.page .section > .contenu > :is(p, ul, ol, blockquote, dl, h2, h3, h4):not(:has(img), .vignettes),
-.page .accordeon-corps > :is(p, ul, ol, blockquote, dl, h3, h4):not(:has(img), .vignettes),
-.page > .contenu > :is(p, ul, ol, blockquote, h2, h3):not(:has(img)),
-.accueil-bloc .contenu > :is(p, ul, ol):not(:has(img)) { max-width: var(--lecture); }
-.page .section.centre > .contenu > h2:first-child { max-width: none; }   /* a centred title stays centred on the page */
-.intervenant-bio { max-width: calc(var(--lecture) + 2rem); }   /* an open bio spans the grid: its text stops at the reading width (it has 1rem of padding a side) */
+/* the text in an accordion at the reading width too, also in the articles (audit READ-03) */
+.page .accordeon-corps > :is(p, ul, ol, blockquote, dl, h3, h4):not(:has(img), .vignettes) { max-width: var(--lecture); }
 #filtre-aucun:empty { margin: 0; }   /* the "no result" line, kept empty in the page while there are results (assets/js/intervenants.js) */
 
-/* « Sur cette page » (partials/sur-cette-page.html, pages in one reading column; audit NAV-10, VIS-03):
+/* « Sur cette page » (partials/sur-cette-page.html, every page; audit NAV-10, VIS-03):
    under 1280px a closed fold under the banner, from 1280px a box on the right that follows the reader */
 .sur-cette-page { display: none; }
 .contenu.sur-cette-page-pli { padding-bottom: 0; }
@@ -353,28 +308,24 @@ main :is(.sur-cette-page-pli, .sur-cette-page) .scp-plie ul a { font-size: var(-
   .sur-cette-page-pli { display: none; }
   /* the page becomes a grid of one column plus a column of no width at its right edge, which holds the box:
      the box follows the reader down to the last section and never over the footer */
-  :is(.page, .accueil).une-colonne:has(> .sur-cette-page) { display: grid; grid-template-columns: minmax(0, 1fr) 0; container-type: inline-size; }
-  :is(.page, .accueil).une-colonne:has(> .sur-cette-page) > * { grid-column: 1; }
+  .une-colonne:has(> .sur-cette-page) { display: grid; grid-template-columns: minmax(0, 1fr) 0; container-type: inline-size; }
+  .une-colonne:has(> .sur-cette-page) > * { grid-column: 1; }
   /* before scrolling, the top of the box meets the top of the first title (section padding, then the capitals of the
      h2); once stuck it stays 120px from the top of the window, under the header */
-  :is(.page, .accueil).une-colonne > .sur-cette-page { --scp-decalage: calc(3.2rem + .2 * var(--t-section)); display: block; grid-column: 2; grid-row: 2 / span 60; align-self: start; position: sticky; top: calc(120px - var(--scp-decalage)); width: 0; z-index: 2; }
+  .une-colonne > .sur-cette-page { --scp-decalage: calc(3.2rem + .2 * var(--t-section)); display: block; grid-column: 2; grid-row: 2 / span 60; align-self: start; position: sticky; top: calc(120px - var(--scp-decalage)); width: 0; z-index: 2; }
   .accueil.une-colonne > .sur-cette-page { grid-row: 1 / span 60; --scp-decalage: calc(1.7rem + .2 * var(--t-section)); }   /* the home page has no title band: the first section is row 1 */
-  .sur-cette-page-boite { margin-top: var(--scp-decalage); }
-  .sur-cette-page-boite { box-sizing: border-box; width: 15rem; max-height: calc(100vh - 140px); overflow: auto; padding: .9rem 1rem 1rem; background: #fff; border: 1px solid var(--bord); border-radius: var(--rayon); box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+  .sur-cette-page-boite { margin-top: var(--scp-decalage); box-sizing: border-box; width: 15rem; max-height: calc(100vh - 140px); overflow: auto; padding: .9rem 1rem 1rem; background: #fff; border: 1px solid var(--bord); border-radius: var(--rayon); box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
     /* its right edge on the right edge of the page content (.contenu.large), as the buttons of the header */
     margin-left: calc(-1 * (max(0px, (100vw - var(--large)) / 2) + var(--marge) + 15rem));
     margin-left: calc(-1 * (max(0px, (100cqw - var(--large)) / 2) + var(--marge) + 15rem)); }
   .sur-cette-page-titre { margin: 0 0 .5rem; font: 600 var(--t-petit) "Poppins", sans-serif; color: var(--gris); }
 }
-@media (min-width: 1280px) and (max-height: 500px) { :is(.page, .accueil).une-colonne > .sur-cette-page { top: calc(1rem - var(--scp-decalage)); } }
+@media (min-width: 1280px) and (max-height: 500px) { .une-colonne > .sur-cette-page { top: calc(1rem - var(--scp-decalage)); } }
 
 .accueil-bloc { padding: 1.2rem 0; }
 .accueil-bloc h2 { color: var(--vert-titre); font-size: var(--t-section); margin: 1.2rem 0 .8rem; }
 .accueil-bloc h2 + h3 { color: var(--vert-titre); font-weight: 400; font-size: var(--t-partie); margin-top: 0; }
-.bloc-pourquoi, .bloc-actualites { background: var(--fond-vert-doux); }
-/* the two reading sections: one column, 85 characters a line on a small window, 95 from 1600px wide;
-   on the left, under the title, on the same edge as every other section of the page */
-.bloc-pourquoi .contenu > *, .bloc-graap .contenu > * { max-width: var(--lecture); box-sizing: border-box; }
+/* the two reading sections (their width is the one-column rule's, as on every page) */
 .bloc-pourquoi .contenu > h2 { color: var(--titre-nuit); }
 .bloc-pourquoi .contenu > blockquote { margin: 1.6em 0; padding: 0; border: 0; font-style: normal; }   /* no green bar: the bold and the « » are enough */
 .bloc-pourquoi blockquote > :first-child { margin-top: 0; }
@@ -384,10 +335,8 @@ main :is(.sur-cette-page-pli, .sur-cette-page) .scp-plie ul a { font-size: var(-
 .bloc-partenaires p:last-child img { width: auto; height: 44px; max-width: 180px; object-fit: contain; display: block; }
 .bloc-partenaires p:last-child img[alt^="Canton de Vaud"] { height: 104px; }   /* the canton's logo is upright: taller, so the three weigh about the same (audit VIS-19) */
 /* "Les Actualités": what is new on the site across the top, press and activities below */
-.actu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
-.actu { margin-top: 1.8rem; }
+.actu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-top: 1.8rem; }
 .bloc-actualites h3 { margin: 1rem 0 .2rem; }
-.bloc-actualites .liens-discrets { margin-bottom: 0; }
 .actu-sous { margin: 0 0 .8rem; font-size: var(--t-petit); color: var(--texte-doux); }
 /* a subsection waiting for the association's choice: three dots; all three waiting: side by side */
 .actu-attente { margin: 0; font-size: 2rem; line-height: 1; letter-spacing: .1em; color: var(--ocre); }
@@ -398,7 +347,7 @@ main :is(.sur-cette-page-pli, .sur-cette-page) .scp-plie ul a { font-size: var(-
 .actu-suite a:hover, .actu-suite a:focus-visible { color: var(--ocre); border-color: var(--ocre); box-shadow: 0 0 0 1px var(--ocre); }
 /* its two kinds of links (layouts/partials/lien-actu.html): the rows are the height of a simple link,
    and a link with a picture takes three of them, gaps included */
-.bloc-actualites .liens-discrets { max-width: none; grid-auto-rows: minmax(3.1rem, auto); }
+.bloc-actualites .liens-discrets { max-width: none; margin-bottom: 0; grid-auto-rows: minmax(3.1rem, auto); }
 .bloc-actualites .lien-discret, .bloc-actualites .lien-discret a { height: 100%; box-sizing: border-box; }
 .bloc-actualites .liens-discrets.actu-haut { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
 .bloc-actualites .liens-discrets > .lien-image, .bloc-actualites .avec-image { grid-row: span 3; }
@@ -415,9 +364,6 @@ main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 
   .bloc-actualites .liens-discrets.actu-haut { grid-template-columns: minmax(0, 1fr); }
   .lien-image-corps { display: block; }   /* the text is never cut on a phone: the tile grows */
 }
-.liste-simple { padding-left: 1.1em; }
-.liste-simple li { margin: .4em 0; }
-.liste-simple time { color: var(--gris); font-size: var(--t-petit); white-space: nowrap; }
 
 /* cards */
 .cartes { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.2rem; margin: 1.5rem 0; }
@@ -425,17 +371,9 @@ main .lien-image-photo img { position: absolute; inset: 0; width: 100%; height: 
 .carte img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
 /* Portraits (<div class="cartes portraits">): square, kept near the top so heads are whole */
 .cartes.portraits .carte img { aspect-ratio: 1/1; object-position: center 15%; }
-/* Cards with the picture on the left and the text on the right, two per row
-   (<div class="cartes image-gauche">, Café Prison posters as on lecart.ch); stacked on phones */
-.cartes.image-gauche { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.cartes.image-gauche .carte { display: grid; grid-template-columns: 38% 1fr; align-items: start; }
-.cartes.image-gauche .carte img { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; padding: 0; margin: .8rem 0 .8rem .8rem; width: calc(100% - .8rem); border-radius: var(--rayon); }
-@media (max-width: 800px) { .cartes.image-gauche { grid-template-columns: 1fr; } }
-@media (max-width: 480px) { .cartes.image-gauche .carte { grid-template-columns: 1fr; } .cartes.image-gauche .carte img { max-width: 60%; width: 60%; margin: .8rem auto 0; padding: 0; } }
 .carte-texte { padding: .8rem 1rem; }
 .carte-texte h3 { margin: 0 0 .3em; font-size: var(--t-encadre); }
 .carte-texte p { margin: 0; font-size: var(--t-petit); }
-.cartes.image-gauche .carte-texte p { font-size: var(--t-encadre); }
 .grille-articles { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.4rem; margin: 1.5rem 0; }
 /* meeting programme (shortcode programme): the date on a dark green band */
 .programme { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
@@ -516,7 +454,7 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 .rencontres-affiche .carte-texte h3 a { color: var(--turquoise-titre); text-decoration: none; }
 .rencontres-affiche .carte-texte h3 a:hover { text-decoration: underline; }
 .rencontres { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
-.rencontres-vide { grid-column: 1 / -1; font-style: italic; margin: 0; }
+.rencontres-vide, .programme-vide { grid-column: 1 / -1; font-style: italic; margin: 0; }
 /* a rencontre's page */
 .rencontre { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2.5rem; align-items: start; margin: 1rem 0 2rem; }
 .rencontre-image img { width: 100%; border-radius: var(--rayon); }
@@ -525,7 +463,6 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 .rencontre-infos dt { font-weight: 700; }
 .rencontre-infos dd { margin: 0; }
 .rencontre-infos dd p { margin: 0; }
-.rencontre-texte img { max-width: 100%; height: auto; }
 .rencontre-liens { display: flex; flex-wrap: wrap; gap: .6rem; }
 .rencontre-inscription { margin-top: 1.2rem; }
 .rencontre-retour { margin-top: 2rem; }
@@ -534,7 +471,6 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
   .rencontre-infos { grid-template-columns: 1fr; gap: 0; }
   .rencontre-infos dd { margin-bottom: .5rem; }
 }
-.programme-vide { grid-column: 1 / -1; font-style: italic; margin: 0; }
 .carte-article > a { display: flex; flex-direction: column; height: 100%; text-decoration: none; color: inherit; background: #fff; border-radius: var(--rayon); overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: transform .15s; }
 .carte-article > a:hover { transform: translateY(-3px); }
 .carte-article img { width: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; background: var(--fond-clair); }
@@ -569,7 +505,7 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 .accordeon { border: 1px solid var(--bord); border-radius: var(--rayon); margin: .8rem 0; background: #fff; }
 .accordeon summary { cursor: pointer; padding: .9rem 1.1rem; font-family: "Poppins", sans-serif; font-weight: 500; color: var(--gris); list-style: none; position: relative; padding-right: 2.5rem; }
 .accordeon summary::-webkit-details-marker { display: none; }
-.accordeon summary::after { content: "+"; position: absolute; right: 1.1rem; top: .7rem; font-size: 1.4rem; color: var(--vert-fonce); }
+.accordeon summary::after, a.boite-lien::after { content: "+"; position: absolute; right: 1.1rem; top: .7rem; font-size: 1.4rem; color: var(--vert-fonce); }
 .accordeon[open] summary::after { content: "–"; }
 .accordeon-corps { padding: 0 1.1rem 1rem; }
 /* an accordion put forward: green frame, small picture on the left (accordeon image="…") */
@@ -606,19 +542,11 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 /* a lone link in a box shaped like a closed accordion (shortcode boite-lien) */
 sup { line-height: 0; }   /* superscripts (4ème, 1er) do not make their line taller */
 a.boite-lien { display: block; padding: .9rem 2.5rem .9rem 1.1rem; position: relative; font-family: "Poppins", sans-serif; font-weight: 500; color: var(--gris); text-decoration: none; }
-a.boite-lien::after { content: "+"; position: absolute; right: 1.1rem; top: .7rem; font-size: 1.4rem; color: var(--vert-fonce); }
 a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton); color: var(--vert-fonce); }
 
-/* carousel */
-.carrousel { position: relative; margin: 1.5rem 0; }
-.carrousel-piste { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding-bottom: .5rem; }
-.carrousel-piste > p { display: contents; }
-.carrousel-piste img { flex: 0 0 100%; scroll-snap-align: center; max-height: 460px; object-fit: contain; background: var(--fond-clair); border-radius: var(--rayon); }
-.carrousel-nav { display: flex; justify-content: center; gap: .5rem; margin-top: .5rem; }
-.carrousel-nav button { background: #fff; border: 2px solid var(--vert-fonce); color: var(--vert-fonce); border-radius: var(--pilule); width: 2.4rem; height: 2.4rem; font-size: 1.2rem; cursor: pointer; }
 /* an image on its own, centred, at 80% of its column, with rounded corners: {.image-centree} on the line under it */
 .image-centree { text-align: center; }
-.image-centree img { width: 80%; height: auto; border-radius: var(--rayon); }
+.image-centree img { width: 80%; max-width: 22rem; height: auto; border-radius: var(--rayon); }
 /* a row of small posters under a text, before the next section: {.vignettes} on the line under the images */
 .vignettes { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .8rem; margin: 2rem 0 0; }
 .vignettes img { display: block; width: 100%; aspect-ratio: 5 / 7; object-fit: cover; object-position: top; border: 1px solid var(--bord); border-radius: var(--rayon-petit); }
@@ -673,7 +601,7 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .formulaire { background: var(--fond-clair); border-radius: var(--rayon); padding: 1.2rem; margin: 1.5rem 0; }
 :is(h2, h3) + .formulaire { margin-top: .5rem; }   /* right under its title, like the tile (encadre) next to it */
 .formulaire .champs { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1rem; margin-bottom: 1rem; }
-.formulaire label { display: block; font-weight: 600; }
+.formulaire label, .filtre label, .newsletter .inf-input label { display: block; font-weight: 600; }
 .formulaire .large { grid-column: 1 / -1; }
 .formulaire .champs > label { display: flex; flex-direction: column; justify-content: flex-end; }   /* boxes line up when a hint wraps */
 .formulaire input[type=text], .formulaire input[type=email], .formulaire input[type=tel], .formulaire textarea { display: block; width: 100%; margin-top: .25rem; padding: .6rem .7rem; font: inherit; border: 1px solid var(--bord-champ); border-radius: var(--rayon-petit); background: #fff; }
@@ -683,7 +611,7 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .formulaire .demandes .choix { margin: .35rem 0; }
 /* checkboxes a little larger, in the site's green (audit VIS-15) */
 .formulaire input[type=checkbox] { width: 1.2rem; height: 1.2rem; margin: 0 .35rem 0 0; vertical-align: -.2rem; accent-color: var(--vert-fonce); }
-.formulaire .aide { font-weight: 400; font-size: var(--t-petit); color: var(--texte-doux); }
+.formulaire .aide, .newsletter .inf-input .aide { font-weight: 400; font-size: var(--t-petit); color: var(--texte-doux); }
 .formulaire .libelle > .aide::before { content: "("; } .formulaire .libelle > .aide::after { content: ")"; }
 .formulaire legend > .aide::before, .formulaire legend > .aide::after, .formulaire .choix > .aide::before, .formulaire .choix > .aide::after { content: none; }
 /* with JavaScript, show each hint only when it applies */
@@ -696,23 +624,17 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 @media (max-width: 640px) { .formulaire .champs { grid-template-columns: 1fr; } }
 
 /* speakers */
-.filtre { max-width: 640px; margin: 1rem auto 2rem; }
-.filtre label { font-weight: 600; display: block; }
+.filtre { max-width: 40rem; margin: 1rem 0 2rem; }
 .filtre input { width: 100%; padding: .9rem 1rem; font: inherit; font-size: var(--t-encadre); border: 2px solid var(--bord-champ); border-radius: var(--rayon-petit); }
-#filtre-aucun { text-align: center; font-style: italic; }
+#filtre-aucun { font-style: italic; }
 .intervenants { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; align-items: start; }
 .intervenant { border: 1px solid var(--bord); border-radius: var(--rayon); background: #fff; }
 .intervenant summary { display: flex; gap: .8rem; align-items: center; padding: .7rem; cursor: pointer; list-style: none; }
 .intervenant summary::-webkit-details-marker { display: none; }
 .intervenant summary img { width: 72px; height: 72px; object-fit: cover; border-radius: var(--rond); flex: none; }
 .intervenant[open] { grid-column: 1 / -1; }
-.intervenant-bio { padding: 0 1rem 1rem; }
+.intervenant-bio { padding: 0 1rem 1rem; max-width: calc(var(--lecture) + 2rem); }   /* an open bio spans the grid: its text stops at the reading width */
 .intervenant:target { outline: 3px solid var(--turquoise); }
-
-/* documents */
-.documents { list-style: none; padding: 0; }
-.documents li { padding: .45rem 0; border-bottom: 1px solid var(--bord); }
-.documents small { color: var(--gris); }
 
 /* footer */
 /* footer, laid out like lecart.ch (var(--fond-gris), three columns over the full width, grey medium-weight
@@ -733,11 +655,10 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .pied-petit nav a { display: inline-block; padding: .2rem 0; font-size: 13px; white-space: nowrap; }   /* 24px tall or more, easier to tap (audit A11Y-15) */
 .pied-petit p { font-size: 13px; line-height: 1.5; }
 .pied-col .pied-reseaux { display: flex; justify-content: center; gap: .8rem; width: 297px; max-width: 100%; }   /* centred under the buttons */
-.pied-reseaux a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: var(--rond); background: var(--vert-bouton); color: #fff; }
+.pied-reseaux a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: var(--rond); background: var(--vert-bouton); color: #fff; text-decoration: none; }
 .pied-reseaux a:hover, .pied-reseaux a:focus-visible { background: var(--vert-fonce); }
 .pied-actions { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; }
 .btn-pied { display: block; width: 297px; max-width: 100%; text-align: center; background: var(--vert-bouton); color: #fff !important; font-size: 16px; line-height: 22px; padding: 7px 24px; border-radius: var(--pilule); text-decoration: none !important; }
-.pied-reseaux a { text-decoration: none; }
 .btn-pied:hover { background: var(--vert-fonce); }
 @media (max-width: 800px) {
   .pied-inner { display: flex; flex-direction: column; }
@@ -758,8 +679,6 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .newsletter .newsletter-ouvrir { margin: 0; }
 .newsletter .inf-form > :first-child { margin-top: 0; }
 .newsletter .inf-input { margin-bottom: .8rem; }
-.newsletter .inf-input label { display: block; font-weight: 600; }
-.newsletter .inf-input .aide { font-weight: 400; font-size: var(--t-petit); color: var(--texte-doux); }
 .newsletter .inf-input input { display: block; width: 100%; margin-top: .25rem; padding: .6rem .7rem; font: inherit; color: var(--texte); border: 1px solid var(--bord-champ); border-radius: var(--rayon-petit); background: #fff; }
 .newsletter .inf-input.inf-error input { border-color: var(--erreur); }
 .newsletter .inf-input span.inf-message { color: var(--erreur); font-size: var(--t-petit); }
@@ -803,14 +722,12 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .magazine-texte sup { line-height: 0; }
 .magazine-texte > section:first-child > p:first-child { font-size: var(--t-sous-titre); line-height: 1.55; }
 .magazine-texte h2 { font-size: var(--t-partie); line-height: 1.3; margin: 2rem 0 .6em; padding-top: 1.5rem; border-top: 1px solid var(--bord); text-wrap: balance; }
-.magazine-texte h3 { font-size: var(--t-sous-titre); font-weight: 600; color: var(--turquoise-titre); }
 .magazine-texte blockquote { margin: 1.6em 0; padding: 0 0 0 1.4rem; border-left: 4px solid var(--vert); font: 500 var(--t-sous-titre)/1.45 "Poppins", sans-serif; color: var(--vert-fonce); }
 .magazine-texte blockquote p { margin: 0; }
 .magazine-texte blockquote em { font-style: normal; }
 .magazine-texte blockquote strong { font-weight: inherit; }   /* the whole passage already stands out */
 /* a passage put forward: "{.en-avant}" on the line after the paragraph */
-.magazine-texte p.en-avant { border-left: 4px solid var(--vert); padding: .15rem 0 .15rem 1.4rem; }
-.magazine-texte p.en-avant { margin: 1.6em 0; }
+.magazine-texte p.en-avant { border-left: 4px solid var(--vert); padding: .15rem 0 .15rem 1.4rem; margin: 1.6em 0; }
 /* one item of a list put forward: it keeps its bullet, the bar runs along the left edge of the column */
 .magazine-texte li > p.en-avant { border: 0; margin: 0; padding: 0; }
 .magazine-texte ul:has(> li > p.en-avant) { padding-left: 40px; }
@@ -838,7 +755,7 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .publication-tete .insecable { white-space: nowrap; }
 .publication-tete h1 { text-wrap: balance; }
 .publication-tete .magazine-sous-titre { color: var(--vert-titre); }
-.publication-pdf { display: flex; justify-content: center; margin-top: 1.1rem; }
+.publication-pdf { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .8rem; margin-top: 1rem; }
 .publication-pdf .lien-discret { margin: 0; }
 .publication .magazine-texte > section:first-child > p.chapo { font-size: var(--t-sous-titre); line-height: 1.55; font-weight: 600; }
 .publication .magazine-texte p.chapo em { font-style: normal; } /* no bold italic in the font */
@@ -864,7 +781,6 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .publication-chemin-fin { margin: 2rem 0 0; }   /* the path again at the end of the text (audit NAV-03) */
 .rencontre-passee { margin: .3rem 0 .8rem; color: var(--vert-titre); }   /* « Cette rencontre a eu lieu. » */
 .publication-genre { margin: 0; padding: .15rem .8rem; border-radius: var(--pilule); background: var(--fond-vert); color: var(--vert-titre); font: 600 var(--t-petit)/1.6 "Poppins", sans-serif; }
-.publication-pdf { margin-top: 1rem; gap: .8rem; flex-wrap: wrap; align-items: center; }
 .publication-image { margin: 0 auto 2rem; text-align: center; }
 .publication-image img { display: inline-block; max-width: min(100%, clamp(36.5rem, 28.4rem + 13vw, 41.5rem)); max-height: 30rem; width: auto; height: auto; }
 .publication-image figcaption { font-style: italic; font-size: var(--t-petit); margin-top: .5rem; }

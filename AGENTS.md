@@ -55,7 +55,7 @@ only to correct a mistake**: for any other change to this page, check that it is
 
 "Pourquoi L’ÉCART ?" and "Du Graap à L’ÉCART" are one column, 85 to 95 characters a line
 depending on the window (association, December 2026): never two columns or the full width again. The width is
-in `assets/css/main.css`, "the two reading sections". **Every title of the home page is on the left**, on the same
+in `assets/css/main.css`, "ONE READING COLUMN" (the same width as every page). **Every title of the home page is on the left**, on the same
 edge, with its text under it: none is centred. The title in the banner photo sits on that same edge (`.bandeau`). The
 quotation of Madeleine Pont has no green bar.
 
@@ -328,7 +328,7 @@ the same height on the whole row. One template: `layouts/partials/carte-article.
 - **Order**: most recent first, by the date of the text itself. `date:` is the day it went on the site; an
   older text also gives `date_texte: 2021-06-25` (the day it was written, said or printed), and the list
   follows that one. Look for the date in the text or its PDF; ask if it is not there.
-- **Témoignages: one row of four** (two rows of two on a page in one reading column, where four across is too narrow), the four most recent; the others open with the triangle « Voir plus »
+- **Témoignages: one row of four** (two rows of two in the reading column of a page, where four across is too narrow), the four most recent; the others open with the triangle « Voir plus »
   (`liste-articles … lignes="1"`), the same button as under the programme of the meetings.
 - **The same tile for a section or a page** (home page, "Des Actions concrètes" and "Le Collectif 59", December 2026): `{{< tuile titre="…"
   texte="…" image="…" lien="/page/#section" >}}` inside `<div class="grille-articles par-trois">`, three per row. The
@@ -360,30 +360,43 @@ a size in rem or px in a rule for the text of a page**.
 
 The menu at the top and the footer keep their own sizes, the same on every page.
 
-## Pages in one reading column
+## Every page: one format
 
-Asked by the association in December 2026 for Actions concrètes, after the home page, then for Collectif 59:
-`une_colonne: true` in the front matter. Titles on the left, 85 to 95 characters a line in the text, everything (titles, boxes, lists, accordions,
-photos) at that same width: a long title goes on two lines, never two columns. The blocks `colonnes` stay in the
-content but follow one another, **in the order of the file**: write them in the order they should be read (title,
-text, then its picture or video). A poster (`{.affiche}`) in the first column is set into the text, as in a book: the
-text runs beside it, then under it (Festival, December 2026); on a phone it stays above. A picture beside a text (`image-texte`) is set into the text the same way (Collectif 59);
-a picture on its own that would fill the column too much takes `{.image-centree}` (the heart « merci à Me Gruber »).
-Since 30 December 2026 the **home page** and **Association** too (`une_colonne: true` in `content/_index.md`
-and `association.md`). The home page gets the « Sur cette page » box as well (with « Les Actualités », which come
-from data, after « Du Graap à L’ÉCART »); its news keep the layout chosen (mock-up B), only narrower. Tiles
-(`par-trois`, `par-quatre`) go two a row in the reading column, one a row on a phone. Portraits
-(`cartes portraits`, Association): one person a row, the photo on the left of the name and role, the « Parcours »
-under it across the column; a lone person (La Coordinatrice) stays on the left.
-The **Documents** page too: its template (`layouts/_default/documents.html`) writes one `##` section per group
-of `data/documents.yaml`, each document a link button (`lien-discret`: icon, title, « PDF » and size), and hands
-those sections to the « Sur cette page » box (`.Store "contenu"`); the counts « (9) » stay out of the box.
-In the box, a section that holds accordions gets a triangle on the right of its title: it unfolds the list of
-its accordions (folded at first); a click on one opens it on the page (assets/js/menu.js). Every accordion has
-an id for this: `id="…"` when given, otherwise made from its title (`le-parcours-de-madeleine-pont`).
-**Café Prison is one continuous text, not tiles** (December 2026): its paragraphs follow one another, and the posters
-are a row of small pictures at the bottom (`{.vignettes}`), a break before the next section. The look is in `assets/css/main.css`, "one reading column"; the width is
-`--lecture`, shared with the home page.
+Asked by the association in December 2026, first for Actions concrètes, then for every page (30 December 2026). The
+home page, every page of `content/*.md`, Documents, the speakers, the category lists, the search, the rencontres and
+the 404 page all have **the same format**, with nothing to set in the front matter. Articles keep their own formats
+(magazine, publications, testimonies: see above).
+
+| Piece | How it works |
+|---|---|
+| Banner | `bandeau:` in the front matter; without it, the calm sky `bleu-cumulus` (legal pages, search, lists…) |
+| « Sur cette page » | under the banner on a small window, a box on the right from 1280px; one line per `##` section. A section that holds accordions gets a triangle on the right of its title: it unfolds the list of its accordions (folded at first); a click on one opens it on the page (`assets/js/menu.js`). Every accordion has an id for this: `id="…"` when given, otherwise made from its title (`le-parcours-de-madeleine-pont`) |
+| Sections | one per `##` heading, **pale green and white in turn, by themselves**, the first green, so the reader sees where a new section starts. A page with a single section stays white. No class on a heading changes this: never colour one section by hand |
+| Reading column | titles on the left, 85 to 95 characters a line in the text (`--lecture`), everything (titles, boxes, lists, accordions, photos) at that same width; a long title goes on two lines |
+
+In the column:
+
+- The blocks `colonnes` follow one another, **in the order of the file**: write them in the order they should be read
+  (title, text, then its picture or video).
+- A poster (`{.affiche}`) in the first column is set into the text, as in a book: the text runs beside it, then under it
+  (Festival); on a phone it stays above. A picture beside a text (`image-texte`) is set into the text the same way
+  (Collectif 59). A picture on its own that would fill the column too much takes `{.image-centree}` (the heart
+  « merci à Me Gruber »).
+- Tiles (`par-trois`, `par-quatre`) go two a row, one a row on a phone.
+- Portraits (`cartes portraits`, Association): one person a row, the photo on the left of the name and role, the
+  « Parcours » under it across the column.
+- **Café Prison is one continuous text, not tiles**: its paragraphs follow one another, and the posters are a row of
+  small pictures at the bottom (`{.vignettes}`), a break before the next section.
+- The home page has the « Sur cette page » box too, with « Les Actualités » (which come from data) after « Du Graap à
+  L’ÉCART »; its news keep the layout chosen (mock-up B), only narrower.
+- The Documents page: its template (`layouts/_default/documents.html`) writes one `##` section per group of
+  `data/documents.yaml`, each document a link button (`lien-discret`: icon, title, « PDF » and size), and hands those
+  sections to the box (`.Store "contenu"`); the counts « (9) » stay out of the box.
+
+Where it is: the frame `<article class="page une-colonne">` (home: `<div class="accueil une-colonne">`) in each
+template of `layouts/`, with `partial "titre-page"` (banner), `partial "sur-cette-page"` and the sections; the look in
+`assets/css/main.css`, "EVERY PAGE", "the bands of a page" and "ONE READING COLUMN". A new page template uses the same
+frame; a new look for one page is never added.
 
 ## Other pages
 

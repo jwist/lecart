@@ -1,14 +1,12 @@
-{{/* Two (or three) columns side by side, as on lecart.ch; one column under the other on phones.
+{{/* Blocks that follow one another in the reading column (every page is one column), in the order of the file:
        {{% colonnes %}}
-       left column, in Markdown
+       first block, in Markdown
        {{% colonne %}}
-       right column
+       next block
        {{% /colonnes %}}
-     Options on colonnes: rapport="1-1" (default), "1-2" (right twice as wide), "2-1", "1-1-1", "1-2-2" (a narrow first column, for a poster)
-     (three columns: put {{% colonne %}} twice); fond="vert", "turquoise" or "gris" tints the first
-     column. On colonne: fond= tints the column it opens. */}}
-{{- $rapport := .Get "rapport" | default "1-1" -}}
-<div class="colonnes rapport-{{ $rapport }}" data-bloc>
+     fond="vert", "turquoise" or "gris" tints the first block; on colonne, fond= tints the block it opens.
+     A poster ({.affiche}) in the first block is set into the text of the next one (main.css, "a poster set into the text"). */}}
+<div class="colonnes" data-bloc>
 <div class="colonne{{ with .Get "fond" }} fond-{{ . }}{{ end }}">
 
 {{ .Inner }}

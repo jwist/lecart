@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{/* The Documents page: the lists of data/documents.yaml, one "##" section per group, laid out as the
-     other pages in one reading column (une_colonne: true in content/documents.md), with the
+     other pages in one reading column, with the
      « Sur cette page » box. Each document is a link button (partials/lien-discret.html), as every list of
      links on the site: icon, title, then « PDF » and its size. */}}
 {{ $ordre := slice "Bulletins du Groupe de Proches" "Affaires et témoignages" "Entretiens, interviews et analyses" "Pétition et lettres ouvertes" "Presse et communication" "Programmes, Cafés Prison et Festival" "Rapports, statuts et historique" "Autres documents" }}
@@ -14,7 +14,7 @@
   {{ end }}
 {{ end }}
 {{ .Store.Set "contenu" $html }}
-<article class="page{{ if .Params.une_colonne }} une-colonne{{ end }}" data-pagefind-body>
+<article class="page une-colonne" data-pagefind-body>
   {{ partial "titre-page" . }}
   {{ partial "sur-cette-page" . }}
   {{ range partial "sections" $html }}

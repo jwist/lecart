@@ -5,7 +5,6 @@ date: '2026-08-28T08:56:04'
 lastmod: '2026-12-13T09:12:13'
 description: "L’ÉCART – Trouble Mental et Prison, association romande sans but lucratif : son organisation, son comité, son équipe, ses archives et son histoire."
 url: /association/
-une_colonne: true
 ---
 
 ## L’ÉCART – Trouble Mental et Prison {#organisation}
@@ -29,9 +28,9 @@ Son fonctionnement repose sur un principe central : **l’équivalence** entre
 
 </div>
 
-## Le Comité {#comite .bande-grise}
+## Le Comité {#comite}
 
-{{% colonnes rapport="1-1-1" %}}
+{{% colonnes %}}
 
 <div class="cartes portraits">
 
@@ -150,9 +149,9 @@ Visites aux détenus, accompagnement de proches, rédaction de récits de vie et
 
 {{% /colonnes %}}
 
-## La Coordinatrice {#coordinatrice .bande-grise}
+## La Coordinatrice {#coordinatrice}
 
-{{% colonnes rapport="1-1-1" %}}
+{{% colonnes %}}
 
 <div class="cartes portraits">
 
@@ -172,9 +171,9 @@ Depuis juin 2025, je suis la **coordinatrice de L’ÉCART – Trouble Mental et
 
 {{% /colonnes %}}
 
-## L’Équipe {#equipe .bande-grise}
+## L’Équipe {#equipe}
 
-{{% colonnes rapport="1-1-1" %}}
+{{% colonnes %}}
 
 <div class="cartes portraits">
 

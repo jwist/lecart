@@ -1,7 +1,8 @@
 {{ define "main" }}
-<section class="page">
+<article class="page une-colonne">
   {{ partial "titre-page" . }}
-  <div class="contenu">
+  <section class="section">
+    <div class="contenu large">
     <link href="{{ "pagefind/pagefind-ui.css" | partial "lien" }}" rel="stylesheet">
     {{- /* a visible label, tied to Pagefind's box once it is built, and a live region that repeats the
            number of results for screen readers (assets/js/recherche.js; audit A11Y-13, A11Y-14) */}}
@@ -10,6 +11,7 @@
     <p id="recherche-etat" class="visuellement-cache" role="status" aria-live="polite"></p>
     <script src="{{ "pagefind/pagefind-ui.js" | partial "lien" }}"></script>
     {{ with resources.Get "js/recherche.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}"></script>{{ end }}{{ end }}
-  </div>
-</section>
+    </div>
+  </section>
+</article>
 {{ end }}

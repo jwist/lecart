@@ -64,23 +64,24 @@ Text in Markdown.
 - `url` is the page address. Old articles keep their WordPress address; a new one uses its slug:
   lower case, no accents, words joined by hyphens, and not already used by another page
   (`grep -rh '^url:' site/content`).
-- A page has `title`, `description` and usually `bandeau` (the banner key from `data/ciels.yaml`).
-  `une_colonne: true` puts the whole page in one reading column (Actions concrètes; see `AGENTS.md`).
+- A page has `title`, `description` and usually `bandeau` (the banner key from `data/ciels.yaml`; without it, the
+  calm sky `bleu-cumulus`). Every page has the same format, with nothing to set: one reading column, the
+  « Sur cette page » box, sections in pale green and white in turn (see "Every page: one format" in `AGENTS.md`).
 
 ## Page layout blocks
 
 Every picture in a page gets rounded corners by itself (`main img` in `main.css`); nothing to add in the
 content. Left square on purpose: the sky banners, the newspapers' logos, and pictures at the top of a tile.
 
-Each `##` heading starts a full-width section. At the end of the heading:
-`{.bande}` pale green band, `{.bande-turquoise}`, `{.bande-grise}`, `{.centre}` centred grey title,
-`{#name}` anchor (menu links point at these: do not rename one without updating `hugo.toml`).
+Each `##` heading starts a full-width section; the sections are pale green and white in turn, by themselves
+(the first green). At the end of the heading, `{#name}` gives its anchor (menu links point at these: do not
+rename one without updating `hugo.toml`). There is no class to colour or centre one section.
 
 Blocks (shortcodes) in the text:
 
 | Block | Syntax |
 |---|---|
-| Columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`; options `rapport="1-2"`, `"2-1"`, `"1-1-1"` (three per row); `fond="vert"`, `"turquoise"`, `"gris"` on `colonnes` (first column) or on each `colonne` |
+| Columns (in the reading column they follow one another, in the order of the file) | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`; option `fond="vert"`, `"turquoise"`, `"gris"` on `colonnes` (first column) or on each `colonne` |
 | Compact tile (contact or bank details, or one item of a list such as the press items on Actions concrètes) | `{{% encadre %}}` lines ending in `\` stay together, a blank line starts a group `{{% /encadre %}}`; option `fond="turquoise"` or `"gris"` (default pale green) |
 | Image beside text | `{{% image-texte image="/uploads/…" cote="droite" largeur="40" legende="…" alt="…" %}}` text `{{% /image-texte %}}` |
 | Cards (`bouton="Label" bouton-lien="/page/"` adds a link button under the text) | `{{< cartes >}}{{< carte titre="…" texte="…" image="…" lien="…" >}}…{{< /cartes >}}` |
@@ -90,7 +91,6 @@ Blocks (shortcodes) in the text:
 | Press article in a compact list (logo left, title, date, summary, links) | `{{< presse logo="…png" journal="Le Temps" titre="« … »" date="…" lien="https://…" pdf="/uploads/….pdf" >}}Summary{{< /presse >}}` |
 | Quotation in a pale green band | `{{< citation source="rappelait …" suite="…" >}}« … »{{< /citation >}}`; option `taille="petite"`: smaller, green bar, at the bottom of a column |
 | A list of links (always one column on the left, same-width ochre buttons; `note="Interview de … – 2025"` adds author and date in grey inside) | `<div class="liens-discrets">`, a blank line, one `lien-discret` per line, a blank line, `</div>` |
-| Cards with the picture on the left, two per row | `<div class="cartes image-gauche">` around the `{{< carte image="…" … >}}` |
 | An image on its own, centred, 80% wide, rounded corners | `![description](/uploads/….png)` then `{.image-centree}` on the next line |
 | A row of small posters under a text (six across, three on a phone) | one `![description](/uploads/….jpg)` per line, then `{.vignettes}` on the next line |
 | Photos sliding by themselves (3 at a time, one step every 5 s, CSS only; still for people who reduce motion) | `{{< defile >}}` then one `![description](/uploads/….jpg)` per line, then `{{< /defile >}}` |

@@ -71,10 +71,10 @@ itself (its Markdown file), with no template to touch.
 
 | Piece | How to use it | Where it is defined |
 |---|---|---|
-| Banner at the top of a page | `bandeau: arc-en-ciel` in the front matter. No `bandeau`: a plain title band. | `layouts/partials/bandeau.html` |
+| Banner at the top of a page | `bandeau: arc-en-ciel` in the front matter. No `bandeau`: the calm sky `bleu-cumulus`. | `layouts/partials/bandeau.html` |
 | Image bank for the banners | 19 images in `site/assets/ciels/`, listed in `site/data/ciels.yaml` (key, description, credit, part to keep when cropping). Add an image there. | `data/ciels.yaml` |
-| Sections | Each `##` heading starts a full-width section. Add `{.bande}` (pale green), `{.bande-turquoise}` or `{.bande-grise}` at the end of the heading for a tinted band, `{.centre}` for a centred grey title, `{#name}` for an anchor. | `layouts/partials/sections.html` |
-| Two or three columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`. Options: `rapport="1-2"`, `"2-1"`, `"1-1-1"` (three per row, wraps into a grid), `fond="vert"`, `"turquoise"` or `"gris"`. | `layouts/shortcodes/colonnes.html` |
+| Sections | Each `##` heading starts a full-width section, pale green and white in turn by themselves. Add `{#name}` at the end of the heading for an anchor. | `layouts/partials/sections.html` |
+| Columns | `{{% colonnes %}}` … `{{% colonne %}}` … `{{% /colonnes %}}`: every page is one reading column, so they follow one another. Option `fond="vert"`, `"turquoise"` or `"gris"`. | `layouts/shortcodes/colonnes.html` |
 | Compact tile | `{{% encadre %}}` short lines (end a line with `\` to keep the next one in the same group) `{{% /encadre %}}`, for contact or bank details. Option `fond="turquoise"` or `"gris"`. | `layouts/shortcodes/encadre.html` |
 | Image beside text | `{{% image-texte image="/uploads/…" %}}` text `{{% /image-texte %}}`. Options: `cote="droite"`, `largeur="40"`, `legende`, `alt`, `lien`. | `layouts/shortcodes/image-texte.html` |
 | Meeting programme | `{{< programme >}}` shows the meetings listed in `site/data/programme.yaml` (`date`, `titre`, `texte`) as cards with the date on a dark green band, sorted by date. A meeting disappears the day after it took place, without a rebuild. | `layouts/shortcodes/programme.html` |

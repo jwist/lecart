@@ -5,7 +5,7 @@
 {{/* "montrer: false" in a subsection: nothing chosen yet, its titles stay with three dots under them */}}
 {{ $montre := dict "decouvrir" (ne $d.decouvrir.montrer false) "presse" (ne $d.presse.montrer false) "activites" (ne $d.activites.montrer false) }}
 {{ $attente := not (or $montre.decouvrir $montre.presse $montre.activites) }}
-<section class="accueil-bloc bloc-actualites" id="actualites" data-pagefind-ignore>
+<section class="section accueil-bloc bloc-actualites" id="actualites" data-pagefind-ignore>
   <div class="contenu large">
     <h2>Les Actualités</h2>
     <div{{ if $attente }} class="actu-toutes-en-attente"{{ end }}>

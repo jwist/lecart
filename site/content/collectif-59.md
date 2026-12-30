@@ -5,7 +5,6 @@ date: '2026-08-28T08:56:04'
 lastmod: '2026-12-10T13:34:30'
 description: "Une mobilisation née d’une injustice : depuis 2021, les proches se mobilisent publiquement pour que les troubles mentaux soient soignés, et non punis."
 url: /collectif-59/
-une_colonne: true
 aliases:
 - /category/affaire-en-cours/
 ---
@@ -24,7 +23,7 @@ Cette mobilisation autour de Christian marque un tournant. **De cette lutte indi
 
 {{% /image-texte %}}
 
-## Une mission essentielle {.bande}
+## Une mission essentielle
 
 ### Défendre les droits humains
 
@@ -68,7 +67,7 @@ Mais depuis 2007, un ajout à l’alinéa 3 autorise l’exécution de mesures t
 
 {{% /colonnes %}}
 
-## Deux victoires coup sur coup {#deux-victoires .bande}
+## Deux victoires coup sur coup {#deux-victoires}
 
 {{% colonnes %}}
 
@@ -120,7 +119,7 @@ Vous retrouverez dans cette rubrique le récit de certaines de ces « Affaires �
 
 {{< liste-articles categorie="affaires" style="grille" >}}
 
-## L’Univers de… {#univers-de .bande}
+## L’Univers de… {#univers-de}
 
 Ils dessinent, écrivent et témoignent de leur expérience de vie à travers de multiples formes d’expression. **Certains s’évadent dans des univers artistiques imaginaires**, d’autres racontent leur journée sous mesure thérapeutique en prison (art. 59 al.3 CPS). Une mesure qui les maintient en détention pour une durée indéterminée.
 

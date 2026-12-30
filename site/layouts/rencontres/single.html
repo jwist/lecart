@@ -3,7 +3,7 @@
 {{ $r := .Params.rencontre }}
 {{/* past (checked at each build): says so and hides the registration box (audit NAV-12) */}}
 {{ $passee := lt ((time.AsTime ($r.fin | default $r.date)).Format "2006-01-02") (now.Format "2006-01-02") }}
-<article class="page" data-pagefind-body>
+<article class="page une-colonne" data-pagefind-body>
   {{ partial "titre-page" . }}
   <section class="section">
     <div class="contenu large">

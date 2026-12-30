@@ -2,9 +2,10 @@
 {{/* Old WordPress file addresses and removed second copies: sent to the file that is there now
      (assets/js/adresses-anciennes.js; a file, because the security policy blocks scripts in the page). */}}
 {{ with resources.Get "js/adresses-anciennes.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}"></script>{{ end }}{{ end }}
-<section class="page">
-  <header class="page-titre"><h1>Page introuvable</h1></header>
-  <div class="contenu">
+<article class="page une-colonne">
+  {{ partial "bandeau" (dict "IsHome" false "Title" "Page introuvable" "File" .File "Params" (dict "bandeau" "bleu-cumulus")) }}
+  <section class="section">
+    <div class="contenu large">
     <p>Cette page n’existe pas ou a été déplacée.</p>
     <form action="{{ "/recherche/" | partial "lien" }}" method="get" class="filtre">
       <label for="q404">Rechercher sur le site</label>
@@ -19,6 +20,7 @@
       {{ partial "lien-discret.html" (dict "lien" "/soutenir/" "texte" "Soutenir L’ÉCART") }}
     </div>
     <p><a class="btn" href="{{ "/" | partial "lien" }}">Retour à l’accueil</a></p>
-  </div>
-</section>
+    </div>
+  </section>
+</article>
 {{ end }}

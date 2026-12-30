@@ -4,7 +4,6 @@
 {{ $accueilActivites := and .IsHome (ne hugo.Data.actualites.activites.montrer false) }}
 {{ if or (.HasShortcode "agenda") (.HasShortcode "programme") (.HasShortcode "rencontres") (eq .Layout "agenda") $accueilActivites }}{{ $js = $js | append (resources.Get "js/agenda.js") }}{{ $nom = print $nom "-agenda" }}{{ end }}
 {{ if .HasShortcode "formulaire" }}{{ $js = $js | append (resources.Get "js/formulaires.js") }}{{ $nom = print $nom "-formulaires" }}{{ end }}
-{{ if .HasShortcode "carrousel" }}{{ $js = $js | append (resources.Get "js/carrousel.js") }}{{ $nom = print $nom "-carrousel" }}{{ end }}
 {{ if .HasShortcode "youtube-lien" }}{{ $js = $js | append (resources.Get "js/youtube.js") }}{{ $nom = print $nom "-video" }}{{ end }}
 {{ if or (eq .Section "articles") (eq .Layout "magazine") }}{{ $js = $js | append (resources.Get "js/partage.js") }}{{ $nom = print $nom "-partage" }}{{ end }}
 {{ if eq .Layout "intervenants" }}{{ $js = $js | append (resources.Get "js/intervenants.js") }}{{ $nom = print $nom "-intervenants" }}{{ end }}

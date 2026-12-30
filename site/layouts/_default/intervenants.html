@@ -1,7 +1,8 @@
 {{ define "main" }}
-<section class="page">
+<article class="page une-colonne">
   {{ partial "titre-page" . }}
-  <div class="contenu large">
+  <section class="section">
+    <div class="contenu large">
     {{ .Content }}
     <div class="filtre">
       <label for="filtre-intervenants">Rechercher un intervenant</label>
@@ -19,6 +20,7 @@
       </details>
       {{ end }}
     </div>
-  </div>
-</section>
+    </div>
+  </section>
+</article>
 {{ end }}

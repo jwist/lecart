@@ -29,7 +29,7 @@ Chaque signe de solidarité est un bol de vitamines pour notre action.
 
 Merci de tout cœur.
 
-## Devenir membre, parrainer, soutenir {#devenir-membre .bande}
+## Devenir membre, parrainer, soutenir {#devenir-membre}
 
 Un seul formulaire : cochez ce que vous souhaitez. Vous pouvez parrainer ou soutenir le Fonds de défense judiciaire sans devenir membre.
 

@@ -1,5 +1,5 @@
-{{- /* « Sur cette page »: the list of the page's sections (its "##" headings and their ids), on the
-       pages in one reading column (une_colonne: true). Two copies of the same list, one shown at a
+{{- /* « Sur cette page »: the list of the page's sections (its "##" headings and their ids), on every
+       page. Two copies of the same list, one shown at a
        time (main.css, "Sur cette page"):
        - under 1280px: a closed fold just under the banner, at the left edge of the text;
        - from 1280px: a box in the empty space on the right of the reading column, which follows the
@@ -7,7 +7,6 @@
        Included in layouts/_default/single.html, right after the banner, and at the top of the home page
        (layouts/index.html) and the Documents page, whose sections the template writes itself
        (layouts/_default/documents.html, .Store "contenu"). */ -}}
-{{- if .Params.une_colonne -}}
 {{- $liens := slice -}}
 {{- range partial "sections" (.Store.Get "contenu" | default .Content) -}}
   {{- $id := .id -}}
@@ -53,5 +52,4 @@
     <ul>{{ $liste | safeHTML }}</ul>
   </div>
 </nav>
-{{- end -}}
 {{- end -}}

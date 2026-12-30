@@ -148,10 +148,10 @@ for lecart.ch). Nothing in the repository changes, and nothing needs publishing.
 If the calendar ID is empty or "demo", the site has no real calendar yet: say so and stop.
 
 ### Change to an existing page or section
-- Find it by a phrase, change only that. Keep `{#anchors}` and `{.bande}` classes on headings:
-  menu links point at the anchors.
-- Layout requests ("put this next to that", "on a green background"): use the blocks in
-  `CLAUDE.md` (columns, image beside text, bands). Do not add CSS for one page.
+- Find it by a phrase, change only that. Keep the `{#anchors}` on headings: menu links point at them.
+- Layout requests ("put this next to that", "on a green background"): every page has the same format
+  (one reading column, sections green and white in turn by themselves); use the blocks in `CLAUDE.md`
+  (columns, image beside text, boxes). Do not add CSS for one page.
 - A link that should open an accordion: give the accordion an `id` (`{{% accordeon titre="…"
   id="…" %}}`) and link to `/page/#id`; it opens on arrival and scrolls to it.
 

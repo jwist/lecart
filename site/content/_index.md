@@ -5,7 +5,6 @@ lastmod: '2026-12-02T10:53:50'
 description: "Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches."
 image: /uploads/2026/08/Collectif-59.jpg
 bandeau: collectif-59
-une_colonne: true
 sous_titre: Association romande engagée aux côtés des personnes concernées par les troubles mentaux sous main de justice et de leurs proches
 aliases:
 - /accueil/

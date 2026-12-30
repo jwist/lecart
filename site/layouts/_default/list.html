@@ -9,11 +9,12 @@
   "univers-de" (dict "titre" "L’Univers de…" "ancre" "#univers-de")
   "affaires" (dict "titre" "Les Affaires" "ancre" "#affaires")
 }}
-<section class="page">
+<article class="page une-colonne">
   {{ if .Params.rubrique | eq "bulletins" }}<div class="publication-banniere bulletins-haut">{{ with resources.Get "bulletins-lecart.png" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">{{ end }}</div>
   <header class="publication-tete"><p class="publication-chemin"><a class="chemin" href="{{ partial "lien" "/actions-concretes/#groupe-de-proches" }}">Groupe de Proches</a></p><h1>{{ .Title }}</h1></header>
   {{ else }}{{ partial "titre-page" . }}{{ end }}
-  <div class="contenu large">
+  <section class="section">
+    <div class="contenu large">
     {{ with and (eq .Kind "term") (index $chemins .Data.Term) }}
     <p class="publication-chemin"><a class="chemin" href="{{ partial "lien" "/collectif-59/" }}">Collectif 59</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" (printf "/collectif-59/%s" .ancre) }}">{{ .titre }}</a></p>
     {{ end }}
@@ -22,6 +23,7 @@
     <div class="grille-articles">
       {{ range partial "articles-tries" .Pages }}{{ partial "carte-article.html" . }}{{ end }}
     </div>
-  </div>
-</section>
+    </div>
+  </section>
+</article>
 {{ end }}

@@ -4,9 +4,10 @@
      connects to Google, which may set cookies (see assets/js/agenda.js and the privacy page).
      The home page and Actions concrètes keep their short "next events" lists (partials/agenda.html). */}}
 {{ $a := site.Params.agenda }}
-<section class="page">
+<article class="page une-colonne">
   {{ partial "titre-page" . }}
-  <div class="contenu">
+  <section class="section">
+    <div class="contenu large">
     {{ .Content }}
     {{ with $a.id }}
     <div class="abonnement">
@@ -33,6 +34,7 @@
     <p class="agenda-etat">L’agenda en ligne n’est pas encore disponible. Pour connaître les prochaines rencontres,
       <a href="{{ "/coordonnees/" | partial "lien" }}">contactez-nous</a>.</p>
     {{ end }}
-  </div>
-</section>
+    </div>
+  </section>
+</article>
 {{ end }}

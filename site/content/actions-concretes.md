@@ -5,10 +5,9 @@ date: '2026-08-28T08:56:04'
 lastmod: '2026-12-19T16:57:46'
 description: "Transformer la souffrance individuelle en projets communs : Rencontres du Groupe de Proches, Cafés Prison, pétition et Festival du Film–Santé mentale et Prison."
 url: /actions-concretes/
-une_colonne: true
 ---
 
-## Transformer la souffrance individuelle en projets communs {.bande .centre}
+## Transformer la souffrance individuelle en projets communs
 
 Des actions telles que les *Rencontres du Groupe de Proches*, les *Cafés Prison*, la *Pétition* ou le *Festival du Film–Santé mentale et Prison* traduisent la volonté de L’ÉCART de transformer la **souffrance individuelle en force collective.**
 
@@ -180,7 +179,7 @@ La présidente de L’ÉCART répond à Patricia Meylan en p. 35 de [***#prison-
 
 {{% /accordeon %}}
 
-## Établissement de Réinsertion Sécurisé (ERS) {#ers .bande}
+## Établissement de Réinsertion Sécurisé (ERS) {#ers}
 
 Actif dès le début des discussions en 2002, L’ÉCART, anciennement le GRAAP, s’engage pour la création d’un Établissement de Réinsertion Sécurisé (ERS) sur le site psychiatrique de Cery. Ce projet, attendu depuis plus de vingt ans, répond à un besoin devenu évident : offrir aux patients sous mesure thérapeutique un lieu de soins sécurisé, adapté, et distinct du milieu carcéral.
 
@@ -310,7 +309,7 @@ L’ÉCART, c’est aussi cela : un espace pour agir, et contribuer à promouv
 
 ### Que retenons-nous de ces 4 jours ?
 
-{{% colonnes rapport="1-2-2" %}}
+{{% colonnes %}}
 
 ![Affiche du Festival du Film Santé mentale et Prison, 4 au 7 avril 2025](/uploads/2026/11/Graap-AMPP_Affiche-200x420_Festival-de-film-scaled.jpg)
 {.affiche}
