@@ -294,6 +294,14 @@ a.etiquette:hover { color: #fff; }
 .une-colonne .contenu .citation-petite { margin-top: 1.4rem; }
 .une-colonne .video-citation figcaption { grid-column: 1; }   /* under the video, not across the quote beside it */
 .une-colonne .image-centree img { max-width: 22rem; }
+.une-colonne .grille-articles.par-quatre { grid-template-columns: repeat(2, minmax(0, 1fr)); }   /* four tiles in two rows of two: four across would be too narrow in the reading column */
+/* a picture beside a text ({{% image-texte %}}) is set into the text: the text runs beside it, then under it; on a phone it stays above */
+@media (min-width: 560px) {
+  .une-colonne .image-texte { display: flow-root; }
+  .une-colonne .image-texte-image { float: left; width: var(--part-image, 33%); max-width: 15rem; margin: .3rem 2rem 1rem 0; }
+  .une-colonne .image-texte.image-droite .image-texte-image { float: right; margin: .3rem 0 1rem 2rem; }
+  .une-colonne .image-texte-corps > :first-child { margin-top: 0; }
+}
 .une-colonne .colonne .liens-discrets { max-width: none; }   /* as wide as the lists outside the columns */
 @media (max-width: 480px) { .une-colonne .programme { grid-template-columns: minmax(0, 1fr); } }
 
@@ -527,6 +535,10 @@ a.carte-rencontre:hover { transform: translateY(-3px); box-shadow: 0 4px 14px rg
 .voir-plus:not([open]) .moins, .voir-plus[open] .plus { display: none; }
 .voir-plus .grille-articles { margin-top: 1.2rem; }
 .a-lire { max-width: var(--large); margin: 0 auto; padding: 0 1rem 3rem; }
+.magazine .a-lire { margin-top: 3rem; padding: 0; }
+/* « À lire aussi » under an article: centred under the text, the tiles keep their width (one, two or three) */
+.a-lire h2 { text-align: center; }
+.a-lire .grille-articles { grid-template-columns: repeat(auto-fit, minmax(15rem, 19rem)); justify-content: center; }
 
 /* accordion */
 .accordeon { border: 1px solid var(--bord); border-radius: var(--rayon); margin: .8rem 0; background: #fff; }
@@ -841,3 +853,31 @@ a.boite-lien:hover, a.boite-lien:focus-visible { border-color: var(--vert-bouton
 .bulletins-tous { margin: 1.2rem 0 .2rem; max-width: 46rem; text-align: center; }
 main p.bulletins-tous a:not([class]) { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .9rem; border: 1px solid var(--vert-bouton); border-radius: var(--pilule); background: #fff; color: var(--vert-fonce); font-size: var(--t-petit); font-style: normal; text-decoration: none; }
 main p.bulletins-tous a:not([class]):is(:hover, :focus-visible) { background: var(--vert-bouton); color: #fff; }
+
+/* ===== Reading an article (publications, affaires, bulletins, testimonies, long articles) =====
+   A reading bar under the menu; share links in a column on the right of the text (wide screens) or under
+   the text; « À lire aussi » at the bottom (partials/lecture/a-lire.html, styled with the article tiles). */
+body { timeline-scope: --lecture; }
+.magazine-texte, .lecture-texte { view-timeline: --lecture block; position: relative; }
+/* the reading bar, under the sticky header. CSS only (scroll-driven animation): it measures the text, from its
+   first line at the top of the window to its last line at the bottom. A browser without support shows no bar. */
+.lecture-progres { position: absolute; left: 0; right: 0; bottom: -4px; height: 4px; background: var(--vert); transform-origin: 0 50%; transform: scaleX(0); pointer-events: none; }
+@supports not (animation-timeline: view()) { .lecture-progres { display: none; } }
+@supports (animation-timeline: view()) {
+  .lecture-progres { animation: lecture-progres linear both; animation-timeline: --lecture; animation-range: contain 0% contain 100%; }
+}
+@keyframes lecture-progres { to { transform: scaleX(1); } }
+/* share links: plain links, nothing loaded from the networks before a click */
+.partage { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+.partage-titre { margin: 0 .3rem 0 0; font: 500 var(--t-note) Poppins, sans-serif; color: var(--gris); text-transform: uppercase; letter-spacing: .06em; }
+.partage a, .partage button { display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--bord); background: #fff; color: var(--gris); cursor: pointer; padding: 0; }
+.partage a:hover, .partage button:hover, .partage a:focus-visible, .partage button:focus-visible { background: var(--vert-bouton); border-color: var(--vert-bouton); color: #fff; }
+.partage svg { width: 1.1rem; height: 1.1rem; }
+.partage-ok { font-size: var(--t-note); color: var(--vert-fonce); }
+.partage-bas { margin: 2.5rem 0 0; padding-top: 1.2rem; border-top: 1px solid var(--bord); }
+/* the column on the right of the text: from 1280px wide, where it has room beside the reading column */
+.lecture-rail { display: none; position: absolute; top: 0; bottom: 0; left: 100%; margin-left: 2.5rem; width: 12rem; }
+.lecture-rail-colle { position: sticky; top: 130px; }
+.partage-cote { flex-direction: column; align-items: flex-start; gap: .55rem; }
+.partage-cote .partage-titre { margin: 0 0 .2rem; }
+@media (min-width: 1280px) { .lecture-rail { display: block; } .partage-bas { display: none; } }

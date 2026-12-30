@@ -1,0 +1,5 @@
+{{- /* The column on the right of the text, on wide screens: the share links. It runs the height of the
+       text; the links stay in view while reading (sticky) and stop at the end of the text. */ -}}
+<div class="lecture-rail" data-pagefind-ignore><div class="lecture-rail-colle">
+  {{ partial "lecture/partage" (dict "p" . "classe" "partage-cote") }}
+</div></div>

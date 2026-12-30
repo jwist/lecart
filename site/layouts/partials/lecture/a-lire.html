@@ -1,0 +1,8 @@
+{{- /* « À lire aussi » under every article: three articles of the same category ([related] in hugo.toml). */ -}}
+{{ $related := (where site.RegularPages "Section" "articles").Related . | first 3 }}
+{{ with $related }}
+<aside class="a-lire" data-pagefind-ignore>
+  <h2>À lire aussi</h2>
+  <div class="grille-articles">{{ range . }}{{ partial "carte-article.html" . }}{{ end }}</div>
+</aside>
+{{ end }}

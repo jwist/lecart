@@ -12,18 +12,21 @@
   </div>
   <header class="publication-tete">
     <p class="publication-chemin">{{ if $affaire }}<a class="chemin" href="{{ partial "lien" "/collectif-59/" }}">Collectif 59</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/collectif-59/#affaires" }}">Les Affaires</a>{{ else if $bulletin }}<a class="chemin" href="{{ partial "lien" "/actions-concretes/#groupe-de-proches" }}">Groupe de Proches</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/actions-concretes/#bulletins-acc" }}">Bulletins</a>{{ else }}<a class="chemin" href="{{ partial "lien" "/actions-concretes/" }}">Actions concrètes</a> <span aria-hidden="true">›</span> <a class="chemin" href="{{ partial "lien" "/actions-concretes/#publications" }}">Publications</a>{{ end }}</p>
-    <h1>{{ partial "exposant" .Title | replaceRE `(\p{L}+-\p{L}+)` `<span class="insecable">$1</span>` | safeHTML }}</h1>
+    <h1>{{ partial "exposant" .Title | replaceRE `(\p{L}+-\p{L}+)` `<span class="insecable">$1</span>` | replaceRE ` ([?!;:»])` "&nbsp;$1" | safeHTML }}</h1>
     {{ with .Params.sous_titre }}<p class="magazine-sous-titre">{{ partial "exposant" . }}</p>{{ end }}
     {{ with .Params.auteur }}<p class="magazine-auteur">{{ . | markdownify }}</p>{{ end }}
-    {{ if or .Params.genre .Params.pdf }}<div class="publication-pdf">{{ with .Params.genre }}<p class="publication-genre">{{ . }}</p>{{ end }}{{ with .Params.pdf }}{{ partial "lien-discret.html" (dict "lien" . "texte" "Télécharger le PDF") }}{{ end }}</div>{{ end }}
+    {{ if or .Params.genre .Params.pdf }}<div class="publication-pdf">{{ with .Params.genre }}<p class="publication-genre">{{ partial "exposant" . }}</p>{{ end }}{{ with .Params.pdf }}{{ partial "lien-discret.html" (dict "lien" . "texte" "Télécharger le PDF") }}{{ end }}</div>{{ end }}
   </header>
   {{ if and (or $affaire $bulletin) (ne .Params.image_en_page false) }}{{ with .Params.image }}<figure class="publication-image">{{ partial "image" (dict "src" . "largeur" 664 "lazy" false) }}{{ with $.Params.legende }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>{{ end }}{{ end }}
   <div class="magazine-colonne magazine-texte">
+    {{ partial "lecture/rail" . }}
     {{/* no lone "?" or "»" at the start of a line */}}
     {{ $html := .Content | replaceRE ` ([?!;:»])` "&nbsp;$1" | replaceRE `« ` "«&nbsp;" }}
     {{ range partial "sections" $html }}
     <section{{ with .classes }} class="{{ . }}"{{ end }}>{{ .html | safeHTML }}</section>
     {{ end }}
   </div>
+  <div class="magazine-colonne">{{ partial "lecture/fin" . }}</div>
+  {{ partial "lecture/a-lire" . }}
 </article>
 {{ end }}
