@@ -12,6 +12,7 @@
   </div>
   {{ else }}
   {{ partial "titre-page" . }}
+  {{ partial "sur-cette-page" . }}
   {{ range partial "sections" .Content }}
   <section class="section{{ with .classes }} {{ . }}{{ end }}{{ with .id }} section-{{ . }}{{ end }}">
     <div class="contenu large">{{ .html | safeHTML }}</div>

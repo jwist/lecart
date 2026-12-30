@@ -1,13 +1,22 @@
-// Mobile menu: the hamburger opens it, a tile unfolds its sections (one open at a time)
+// Mobile menu: the hamburger opens it, a tile unfolds its sections (one open at a time).
+// Escape, a tap on the dimmed page or the focus leaving the header closes it (audit A11Y-06, VIS-17).
 (function () {
   var b = document.querySelector('.menu-bouton');
   var m = document.getElementById('menu-principal');
   if (!b || !m) return;
+  var entete = b.closest('.entete') || m.parentElement;
+  var sections = m.querySelectorAll('.menu-section');
+  function fermer(rendreFocus) {
+    if (!m.classList.contains('ouvert')) return;
+    m.classList.remove('ouvert');
+    b.setAttribute('aria-expanded', 'false');
+    sections.forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+    if (rendreFocus) b.focus();
+  }
   b.addEventListener('click', function () {
     var open = m.classList.toggle('ouvert');
     b.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
-  var sections = m.querySelectorAll('.menu-section');
   sections.forEach(function (s) {
     s.addEventListener('click', function () {
       var ouvrir = s.getAttribute('aria-expanded') !== 'true';
@@ -15,9 +24,31 @@
     });
   });
   m.addEventListener('click', function (e) {
-    if (e.target.closest('a') && m.classList.contains('ouvert')) {
-      m.classList.remove('ouvert'); b.setAttribute('aria-expanded', 'false');
-    }
+    if (e.target.closest('a')) fermer(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (!entete.contains(e.target)) fermer(false);
+  });
+  entete.addEventListener('focusout', function (e) {
+    if (e.relatedTarget && !entete.contains(e.relatedTarget)) fermer(false);
+  });
+
+  // Wide screens: Escape closes the drop-down under the mouse or the focus until they leave it
+  var items = m.querySelectorAll('.a-sous-menu');
+  items.forEach(function (li) {
+    function rouvrir(e) { if (!e.relatedTarget || !li.contains(e.relatedTarget)) li.classList.remove('ferme'); }
+    li.addEventListener('mouseleave', function () { li.classList.remove('ferme'); });
+    li.addEventListener('focusout', rouvrir);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' && e.key !== 'Esc') return;
+    if (m.classList.contains('ouvert')) { fermer(m.contains(document.activeElement) || document.activeElement === b); return; }
+    items.forEach(function (li) {
+      if (!li.matches(':hover') && !li.contains(document.activeElement)) return;
+      li.classList.add('ferme');
+      var sm = li.querySelector('.sous-menu');
+      if (sm && sm.contains(document.activeElement)) { var a = li.querySelector(':scope > a'); if (a) a.focus(); }
+    });
   });
 })();
 

@@ -1,44 +1,40 @@
-{{/* Infomaniak newsletter webform, copied from lecart.ch/coordonnees (webform 24739); only its text sizes follow the scale of main.css */}}
-<style>
-.inf-main_757d04921ff024de153f3c7f345c24f0{background-color:#7FB09A;padding:25px 20px;margin:25px auto}
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-content{margin-top:13px}
-.inf-main_757d04921ff024de153f3c7f345c24f0 h4,
-.inf-main_757d04921ff024de153f3c7f345c24f0 span,
-.inf-main_757d04921ff024de153f3c7f345c24f0 label,
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-submit,
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-success p a{color:#fff;font-size:var(--t-petit)}
-.inf-main_757d04921ff024de153f3c7f345c24f0 h4{font-size:var(--t-texte);font-weight:bold;margin:0 0 13px}
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-input{margin-bottom:7px}
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-input input{width:100%;height:35px;color:#333;font-size:var(--t-petit);border:1px solid #E9E9E9;padding-left:7px;background:#fff}
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-input.inf-error input{border:1px solid #cc0033}
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-input.inf-error span.inf-message{display:block;color:#cc0033}
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-submit{text-align:right}
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-submit input{margin-top:25px;background-color:#597F6E;color:#fff;border:none;padding:7px 14px;cursor:pointer}
-.inf-main_757d04921ff024de153f3c7f345c24f0 .inf-submit input.disabled{opacity:.4}
-.inf-btn{color:#555;border:none;padding:7px;display:inline-block;background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.24);border-radius:2px;line-height:1em}
-.inf-rgpd{margin:25px 0 15px;color:#fff;font-size:var(--t-note)}
-.altcha-label span{color:#555}
-</style>
+{{- /* Infomaniak newsletter webform, copied from lecart.ch/coordonnees (webform 24739).
+       Nothing comes from Infomaniak until the visitor asks for it: the page shows a button
+       « S’inscrire à la newsletter »; a click puts the form in its place and only then loads
+       Infomaniak's three scripts (assets/js/newsletter.js; audit SEC-10). So the scripts never run
+       beside the contact form unless the person wants to subscribe.
+       Keep exactly as Infomaniak gives them: the form action, the field names (inf[1], inf[87497],
+       inf[87498]), the hidden fields, the classes inf-… and the script addresses. The look is in
+       main.css, "newsletter"; labels, autocomplete and the policy line are ours (audit A11Y-02, SEC-14). */ -}}
+{{- $base := "https://newsletter.infomaniak.com/v3/static/" -}}
+{{- $v := "?v=1791468000" -}}
+<div class="newsletter" data-newsletter data-module="{{ $base }}mcaptcha/altcha.min.js{{ $v }}" data-scripts="{{ $base }}mcaptcha/altcha-index.js{{ $v }} {{ $base }}webform_index.js{{ $v }}">
+<p class="newsletter-intro">Pour vous abonner à notre Newsletter et rester informé</p>
+<button class="btn newsletter-ouvrir" type="button" hidden>S’inscrire à la newsletter</button>
+<noscript><p>Le formulaire d’inscription d’Infomaniak a besoin de JavaScript.</p></noscript>
+<template>
 <form action="https://newsletter.infomaniak.com/v3/api/1/newsletters/webforms/24739/submit" class="inf-form" method="post">
 <input aria-hidden="true" autocomplete="off" name="inf_email_check" style="display:none" tabindex="-1" type="text"/>
 <input aria-hidden="true" autocomplete="off" name="website" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" tabindex="-1" type="text"/>
 <input name="key" type="hidden" value="eyJpdiI6IlwvN3ljYkh4bHlpTW1NVXZjbVdDMGtaajY4S1FwMm5NdVpIalJyRXlMZnBZPSIsIm1hYyI6IjU1ZWU3ZmRkMzFhNDFhZWQzZTU1NzdlODRjNDc1NDg0M2Q1MDQ0MjlmNTA0MzdiYWZiY2RmODRlYzFkYjM5NDgiLCJ2YWx1ZSI6ImdMbTJkRE1JVmZNdmdqd0hMVGhJUE1cL01yY2NXSXJOVTZnY1wvZ0UwOEplcz0ifQ=="/>
 <input name="webform_id" type="hidden" value="24739"/>
 <div class="inf-main_757d04921ff024de153f3c7f345c24f0">
-<span>Pour vous abonner à notre Newsletter et rester informé</span>
 <div class="inf-success" style="display:none">
 <h4>Inscription validée. Un mail de confirmation vous a été envoyé. Vérifiez votre boîte mail.</h4>
 <p><a class="inf-btn" href="#">«</a></p>
 </div>
 <div class="inf-content">
 <div class="inf-input inf-input-text">
-<input data-inf-error="" data-inf-meta="1" name="inf[1]" placeholder="Email *" required="" type="email"/>
+<label for="newsletter-email">E-mail <span class="aide">(obligatoire)</span></label>
+<input id="newsletter-email" data-inf-error="" data-inf-meta="1" name="inf[1]" required="" type="email" autocomplete="email"/>
 </div>
 <div class="inf-input inf-input-text">
-<input data-inf-error="" data-inf-meta="87497" name="inf[87497]" placeholder="Nom" type="text"/>
+<label for="newsletter-nom">Nom</label>
+<input id="newsletter-nom" data-inf-error="" data-inf-meta="87497" name="inf[87497]" type="text" autocomplete="family-name"/>
 </div>
 <div class="inf-input inf-input-text">
-<input data-inf-error="" data-inf-meta="87498" name="inf[87498]" placeholder="Prénom" type="text"/>
+<label for="newsletter-prenom">Prénom</label>
+<input id="newsletter-prenom" data-inf-error="" data-inf-meta="87498" name="inf[87498]" type="text" autocomplete="given-name"/>
 </div>
 <div class="inf-rgpd">Votre adresse de messagerie est uniquement utilisée pour vous envoyer les Newsletters ainsi que les informations concernant nos activités. Vous pouvez à tout moment utiliser le lien de désabonnement intégré dans chacun de nos envois.</div>
 <altcha-widget challengeurl="https://newsletter.infomaniak.com/v3/altcha-challenge" floating="" hidefooter="" hidelogo=""></altcha-widget>
@@ -48,6 +44,9 @@
 </div>
 </div>
 </form>
-<script src="https://newsletter.infomaniak.com/v3/static/mcaptcha/altcha.min.js?v=1791468000" type="module"></script>
-<script defer="" src="https://newsletter.infomaniak.com/v3/static/mcaptcha/altcha-index.js?v=1791468000"></script>
-<script defer="" src="https://newsletter.infomaniak.com/v3/static/webform_index.js?v=1791468000"></script>
+</template>
+</div>
+<p class="newsletter-note">Inscription gérée par Infomaniak (Suisse). <a href="{{ "/politique-de-confidentialite/" | partial "lien" }}">Politique de confidentialité</a></p>
+{{- with resources.Get "js/newsletter.js" }}{{ with . | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" defer></script>
+{{- end }}{{ end }}

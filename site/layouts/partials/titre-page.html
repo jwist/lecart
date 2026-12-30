@@ -1,3 +1,7 @@
 {{/* The top of a page: its banner if it has one (bandeau: in the front matter), otherwise
-     the plain title band. */}}
-{{ if .Params.bandeau }}{{ partial "bandeau" . }}{{ else }}<header class="page-titre"><h1>{{ partial "exposant" .Title }}</h1></header>{{ end }}
+     the plain title band. A category page without a banner (Témoignages, Affaires, Univers de…)
+     gets a calm sky, like the main pages, instead of the plain band (audit VIS-08); a "bandeau:" in
+     its content/categories/<name>/_index.md still wins. */}}
+{{ if .Params.bandeau }}{{ partial "bandeau" . }}
+{{- else if eq .Kind "term" }}{{ partial "bandeau" (dict "IsHome" false "Title" .Title "File" .File "Params" (dict "bandeau" "bleu-cumulus")) }}
+{{- else }}<header class="page-titre"><h1>{{ partial "exposant" .Title }}</h1></header>{{ end }}

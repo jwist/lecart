@@ -3,15 +3,13 @@
   {{ partial "titre-page" . }}
   <div class="contenu">
     <link href="{{ "pagefind/pagefind-ui.css" | partial "lien" }}" rel="stylesheet">
+    {{- /* a visible label, tied to Pagefind's box once it is built, and a live region that repeats the
+           number of results for screen readers (assets/js/recherche.js; audit A11Y-13, A11Y-14) */}}
+    <label class="recherche-libelle" for="recherche-champ">Rechercher sur le site</label>
     <div id="recherche"></div>
+    <p id="recherche-etat" class="visuellement-cache" role="status" aria-live="polite"></p>
     <script src="{{ "pagefind/pagefind-ui.js" | partial "lien" }}"></script>
-    <script>
-      window.addEventListener('DOMContentLoaded', function () {
-        var q = new URLSearchParams(location.search).get('q') || '';
-        var ui = new PagefindUI({ element: '#recherche', showSubResults: true, showImages: false, resetStyles: false });
-        if (q) ui.triggerSearch(q);
-      });
-    </script>
+    {{ with resources.Get "js/recherche.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}"></script>{{ end }}{{ end }}
   </div>
 </section>
 {{ end }}
